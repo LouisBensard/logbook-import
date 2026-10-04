@@ -1,0 +1,127 @@
+Flight Date,Tail,Make/Model,Origin,Destination,Total,Pilot In Command,Dual Rcvd,Solo,XC,Night,Actual IMC,Simulated IMC,Landings Day,Landings Night,Approach Count,Notes
+2014-01-09 00:00,N252SU,PA28,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.4,2,0,0,Discovery flight with Mei Quintero
+2014-01-10 00:00,N252SU,PA28,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.8,4,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt"
+2014-01-11 00:00,N252SU,PA28,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.5,1,0,0,Pattern work with CFI Kofi Raman
+2014-01-11 00:00,N890J,PA28,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.6,8,0,0,Night currency
+2014-01-11 00:00,N890J,PA28,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2014-01-19 00:00,N252SU,PA28,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Hank Pruitt
+2014-01-22 00:00,N252SU,PA28,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.6,6,0,0,Short and soft field landings
+2014-01-23 00:00,N252SU,PA28,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2014-01-26 00:00,N890J,PA28,KMYF,KDVT,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2014-02-02 00:00,N890J,PA28,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.3,8,0,0,"Ground reference maneuvers, Jules Nakashima"
+2014-02-04 00:00,N252SU,PA28,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2014-02-17 00:00,N890J,PA28,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2014-03-03 00:00,N890J,PA28,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.0,3,0,0,
+2014-03-09 00:00,N890J,PA28,KMYF,KDVT,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,Flew with Theo Okafor as safety pilot
+2014-03-10 00:00,N890J,PA28,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2014-03-11 00:00,N252SU,PA28,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2014-03-13 00:00,N890J,PA28,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2014-03-15 00:00,N890J,PA28,KMYF,KCMA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,
+2014-03-16 00:00,N252SU,PA28,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Okafor"
+2014-03-18 00:00,N252SU,PA28,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Olga Nakashima"
+2014-03-19 00:00,N890J,PA28,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Olga Okafor as safety pilot
+2014-04-03 00:00,N890J,PA28,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Mei Delacroix"
+2014-04-07 00:00,N252SU,PA28,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1.2,1,0,0,Stage check w/ Marcus Okafor
+2014-04-07 00:00,N252SU,PA28,KMYF,KDVT,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,Engine out practice
+2014-04-08 00:00,N890J,PA28,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Theo Halvorsen"
+2014-04-09 00:00,N890J,PA28,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2014-04-10 00:00,N252SU,PA28,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2014-04-12 00:00,N890J,PA28,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.2,5,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Nakashima"
+2014-04-12 00:00,N252SU,PA28,KMYF,KLGB,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2014-04-14 00:00,N890J,PA28,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.0,5,0,0,Pattern work with CFI Hank Abernathy
+2014-04-18 00:00,N252SU,PA28,KMYF,KMYF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2014-04-28 00:00,N252SU,PA28,KMYF,KBOI,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,1,0,0,Pattern work with CFI Olga Nakashima
+2014-04-30 00:00,N252SU,PA28,KMYF,KMYF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,5,0,0,ILS and RNAV approaches
+2014-05-07 00:00,N252SU,PA28,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2014-05-10 00:00,N252SU,PA28,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Dana Pruitt"
+2014-05-15 00:00,N890J,PA28,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.3,8,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Whitfield"
+2014-05-17 00:00,N890J,PA28,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2014-05-21 00:00,N252SU,PA28,KCMA,KMYF,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Dana Pruitt"
+2014-05-24 00:00,N890J,PA28,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Voss"
+2014-05-26 00:00,N252SU,PA28,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Kofi Mensah
+2014-05-26 00:00,N890J,PA28,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Amara Okafor
+2014-05-26 00:00,N890J,PA28,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,1.6,0.0,0.0,4,1,0,Pattern work with CFI Olga Lindqvist
+2014-05-28 00:00,N890J,PA28,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2014-05-31 00:00,N890J,PA28,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Castellano"
+2014-06-02 00:00,N890J,PA28,KMYF,KMYF,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,Checkout with Kofi Whitfield before rental
+2014-06-04 00:00,N252SU,PA28,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2014-06-11 00:00,N252SU,PA28,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2014-06-11 00:00,N890J,PA28,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,3,0,0,Short and soft field landings
+2014-06-11 00:00,N890J,PA28,K5MF,KMYF,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,1,0,0,Stage check w/ Lucía Brennan
+2014-06-17 00:00,N252SU,PA28,KMYF,KSMF,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2014-06-20 00:00,N252SU,PA28,KMYF,KMYF,1.7,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0,1,0,Short and soft field landings
+2014-06-21 00:00,N252SU,PA28,KFFZ,KMYF,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2014-06-22 00:00,N252SU,PA28,KMYF,KSMF,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,Flew with Zoë Brennan as safety pilot
+2014-06-22 00:00,N252SU,PA28,KSMF,KMYF,1.8,1.8,0.0,1.8,1.8,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Jules Raman"
+2014-06-23 00:00,N890J,PA28,KMYF,KCMA,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Raman"
+2014-07-04 00:00,N890J,PA28,KMYF,KMYF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2014-07-05 00:00,N890J,PA28,KMYF,KMYF,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2014-07-06 00:00,N252SU,PA28,KMYF,KCMA,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+Flight Date,Tail,Make/Model,Origin,Destination,Total,Pilot In Command,Dual Rcvd,Solo,XC,Night,Actual IMC,Simulated IMC,Landings Day,Landings Night,Approach Count,Notes
+2014-07-04,N890J,PA28,KMYF,KMYF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2014-07-05,N890J,PA28,KMYF,KMYF,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2014-07-06,N252SU,PA28,KMYF,KCMA,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2014-07-07,N890J,PA28,KMYF,KMYF,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2014-07-16,N252SU,PA28,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.7,0.0,0.0,5,3,0,"Practice area, smooth air"
+2014-07-19,N890J,PA28,KDVT,KMYF,1.7,1.7,0.0,1.7,1.7,1.6,0.0,0.0,0,1,0,Engine out practice
+2014-07-25,N890J,PA28,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.9,6,0,0,Stage check w/ Lucía Brennan
+2014-08-13,N252SU,PA28,KMYF,KDVT,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Quintero"
+2014-08-14,N890J,PA28,KMYF,KMYF,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Theo Quintero
+2014-08-14,N252SU,PA28,KMYF,KCMA,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.2,2,0,0,Engine out practice
+2014-08-16,N890J,PA28,KMYF,KMYF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Dana Delacroix
+2014-08-16,N890J,PA28,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2014-08-16,N890J,PA28,KMYF,KBOI,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2014-08-23,N890J,PA28,KMYF,KDVT,2.6,2.6,0.0,2.6,2.6,1.3,0.0,0.0,0,1,0,Checkout with Olga Brennan before rental
+2014-08-24,N890J,PA28,KMYF,KMYF,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Amara Whitfield
+2014-08-26,N890J,PA28,KMYF,KMYF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2014-08-27,N890J,PA28,KMYF,KTOA,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,2,0,0,Checkout with Jules Quintero before rental
+2014-08-27,N890J,PA28,KMYF,KMYF,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2014-08-31,N252SU,PA28,KLVK,KMYF,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,Night currency
+2014-09-08,N890J,PA28,KMYF,KMYF,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Mei Mensah as safety pilot
+2014-09-09,N252SU,PA28,KMYF,KMYF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2014-09-13,N252SU,PA28,KMYF,KMYF,1.9,1.9,0.0,0.0,0.0,0.0,0.7,0.0,2,0,1,Gusty crosswind
+2014-09-18,N252SU,PA28,KSMF,KMYF,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.9,1,0,2,Stage check w/ Zoë Abernathy
+2014-09-22,N890J,PA28,KMYF,KMYF,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Dana Mensah as safety pilot
+2014-09-23,N252SU,PA28,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.3,2,0,3,
+2014-09-26,N890J,PA28,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.4,2,0,1,"Practice area, smooth air"
+2014-09-29,N890J,PA28,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Lindqvist"
+2014-10-01,N890J,PA28,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.5,1,0,1,Short and soft field landings
+2014-10-01,N252SU,PA28,KMYF,KMYF,0.9,0.9,0.0,0.0,0.0,0.0,0.4,0.0,1,0,1,Night currency
+2014-10-11,N252SU,PA28,KMYF,KTOA,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Voss"
+2014-10-14,N252SU,PA28,KMYF,KMYF,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Theo Pruitt
+2014-10-16,N252SU,PA28,KMYF,KMYF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Tomás Raman
+2014-10-17,N252SU,PA28,KBOI,KMYF,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,
+2014-10-17,N890J,PA28,KMYF,KMYF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Dana Delacroix before rental
+2014-10-22,N252SU,PA28,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.7,0.0,0.0,3,3,0,
+2014-10-31,N890J,PA28,KMYF,KCMA,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2014-11-01,N252SU,PA28,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.2,2,0,2,"Steep turns, slow flight, stalls. Instructor: Lucía Raman"
+2014-11-04,N252SU,PA28,KMYF,KMYF,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2014-11-05,N252SU,PA28,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2014-11-05,N252SU,PA28,KFFZ,KMYF,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,
+2014-11-09,N890J,PA28,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Whitfield"
+2014-11-14,N252SU,PA28,KMYF,KMYF,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2014-11-18,N252SU,PA28,KMYF,KMYF,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2014-11-28,N890J,PA28,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Mei Whitfield"
+2014-12-03,N890J,PA28,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.9,1,0,4,Short and soft field landings
+2014-12-08,N252SU,PA28,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Rafael Abernathy
+2014-12-12,N890J,PA28,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2014-12-14,N252SU,PA28,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2014-12-16,N890J,PA28,KMYF,KSMF,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,2,0,0,
+2014-12-17,N890J,PA28,KMYF,KMYF,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Amara Quintero"
+2014-12-22,N890J,PA28,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.5,0.0,0.0,6,2,0,
+2014-12-25,N890J,PA28,KDVT,KMYF,2.0,2.0,0.0,0.0,2.0,1.7,0.6,0.0,0,1,1,Stage check w/ Mei Okafor
+2014-12-28,N252SU,PA28,KMYF,KCMA,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,1,0,0,Flew with Theo Nakashima as safety pilot
+2015-01-01,N890J,PA28,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2015-01-05,N890J,PA28,KMYF,KMYF,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Theo Whitfield
+2015-01-09,N252SU,PA28,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Kofi Mensah before rental
+2015-01-11,N890J,PA28,KMYF,KMYF,1.5,1.5,0.0,0.0,0.0,0.5,0.0,0.0,0,2,0,Checkout with Amara Castellano before rental
+2015-01-14,N890J,PA28,KMYF,KMYF,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2015-01-16,N252SU,PA28,KMYF,KMYF,1.3,1.3,0.0,0.0,0.0,0.0,0.7,0.0,1,0,1,Checkout with Mei Mensah before rental
+2015-01-16,N252SU,PA28,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.5,0.0,0.0,0,1,0,Flew with Amara Abernathy as safety pilot
+2015-01-18,N252SU,PA28,KMYF,KMYF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2015-01-24,N890J,PA28,KMYF,KMYF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2015-01-28,N890J,PA28,KMYF,KLVK,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,
+2015-01-29,N252SU,PA28,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.0,0.6,0.0,2,0,1,Pattern work with CFI Bjorn Brennan
+2015-01-30,N890J,PA28,KMYF,KMYF,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2015-01-30,N252SU,PA28,KMYF,KMYF,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2015-01-31,N252SU,PA28,KMYF,KTOA,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Halvorsen"

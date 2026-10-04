@@ -1,0 +1,18 @@
+{
+  "file": "dev_19.csv",
+  "split": "dev",
+  "source": "zululog",
+  "traps": [
+    "landings_slash",
+    "blank_rows"
+  ],
+  "trap_details": {
+    "blank_rows_added": 8
+  },
+  "n_flights": 281,
+  "rows_written": 290,
+  "encoding": "utf-8",
+  "delimiter": ";",
+  "date_format": "%m/%d/%Y",
+  "airport_style": "icao"
+}

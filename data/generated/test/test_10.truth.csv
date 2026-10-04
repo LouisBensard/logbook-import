@@ -1,0 +1,186 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2018-04-03,BE36,N64PR,KVNY,KVNY,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Discovery flight with Mei Delacroix
+2018-04-09,BE36,N82,KVNY,KVNY,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Jules Halvorsen
+2018-04-11,BE36,N64PR,KVNY,KVNY,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2018-04-17,BE36,N82,KVNY,KVNY,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2018-04-19,BE36,N82,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.0,7,0,0,Night currency
+2018-04-28,BE36,N82,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Mei Delacroix
+2018-04-29,BE36,N64PR,KVNY,KVNY,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2018-05-04,BE36,N82,KVNY,KVNY,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Nakashima"
+2018-05-10,BE36,N82,KVNY,KVNY,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.4,6,0,0,Checkout with Lucía Whitfield before rental
+2018-05-17,BE36,N64PR,KVNY,KVNY,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Kofi Castellano
+2018-05-17,BE36,N619,KVNY,KVNY,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2018-05-22,BE36,N82,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2018-05-22,BE36,N619,KVNY,KLVK,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,Engine out practice
+2018-05-29,BE36,N64PR,KVNY,KSAC,1.5,0.0,1.5,0.0,1.5,0.0,0.0,1.2,1,0,0,Checkout with Mei Castellano before rental
+2018-06-02,BE36,N619,KVNY,KVNY,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2018-06-03,BE36,N64PR,KVNY,KVNY,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.7,5,0,0,Stage check w/ Priya Castellano
+2018-06-06,BE36,N82,KVNY,KVNY,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Olga Whitfield before rental
+2018-06-11,BE36,N82,KVNY,KVNY,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Tomás Pruitt"
+2018-06-12,BE36,N82,KVNY,KVNY,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Tomás Whitfield
+2018-06-12,BE36,N619,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2018-06-13,BE36,N82,KVNY,KVNY,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Zoë Whitfield"
+2018-06-20,BE36,N619,KVNY,KVNY,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2018-06-24,BE36,N82,KVNY,KVNY,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Dana Pruitt
+2018-06-27,BE36,N64PR,KVNY,KVNY,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor"
+2018-06-28,BE36,N619,KVNY,KVNY,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.2,5,0,0,"Practice area, smooth air"
+2018-06-29,BE36,N64PR,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2018-07-05,BE36,N82,KVNY,KVNY,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,6,0,0,
+2018-07-07,BE36,N82,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Rafael Pruitt"
+2018-07-11,BE36,N82,KVNY,KLVK,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.2,1,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Quintero"
+2018-07-12,BE36,N82,KVNY,KVNY,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2018-07-14,BE36,N619,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Ingrid Halvorsen as safety pilot
+2018-07-15,BE36,N64PR,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2018-07-19,BE36,N82,KVNY,KVNY,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Bjorn Delacroix before rental
+2018-07-29,BE36,N82,KVNY,KVNY,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2018-08-03,BE36,N64PR,KVNY,KVNY,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2018-08-09,BE36,N619,KVNY,KVNY,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.2,2,0,0,Stage check w/ Marcus Abernathy
+2018-08-10,BE36,N619,KVNY,KVNY,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Voss"
+2018-08-11,BE36,N64PR,KVNY,KVNY,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Theo Mensah as safety pilot
+2018-08-11,BE36,N64PR,KVNY,KVNY,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Rafael Nakashima
+2018-08-13,BE36,N64PR,KVNY,KCRQ,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2018-08-14,BE36,N64PR,KVNY,KVNY,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2018-08-16,BE36,N82,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2018-08-16,BE36,N619,KVNY,KVNY,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,7,0,0,
+2018-08-18,BE36,N64PR,KFAT,KVNY,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,2,0,0,
+2018-08-19,BE36,N64PR,KVNY,KVNY,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2018-08-20,BE36,N619,KVNY,KVNY,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Marcus Quintero before rental
+2018-08-22,BE36,N64PR,KVNY,KVNY,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Amara Abernathy before rental
+2018-08-24,BE36,N619,KVNY,KVNY,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2018-09-01,BE36,N619,KVNY,KVNY,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2018-09-07,BE36,N82,KVNY,KVNY,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.4,8,0,0,Engine out practice
+2018-09-08,BE36,N82,KVNY,KVNY,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Amara Halvorsen
+2018-09-11,BE36,N82,KVNY,KVNY,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.3,2,0,0,"Hood work, VOR tracking"
+2018-09-19,BE36,N64PR,KVNY,KVNY,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2018-09-22,BE36,N619,KVNY,KLVK,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,1,0,0,Stage check w/ Marcus Okafor
+2018-09-22,BE36,N82,KVNY,KVNY,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Kofi Pruitt"
+2018-09-25,BE36,N64PR,KVNY,KVNY,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.0,6,0,0,Engine out practice
+2018-09-26,BE36,N619,KVNY,KVNY,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.8,3,0,0,Engine out practice
+2018-09-28,BE36,N64PR,KVNY,KVNY,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Amara Whitfield
+2018-10-07,BE36,N619,KVNY,KVNY,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2018-10-15,BE36,N82,KVNY,KVNY,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2018-10-18,BE36,N64PR,KVNY,KVNY,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.4,2,0,0,
+2018-10-19,BE36,N619,KCMA,KVNY,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,
+2018-10-19,BE36,N64PR,KVNY,KVNY,0.8,0.0,0.8,0.0,0.0,0.4,0.0,0.0,3,2,0,"Ground reference maneuvers, Lucía Okafor"
+2018-10-20,BE36,N619,KVNY,KVNY,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Dana Pruitt
+2018-10-23,BE36,N619,KVNY,KVNY,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,4,0,0,
+2018-10-28,BE36,N619,KCMA,KVNY,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,1,0,0,Flew with Olga Delacroix as safety pilot
+2018-10-29,BE36,N82,KVNY,KVNY,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2018-11-01,BE36,N82,KPAE,KVNY,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Rafael Abernathy"
+2018-11-03,BE36,N64PR,KVNY,KVNY,0.7,0.0,0.7,0.0,0.0,0.4,0.0,0.7,2,1,0,"Steep turns, slow flight, stalls. Instructor: Olga Castellano"
+2018-11-03,BE36,N82,KVNY,KVNY,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1,0,0,
+2018-11-11,BE36,N82,KVNY,KVNY,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Zoë Mensah before rental
+2018-11-17,BE36,N82,KSAC,KVNY,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,2,0,0,Flew with Olga Pruitt as safety pilot
+2018-11-20,BE36,N619,KLVK,KVNY,2.5,2.5,0.0,2.5,2.5,1.8,0.0,0.0,0,1,0,"Steep turns, slow flight, stalls. Instructor: Lucía Nakashima"
+2018-12-06,BE36,N619,KVNY,KCRQ,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,
+2018-12-07,BE36,N619,KVNY,KCMA,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Delacroix"
+2018-12-09,BE36,N64PR,KVNY,KVNY,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Rafael Whitfield
+2018-12-09,BE36,N64PR,KVNY,KVNY,1.5,1.5,0.0,1.5,0.0,1.3,0.0,0.0,0,2,0,"Practice area, smooth air"
+2018-12-09,BE36,N64PR,KVNY,KVNY,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,7,0,0,Solo pattern work
+2018-12-10,BE36,N64PR,KVNY,KFAT,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,2,0,0,
+2018-12-11,BE36,N82,KVNY,KVNY,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2018-12-13,BE36,N619,KRAL,KVNY,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,1,0,0,
+2018-12-15,BE36,N64PR,KVNY,KVNY,1.1,0.0,1.1,0.0,0.0,0.4,0.0,0.7,2,3,0,
+2018-12-15,BE36,N619,KVNY,KSAC,2.8,2.8,0.0,2.8,2.8,0.0,0.0,0.0,2,0,0,Night currency
+2018-12-19,BE36,N64PR,KVNY,KVNY,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,2,0,0,Solo pattern work
+2018-12-22,BE36,N619,KVNY,KVNY,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Abernathy"
+2018-12-23,BE36,N82,KVNY,KVNY,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,2,0,0,
+2018-12-25,BE36,N82,KVNY,KVNY,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.8,7,0,0,"Ground reference maneuvers, Lucía Halvorsen"
+2018-12-27,BE36,N82,KVNY,KSAC,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2018-12-30,BE36,N82,KPAE,KVNY,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.4,1,0,0,Stage check w/ Priya Halvorsen
+2019-01-02,BE36,N64PR,KVNY,KSBP,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.4,1,0,0,Engine out practice
+2019-01-02,BE36,N82,KVNY,KVNY,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,6,0,0,Flew with Hank Abernathy as safety pilot
+2019-01-03,BE36,N619,KFAT,KVNY,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,1,0,0,Pattern work with CFI Olga Nakashima
+2019-01-08,BE36,N82,KVNY,KVNY,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
+2019-01-10,BE36,N619,KVNY,KVNY,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Kofi Voss as safety pilot
+2019-01-12,BE36,N619,KVNY,KVNY,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2019-01-16,BE36,N82,KVNY,KRAL,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,Pattern work with CFI Mei Halvorsen
+2019-01-18,BE36,N82,KVNY,KCRQ,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,Engine out practice
+2019-01-26,BE36,N82,KLVK,KVNY,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2019-02-01,BE36,N82,KVNY,KVNY,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Delacroix"
+2019-02-05,BE36,N64PR,KVNY,KSAC,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,2,0,0,
+2019-02-05,BE36,N82,KVNY,KCMA,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2019-02-07,BE36,N82,KVNY,KSBP,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2019-02-13,BE36,N64PR,KVNY,KVNY,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Priya Mensah
+2019-02-25,BE36,N619,KVNY,KVNY,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2019-03-03,BE36,N82,KVNY,KRAL,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,2,0,0,
+2019-03-04,BE36,N82,KVNY,KVNY,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Tomás Whitfield
+2019-03-08,BE36,N64PR,KVNY,KVNY,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2019-03-10,BE36,N82,KPAE,KVNY,2.0,2.0,0.0,2.0,2.0,1.8,0.0,0.0,0,1,0,Stage check w/ Lucía Voss
+2019-03-10,BE36,N64PR,KVNY,KVNY,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2019-03-11,BE36,N82,KVNY,KVNY,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Tomás Nakashima as safety pilot
+2019-03-15,BE36,N619,KVNY,KVNY,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Mei Halvorsen
+2019-03-17,BE36,N82,KVNY,KVNY,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Bjorn Nakashima"
+2019-03-18,BE36,N82,KVNY,KVNY,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2019-03-18,BE36,N619,KVNY,KVNY,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2019-03-22,BE36,N619,KVNY,KVNY,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2019-03-26,BE36,N619,KVNY,KVNY,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2019-03-27,BE36,N64PR,KVNY,KCMA,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,2,0,0,Flew with Theo Lindqvist as safety pilot
+2019-03-27,BE36,N82,KVNY,KVNY,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,2,0,4,Gusty crosswind
+2019-03-28,BE36,N64PR,KVNY,KCMA,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.2,1,0,1,Stage check w/ Amara Pruitt
+2019-03-29,BE36,N82,KPAE,KVNY,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,Checkout with Dana Castellano before rental
+2019-03-31,BE36,N619,KVNY,KVNY,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2019-04-01,BE36,N64PR,KVNY,KVNY,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Theo Voss
+2019-04-03,BE36,N82,KPAE,KVNY,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,
+2019-04-12,BE36,N64PR,KVNY,KVNY,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Amara Nakashima
+2019-04-12,BE36,N82,KVNY,KVNY,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2019-04-20,BE36,N619,KCRQ,KVNY,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Olga Raman"
+2019-04-22,BE36,N64PR,KVNY,KSAC,2.0,0.0,2.0,0.0,2.0,0.0,0.0,1.0,1,0,1,ILS and RNAV approaches
+2019-04-23,BE36,N82,KVNY,KVNY,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2019-04-25,BE36,N82,KVNY,KVNY,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2019-04-25,BE36,N619,KVNY,KVNY,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Amara Whitfield"
+2019-05-04,BE36,N619,KVNY,KVNY,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2019-05-15,BE36,N64PR,KVNY,KFAT,1.4,0.0,1.4,0.0,1.4,0.0,0.0,1.2,1,0,3,
+2019-05-17,BE36,N82,KVNY,KVNY,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2019-05-17,BE36,N64PR,KVNY,KVNY,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Mensah"
+2019-05-18,BE36,N619,KVNY,KVNY,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Marcus Castellano before rental
+2019-05-18,BE36,N64PR,KVNY,KVNY,1.5,1.5,0.0,0.0,0.0,0.0,0.4,0.0,1,0,2,
+2019-05-19,BE36,N619,KVNY,KVNY,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.4,2,0,3,ILS and RNAV approaches
+2019-05-22,BE36,N619,KSAC,KVNY,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Marcus Quintero"
+2019-05-25,BE36,N64PR,KFAT,KVNY,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,Flew with Dana Quintero as safety pilot
+2019-06-03,BE36,N64PR,KVNY,KVNY,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2019-06-06,BE36,N82,KVNY,KVNY,1.1,0.0,1.1,0.0,0.0,0.8,0.0,0.6,1,1,4,Stage check w/ Ingrid Nakashima
+2019-06-06,BE36,N82,KCRQ,KVNY,3.6,0.0,3.6,0.0,3.6,3.0,0.0,0.3,0,2,2,Pattern work with CFI Kofi Mensah
+2019-06-07,BE36,N619,KVNY,KVNY,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2019-06-11,BE36,N619,KVNY,KVNY,1.5,1.5,0.0,0.0,0.0,0.6,0.0,0.0,5,3,0,Night currency
+2019-06-12,BE36,N619,KVNY,KVNY,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Bjorn Voss before rental
+2019-06-14,BE36,N619,KVNY,KVNY,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,1,0,1,Short and soft field landings
+2019-06-18,BE36,N82,KVNY,KVNY,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2019-06-19,BE36,N64PR,KVNY,KVNY,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Mensah"
+2019-06-26,BE36,N82,KRAL,KVNY,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,
+2019-07-03,BE36,N619,KCRQ,KVNY,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Tomás Abernathy"
+2019-07-06,BE36,N82,KVNY,KVNY,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1.0,1,0,4,"Ground reference maneuvers, Jules Raman"
+2019-07-13,BE36,N82,KVNY,KCRQ,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,Checkout with Mei Pruitt before rental
+2019-07-16,BE36,N619,KVNY,KLVK,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,
+2019-07-16,BE36,N82,KVNY,KSAC,3.8,3.8,0.0,0.0,3.8,0.5,0.0,0.0,0,2,0,
+2019-07-17,BE36,N619,KVNY,KCRQ,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,Flew with Theo Delacroix as safety pilot
+2019-07-20,BE36,N82,KVNY,KPAE,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,
+2019-07-20,BE36,N82,KSBP,KVNY,3.1,3.1,0.0,0.0,3.1,1.4,0.3,0.0,0,1,1,
+2019-07-21,BE36,N64PR,KVNY,KSAC,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.9,1,0,1,Checkout with Hank Raman before rental
+2019-07-23,BE36,N82,KVNY,KVNY,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2019-07-23,BE36,N619,KVNY,KVNY,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2019-07-24,BE36,N619,KVNY,KVNY,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Mei Halvorsen as safety pilot
+2019-07-25,BE36,N619,KVNY,KSBP,3.5,3.5,0.0,0.0,3.5,2.4,0.0,0.0,0,1,0,"Practice area, smooth air"
+2019-07-30,BE36,N619,KVNY,KCRQ,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2019-08-01,BE36,N82,KVNY,KVNY,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2019-08-02,BE36,N64PR,KVNY,KVNY,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2019-08-15,BE36,N82,KVNY,KVNY,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2019-08-16,BE36,N64PR,KVNY,KVNY,0.8,0.0,0.8,0.0,0.0,0.3,0.0,0.0,7,1,0,Flew with Priya Whitfield as safety pilot
+2019-08-17,BE36,N82,KVNY,KFAT,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,
+2019-08-19,BE36,N64PR,KRAL,KVNY,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2019-08-19,BE36,N82,KVNY,KVNY,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.5,2,0,4,Checkout with Zoë Okafor before rental
+2019-08-20,BE36,N82,KVNY,KVNY,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2019-08-21,BE36,N82,KVNY,KVNY,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2019-08-28,BE36,N64PR,KPAE,KVNY,2.9,2.9,0.0,0.0,2.9,0.0,0.3,0.0,1,0,1,Gusty crosswind
+2019-08-28,BE36,N64PR,KLVK,KVNY,1.6,1.6,0.0,0.0,1.6,0.0,0.7,0.0,2,0,2,
+2019-09-02,BE36,N82,KVNY,KCRQ,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,
+2019-09-03,BE36,N64PR,KVNY,KSAC,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,
+2019-09-08,BE36,N82,KVNY,KVNY,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2019-09-09,BE36,N82,KVNY,KRAL,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Tomás Delacroix"
+2019-09-10,BE36,N619,KVNY,KSBP,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2019-09-15,BE36,N619,KVNY,KVNY,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2019-09-21,BE36,N619,KVNY,KVNY,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Jules Okafor
+2019-09-23,BE36,N64PR,KVNY,KVNY,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Ingrid Mensah as safety pilot
+2019-09-26,BE36,N619,KCRQ,KVNY,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2019-10-01,BE36,N619,KVNY,KVNY,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2019-10-06,BE36,N64PR,KVNY,KVNY,1.3,1.3,0.0,0.0,0.0,0.4,0.0,0.0,7,1,0,Pattern work with CFI Tomás Nakashima

@@ -1,0 +1,21 @@
+{
+  "file": "test_10.csv",
+  "split": "test",
+  "source": "myflightbook",
+  "traps": [
+    "hhmm_hours",
+    "route_combined",
+    "totals_row",
+    "units_in_header"
+  ],
+  "trap_details": {
+    "unit_suffix": " (hrs)",
+    "route_variant": "column"
+  },
+  "n_flights": 185,
+  "rows_written": 187,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%-m/%-d/%Y",
+  "airport_style": "icao"
+}

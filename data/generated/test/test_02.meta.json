@@ -1,0 +1,23 @@
+{
+  "file": "test_02.csv",
+  "split": "test",
+  "source": "foreflight",
+  "traps": [
+    "appended_exports",
+    "totals_row",
+    "airport_typos"
+  ],
+  "trap_details": {
+    "typo_rows": 21,
+    "appended_cut": 134,
+    "appended_overlap": 4,
+    "second_date_format": "%m/%d/%Y",
+    "repeated_header": true
+  },
+  "n_flights": 374,
+  "rows_written": 389,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%Y-%m-%d",
+  "airport_style": "icao"
+}

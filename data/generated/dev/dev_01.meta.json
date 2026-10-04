@@ -1,0 +1,18 @@
+{
+  "file": "dev_01.csv",
+  "split": "dev",
+  "source": "zululog",
+  "traps": [
+    "day_first_dates",
+    "two_header_rows"
+  ],
+  "trap_details": {
+    "day_first_format": "%d/%m/%Y"
+  },
+  "n_flights": 32,
+  "rows_written": 34,
+  "encoding": "utf-8",
+  "delimiter": ";",
+  "date_format": "%m/%d/%Y",
+  "airport_style": "icao"
+}

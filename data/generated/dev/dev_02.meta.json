@@ -1,0 +1,18 @@
+{
+  "file": "dev_02.csv",
+  "split": "dev",
+  "source": "foreflight",
+  "traps": [
+    "totals_row",
+    "blank_rows"
+  ],
+  "trap_details": {
+    "blank_rows_added": 3
+  },
+  "n_flights": 177,
+  "rows_written": 190,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%Y-%m-%d",
+  "airport_style": "icao"
+}

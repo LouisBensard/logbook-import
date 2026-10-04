@@ -1,0 +1,18 @@
+{
+  "file": "test_01.txt",
+  "split": "test",
+  "source": "logten",
+  "traps": [
+    "route_combined",
+    "two_header_rows"
+  ],
+  "trap_details": {
+    "route_variant": "remarks"
+  },
+  "n_flights": 174,
+  "rows_written": 176,
+  "encoding": "utf-16",
+  "delimiter": "\t",
+  "date_format": "%m/%d/%Y",
+  "airport_style": "icao"
+}

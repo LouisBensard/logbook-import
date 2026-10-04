@@ -1,0 +1,220 @@
+Flight,,,Route,Instrument,,Landings,,Time,,,,,,,,,,,Notes
+Date,Tail Number,Model,Route,Approaches,Hold,Landings,Ldg (day/night),X-Country,Night,Simulated Instrument,Ground Simulator,IMC,Dual Received,CFI,SIC,PIC,Solo,Total Flight Time,Comments
+8/14/2017,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,Discovery flight with Theo Lindqvist
+8/15/2017,N205YH,PA28,KBJC KTOA,0,,2,2/0,3.5,0.0,0.0,0.0,0.0,3.5,0.0,0.0,0.0,0.0,3.5,
+8/15/2017,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,0.0,0.0,0.0,1.9,Checkout with Kofi Pruitt before rental
+8/20/2017,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,Checkout with Theo Castellano before rental
+8/21/2017,N205YH,PA28,KBJC KSAN,0,,2,2/0,2.2,0.0,0.0,0.0,0.0,2.2,0.0,0.0,0.0,0.0,2.2,Checkout with Jules Castellano before rental
+8/22/2017,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,Engine out practice
+8/23/2017,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,"Hood work, VOR tracking"
+8/26/2017,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,Pattern work with CFI Bjorn Castellano
+9/5/2017,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,Stage check w/ Zoë Halvorsen
+9/6/2017,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,
+9/7/2017,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.8,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,Short and soft field landings
+9/13/2017,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,Stage check w/ Priya Whitfield
+9/13/2017,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.8,0.0,0.0,1.9,0.0,0.0,0.0,0.0,1.9,Engine out practice
+9/25/2017,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,0.0,0.0,0.0,1.9,Checkout with Zoë Raman before rental
+9/28/2017,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,1.0,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,Night currency
+10/4/2017,N205YH,PA28,KBJC KMOD,0,,2,2/0,3.4,0.0,0.0,0.0,0.0,3.4,0.0,0.0,0.0,0.0,3.4,"Practice area, smooth air"
+10/8/2017,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.5,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,Flew with Ingrid Nakashima as safety pilot
+10/12/2017,N205YH,PA28,KBJC KTUS,0,,1,1/0,2.5,0.0,0.0,0.0,0.0,2.5,0.0,0.0,0.0,0.0,2.5,Gusty crosswind
+10/18/2017,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,0.0,0.0,0.0,1.2,"Ground reference maneuvers, Tomás Nakashima"
+10/20/2017,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,Pattern work with CFI Olga Delacroix
+10/25/2017,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,0.0,0.0,0.0,1.9,Flew with Dana Pruitt as safety pilot
+10/31/2017,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,Pattern work with CFI Kofi Whitfield
+11/2/2017,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.4,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,
+11/2/2017,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,0.0,0.0,0.0,1.9,
+11/3/2017,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,1.0,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,ILS and RNAV approaches
+11/5/2017,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,"Ground reference maneuvers, Bjorn Whitfield"
+11/7/2017,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,
+11/9/2017,N205YH,PA28,KBJC KSAN,0,,1,1/0,2.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0,Pattern work with CFI Ingrid Brennan
+11/14/2017,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.9,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,ILS and RNAV approaches
+11/21/2017,N205YH,PA28,KBJC KSAN,0,,1,1/0,2.8,0.0,0.0,0.0,0.0,2.8,0.0,0.0,0.0,0.0,2.8,"Steep turns, slow flight, stalls. Instructor: Mei Castellano"
+11/21/2017,N205YH,PA28,KBJC KMOD,0,,2,2/0,3.2,0.0,0.0,0.0,0.0,3.2,0.0,0.0,0.0,0.0,3.2,
+12/4/2017,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,
+12/6/2017,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,Short and soft field landings
+12/7/2017,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.2,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,"Practice area, smooth air"
+12/9/2017,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.9,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,"Ground reference maneuvers, Lucía Whitfield"
+12/14/2017,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,
+12/15/2017,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,1.0,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,ILS and RNAV approaches
+12/21/2017,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,0.0,0.0,0.0,1.9,"Practice area, smooth air"
+12/22/2017,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,Flew with Jules Mensah as safety pilot
+12/30/2017,N205YH,PA28,KSAN KBJC,0,,1,1/0,1.4,0.0,0.0,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,
+1/1/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,Engine out practice
+1/2/2018,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.3,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,Night currency
+1/3/2018,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,
+1/12/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,1.0,0.0,0.0,1.2,0.0,0.0,0.0,0.0,1.2,"Hood work, VOR tracking"
+1/24/2018,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,Engine out practice
+2/2/2018,N205YH,PA28,KTOA KBJC,0,,1,1/0,1.8,0.0,0.0,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,Engine out practice
+2/5/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.5,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,
+2/6/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.3,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,
+2/19/2018,N205YH,PA28,KONT KBJC,0,,1,1/0,2.2,0.0,0.0,0.0,0.0,2.2,0.0,0.0,0.0,0.0,2.2,Short and soft field landings
+2/20/2018,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,"Steep turns, slow flight, stalls. Instructor: Priya Abernathy"
+2/23/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.3,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,Short and soft field landings
+2/23/2018,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,0.7,0.0,0.0,0.0,0.0,0.7,Gusty crosswind
+3/2/2018,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,Pattern work with CFI Priya Halvorsen
+3/12/2018,N205YH,PA28,KTUS KBJC,0,,2,2/0,1.8,0.0,0.7,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,
+3/21/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,
+3/24/2018,N205YH,PA28,KBJC KBJC,0,,1,0/1,0.0,0.8,0.0,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,Engine out practice
+3/28/2018,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,0.0,0.0,0.0,1.2,"Steep turns, slow flight, stalls. Instructor: Zoë Raman"
+3/30/2018,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,
+4/1/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,0.0,0.0,0.0,1.2,Flew with Mei Brennan as safety pilot
+4/2/2018,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.8,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,"Steep turns, slow flight, stalls. Instructor: Bjorn Pruitt"
+4/4/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,Night currency
+4/5/2018,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,ILS and RNAV approaches
+4/5/2018,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.9,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,Night currency
+4/6/2018,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,"Steep turns, slow flight, stalls. Instructor: Kofi Delacroix"
+4/10/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,Pattern work with CFI Jules Delacroix
+4/12/2018,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.3,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,Short and soft field landings
+4/13/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,1.1,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,
+4/18/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.8,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,Flew with Amara Lindqvist as safety pilot
+4/20/2018,N205YH,PA28,KAPC KBJC,0,,1,1/0,3.3,0.0,0.4,0.0,0.0,3.3,0.0,0.0,0.0,0.0,3.3,
+4/22/2018,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,ILS and RNAV approaches
+4/27/2018,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.9,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,"Ground reference maneuvers, Olga Abernathy"
+4/27/2018,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,Night currency
+4/27/2018,N205YH,PA28,KBJC KBJC,0,,2,0/2,0.0,0.9,0.6,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,
+5/3/2018,N205YH,PA28,KSAN KBJC,0,,2,0/2,2.3,0.4,0.5,0.0,0.0,2.3,0.0,0.0,0.0,0.0,2.3,
+5/20/2018,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,"Steep turns, slow flight, stalls. Instructor: Tomás Whitfield"
+5/21/2018,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.3,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,Short and soft field landings
+5/24/2018,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6,0.6,0.6,"Ground reference maneuvers, Amara Delacroix"
+6/12/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2,1.2,1.2,Stage check w/ Jules Castellano
+6/12/2018,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,1.5,1.5,Engine out practice
+6/17/2018,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,Checkout with Lucía Raman before rental
+6/18/2018,N205YH,PA28,KBJC KMOD,0,,1,1/0,2.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.4,2.4,2.4,Night currency
+6/24/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4,1.4,1.4,"Ground reference maneuvers, Mei Mensah"
+6/25/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7,0.7,0.7,"Steep turns, slow flight, stalls. Instructor: Bjorn Castellano"
+7/5/2018,N205YH,PA28,KAPC KBJC,0,,1,1/0,3.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.2,3.2,3.2,
+7/9/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,1.1,1.1,Solo pattern work
+7/11/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.7,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,
+7/14/2018,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.9,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,Gusty crosswind
+7/15/2018,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,Short and soft field landings
+7/17/2018,N205YH,PA28,KBJC KAPC,0,,2,2/0,3.7,0.0,0.9,0.0,0.0,3.7,0.0,0.0,0.0,0.0,3.7,Checkout with Marcus Halvorsen before rental
+7/21/2018,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.8,1.8,1.8,Gusty crosswind
+7/23/2018,N205YH,PA28,KBJC KTUS,0,,1,1/0,1.2,0.0,0.0,0.0,0.0,1.2,0.0,0.0,0.0,0.0,1.2,Night currency
+7/24/2018,N205YH,PA28,KBJC KLAX,0,,1,1/0,2.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.8,2.8,2.8,Pattern work with CFI Theo Abernathy
+7/26/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,
+7/30/2018,N205YH,PA28,KBJC KONT,0,,2,2/0,1.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,1.6,1.6,Solo pattern work
+7/30/2018,N205YH,PA28,KBJC KTOA,0,,1,1/0,1.3,0.0,0.0,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,Engine out practice
+8/16/2018,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7,0.7,0.7,Pattern work with CFI Olga Okafor
+8/21/2018,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.3,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,"Practice area, smooth air"
+8/22/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,1.6,1.6,Short and soft field landings
+8/22/2018,N205YH,PA28,KBJC KLAX,0,,1,1/0,3.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.3,3.3,3.3,"Practice area, smooth air"
+8/28/2018,N205YH,PA28,KBJC KAPC,0,,1,1/0,1.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3,1.3,1.3,"Steep turns, slow flight, stalls. Instructor: Ingrid Castellano"
+9/1/2018,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4,1.4,1.4,Solo pattern work
+9/6/2018,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,Flew with Amara Brennan as safety pilot
+9/9/2018,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,1.1,1.1,Checkout with Priya Whitfield before rental
+9/12/2018,N205YH,PA28,KTRM KBJC,0,,1,1/0,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,1.5,1.5,Checkout with Dana Mensah before rental
+9/15/2018,N205YH,PA28,KBJC KMOD,0,,2,2/0,2.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0,Pattern work with CFI Mei Quintero
+9/16/2018,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,"Hood work, VOR tracking"
+9/21/2018,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,1.1,1.1,Short and soft field landings
+9/22/2018,N205YH,PA28,KBJC KTOA,0,,2,2/0,1.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3,1.3,1.3,"Practice area, smooth air"
+9/26/2018,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,Checkout with Priya Raman before rental
+9/28/2018,N205YH,PA28,KMOD KBJC,0,,2,2/0,1.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.8,1.8,1.8,ILS and RNAV approaches
+10/3/2018,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.8,1.8,1.8,Stage check w/ Dana Halvorsen
+10/5/2018,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7,0.7,0.7,Solo pattern work
+10/18/2018,N205YH,PA28,KBJC KSAN,0,,2,2/0,2.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.8,2.8,2.8,Solo pattern work
+10/31/2018,N205YH,PA28,KMOD KBJC,0,,2,2/0,3.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.8,3.8,3.8,Solo pattern work
+11/12/2018,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,"Steep turns, slow flight, stalls. Instructor: Lucía Halvorsen"
+11/13/2018,N205YH,PA28,KBJC KBJC,0,,1,0/1,0.0,0.6,0.0,0.0,0.0,0.7,0.0,0.0,0.0,0.0,0.7,"Practice area, smooth air"
+11/15/2018,N205YH,PA28,KBJC KAPC,0,,2,2/0,2.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.1,2.1,2.1,"Practice area, smooth air"
+11/16/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,1.1,1.1,ILS and RNAV approaches
+11/18/2018,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6,0.6,0.6,ILS and RNAV approaches
+11/18/2018,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,1.6,1.6,Gusty crosswind
+11/19/2018,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4,1.4,1.4,
+11/20/2018,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,"Hood work, VOR tracking"
+11/22/2018,N205YH,PA28,KSAN KBJC,0,,2,2/0,2.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.9,2.9,2.9,Solo pattern work
+11/27/2018,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,1.6,1.6,Gusty crosswind
+11/29/2018,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7,0.7,0.7,
+11/29/2018,N205YH,PA28,KBJC KTUS,0,,2,2/0,3.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.6,3.6,3.6,Gusty crosswind
+12/7/2018,N205YH,PA28,KBJC KAPC,0,,1,0/1,2.1,1.9,0.0,0.0,0.0,2.1,0.0,0.0,0.0,0.0,2.1,Short and soft field landings
+12/15/2018,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,1.1,1.1,ILS and RNAV approaches
+12/17/2018,N205YH,PA28,KONT KBJC,0,,1,0/1,3.8,2.6,0.0,0.0,0.0,0.0,0.0,0.0,3.8,3.8,3.8,Solo pattern work
+12/21/2018,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3,1.3,1.3,Short and soft field landings
+12/22/2018,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3,1.3,1.3,Checkout with Amara Voss before rental
+12/28/2018,N205YH,PA28,KBJC KBJC,3,,1,1/0,0.0,0.0,0.5,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,
+12/28/2018,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,Short and soft field landings
+1/5/2019,N205YH,PA28,KBJC KTRM,0,,1,1/0,2.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.6,0.0,2.6,
+1/8/2019,N205YH,PA28,KBJC KTRM,0,,1,1/0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,3.0,Flew with Priya Castellano as safety pilot
+1/15/2019,N205YH,PA28,KLAX KBJC,2,,1,1/0,1.8,0.0,0.8,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,Flew with Ingrid Quintero as safety pilot
+1/18/2019,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,
+1/19/2019,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,"Practice area, smooth air"
+2/15/2019,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,1.6,"Ground reference maneuvers, Tomás Okafor"
+2/18/2019,N205YH,PA28,KBJC KMOD,0,,2,2/0,2.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.8,0.0,2.8,
+2/19/2019,N205YH,PA28,KBJC KBJC,0,,7,7/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,1.4,Engine out practice
+2/20/2019,N205YH,PA28,KBJC KTRM,0,,1,0/1,3.0,2.3,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,3.0,Engine out practice
+2/25/2019,N205YH,PA28,KBJC KLAX,2,,2,2/0,1.7,0.0,1.0,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,ILS and RNAV approaches
+2/27/2019,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,Flew with Jules Okafor as safety pilot
+3/2/2019,N205YH,PA28,KBJC KBJC,0,,7,5/2,0.0,0.3,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,Pattern work with CFI Zoë Abernathy
+3/4/2019,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,1.1,"Ground reference maneuvers, Kofi Mensah"
+3/6/2019,N205YH,PA28,KBJC KMOD,0,,1,1/0,2.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.6,0.0,2.6,Short and soft field landings
+3/6/2019,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.9,"Steep turns, slow flight, stalls. Instructor: Theo Brennan"
+3/12/2019,N205YH,PA28,KBJC KONT,0,,2,2/0,3.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.8,0.0,3.8,Short and soft field landings
+3/13/2019,N205YH,PA28,KMOD KBJC,0,,1,1/0,2.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.6,0.0,2.6,
+3/16/2019,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,ILS and RNAV approaches
+3/19/2019,N205YH,PA28,KBJC KBJC,0,,5,2/3,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,1.8,0.0,1.8,Short and soft field landings
+3/19/2019,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6,0.0,0.6,Short and soft field landings
+3/20/2019,N205YH,PA28,KBJC KBJC,0,,3,0/3,0.0,1.2,0.0,0.0,0.0,0.0,0.0,0.0,1.3,0.0,1.3,"Practice area, smooth air"
+3/21/2019,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,1.9,"Ground reference maneuvers, Bjorn Abernathy"
+3/21/2019,N205YH,PA28,KONT KBJC,0,,2,2/0,2.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.8,0.0,2.8,Pattern work with CFI Hank Delacroix
+3/26/2019,N205YH,PA28,KTRM KBJC,0,,2,2/0,3.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.7,0.0,3.7,
+3/27/2019,N205YH,PA28,KBJC KBJC,0,,8,6/2,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,Checkout with Ingrid Nakashima before rental
+3/30/2019,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,1.4,Flew with Dana Brennan as safety pilot
+4/4/2019,N205YH,PA28,KTUS KBJC,0,,2,2/0,1.5,0.0,0.0,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,Engine out practice
+4/7/2019,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,1.9,
+4/13/2019,N205YH,PA28,KBJC KMOD,0,,2,2/0,3.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.7,0.0,3.7,Engine out practice
+4/15/2019,N205YH,PA28,KBJC KTRM,0,,2,2/0,3.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.6,0.0,3.6,
+4/20/2019,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.9,Night currency
+4/20/2019,N205YH,PA28,KBJC KBJC,2,,1,0/1,0.0,0.9,0.0,0.0,0.7,0.0,0.0,0.0,1.4,0.0,1.4,Night currency
+5/9/2019,N205YH,PA28,KBJC KBJC,2,,2,2/0,0.0,0.0,0.0,0.0,0.6,0.0,0.0,0.0,1.1,0.0,1.1,
+5/19/2019,N205YH,PA28,KBJC KSAN,0,,2,2/0,3.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.8,0.0,3.8,Flew with Lucía Castellano as safety pilot
+5/22/2019,N205YH,PA28,KBJC KBJC,1,,2,2/0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,
+5/23/2019,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,1.9,Gusty crosswind
+5/23/2019,N205YH,PA28,KBJC KTRM,0,,1,1/0,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,1.5,Pattern work with CFI Theo Lindqvist
+5/25/2019,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,1.6,Short and soft field landings
+5/27/2019,N205YH,PA28,KBJC KBJC,4,,2,2/0,0.0,0.0,0.7,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,Short and soft field landings
+5/27/2019,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,1.6,Gusty crosswind
+6/2/2019,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,1.2,"Practice area, smooth air"
+6/13/2019,N205YH,PA28,KMOD KBJC,0,,2,2/0,2.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.4,0.0,2.4,Short and soft field landings
+6/19/2019,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,Gusty crosswind
+6/25/2019,N205YH,PA28,KTUS KBJC,0,,1,1/0,3.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.6,0.0,3.6,
+6/26/2019,N205YH,PA28,KBJC KBJC,1,,2,2/0,0.0,0.0,0.9,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,
+7/4/2019,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,1.2,"Ground reference maneuvers, Lucía Pruitt"
+7/10/2019,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,1.5,Pattern work with CFI Theo Halvorsen
+7/11/2019,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,Checkout with Dana Delacroix before rental
+7/18/2019,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,Engine out practice
+7/27/2019,N205YH,PA28,KBJC KTUS,4,,1,1/0,2.0,0.0,0.3,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0,"Practice area, smooth air"
+7/28/2019,N205YH,PA28,KBJC KTRM,0,,1,1/0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,Night currency
+8/3/2019,N205YH,PA28,KBJC KBJC,2,,1,0/1,0.0,1.9,0.0,0.0,0.4,0.0,0.0,0.0,1.9,0.0,1.9,Checkout with Mei Quintero before rental
+8/3/2019,N205YH,PA28,KBJC KBJC,0,,4,1/3,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,1.6,Stage check w/ Ingrid Pruitt
+8/4/2019,N205YH,PA28,KBJC KONT,0,,1,1/0,1.5,0.0,0.0,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,Pattern work with CFI Jules Castellano
+8/5/2019,N205YH,PA28,KBJC KBJC,2,,2,2/0,0.0,0.0,0.0,0.0,0.3,0.0,0.0,0.0,1.5,0.0,1.5,Flew with Olga Whitfield as safety pilot
+8/7/2019,N205YH,PA28,KBJC KMOD,0,,2,2/0,2.5,0.0,0.0,0.0,0.0,2.5,0.0,0.0,0.0,0.0,2.5,"Hood work, VOR tracking"
+8/12/2019,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,0.0,0.0,0.0,1.9,
+8/14/2019,N205YH,PA28,KBJC KBJC,0,,3,3/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,1.1,
+8/17/2019,N205YH,PA28,KBJC KAPC,0,,1,1/0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,0.0,3.0,
+8/27/2019,N205YH,PA28,KBJC KBJC,0,,5,2/3,0.0,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.8,"Steep turns, slow flight, stalls. Instructor: Lucía Castellano"
+9/2/2019,N205YH,PA28,KBJC KBJC,0,,4,4/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,1.1,Night currency
+9/2/2019,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,1.2,Flew with Hank Whitfield as safety pilot
+9/5/2019,N205YH,PA28,KMOD KBJC,0,,1,1/0,3.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.5,0.0,3.5,Night currency
+9/18/2019,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.7,0.0,0.7,
+9/24/2019,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.8,Stage check w/ Kofi Castellano
+9/24/2019,N205YH,PA28,KAPC KBJC,0,,2,2/0,2.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.5,0.0,2.5,
+9/24/2019,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.8,0.0,1.8,Flew with Kofi Mensah as safety pilot
+9/26/2019,N205YH,PA28,KBJC KBJC,0,,5,5/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,1.2,Pattern work with CFI Lucía Whitfield
+9/28/2019,N205YH,PA28,KBJC KMOD,0,,2,1/1,3.8,3.5,0.0,0.0,0.0,3.8,0.0,0.0,0.0,0.0,3.8,Checkout with Ingrid Castellano before rental
+9/29/2019,N205YH,PA28,KBJC KBJC,0,,2,2/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,1.9,Gusty crosswind
+9/30/2019,N205YH,PA28,KBJC KSAN,0,,2,2/0,1.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,1.4,Gusty crosswind
+10/2/2019,N205YH,PA28,KONT KBJC,0,,2,2/0,2.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.2,0.0,2.2,Stage check w/ Ingrid Pruitt
+10/3/2019,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,1.6,Night currency
+10/10/2019,N205YH,PA28,KBJC KBJC,0,,5,2/3,0.0,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,1.6,Pattern work with CFI Lucía Whitfield
+10/11/2019,N205YH,PA28,KBJC KONT,0,,1,1/0,2.5,0.0,0.0,0.0,0.0,2.5,0.0,0.0,0.0,0.0,2.5,
+10/19/2019,N205YH,PA28,KBJC KBJC,0,,6,6/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,
+10/31/2019,N205YH,PA28,KBJC KBJC,1,,1,1/0,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,1.5,0.0,1.5,
+11/3/2019,N205YH,PA28,KBJC KBJC,3,,2,2/0,0.0,0.0,0.2,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,
+11/4/2019,N205YH,PA28,KBJC KLAX,0,,2,2/0,2.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.8,0.0,2.8,"Practice area, smooth air"
+11/5/2019,N205YH,PA28,KBJC KBJC,0,,8,8/0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,1.1,Checkout with Mei Voss before rental
+11/7/2019,N205YH,PA28,KTOA KBJC,0,,2,2/0,2.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.9,0.0,2.9,Checkout with Tomás Mensah before rental
+11/11/2019,N205YH,PA28,KAPC KBJC,2,,2,2/0,1.4,0.0,0.7,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,
+11/16/2019,N205YH,PA28,KBJC KBJC,0,,1,1/0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,Flew with Olga Pruitt as safety pilot
+11/16/2019,N205YH,PA28,KAPC KBJC,0,,1,1/0,2.6,0.0,0.0,0.0,0.0,2.6,0.0,0.0,0.0,0.0,2.6,"Practice area, smooth air"
+11/17/2019,N205YH,PA28,KAPC KBJC,0,,2,2/0,2.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.5,0.0,2.5,

@@ -1,0 +1,18 @@
+{
+  "file": "dev_07.xlsx",
+  "split": "dev",
+  "source": "handtyped",
+  "traps": [
+    "landings_slash",
+    "units_in_header"
+  ],
+  "trap_details": {
+    "unit_suffix": " (hrs)"
+  },
+  "n_flights": 213,
+  "rows_written": 214,
+  "encoding": "xlsx",
+  "delimiter": null,
+  "date_format": "%-m/%-d/%y",
+  "airport_style": "icao"
+}

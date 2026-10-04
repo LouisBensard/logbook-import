@@ -1,0 +1,178 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2024-11-26,BE36,N7594,KRAL,KRAL,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,5,0,0,Discovery flight with Priya Pruitt
+2024-11-27,BE36,N7594,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2024-12-09,BE36,N7594,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Rafael Whitfield before rental
+2024-12-10,BE36,N7594,KRAL,KRAL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2024-12-16,BE36,N5877,KRAL,KRAL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2024-12-24,BE36,N5877,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Rafael Mensah
+2024-12-24,BE36,N7594,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2024-12-31,BE36,N7594,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2025-01-01,BE36,N5877,KRAL,KRAL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Amara Whitfield
+2025-01-01,BE36,N7594,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2025-01-05,BE36,N5877,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2025-01-08,BE36,N7594,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Lindqvist"
+2025-01-11,BE36,N7594,KRAL,KCMA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2025-01-16,BE36,N5877,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Delacroix"
+2025-01-19,BE36,N7594,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2025-01-21,BE36,N7594,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Zoë Brennan
+2025-02-03,BE36,N5877,KRAL,KCMA,3.2,0.0,3.2,0.0,3.2,0.0,0.0,1.0,1,0,0,"Hood work, VOR tracking"
+2025-02-04,BE36,N5877,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.2,3,0,0,"Practice area, smooth air"
+2025-02-09,BE36,N5877,KRAL,KFAT,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.5,1,0,0,
+2025-02-13,BE36,N5877,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2025-02-15,BE36,N5877,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2025-02-23,BE36,N7594,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,8,0,0,Stage check w/ Priya Mensah
+2025-02-25,BE36,N5877,KRAL,KSQL,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,
+2025-02-26,BE36,N5877,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2025-02-28,BE36,N7594,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Bjorn Mensah as safety pilot
+2025-03-05,BE36,N7594,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Priya Okafor
+2025-03-07,BE36,N7594,KCMA,KRAL,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Bjorn Mensah"
+2025-03-07,BE36,N7594,KRAL,KRAL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2025-03-07,BE36,N5877,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2025-03-12,BE36,N7594,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2025-03-21,BE36,N7594,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.2,3,0,0,Gusty crosswind
+2025-03-23,BE36,N5877,KRAL,KSEE,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.6,2,0,0,Stage check w/ Marcus Raman
+2025-03-25,BE36,N5877,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.6,7,0,0,
+2025-03-29,BE36,N7594,KRAL,KRAL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.3,8,0,0,Checkout with Marcus Delacroix before rental
+2025-04-03,BE36,N7594,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,3,0,0,"Practice area, smooth air"
+2025-04-08,BE36,N5877,KCMA,KRAL,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2025-04-13,BE36,N5877,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.5,7,0,0,Gusty crosswind
+2025-04-20,BE36,N5877,KRAL,KRAL,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1.1,8,0,0,ILS and RNAV approaches
+2025-04-21,BE36,N5877,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Olga Delacroix before rental
+2025-04-22,BE36,N7594,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2025-04-23,BE36,N5877,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,0,Engine out practice
+2025-04-26,BE36,N7594,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Ingrid Pruitt as safety pilot
+2025-04-29,BE36,N5877,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2025-05-01,BE36,N7594,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Amara Pruitt
+2025-05-02,BE36,N5877,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2025-05-06,BE36,N7594,KSQL,KRAL,3.8,0.0,3.8,0.0,3.8,2.6,0.0,0.9,1,1,0,ILS and RNAV approaches
+2025-05-08,BE36,N7594,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Olga Okafor
+2025-05-14,BE36,N7594,KRAL,KRAL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Nakashima as safety pilot
+2025-05-18,BE36,N5877,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Rafael Halvorsen
+2025-05-23,BE36,N7594,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2025-05-23,BE36,N7594,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2025-05-28,BE36,N5877,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Ingrid Nakashima as safety pilot
+2025-05-29,BE36,N7594,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2025-06-05,BE36,N7594,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,8,0,0,Night currency
+2025-06-06,BE36,N7594,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2025-06-08,BE36,N7594,KRAL,KRAL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,5,0,0,"Steep turns, slow flight, stalls. Instructor: Theo Voss"
+2025-06-21,BE36,N7594,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Kofi Lindqvist
+2025-07-13,BE36,N7594,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2025-07-15,BE36,N7594,KRAL,KFAT,2.2,0.0,2.2,0.0,2.2,0.7,0.0,0.3,1,1,0,Short and soft field landings
+2025-07-20,BE36,N7594,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Dana Lindqvist
+2025-07-22,BE36,N5877,KRAL,KRAL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Hank Lindqvist before rental
+2025-07-23,BE36,N5877,KRAL,KPHX,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,Night currency
+2025-07-27,BE36,N7594,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2025-07-28,BE36,N5877,KRAL,KRAL,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2025-07-29,BE36,N7594,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2025-08-01,BE36,N7594,KPHX,KRAL,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2025-08-02,BE36,N7594,KRAL,KFAT,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.6,2,0,0,"Practice area, smooth air"
+2025-08-10,BE36,N5877,KSQL,KRAL,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2025-08-12,BE36,N5877,KRAL,KRAL,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Bjorn Okafor
+2025-08-23,BE36,N5877,KRAL,KSQL,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,2,0,0,Engine out practice
+2025-08-25,BE36,N7594,KRAL,KRAL,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Amara Mensah
+2025-08-25,BE36,N5877,KPHX,KRAL,1.3,0.0,1.3,0.0,1.3,1.1,0.0,0.0,1,1,0,Short and soft field landings
+2025-08-27,BE36,N7594,KRAL,KRAL,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,7,0,0,Flew with Mei Delacroix as safety pilot
+2025-08-31,BE36,N5877,KRAL,KAPA,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2025-09-03,BE36,N7594,KPHX,KRAL,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2025-09-05,BE36,N7594,KRAL,KRAL,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2025-09-10,BE36,N5877,KRAL,KRAL,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Priya Lindqvist
+2025-09-15,BE36,N7594,KRAL,KRAL,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,2,0,0,Solo pattern work
+2025-09-15,BE36,N7594,KRAL,KRAL,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2025-09-16,BE36,N5877,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2025-09-19,BE36,N5877,KMYF,KRAL,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,1,0,0,Engine out practice
+2025-09-21,BE36,N7594,KAPA,KRAL,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2025-09-26,BE36,N7594,KRAL,KRAL,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
+2025-09-27,BE36,N5877,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Jules Castellano as safety pilot
+2025-10-09,BE36,N5877,KRAL,KRAL,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-10-13,BE36,N5877,KRAL,KRAL,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,3,0,0,Flew with Olga Delacroix as safety pilot
+2025-10-15,BE36,N7594,KRAL,KRAL,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2025-10-16,BE36,N7594,KRAL,KPHX,1.9,0.0,1.9,0.0,1.9,0.5,0.0,0.5,0,2,0,ILS and RNAV approaches
+2025-10-19,BE36,N5877,KRAL,KRAL,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,7,0,0,
+2025-10-20,BE36,N5877,KRAL,KRAL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,3,0,0,"Hood work, VOR tracking"
+2025-10-22,BE36,N5877,KPHX,KRAL,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,Flew with Olga Raman as safety pilot
+2025-10-23,BE36,N7594,KRAL,KRAL,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,Solo pattern work
+2025-10-27,BE36,N7594,KRAL,KMYF,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,1,0,0,
+2025-10-28,BE36,N5877,KRAL,KSEE,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Zoë Whitfield"
+2025-10-30,BE36,N7594,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Halvorsen"
+2025-10-31,BE36,N5877,KSEE,KRAL,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2025-11-01,BE36,N5877,KRAL,KRAL,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,5,0,0,Checkout with Zoë Abernathy before rental
+2025-11-06,BE36,N7594,KMYF,KRAL,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2025-11-08,BE36,N7594,KSQL,KRAL,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2025-11-13,BE36,N7594,KFAT,KRAL,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Castellano"
+2025-11-16,BE36,N7594,KRAL,KRAL,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,3,0,0,
+2025-11-27,BE36,N7594,KRAL,KAPA,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,Engine out practice
+2025-11-30,BE36,N5877,KRAL,KRAL,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Lindqvist"
+2025-12-13,BE36,N5877,KPHX,KRAL,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-12-16,BE36,N5877,KRAL,KRAL,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,6,0,0,Checkout with Zoë Raman before rental
+2025-12-19,BE36,N7594,KRAL,KRAL,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2025-12-20,BE36,N5877,KRAL,KMYF,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2025-12-21,BE36,N5877,KRAL,KRAL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Rafael Mensah"
+2025-12-22,BE36,N5877,KRAL,KRAL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2025-12-22,BE36,N5877,KRAL,KRAL,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Tomás Whitfield
+2025-12-25,BE36,N5877,KPHX,KRAL,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,
+2026-01-06,BE36,N5877,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2026-01-09,BE36,N5877,KRAL,KRAL,0.7,0.7,0.0,0.0,0.0,0.0,0.7,0.0,2,0,1,"Steep turns, slow flight, stalls. Instructor: Rafael Castellano"
+2026-01-12,BE36,N5877,KRAL,KRAL,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2026-01-16,BE36,N5877,KRAL,KRAL,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2026-01-17,BE36,N5877,KRAL,KRAL,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2026-01-18,BE36,N5877,KAPA,KRAL,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,Night currency
+2026-01-19,BE36,N5877,KRAL,KRAL,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2026-01-20,BE36,N5877,KFAT,KRAL,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,2,0,0,Night currency
+2026-01-20,BE36,N5877,KRAL,KCMA,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2026-01-22,BE36,N7594,KRAL,KPHX,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,1,0,0,
+2026-01-23,BE36,N7594,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,4,Stage check w/ Zoë Whitfield
+2026-01-24,BE36,N7594,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.0,2,0,2,"Hood work, VOR tracking"
+2026-02-09,BE36,N5877,KRAL,KRAL,1.9,1.9,0.0,0.0,0.0,1.9,0.0,0.0,0,3,0,"Hood work, VOR tracking"
+2026-02-12,BE36,N7594,KRAL,KSQL,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Theo Quintero"
+2026-02-14,BE36,N7594,KRAL,KFAT,3.1,3.1,0.0,0.0,3.1,1.8,0.0,0.0,0,2,0,Short and soft field landings
+2026-02-16,BE36,N5877,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2026-02-18,BE36,N7594,KCMA,KRAL,1.6,0.0,1.6,0.0,1.6,0.0,0.0,1.1,1,0,1,Stage check w/ Marcus Quintero
+2026-02-20,BE36,N5877,KAPA,KRAL,3.0,0.0,3.0,0.0,3.0,1.7,0.0,0.0,0,2,0,Pattern work with CFI Dana Halvorsen
+2026-02-20,BE36,N7594,KMYF,KRAL,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Tomás Halvorsen"
+2026-02-22,BE36,N5877,KRAL,KSQL,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,
+2026-02-25,BE36,N5877,KRAL,KRAL,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Amara Castellano
+2026-03-05,BE36,N7594,KRAL,KCMA,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Marcus Delacroix"
+2026-03-06,BE36,N5877,KMYF,KRAL,3.5,0.0,3.5,0.0,3.5,0.0,0.0,1.1,1,0,3,"Hood work, VOR tracking"
+2026-03-07,BE36,N7594,KRAL,KSEE,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Stage check w/ Jules Whitfield
+2026-03-07,BE36,N5877,KRAL,KSEE,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,2,0,0,
+2026-03-12,BE36,N7594,KRAL,KSEE,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,Stage check w/ Mei Raman
+2026-03-12,BE36,N7594,KRAL,KRAL,1.0,1.0,0.0,0.0,0.0,0.3,0.0,0.0,4,2,0,"Ground reference maneuvers, Ingrid Okafor"
+2026-03-13,BE36,N5877,KRAL,KRAL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.6,2,0,1,Gusty crosswind
+2026-03-20,BE36,N7594,KRAL,KRAL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2026-03-21,BE36,N5877,KRAL,KAPA,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2026-03-21,BE36,N7594,KRAL,KRAL,0.8,0.8,0.0,0.0,0.0,0.5,0.0,0.0,5,2,0,
+2026-03-23,BE36,N5877,KFAT,KRAL,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,Checkout with Theo Nakashima before rental
+2026-03-24,BE36,N5877,KSEE,KRAL,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Pattern work with CFI Lucía Abernathy
+2026-04-03,BE36,N5877,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,1.5,0.0,0.0,7,1,0,Checkout with Hank Lindqvist before rental
+2026-04-04,BE36,N5877,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2026-04-05,BE36,N7594,KRAL,KSQL,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,Flew with Bjorn Okafor as safety pilot
+2026-04-08,BE36,N5877,KRAL,KFAT,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2026-04-10,BE36,N5877,KRAL,KRAL,1.9,1.9,0.0,0.0,0.0,1.8,0.0,0.0,3,2,0,
+2026-04-12,BE36,N7594,KRAL,KRAL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Whitfield"
+2026-04-16,BE36,N7594,KRAL,KRAL,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2026-04-16,BE36,N7594,KRAL,KCMA,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,
+2026-04-18,BE36,N5877,KAPA,KRAL,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,2,0,0,Flew with Zoë Pruitt as safety pilot
+2026-04-19,BE36,N5877,KRAL,KRAL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2026-04-19,BE36,N7594,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.8,1,0,1,Flew with Tomás Delacroix as safety pilot
+2026-04-23,BE36,N7594,KSEE,KRAL,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,
+2026-04-28,BE36,N5877,KRAL,KPHX,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2026-04-29,BE36,N7594,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Dana Quintero
+2026-04-30,BE36,N5877,KRAL,KMYF,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Tomás Lindqvist"
+2026-05-05,BE36,N7594,KRAL,KRAL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Marcus Pruitt before rental
+2026-05-09,BE36,N7594,KRAL,KRAL,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2026-05-10,BE36,N7594,KRAL,KRAL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2026-05-17,BE36,N7594,KRAL,KRAL,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2026-05-22,BE36,N7594,KRAL,KRAL,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2026-05-25,BE36,N7594,KRAL,KAPA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,
+2026-05-30,BE36,N5877,KRAL,KRAL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2026-06-02,BE36,N5877,KSQL,KRAL,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Okafor"
+2026-06-03,BE36,N7594,KPHX,KRAL,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,Checkout with Kofi Voss before rental
+2026-06-04,BE36,N7594,KRAL,KRAL,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Brennan"
+2026-06-10,BE36,N7594,KRAL,KRAL,0.7,0.7,0.0,0.0,0.0,0.4,0.5,0.0,0,1,2,Flew with Tomás Voss as safety pilot
+2026-06-11,BE36,N7594,KRAL,KRAL,0.9,0.9,0.0,0.0,0.0,0.8,0.0,0.0,4,2,0,Short and soft field landings
+2026-06-12,BE36,N5877,KRAL,KCMA,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,
+2026-06-12,BE36,N5877,KRAL,KRAL,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2026-06-13,BE36,N5877,KRAL,KMYF,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2026-06-13,BE36,N7594,KRAL,KRAL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Hank Pruitt"
+2026-06-27,BE36,N5877,KRAL,KRAL,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2026-07-03,BE36,N7594,KRAL,KMYF,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,Checkout with Bjorn Castellano before rental

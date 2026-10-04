@@ -1,0 +1,266 @@
+ForeFlight Logbook Import,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+
+Aircraft Table,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+AircraftID,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,,,,,,,,,,,,,,,,,,,,
+N48,C172,1981,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,,,,,
+N968GU,BE36,2016,Beechcraft,A36,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,,,,,
+N9825D,C172,1977,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,,,,,
+
+Flights Table,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Instructor,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,Hobbs In,DualReceived,DayTakeoffs,DayLandingsFullStop,NightTakeoffs,NightLandingsFullStop,AllLandings,Approaches,Fuel Added (gal),InstructorName,PilotComments,Tach
+2021-10-05,N968GU,KTRM,KTRM,,,,1.3,,,,Dana Delacroix,,,,,,4200.5,1.3,7,7,,,7,,12,Dana Delacroix,Discovery flight with Hank Whitfield,3570.4
+2021-10-08,N9825D,KTRM,KTRM,,,,1.0,,,,Hank Whitfield,,,,,,4201.7,1.0,2,2,,,2,,12,Dana Delacroix,ILS and RNAV approaches,3571.4
+2021-10-12,N968GU,KTRM,KTRM,,,,1.3,,,,Hank Whitfield,,,,0.3,,4203.2,1.3,2,2,,,2,,,Dana Delacroix,Short and soft field landings,3572.7
+2021-10-13,N968GU,KTRM,KTRM,,,,1.3,,,,Hank Whitfield,,,,,,4204.7,1.3,7,7,,,7,,12,Hank Whitfield,Flew with Mei Nakashima as safety pilot,3574.0
+2021-10-14,N9825D,KBJC,KTRM,,,,3.7,,,,Hank Whitfield,,3.7,,,,4208.6,3.7,1,1,,,1,,20,Hank Whitfield,,3577.3
+2021-10-15,N968GU,KSBA,KTRM,,,,2.9,,,,Dana Delacroix,,2.9,,,,4211.7,2.9,2,2,,,2,,,Dana Delacroix,"Practice area, smooth air",3579.9
+2021-10-18,N9825D,KTRM,KTRM,,,,1.0,,,,Dana Delacroix,,,,,,4212.9,1.0,4,4,,,4,,20,Hank Whitfield,Pattern work with CFI Marcus Voss,3581.0
+2021-10-19,N968GU,KTRM,KTRM,,,,0.6,,,,Dana Delacroix,,,,,,4213.7,0.6,5,5,,,5,,,Dana Delacroix,"Practice area, smooth air",3581.6
+2021-10-25,N48,KTRM,KTRM,,,,1.7,,,,Hank Whitfield,,,,1.1,,4215.6,1.7,4,4,,,4,,,Hank Whitfield,Flew with Marcus Castellano as safety pilot,3583.3
+2021-11-04,N968GU,KTRM,KTRM,,,,1.7,,,,Hank Whitfield,,,,,,4217.5,1.7,1,1,,,1,,18.5,Dana Delacroix,ILS and RNAV approaches,3584.9
+2021-11-11,N9825D,KTRM,KBUR,,,,2.9,,,,Hank Whitfield,,2.9,,,,4220.6,2.9,2,2,,,2,,18.5,Dana Delacroix,Flew with Theo Halvorsen as safety pilot,3587.5
+2021-11-12,N9825D,KTRM,KTRM,,,,1.6,,,,Hank Whitfield,,,,,,4222.4,1.6,4,4,,,4,,,Hank Whitfield,"Ground reference maneuvers, Rafael Pruitt",3589.0
+2021-11-12,N968GU,KTRM,KTRM,,,,0.8,,,,Hank Whitfield,,,,,,4223.4,0.8,1,1,,,1,,12,Hank Whitfield,"Hood work, VOR tracking",3589.9
+2021-11-16,N48,KONT,KTRM,,,,3.3,,,,Hank Whitfield,,3.3,,0.3,,4226.9,3.3,1,1,,,1,,,Dana Delacroix,,3592.9
+2021-11-19,N968GU,KTRM,KTRM,,,,1.8,,,,Hank Whitfield,,,,,,4228.9,1.8,5,5,,,5,,18.5,Hank Whitfield,Engine out practice,3594.6
+2021-11-23,N9825D,KTRM,KTRM,,,,0.7,,,,Dana Delacroix,,,,0.7,,4229.8,0.7,1,1,,,1,,12,Dana Delacroix,Short and soft field landings,3595.3
+2021-11-28,N968GU,KTRM,KTRM,,,,0.8,,,,Dana Delacroix,,,,,,4230.8,0.8,4,4,,,4,,12,Hank Whitfield,"Ground reference maneuvers, Hank Voss",3596.2
+2021-11-30,N48,KSEA,KTRM,,,,1.5,,,,Dana Delacroix,,1.5,,1.2,,4232.5,1.5,1,1,,,1,,20,Hank Whitfield,,3597.6
+2021-12-01,N968GU,KTRM,KTRM,,,,1.6,,,,Dana Delacroix,,,,,,4234.3,1.6,3,3,,,3,,20,Hank Whitfield,,3599.2
+2021-12-07,N48,KTRM,KTRM,,,,1.1,,,,Hank Whitfield,,,,,,4235.6,1.1,7,7,,,7,,,Hank Whitfield,,3600.3
+2021-12-07,N9825D,KTRM,KTRM,,,,1.8,,,,Hank Whitfield,,,,0.2,,4237.6,1.8,6,6,,,6,,,Hank Whitfield,ILS and RNAV approaches,3602.0
+2021-12-10,N48,KTRM,KTRM,,,,1.7,,,,Hank Whitfield,,,,,,4239.5,1.7,1,1,,,1,,,Hank Whitfield,Stage check w/ Olga Lindqvist,3603.6
+2021-12-15,N48,KTRM,KTRM,,,,1.9,,,,Hank Whitfield,,,,,,4241.6,1.9,6,6,,,6,,12,Hank Whitfield,,3605.4
+2021-12-16,N9825D,KTRM,KBJC,,,,2.8,,,,Dana Delacroix,,2.8,,,,4244.6,2.8,1,1,,,1,,,Hank Whitfield,Checkout with Tomás Mensah before rental,3607.9
+2021-12-18,N9825D,KTRM,KTRM,,,,1.4,,,,Hank Whitfield,,,,,,4246.2,1.4,2,2,,,2,,,Hank Whitfield,Checkout with Mei Castellano before rental,3609.3
+2021-12-23,N968GU,KTRM,KBUR,,,,1.9,,,,Hank Whitfield,,1.9,,,,4248.3,1.9,1,1,,,1,,12,Hank Whitfield,Pattern work with CFI Bjorn Mensah,3611.1
+2022-01-06,N968GU,KTRM,KTRM,,,,1.8,,,,Hank Whitfield,,,,,,4250.3,1.8,6,6,,,6,,18.5,Dana Delacroix,Checkout with Olga Brennan before rental,3612.8
+2022-01-11,N968GU,KTRM,KTRM,,,,1.7,,,,Hank Whitfield,,,,,,4252.2,1.7,4,4,,,4,,12,Dana Delacroix,,3614.4
+2022-01-13,N968GU,KTRM,KTRM,,,,1.4,,,,Hank Whitfield,,,,,,4253.8,1.4,1,1,,,1,,18.5,Dana Delacroix,Engine out practice,3615.7
+2022-01-15,N968GU,KTRM,KTRM,,,,1.6,,,,Dana Delacroix,,,,1.0,,4255.6,1.6,2,2,,,2,,12,Dana Delacroix,,3617.3
+2022-01-17,N968GU,KTRM,KTRM,,,,1.0,,,,Hank Whitfield,,,,,,4256.8,1.0,2,2,,,2,,20,Dana Delacroix,Gusty crosswind,3618.3
+2022-01-22,N968GU,KTRM,KTRM,,,,1.3,,,,Dana Delacroix,,,,0.4,,4258.3,1.3,6,6,,,6,,20,Hank Whitfield,"Steep turns, slow flight, stalls. Instructor: Jules Quintero",3619.6
+2022-01-25,N48,KTRM,KTRM,,,,1.5,,,,Dana Delacroix,,,,0.4,,4260.0,1.5,4,4,,,4,,20,Hank Whitfield,ILS and RNAV approaches,3621.0
+2022-01-30,N48,KTRM,KTRM,,,,1.8,,,,Hank Whitfield,,,,0.7,,4262.0,1.8,8,8,,,8,,18.5,Dana Delacroix,"Hood work, VOR tracking",3622.7
+2022-01-30,N968GU,KTRM,KTRM,,,,1.4,,,,Dana Delacroix,,,,0.4,,4263.6,1.4,3,3,,,3,,12,Dana Delacroix,Night currency,3624.1
+2022-02-01,N968GU,KONT,KTRM,,,,2.6,,,,Hank Whitfield,,2.6,,,,4266.4,2.6,2,2,,,2,,20,Hank Whitfield,Flew with Mei Brennan as safety pilot,3626.4
+2022-02-02,N48,KBUR,KTRM,,,,3.0,,,,Dana Delacroix,,3.0,,,,4269.6,3.0,2,2,,,2,,20,Dana Delacroix,Pattern work with CFI Lucía Lindqvist,3629.2
+2022-02-07,N968GU,KTRM,KTRM,,,,1.7,,,,Hank Whitfield,,,,0.7,,4271.5,1.7,7,7,,,7,,20,Hank Whitfield,"Ground reference maneuvers, Theo Mensah",3630.8
+2022-02-10,N968GU,KTRM,KTRM,,,,1.2,,,,Hank Whitfield,,,,,,4272.9,1.2,1,1,,,1,,20,Hank Whitfield,Gusty crosswind,3632.0
+2022-02-13,N48,KTRM,KTRM,,,,0.9,,,,Hank Whitfield,,,,0.3,,4274.0,0.9,1,1,,,1,,20,Hank Whitfield,Flew with Mei Mensah as safety pilot,3632.9
+2022-02-23,N968GU,KRAL,KTRM,,,,2.0,,,,Dana Delacroix,,2.0,,,,4276.2,2.0,1,1,,,1,,12,Dana Delacroix,,3634.8
+2022-03-03,N9825D,KTRM,KTRM,,,,0.7,,,,Hank Whitfield,,,,,,4277.1,0.7,2,2,,,2,,20,Dana Delacroix,,3635.5
+2022-03-06,N9825D,KTRM,KTRM,,,,0.9,,,,Dana Delacroix,,,,,,4278.2,0.9,5,5,,,5,,20,Hank Whitfield,Checkout with Olga Delacroix before rental,3636.5
+2022-03-07,N48,KTRM,KTRM,,,,1.8,,,,Hank Whitfield,,,,,,4280.2,1.8,1,1,,,1,,18.5,Dana Delacroix,"Ground reference maneuvers, Jules Castellano",3638.2
+2022-03-12,N9825D,KTRM,KSTS,,,,2.2,,,,Dana Delacroix,,2.2,,,,4282.6,2.2,1,1,,,1,,20,Hank Whitfield,ILS and RNAV approaches,3640.2
+2022-03-14,N48,KTRM,KTRM,,,,1.8,,,,Dana Delacroix,,,,,,4284.6,1.8,1,1,,,1,,20,Hank Whitfield,Stage check w/ Zoë Lindqvist,3641.9
+2022-03-15,N48,KTRM,KTRM,,,,1.3,,,,Dana Delacroix,,,,0.2,,4286.1,1.3,2,2,,,2,,18.5,Hank Whitfield,ILS and RNAV approaches,3643.2
+2022-03-21,N48,KTRM,KTRM,,,,1.0,,,,Dana Delacroix,,,,0.5,,4287.3,1.0,6,6,,,6,,18.5,Dana Delacroix,"Ground reference maneuvers, Mei Nakashima",3644.2
+2022-04-06,N9825D,KTRM,KTRM,,,,1.0,,,,Dana Delacroix,,,,,,4288.5,1.0,8,8,,,8,,12,Dana Delacroix,"Hood work, VOR tracking",3645.2
+2022-04-15,N48,KTRM,KTRM,,,,1.2,,,,Dana Delacroix,,,,,,4289.9,1.2,7,7,,,7,,20,Dana Delacroix,Stage check w/ Marcus Halvorsen,3646.4
+2022-04-19,N968GU,KTRM,KTRM,,,,1.3,,,,Dana Delacroix,,,,,,4291.4,1.3,7,7,,,7,,12,Dana Delacroix,Checkout with Ingrid Voss before rental,3647.7
+2022-05-01,N968GU,KTRM,KTRM,,,,1.9,,,,Dana Delacroix,,,,,,4293.5,1.9,1,1,,,1,,18.5,Dana Delacroix,"Steep turns, slow flight, stalls. Instructor: Lucía Whitfield",3649.5
+2022-05-02,N968GU,KTRM,KTRM,,,,1.1,,,,Hank Whitfield,,,,0.2,,4294.8,1.1,1,1,,,1,,20,Hank Whitfield,Pattern work with CFI Amara Brennan,3650.6
+2022-05-07,N48,KTRM,KTRM,,,,1.5,,,,Hank Whitfield,,,,0.8,,4296.5,1.5,1,1,,,1,,18.5,Dana Delacroix,Stage check w/ Theo Delacroix,3652.0
+2022-05-09,N48,KTRM,KONT,,,,1.8,,,,Hank Whitfield,,1.8,,,,4298.5,1.8,2,2,,,2,,18.5,Hank Whitfield,Engine out practice,3653.7
+2022-05-11,N968GU,KTRM,KTRM,,,,1.2,,,,Hank Whitfield,,,,,,4299.9,1.2,1,1,,,1,,,Dana Delacroix,"Practice area, smooth air",3654.9
+2022-05-13,N9825D,KTRM,KTRM,,,,0.7,,,,Hank Whitfield,,,,,,4300.8,0.7,5,5,,,5,,,Hank Whitfield,,3655.7
+2022-05-19,N48,KTRM,KTRM,,,,0.8,,,,Dana Delacroix,,,,,,4301.8,0.8,6,6,,,6,,18.5,Dana Delacroix,"Practice area, smooth air",3656.5
+2022-05-20,N968GU,KTRM,KTRM,,,,1.8,,,,Hank Whitfield,,,,,,4303.8,1.8,4,4,,,4,,,Dana Delacroix,Checkout with Jules Okafor before rental,3658.2
+2022-06-09,N48,KTRM,KTRM,,,,1.1,,,,Dana Delacroix,,,,,,4305.1,1.1,7,7,,,7,,20,Dana Delacroix,Checkout with Ingrid Castellano before rental,3659.3
+2022-06-21,N48,KTRM,KTRM,,,,1.7,,,,Dana Delacroix,,,,,,4307.0,1.7,8,8,,,8,,18.5,Hank Whitfield,Engine out practice,3660.9
+2022-06-27,N48,KTRM,KTRM,,,,0.7,,,,Dana Delacroix,,,,,,4307.9,0.7,4,4,,,4,,,Dana Delacroix,"Ground reference maneuvers, Amara Lindqvist",3661.7
+2022-07-05,N48,KTRM,KTRM,,,,1.4,,,,Dana Delacroix,,,,,,4309.5,1.4,4,4,,,4,,18.5,Hank Whitfield,,3663.1
+2022-07-06,N968GU,KTRM,KTRM,,,,1.9,,,,Dana Delacroix,,,,,,4311.6,1.9,3,3,,,3,,,Hank Whitfield,ILS and RNAV approaches,3664.9
+2022-07-06,N48,KTRM,KTRM,,,,0.7,,,,Dana Delacroix,,,,,,4312.5,0.7,3,3,,,3,,,Hank Whitfield,Engine out practice,3665.6
+2022-07-08,N968GU,KTRM,KTRM,,,,1.7,,,,Hank Whitfield,,,,,,4314.4,1.7,6,6,,,6,,,Hank Whitfield,Checkout with Jules Halvorsen before rental,3667.2
+2022-07-08,N9825D,KTRM,KTRM,,,,1.0,,,,Hank Whitfield,,,,0.7,,4315.6,1.0,3,3,,,3,,12,Dana Delacroix,"Practice area, smooth air",3668.3
+2022-07-09,N968GU,KTRM,KTRM,,,,1.0,,,,Hank Whitfield,,,,,,4316.8,1.0,6,6,,,6,,20,Hank Whitfield,,3669.3
+2022-07-10,N48,KTRM,KTRM,,,,1.1,,,,Hank Whitfield,,,,,,4318.1,1.1,4,4,,,4,,,Dana Delacroix,Stage check w/ Dana Okafor,3670.4
+2022-07-13,N48,KTRM,KSEA,,,,2.9,,,,Dana Delacroix,,2.9,,,,4321.2,2.9,2,2,,,2,,18.5,Dana Delacroix,ILS and RNAV approaches,3673.0
+2022-07-16,N9825D,KTRM,KTRM,,,,0.8,,,,Hank Whitfield,,,,,,4322.2,0.8,4,4,,,4,,,Hank Whitfield,Flew with Rafael Brennan as safety pilot,3673.9
+2022-07-20,N968GU,KTRM,KTRM,,,,1.2,,,,Dana Delacroix,,,,,,4323.6,1.2,4,4,,,4,,,Dana Delacroix,,3675.1
+2022-07-21,N9825D,KTRM,KBJC,,,,1.8,,,,Hank Whitfield,,1.8,,0.5,,4325.6,1.8,1,1,,,1,,20,Hank Whitfield,Flew with Kofi Okafor as safety pilot,3676.8
+2022-07-25,N968GU,KTRM,KBJC,,,,3.3,,,,Dana Delacroix,,3.3,,,,4329.1,3.3,2,2,,,2,,,Hank Whitfield,Short and soft field landings,3679.7
+2022-07-29,N48,KTRM,KTRM,,,,1.2,,,,Hank Whitfield,,,,,,4330.5,1.2,1,1,,,1,,12,Dana Delacroix,"Steep turns, slow flight, stalls. Instructor: Priya Whitfield",3680.9
+2022-08-03,N48,KTRM,KTRM,,,,0.8,,,,Hank Whitfield,,,,,,4331.5,0.8,4,4,,,4,,12,Dana Delacroix,Flew with Jules Okafor as safety pilot,3681.8
+2022-08-03,N48,KSEA,KTRM,,,,1.6,,,,Hank Whitfield,,1.6,,,,4333.3,1.6,2,2,,,2,,20,Dana Delacroix,"Ground reference maneuvers, Mei Raman",3683.3
+2022-08-05,N48,KTRM,KTRM,,,,0.9,,,,Dana Delacroix,,,,,,4334.4,0.9,3,3,,,3,,18.5,Hank Whitfield,"Ground reference maneuvers, Rafael Lindqvist",3684.2
+2022-08-09,N968GU,KTRM,KTRM,,,,1.2,,,,Dana Delacroix,,,,0.5,,4335.8,1.2,7,7,,,7,,20,Dana Delacroix,,3685.4
+2022-08-11,N9825D,KTRM,KTRM,,,,0.6,,,,Dana Delacroix,,,,0.3,,4336.6,0.6,6,6,,,6,,,Hank Whitfield,"Ground reference maneuvers, Zoë Raman",3686.1
+2022-08-17,N968GU,KTRM,KTRM,,,,0.8,,,,Dana Delacroix,,,,,,4337.6,0.8,7,7,,,7,,,Dana Delacroix,"Hood work, VOR tracking",3687.0
+2022-08-17,N968GU,KTRM,KTRM,,,,1.5,,,,Dana Delacroix,,,,,,4339.3,1.5,4,4,,,4,,20,Dana Delacroix,Stage check w/ Marcus Voss,3688.4
+2022-09-18,N968GU,KTRM,KTRM,,,,1.3,,,,Hank Whitfield,,,,0.7,,4340.8,1.3,6,6,,,6,,12,Hank Whitfield,Checkout with Olga Mensah before rental,3689.7
+2022-09-26,N48,KTRM,KTRM,,,,1.9,,,,Dana Delacroix,,,,,,4342.9,1.9,3,3,,,3,,12,Hank Whitfield,Gusty crosswind,3691.5
+2022-09-28,N48,KTRM,KTRM,,,,1.0,,,,Dana Delacroix,,,,,,4344.1,1.0,1,1,,,1,,,Dana Delacroix,,3692.5
+2022-09-30,N9825D,KTRM,KTRM,,,,1.2,,,,Hank Whitfield,,,,,,4345.5,1.2,7,7,,,7,,18.5,Dana Delacroix,"Hood work, VOR tracking",3693.7
+2022-10-01,N9825D,KBJC,KTRM,,,,2.7,,,,Hank Whitfield,,2.7,,,,4348.4,2.7,2,2,,,2,,12,Hank Whitfield,Gusty crosswind,3696.1
+2022-10-06,N48,KTRM,KTRM,,,,0.7,,,,Dana Delacroix,,,,0.3,,4349.3,0.7,2,2,,,2,,,Dana Delacroix,ILS and RNAV approaches,3696.9
+2022-10-11,N968GU,KTRM,KTRM,,,,1.0,,,,Hank Whitfield,,,,,,4350.5,1.0,8,8,,,8,,,Hank Whitfield,"Hood work, VOR tracking",3697.9
+2022-10-15,N48,KTRM,KTRM,,,,0.6,,,,Hank Whitfield,,,,,,4351.3,0.6,7,7,,,7,,,Dana Delacroix,,3698.6
+2022-10-17,N968GU,KTRM,KBJC,,,,1.8,1.8,,0.5,,1.8,1.8,,,,4353.3,,,,1,1,1,,18.5,,Gusty crosswind,3700.3
+2022-10-30,N48,KTRM,KTRM,,,,0.9,0.9,,,,0.9,,,,,4354.4,,7,7,,,7,,18.5,,ILS and RNAV approaches,3701.2
+2022-11-03,N48,KTRM,KOXR,,,,3.6,3.6,,,,3.6,3.6,,,,4358.2,,1,1,,,1,,18.5,,,3704.5
+2022-11-13,N9825D,KTRM,KTRM,,,,1.4,1.4,,,,1.4,,,,,4359.8,,7,7,,,7,,,,,3705.8
+2022-11-23,N968GU,KTRM,KSTS,,,,1.9,,,,Hank Whitfield,,1.9,,0.9,,4361.9,1.9,1,1,,,1,,20,Hank Whitfield,ILS and RNAV approaches,3707.6
+2022-11-23,N968GU,KTRM,KTRM,,,,1.6,,,,Dana Delacroix,,,,,,4363.7,1.6,2,2,,,2,,,Dana Delacroix,"Steep turns, slow flight, stalls. Instructor: Mei Whitfield",3709.1
+2022-11-23,N9825D,KTRM,KTRM,,,,1.5,1.5,,,,1.5,,,,,4365.4,,2,2,,,2,,,,Flew with Tomás Quintero as safety pilot,3710.6
+2022-11-29,N9825D,KTRM,KOXR,,,,2.7,,,0.5,Hank Whitfield,,2.7,,0.5,,4368.3,2.7,1,1,1,1,2,,12,Dana Delacroix,Gusty crosswind,3713.1
+2022-11-30,N968GU,KTRM,KONT,,,,2.0,2.0,,,,2.0,2.0,,,,4370.5,,2,2,,,2,,20,,Night currency,3714.9
+2022-12-07,N9825D,KRAL,KTRM,,,,1.9,1.9,,,,1.9,1.9,,,,4372.6,,1,1,,,1,,20,,,3716.7
+2022-12-10,N48,KTRM,KTRM,,,,1.8,1.8,,,,1.8,,,,,4374.6,,7,7,,,7,,20,,Flew with Kofi Pruitt as safety pilot,3718.4
+2022-12-14,N968GU,KTRM,KTRM,,,,0.6,0.6,,0.5,,0.6,,,,,4375.4,,1,1,1,1,2,,,,Short and soft field landings,3719.1
+2022-12-23,N968GU,KTRM,KRAL,,,,3.2,3.2,,,,3.2,3.2,,,,4378.8,,2,2,,,2,,,,Pattern work with CFI Kofi Whitfield,3722.0
+2022-12-28,N968GU,KTRM,KTRM,,,,1.4,1.4,,,,1.4,,,,,4380.4,,6,6,,,6,,18.5,,Solo pattern work,3723.3
+2022-12-30,N968GU,KTRM,KTRM,,,,0.9,0.9,,,,0.9,,,,,4381.5,,3,3,,,3,,,,ILS and RNAV approaches,3724.3
+2023-01-01,N968GU,KTRM,KTRM,,,,0.7,,,,Hank Whitfield,,,,0.7,,4382.4,0.7,6,6,,,6,,,Hank Whitfield,,3725.0
+2023-01-03,N968GU,KTRM,KTRM,,,,1.2,,,0.4,Hank Whitfield,,,,0.4,,4383.8,1.2,,,1,1,1,,,Hank Whitfield,Engine out practice,3726.2
+2023-01-04,N9825D,KSTS,KTRM,,,,1.7,1.7,,,,1.7,1.7,,,,4385.7,,1,1,,,1,,20,,"Ground reference maneuvers, Jules Okafor",3727.8
+2023-01-11,N9825D,KTRM,KTRM,,,,1.9,,,,Dana Delacroix,,,,,,4387.8,1.9,3,3,,,3,,,Dana Delacroix,Short and soft field landings,3729.6
+2023-01-15,N968GU,KTRM,KSEA,,,,1.2,,,,Hank Whitfield,,1.2,,,,4389.2,1.2,1,1,,,1,,,Dana Delacroix,Checkout with Tomás Delacroix before rental,3730.8
+2023-01-17,N48,KTRM,KTRM,,,,1.4,1.4,,,,1.4,,,,,4390.8,,7,7,,,7,,18.5,,,3732.2
+2023-01-17,N968GU,KTRM,KTRM,,,,1.5,1.5,,,,1.5,,,,,4392.5,,5,5,,,5,,,,Flew with Kofi Raman as safety pilot,3733.6
+01/17/2023,N968GU,KTRM,KTRM,,,,1.5,1.5,,,,1.5,,,,,4394.2,,5,5,,,5,,,,Flew with Kofi Raman as safety pilot,3735.1
+01/20/2023,N9825D,KSEA,KTRM,,,,3.4,,,,Dana Delacroix,,3.4,,0.4,,4397.8,3.4,2,2,,,2,,,Dana Delacroix,"Hood work, VOR tracking",3738.1
+01/22/2023,N968GU,KTRM,KTRM,,,,1.2,1.2,,,,1.2,,,,,4399.2,,4,4,,,4,,,,ILS and RNAV approaches,3739.3
+01/23/2023,N968GU,KTRM,KTRM,,,,1.1,,,0.6,Dana Delacroix,,,,0.4,,4400.5,1.1,,,2,2,2,,12,Hank Whitfield,"Practice area, smooth air",3740.4
+01/27/2023,N968GU,KTRM,KTRM,,,,1.3,1.3,,1.2,,1.3,,,,,4402.0,,5,5,1,1,6,,12,,"Ground reference maneuvers, Amara Delacroix",3741.7
+01/29/2023,N9825D,KTRM,KTRM,,,,1.4,,,,Dana Delacroix,,,,1.1,,4403.6,1.4,6,6,,,6,,12,Dana Delacroix,Short and soft field landings,3743.1
+01/30/2023,N9825D,KBJC,KTRM,,,,1.6,1.6,,,,1.6,1.6,,,,4405.4,,1,1,,,1,,12,,Engine out practice,3744.6
+02/02/2023,N968GU,KTRM,KSBA,,,,2.8,,,,Dana Delacroix,,2.8,,,,4408.4,2.8,2,2,,,2,,,Hank Whitfield,,3747.1
+02/14/2023,N9825D,KTRM,KTRM,,,,0.9,0.9,,,,0.9,,,,,4409.5,,2,2,,,2,,,,Night currency,3748.1
+02/20/2023,N9825D,KTRM,KTRM,,,,1.8,1.8,,,,1.8,,,,,4411.5,,3,3,,,3,,,,"Ground reference maneuvers, Lucía Whitfield",3749.8
+02/27/2023,N968GU,KTRM,KTRM,,,,0.8,0.8,,,,0.8,,,,,4412.5,,2,2,,,2,,12,,Solo pattern work,3750.6
+02/28/2023,N9825D,KBUR,KTRM,,,,2.3,2.3,,,,2.3,2.3,,,,4415.0,,2,2,,,2,,12,,"Steep turns, slow flight, stalls. Instructor: Zoë Halvorsen",3752.8
+02/28/2023,N968GU,KTRM,KONT,,,,2.5,2.5,,,,2.5,2.5,,,,4417.7,,1,1,,,1,,20,,,3755.0
+03/05/2023,N968GU,KTRM,KTRM,,,,1.3,,,,Hank Whitfield,,,,1.1,,4419.2,1.3,3,3,,,3,,18.5,Dana Delacroix,"Hood work, VOR tracking",3756.3
+03/17/2023,N968GU,KTRM,KTRM,,,,0.7,0.7,,,,0.7,,,,,4420.1,,6,6,,,6,,20,,Solo pattern work,3757.1
+03/18/2023,N48,KTRM,KTRM,,,,0.9,0.9,,,,0.9,,,,,4421.2,,8,8,,,8,,,,Solo pattern work,3758.0
+03/23/2023,N968GU,KRAL,KTRM,,,,3.6,,,,Dana Delacroix,,3.6,,,,4425.0,3.6,2,2,,,2,,18.5,Dana Delacroix,Flew with Tomás Abernathy as safety pilot,3761.2
+03/24/2023,N9825D,KTRM,KTRM,,,,0.8,,,,Hank Whitfield,,,,,,4426.0,0.8,3,3,,,3,,,Hank Whitfield,"Hood work, VOR tracking",3762.1
+04/04/2023,N48,KTRM,KSEA,,,,1.8,,,,Dana Delacroix,,1.8,,,,4428.0,1.8,1,1,,,1,,,Hank Whitfield,"Ground reference maneuvers, Tomás Delacroix",3763.8
+04/05/2023,N9825D,KTRM,KTRM,,,,1.6,1.6,,,,1.6,,,,,4429.8,,4,4,,,4,,20,,,3765.3
+04/17/2023,N968GU,KTRM,KTRM,,,,1.8,1.8,,,,1.8,,,,,4431.8,,4,4,,,4,,18.5,,Gusty crosswind,3767.0
+04/17/2023,N968GU,KONT,KTRM,,,,2.1,,,,Dana Delacroix,,2.1,,,,4434.1,2.1,2,2,,,2,,20,Dana Delacroix,Flew with Lucía Lindqvist as safety pilot,3769.0
+04/19/2023,N48,KTRM,KTRM,,,,0.8,,,0.6,Dana Delacroix,,,,0.8,,4435.1,0.8,2,2,3,3,5,,,Hank Whitfield,"Ground reference maneuvers, Lucía Raman",3769.8
+05/02/2023,N48,KTRM,KTRM,,,,1.3,,,0.3,Dana Delacroix,,,,0.5,,4436.6,1.3,1,1,3,3,4,,12,Dana Delacroix,"Ground reference maneuvers, Rafael Okafor",3771.1
+05/07/2023,N9825D,KTRM,KTRM,,,,1.6,1.6,,1.5,,1.6,,,,,4438.4,,5,5,3,3,8,,,,Solo pattern work,3772.6
+05/11/2023,N968GU,KTRM,KTRM,,,,1.6,,,,Dana Delacroix,,,,,,4440.2,1.6,1,1,,,1,,,Dana Delacroix,Checkout with Rafael Delacroix before rental,3774.2
+05/16/2023,N48,KRAL,KTRM,,,,2.7,2.7,,,,2.7,2.7,,,,4443.1,,1,1,,,1,,,,Short and soft field landings,3776.6
+05/27/2023,N48,KTRM,KSEA,,,,3.7,3.7,,,,3.7,3.7,,,,4447.0,,1,1,,,1,,,,"Practice area, smooth air",3779.9
+05/31/2023,N968GU,KTRM,KTRM,,,,1.5,,,,Hank Whitfield,,,,0.7,,4448.7,1.5,4,4,,,4,,18.5,Dana Delacroix,,3781.4
+06/05/2023,N968GU,KTRM,KTRM,,,,1.0,1.0,,0.6,,1.0,,,,,4449.9,,2,2,1,1,3,,,,,3782.4
+06/13/2023,N9825D,KSEA,KTRM,,,,2.6,2.6,,1.3,,2.6,2.6,,,,4452.7,,,,2,2,2,,18.5,,Stage check w/ Tomás Castellano,3784.8
+06/17/2023,N968GU,KTRM,KTRM,,,,1.7,1.7,,,,1.7,,,,,4454.6,,8,8,,,8,,12,,"Ground reference maneuvers, Zoë Raman",3786.4
+06/19/2023,N9825D,KTRM,KTRM,,,,0.7,,,0.4,Dana Delacroix,,,,,,4455.5,0.7,,,2,2,2,,,Dana Delacroix,Flew with Tomás Voss as safety pilot,3787.2
+06/25/2023,N48,KTRM,KSTS,,,,3.3,3.3,,1.2,,3.3,3.3,,,,4459.0,,,,1,1,1,,18.5,,"Hood work, VOR tracking",3790.2
+07/02/2023,N9825D,KTRM,KTRM,,,,1.3,1.3,,,,1.3,,,,,4460.5,,1,1,,,1,,20,,"Ground reference maneuvers, Mei Whitfield",3791.4
+07/06/2023,N48,KTRM,KSTS,,,,2.2,2.2,,,,2.2,2.2,,,,4462.9,,2,2,,,2,,18.5,,Solo pattern work,3793.5
+07/07/2023,N9825D,KTRM,KBJC,,,,3.5,3.5,,,,3.5,3.5,,,,4466.6,,2,2,,,2,,18.5,,Stage check w/ Priya Voss,3796.6
+07/12/2023,N9825D,KSBA,KTRM,,,,3.1,,,,Dana Delacroix,,3.1,,0.8,,4469.9,3.1,2,2,,,2,,20,Hank Whitfield,,3799.4
+07/15/2023,N9825D,KRAL,KTRM,,,,3.6,3.6,,,,3.6,3.6,,,,4473.7,,1,1,,,1,,,,Checkout with Kofi Lindqvist before rental,3802.6
+07/17/2023,N48,KTRM,KBJC,,,,3.2,3.2,,,,3.2,3.2,,,,4477.1,,2,2,,,2,,12,,Checkout with Ingrid Quintero before rental,3805.5
+07/23/2023,N968GU,KOXR,KTRM,,,,3.2,,,,Hank Whitfield,,3.2,,,,4480.5,3.2,2,2,,,2,,12,Dana Delacroix,Night currency,3808.4
+07/23/2023,N968GU,KTRM,KBUR,,,,1.4,,,1.0,Hank Whitfield,,1.4,,0.6,,4482.1,1.4,,,2,2,2,,12,Dana Delacroix,Stage check w/ Theo Whitfield,3809.8
+08/04/2023,N968GU,KBJC,KTRM,,,,3.4,3.4,,,,,3.4,,,,4485.7,,1,1,,,1,,20,,Pattern work with CFI Theo Raman,3812.8
+08/16/2023,N9825D,KTRM,KTRM,,,,1.8,1.8,,,,,,,,,4487.7,,7,7,,,7,,18.5,,Gusty crosswind,3814.5
+08/23/2023,N968GU,KTRM,KTRM,,,,0.7,0.7,,,,,,,,,4488.6,,5,5,,,5,,12,,,3815.3
+08/29/2023,N48,KTRM,KTRM,,,,1.1,1.1,,,,,,,,,4489.9,,3,3,,,3,,20,,Pattern work with CFI Priya Castellano,3816.4
+09/01/2023,N48,KTRM,KTRM,,,,1.8,1.8,,,,,,,,,4491.9,,3,3,,,3,,,,"Hood work, VOR tracking",3818.1
+09/04/2023,N48,KTRM,KTRM,,,,1.5,1.5,,,,,,,,,4493.6,,7,7,,,7,,12,,Night currency,3819.6
+09/05/2023,N48,KTRM,KTRM,,,,1.3,1.3,,,,,,,,,4495.1,,5,5,,,5,,,,"Steep turns, slow flight, stalls. Instructor: Rafael Pruitt",3820.8
+09/05/2023,N48,KTRM,KTRM,,,,0.7,0.7,,,,,,,,,4496.0,,7,7,,,7,,12,,Flew with Amara Mensah as safety pilot,3821.6
+09/07/2023,N968GU,KTRM,KONT,,,,2.2,2.2,,,,,2.2,,,,4498.4,,1,1,,,1,,,,Stage check w/ Tomás Raman,3823.6
+09/09/2023,N48,KTRM,KOXR,,,,3.0,,,,Hank Whitfield,,3.0,,,,4501.6,3.0,1,1,,,1,,12,Hank Whitfield,ILS and RNAV approaches,3826.4
+09/10/2023,N9825D,KTRM,KTRM,,,,1.7,1.7,,,,,,,,,4503.5,,6,6,,,6,,12,,Short and soft field landings,3828.0
+09/18/2023,N968GU,KSEA,KTRM,,,,1.7,1.7,,,,,1.7,,,,4505.4,,2,2,,,2,,,,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor",3829.6
+09/20/2023,N9825D,KTRM,KTRM,,,,1.5,,,,Dana Delacroix,,,,,,4507.1,1.5,4,4,,,4,,,Dana Delacroix,Pattern work with CFI Mei Delacroix,3831.0
+09/25/2023,N968GU,KSBA,KTRM,,,,2.6,2.6,,,,,2.6,,,,4509.9,,1,1,,,1,,,,Pattern work with CFI Priya Abernathy,3833.4
+09/26/2023,N48,KTRM,KTRM,,,,1.3,1.3,,,,,,0.1,,,4511.4,,1,1,,,1,1,20,,Night currency,3834.7
+09/29/2023,N968GU,KTRM,KTRM,,,,1.7,1.7,,,,,,,,,4513.3,,1,1,,,1,,,,"Ground reference maneuvers, Rafael Whitfield",3836.3
+10/02/2023,N968GU,KTRM,KBUR,,,,2.4,,,,Dana Delacroix,,2.4,,,,4515.9,2.4,1,1,,,1,,18.5,Dana Delacroix,Flew with Marcus Raman as safety pilot,3838.5
+10/06/2023,N9825D,KTRM,KTRM,,,,1.3,,,,Hank Whitfield,,,,0.8,,4517.4,1.3,1,1,,,1,1,,Hank Whitfield,"Hood work, VOR tracking",3839.8
+10/08/2023,N9825D,KTRM,KONT,,,,1.4,1.4,,,,,1.4,,,,4519.0,,2,2,,,2,,18.5,,,3841.2
+10/11/2023,N9825D,KTRM,KBJC,,,,3.6,,,,Hank Whitfield,,3.6,,,,4522.8,3.6,1,1,,,1,,,Hank Whitfield,ILS and RNAV approaches,3844.4
+10/18/2023,N9825D,KTRM,KTRM,,,,1.3,,,0.9,Dana Delacroix,,,,0.3,,4524.3,1.3,,,1,1,1,3,20,Hank Whitfield,,3845.7
+10/27/2023,N48,KTRM,KBUR,,,,2.3,,,,Hank Whitfield,,2.3,,,,4526.8,2.3,1,1,,,1,,18.5,Dana Delacroix,Gusty crosswind,3847.8
+10/29/2023,N9825D,KTRM,KTRM,,,,0.7,0.7,,,,,,,,,4527.7,,4,4,,,4,,,,,3848.5
+10/31/2023,N968GU,KTRM,KSTS,,,,1.8,1.8,,,,,1.8,,,,4529.7,,2,2,,,2,,20,,"Hood work, VOR tracking",3850.2
+11/02/2023,N9825D,KTRM,KTRM,,,,1.0,1.0,,,,,,,,,4530.9,,8,8,,,8,,12,,,3851.3
+11/03/2023,N968GU,KTRM,KTRM,,,,0.8,,,,Dana Delacroix,,,,0.8,,4531.9,0.8,1,1,,,1,2,,Hank Whitfield,Pattern work with CFI Hank Lindqvist,3852.1
+11/06/2023,N968GU,KBJC,KTRM,,,,3.3,3.3,,,,,3.3,,,,4535.4,,1,1,,,1,,20,,"Steep turns, slow flight, stalls. Instructor: Olga Lindqvist",3855.1
+11/06/2023,N9825D,KTRM,KTRM,,,,0.7,,,,Hank Whitfield,,,,,,4536.3,0.7,4,4,,,4,,,Dana Delacroix,"Steep turns, slow flight, stalls. Instructor: Theo Nakashima",3855.9
+11/12/2023,N48,KTRM,KTRM,,,,1.5,1.5,,,,,,,,,4538.0,,5,5,,,5,,,,Gusty crosswind,3857.3
+11/25/2023,N48,KTRM,KSTS,,,,1.4,,,1.1,Hank Whitfield,,1.4,,,,4539.6,1.4,,,1,1,1,,18.5,Hank Whitfield,,3858.7
+11/28/2023,N48,KTRM,KTRM,,,,1.5,1.5,,,,,,,,,4541.3,,1,1,,,1,,,,ILS and RNAV approaches,3860.1
+12/03/2023,N9825D,KTRM,KOXR,,,,3.2,3.2,,,,,3.2,0.4,,,4544.7,,1,1,,,1,2,20,,"Steep turns, slow flight, stalls. Instructor: Jules Abernathy",3863.0
+12/06/2023,N968GU,KTRM,KTRM,,,,1.2,1.2,,,,,,,,,4546.1,,3,3,,,3,,,,Pattern work with CFI Kofi Okafor,3864.2
+12/09/2023,N968GU,KTRM,KTRM,,,,0.8,0.8,,,,,,,,,4547.1,,1,1,,,1,,,,Flew with Zoë Pruitt as safety pilot,3865.0
+12/13/2023,N48,KTRM,KTRM,,,,1.4,1.4,,,,,,,,,4548.7,,1,1,,,1,,18.5,,,3866.4
+12/20/2023,N9825D,KSEA,KTRM,,,,3.4,3.4,,,,,3.4,,,,4552.3,,2,2,,,2,,,,ILS and RNAV approaches,3869.5
+12/24/2023,N968GU,KTRM,KTRM,,,,1.1,1.1,,,,,,,,,4553.6,,3,3,,,3,,12,,"Practice area, smooth air",3870.6
+12/25/2023,N968GU,KOXR,KTRM,,,,3.5,3.5,,,,,3.5,,,,4557.3,,2,2,,,2,,20,,,3873.7
+12/26/2023,N968GU,KTRM,KTRM,,,,1.1,,,,Hank Whitfield,,,,0.9,,4558.6,1.1,2,2,,,2,2,,Dana Delacroix,Short and soft field landings,3874.8
+12/28/2023,N48,KBUR,KTRM,,,,1.4,1.4,,,,,1.4,,,,4560.2,,2,2,,,2,,12,,"Hood work, VOR tracking",3876.2
+12/28/2023,N48,KTRM,KTRM,,,,1.1,,,,Dana Delacroix,,,,,,4561.5,1.1,5,5,,,5,,,Hank Whitfield,Checkout with Theo Brennan before rental,3877.3
+01/06/2024,N968GU,KSEA,KTRM,,,,2.7,,,,Hank Whitfield,,2.7,,1.2,,4564.4,2.7,1,1,,,1,1,12,Hank Whitfield,Stage check w/ Lucía Voss,3879.7
+01/07/2024,N48,KTRM,KTRM,,,,1.3,,,,Hank Whitfield,,,,0.6,,4565.9,1.3,2,2,,,2,4,20,Hank Whitfield,Checkout with Kofi Whitfield before rental,3881.0
+01/12/2024,N968GU,KTRM,KTRM,,,,1.7,1.7,,,,,,,,,4567.8,,7,7,,,7,,,,Engine out practice,3882.6
+01/16/2024,N48,KBUR,KTRM,,,,1.4,,,,Hank Whitfield,,1.4,,,,4569.4,1.4,1,1,,,1,,18.5,Hank Whitfield,ILS and RNAV approaches,3884.0
+01/29/2024,N48,KTRM,KSEA,,,,3.1,3.1,,,,,3.1,,,,4572.7,,2,2,,,2,,,,"Steep turns, slow flight, stalls. Instructor: Bjorn Brennan",3886.8
+02/08/2024,N9825D,KTRM,KBJC,,,,2.3,,,,Hank Whitfield,,2.3,,1.0,,4575.2,2.3,1,1,,,1,4,20,Hank Whitfield,ILS and RNAV approaches,3888.9
+02/17/2024,N968GU,KBUR,KTRM,,,,2.2,,,,Hank Whitfield,,2.2,,0.5,,4577.6,2.2,2,2,,,2,2,12,Dana Delacroix,Gusty crosswind,3891.0
+02/18/2024,N48,KTRM,KTRM,,,,1.3,1.3,,,,,,,,,4579.1,,4,4,,,4,,,,Flew with Tomás Castellano as safety pilot,3892.2
+02/20/2024,N9825D,KRAL,KTRM,,,,1.6,1.6,,,,,1.6,,,,4580.9,,1,1,,,1,,18.5,,"Hood work, VOR tracking",3893.8
+02/22/2024,N48,KOXR,KTRM,,,,1.3,1.3,,,,,1.3,,,,4582.4,,2,2,,,2,,18.5,,Flew with Olga Mensah as safety pilot,3895.0
+02/27/2024,N968GU,KSEA,KTRM,,,,1.6,,,,Hank Whitfield,,1.6,,,,4584.2,1.6,1,1,,,1,,18.5,Dana Delacroix,"Hood work, VOR tracking",3896.6
+02/27/2024,N9825D,KTRM,KTRM,,,,1.7,1.7,,,,,,,,,4586.1,,5,5,,,5,,18.5,,Night currency,3898.2
+02/27/2024,N9825D,KTRM,KTRM,,,,1.1,1.1,,,,,,,,,4587.4,,4,4,,,4,,,,Short and soft field landings,3899.3
+02/29/2024,N9825D,KTRM,KTRM,,,,1.2,1.2,,,,,,,,,4588.8,,4,4,,,4,,20,,,3900.5
+03/01/2024,N48,KTRM,KTRM,,,,1.1,1.1,,,,,,,,,4590.1,,1,1,,,1,,18.5,,"Steep turns, slow flight, stalls. Instructor: Amara Castellano",3901.6
+03/03/2024,N48,KTRM,KTRM,,,,0.9,0.9,,0.6,,,,,,,4591.2,,5,5,2,2,7,,,,Gusty crosswind,3902.5
+03/04/2024,N9825D,KTRM,KBJC,,,,2.2,,,,Dana Delacroix,,2.2,,0.3,,4593.6,2.2,1,1,,,1,3,20,Hank Whitfield,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt",3904.6
+03/06/2024,N968GU,KTRM,KTRM,,,,1.7,1.7,,,,,,,,,4595.5,,2,2,,,2,,,,Short and soft field landings,3906.2
+03/11/2024,N48,KTRM,KRAL,,,,2.9,2.9,,,,,2.9,0.4,,,4598.6,,1,1,,,1,2,18.5,,Flew with Rafael Voss as safety pilot,3908.8
+03/17/2024,N48,KTRM,KTRM,,,,0.8,,,,Hank Whitfield,,,,0.8,,4599.6,0.8,2,2,,,2,4,20,Hank Whitfield,,3909.7
+03/19/2024,N9825D,KTRM,KTRM,,,,0.9,0.9,,,,,,,,,4600.7,,1,1,,,1,,,,,3910.6
+03/20/2024,N968GU,KTRM,KBJC,,,,3.5,3.5,,,,,3.5,,,,4604.4,,1,1,,,1,,,,Stage check w/ Marcus Voss,3913.7
+03/25/2024,N48,KTRM,KBUR,,,,3.3,3.3,,,,,3.3,,,,4607.9,,2,2,,,2,,12,,Night currency,3916.7
+03/30/2024,N968GU,KTRM,KTRM,,,,0.7,0.7,,,,,,,,,4608.8,,6,6,,,6,,20,,,3917.5
+04/07/2024,N968GU,KTRM,KSTS,,,,1.6,1.6,,,,,1.6,,,,4610.6,,1,1,,,1,,,,Engine out practice,3919.0
+04/13/2024,N968GU,KTRM,KBUR,,,,2.4,2.4,,,,,2.4,,,,4613.2,,1,1,,,1,,,,,3921.2
+04/14/2024,N9825D,KTRM,KTRM,,,,1.0,1.0,,,,,,,,,4614.4,,5,5,,,5,,,,,3922.2
+04/21/2024,N9825D,KTRM,KSTS,,,,2.2,,,,Dana Delacroix,,2.2,,,,4616.8,2.2,2,2,,,2,,,Hank Whitfield,"Hood work, VOR tracking",3924.3
+04/28/2024,N48,KTRM,KBJC,,,,2.0,2.0,,,,,2.0,,,,4619.0,,1,1,,,1,,12,,"Practice area, smooth air",3926.2
+05/01/2024,N968GU,KTRM,KTRM,,,,1.5,1.5,,,,,,,,,4620.7,,1,1,,,1,,,,"Hood work, VOR tracking",3927.6
+05/05/2024,N9825D,KTRM,KTRM,,,,1.2,1.2,,,,,,,,,4622.1,,8,8,,,8,,12,,ILS and RNAV approaches,3928.8
+05/05/2024,N48,KTRM,KTRM,,,,1.4,,,,Dana Delacroix,,,,0.9,,4623.7,1.4,1,1,,,1,2,,Dana Delacroix,,3930.1
+05/12/2024,N9825D,KTRM,KTRM,,,,1.2,1.2,,,,,,,,,4625.1,,5,5,,,5,,,,,3931.3
+05/16/2024,N9825D,KTRM,KTRM,,,,1.4,1.4,,,,,,,,,4626.7,,2,2,,,2,,12,,Gusty crosswind,3932.7
+05/16/2024,N9825D,KTRM,KBUR,,,,3.2,3.2,,,,,3.2,,,,4630.1,,1,1,,,1,,12,,,3935.6
+05/23/2024,N48,KRAL,KTRM,,,,1.5,1.5,,0.6,,,1.5,,,,4631.8,,,,1,1,1,,,,ILS and RNAV approaches,3937.0
+05/24/2024,N48,KTRM,KSBA,,,,1.5,1.5,,,,,1.5,,,,4633.5,,2,2,,,2,,12,,,3938.5
+05/31/2024,N968GU,KTRM,KTRM,,,,1.4,1.4,,0.4,,,,,,,4635.1,,,,1,1,1,,,,,3939.8
+06/04/2024,N9825D,KTRM,KTRM,,,,1.4,,,,Dana Delacroix,,,,,,4636.7,1.4,7,7,,,7,,,Dana Delacroix,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt",3941.2
+06/05/2024,N48,KTRM,KTRM,,,,0.9,0.9,,,,,,0.6,,,4637.8,,1,1,,,1,2,18.5,,Gusty crosswind,3942.1
+06/10/2024,N9825D,KTRM,KTRM,,,,1.8,,,,Dana Delacroix,,,,,,4639.8,1.8,6,6,,,6,,,Dana Delacroix,Short and soft field landings,3943.8
+06/13/2024,N9825D,KTRM,KTRM,,,,0.9,,,,Hank Whitfield,,,,,,4640.9,0.9,7,7,,,7,,20,Hank Whitfield,Checkout with Amara Halvorsen before rental,3944.8
+06/16/2024,N968GU,KTRM,KTRM,,,,1.6,,,,Hank Whitfield,,,,,,4642.7,1.6,5,5,,,5,,20,Hank Whitfield,,3946.3
+06/16/2024,N48,KTRM,KOXR,,,,3.4,3.4,,2.7,,,3.4,,,,4646.3,,1,1,1,1,2,,12,,,3949.4
+06/22/2024,N9825D,KTRM,KRAL,,,,1.7,1.7,,,,,1.7,,,,4648.2,,1,1,,,1,,12,,Night currency,3951.0
+06/23/2024,N48,KTRM,KTRM,,,,0.9,0.9,,,,,,,,,4649.3,,2,2,,,2,,18.5,,Flew with Mei Okafor as safety pilot,3951.9
+07/05/2024,N968GU,KTRM,KTRM,,,,1.2,,,,Hank Whitfield,,,,,,4650.7,1.2,7,7,,,7,,,Dana Delacroix,Stage check w/ Marcus Abernathy,3953.1
+07/07/2024,N9825D,KSTS,KTRM,,,,3.4,3.4,,,,,3.4,,,,4654.3,,1,1,,,1,,,,"Practice area, smooth air",3956.2
+07/08/2024,N48,KTRM,KTRM,,,,0.9,0.9,,,,,,,,,4655.4,,2,2,,,2,,18.5,,Checkout with Marcus Raman before rental,3957.1
+07/10/2024,N968GU,KTRM,KTRM,,,,1.8,,,0.8,Hank Whitfield,,,,,,4657.4,1.8,3,3,3,3,6,,20,Dana Delacroix,"Steep turns, slow flight, stalls. Instructor: Dana Halvorsen",3958.8
+07/14/2024,N968GU,KTRM,KTRM,,,,1.0,1.0,,,,,,,,,4658.6,,4,4,,,4,,,,"Ground reference maneuvers, Hank Abernathy",3959.8
+07/17/2024,N9825D,KTRM,KTRM,,,,1.2,1.2,,,,,,,,,4660.0,,5,5,,,5,,,,"Practice area, smooth air",3961.0
+07/18/2024,N9825D,KSTS,KTRM,,,,1.8,1.8,,,,,1.8,,,,4662.0,,2,2,,,2,,20,,"Ground reference maneuvers, Rafael Raman",3962.7
+07/28/2024,N9825D,KTRM,KBJC,,,,3.8,3.8,,,,,3.8,0.7,,,4666.0,,1,1,,,1,2,18.5,,Night currency,3966.1
+08/03/2024,N48,KTRM,KONT,,,,1.3,1.3,,,,,1.3,,,,4667.5,,2,2,,,2,,12,,Stage check w/ Kofi Pruitt,3967.4
+08/13/2024,N9825D,KTRM,KRAL,,,,3.5,3.5,,,,,3.5,,,,4671.2,,2,2,,,2,,18.5,,Flew with Bjorn Voss as safety pilot,3970.5
+08/14/2024,N9825D,KTRM,KTRM,,,,0.6,0.6,,0.4,,,,,,,4672.0,,,,1,1,1,,,,Gusty crosswind,3971.2
+08/19/2024,N48,KTRM,KTRM,,,,1.7,1.7,,,,,,,,,4673.9,,2,2,,,2,,,,Pattern work with CFI Theo Mensah,3972.8
+08/27/2024,N9825D,KTRM,KSEA,,,,1.3,,,,Hank Whitfield,,1.3,,0.4,,4675.4,1.3,1,1,,,1,4,,Hank Whitfield,"Ground reference maneuvers, Mei Nakashima",3974.1
+08/28/2024,N48,KTRM,KTRM,,,,0.7,,,,Hank Whitfield,,,,0.7,,4676.3,0.7,2,2,,,2,4,12,Hank Whitfield,"Hood work, VOR tracking",3974.9
+08/31/2024,N9825D,KTRM,KTRM,,,,1.8,1.8,,,,,,,,,4678.3,,3,3,,,3,,18.5,,Engine out practice,3976.6

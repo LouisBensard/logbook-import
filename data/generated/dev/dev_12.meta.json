@@ -1,0 +1,16 @@
+{
+  "file": "dev_12.csv",
+  "split": "dev",
+  "source": "handtyped",
+  "traps": [
+    "totals_row",
+    "two_header_rows"
+  ],
+  "trap_details": {},
+  "n_flights": 27,
+  "rows_written": 30,
+  "encoding": "cp1252",
+  "delimiter": ",",
+  "date_format": "%-m/%-d/%y",
+  "airport_style": "icao"
+}

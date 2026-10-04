@@ -1,0 +1,18 @@
+{
+  "file": "test_15.csv",
+  "split": "test",
+  "source": "foreflight",
+  "traps": [
+    "landings_slash",
+    "blank_rows"
+  ],
+  "trap_details": {
+    "blank_rows_added": 6
+  },
+  "n_flights": 365,
+  "rows_written": 381,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%Y-%m-%d",
+  "airport_style": "icao"
+}

@@ -1,0 +1,25 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2014-02-06,C152,N96B,KBFI,KBFI,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Discovery flight with Lucía Lindqvist
+2014-02-08,C152,N96B,KBFI,KSFO,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.7,2,0,0,"Ground reference maneuvers, Jules Quintero"
+2014-02-10,C152,N96B,KBFI,KBFI,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2014-02-11,C152,N96B,KBFI,KBFI,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.9,6,0,0,Gusty crosswind
+2014-02-13,C152,N96B,KBFI,KBFI,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.6,8,0,0,Night currency
+2014-02-17,C152,N96B,KBFI,KBFI,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,4,0,0,Short and soft field landings
+2014-02-18,C152,N96B,KBFI,KBFI,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Dana Okafor
+2014-03-02,C152,N96B,KBFI,KBFI,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Marcus Pruitt"
+2014-03-03,C152,N96B,KBFI,KBFI,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2014-03-10,C152,N96B,KBFI,KBFI,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.8,4,0,0,Checkout with Theo Castellano before rental
+2014-03-20,C152,N96B,KBFI,KDVT,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2014-03-23,C152,N96B,KBFI,KBFI,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Olga Nakashima
+2014-03-25,C152,N96B,KBFI,KBFI,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2014-03-28,C152,N96B,KBFI,KBFI,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2014-03-31,C152,N96B,KBFI,KBJC,3.6,3.6,0.0,0.0,3.6,2.6,0.0,0.0,0,1,0,
+2014-04-06,C152,N96B,KBFI,KLAS,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2014-04-08,C152,N96B,KBFI,KFFZ,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2014-04-14,C152,N96B,KBFI,KFFZ,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,Flew with Kofi Abernathy as safety pilot
+2014-04-16,C152,N96B,KBFI,KBFI,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2014-04-17,C152,N96B,KBFI,KBFI,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.5,1,0,2,
+2014-04-23,C152,N96B,KBFI,KSFO,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,2,0,0,
+2014-04-26,C152,N96B,KBFI,KBFI,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2014-05-01,C152,N96B,KBFI,KBFI,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2014-05-07,C152,N96B,KBFI,KBFI,0.6,0.6,0.0,0.0,0.0,0.4,0.0,0.0,5,1,0,Gusty crosswind

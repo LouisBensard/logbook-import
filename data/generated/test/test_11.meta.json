@@ -1,0 +1,19 @@
+{
+  "file": "test_11.txt",
+  "split": "test",
+  "source": "logten",
+  "traps": [
+    "day_first_dates",
+    "duplicates"
+  ],
+  "trap_details": {
+    "day_first_format": "%d/%m/%Y",
+    "duplicates_added": 7
+  },
+  "n_flights": 303,
+  "rows_written": 311,
+  "encoding": "utf-16",
+  "delimiter": "\t",
+  "date_format": "%m/%d/%Y",
+  "airport_style": "icao"
+}

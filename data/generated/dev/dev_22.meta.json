@@ -1,0 +1,24 @@
+{
+  "file": "dev_22.csv",
+  "split": "dev",
+  "source": "myflightbook",
+  "traps": [
+    "appended_exports",
+    "route_combined",
+    "duplicates"
+  ],
+  "trap_details": {
+    "duplicates_added": 6,
+    "appended_cut": 165,
+    "appended_overlap": 3,
+    "second_date_format": "%Y-%m-%d",
+    "repeated_header": true,
+    "route_variant": "column"
+  },
+  "n_flights": 268,
+  "rows_written": 279,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%-m/%-d/%Y",
+  "airport_style": "icao"
+}

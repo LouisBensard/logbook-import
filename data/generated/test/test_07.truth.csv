@@ -1,0 +1,27 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2016-04-27,PA28,N5420J,KSMO,KSMO,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,Discovery flight with Lucía Voss
+2016-05-04,PA28,N5420J,KSMO,KSMO,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.3,7,0,0,Flew with Tomás Voss as safety pilot
+2016-05-04,PA28,N562,KSMO,KSMO,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2016-05-06,PA28,N562,KSMO,KCRQ,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,
+2016-05-13,PA28,N357VR,KSMO,KSMO,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.6,6,0,0,
+2016-05-13,PA28,N5420J,KSMO,KSMO,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.3,1,0,0,ILS and RNAV approaches
+2016-05-24,PA28,N357VR,KSMO,KSMO,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Lindqvist"
+2016-06-27,PA28,N357VR,KSMO,KSMO,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2016-06-27,PA28,N562,KSMO,KSMO,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.5,3,0,0,Short and soft field landings
+2016-07-07,PA28,N5420J,KSMO,KSMO,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2016-07-10,PA28,N5420J,KSMO,KSTS,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,2,0,0,Checkout with Mei Castellano before rental
+2016-07-14,PA28,N5420J,KSMO,KSMO,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2016-07-14,PA28,N5420J,KSMO,KSMO,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Mei Voss
+2016-07-17,PA28,N357VR,KRHV,KSMO,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2016-07-17,PA28,N357VR,KSMO,KSMO,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2016-07-22,PA28,N357VR,KSMO,KSMO,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Hank Whitfield"
+2016-07-29,PA28,N5420J,KSMO,KSCK,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.8,1,0,1,"Practice area, smooth air"
+2016-07-30,PA28,N562,KSMO,KSMO,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2016-07-31,PA28,N5420J,KSMO,KSMO,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2016-07-31,PA28,N562,KSMO,KSMO,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2016-08-03,PA28,N562,KSMO,KSMO,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Hank Pruitt as safety pilot
+2016-08-06,PA28,N5420J,KSMO,KSMO,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2016-08-10,PA28,N357VR,KSMO,KCRQ,1.6,1.6,0.0,0.0,1.6,0.0,0.5,0.0,2,0,2,Gusty crosswind
+2016-08-11,PA28,N562,KLGB,KSMO,2.0,2.0,0.0,0.0,2.0,1.2,0.0,0.0,0,1,0,
+2016-08-11,PA28,N5420J,KSMO,KLVK,3.6,3.6,0.0,0.0,3.6,0.0,0.6,0.0,2,0,1,
+2016-08-16,PA28,N562,KSMO,KSMO,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"

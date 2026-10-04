@@ -1,0 +1,19 @@
+{
+  "file": "dev_05.csv",
+  "split": "dev",
+  "source": "foreflight",
+  "traps": [
+    "day_first_dates",
+    "units_in_header"
+  ],
+  "trap_details": {
+    "day_first_format": "%d.%m.%Y",
+    "unit_suffix": " (hrs)"
+  },
+  "n_flights": 105,
+  "rows_written": 113,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%Y-%m-%d",
+  "airport_style": "icao"
+}

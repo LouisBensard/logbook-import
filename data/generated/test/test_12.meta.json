@@ -1,0 +1,24 @@
+{
+  "file": "test_12.csv",
+  "split": "test",
+  "source": "zululog",
+  "traps": [
+    "day_first_dates",
+    "duplicates",
+    "extra_columns"
+  ],
+  "trap_details": {
+    "day_first_format": "%d.%m.%Y",
+    "extra_columns": [
+      "Instructor",
+      "Fuel Added (gal)"
+    ],
+    "duplicates_added": 7
+  },
+  "n_flights": 143,
+  "rows_written": 151,
+  "encoding": "utf-8",
+  "delimiter": ";",
+  "date_format": "%m/%d/%Y",
+  "airport_style": "icao"
+}

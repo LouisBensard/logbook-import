@@ -1,0 +1,236 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2021-07-09,PA28,N794,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Discovery flight with Mei Delacroix
+2021-07-18,PA28,N72N,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2021-07-21,PA28,N794,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Zoë Raman
+2021-07-21,PA28,N72N,KHND,KFFZ,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2021-07-25,PA28,N72N,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Nakashima"
+2021-07-28,PA28,N72N,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.2,3,0,0,Night currency
+2021-07-30,PA28,N747,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2021-08-19,PA28,N747,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.4,8,0,0,"Hood work, VOR tracking"
+2021-08-20,PA28,N794,KHND,KFFZ,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,Pattern work with CFI Dana Lindqvist
+2021-08-22,PA28,N794,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2021-08-24,PA28,N794,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2021-08-31,PA28,N747,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.7,8,0,0,
+2021-09-04,PA28,N72N,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.0,6,0,0,Flew with Hank Halvorsen as safety pilot
+2021-09-04,PA28,N794,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.3,4,0,0,Short and soft field landings
+2021-09-05,PA28,N794,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,6,0,0,ILS and RNAV approaches
+2021-09-06,PA28,N747,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Olga Nakashima as safety pilot
+2021-09-09,PA28,N794,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.6,6,0,0,Checkout with Mei Abernathy before rental
+2021-09-11,PA28,N72N,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Rafael Nakashima before rental
+2021-09-18,PA28,N72N,KHND,KFFZ,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2021-09-18,PA28,N72N,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,7,0,0,ILS and RNAV approaches
+2021-09-21,PA28,N747,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Priya Voss as safety pilot
+2021-09-28,PA28,N794,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2021-10-02,PA28,N747,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2021-10-06,PA28,N794,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,8,0,0,Short and soft field landings
+2021-10-06,PA28,N72N,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Theo Whitfield
+2021-10-08,PA28,N72N,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Bjorn Pruitt before rental
+2021-10-24,PA28,N747,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.6,4,0,0,Flew with Bjorn Brennan as safety pilot
+2021-10-24,PA28,N747,KFFZ,KLGB,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.4,2,0,0,
+2021-10-28,PA28,N72N,KFFZ,KFFZ,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,3,0,0,
+2021-11-07,PA28,N747,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.5,6,0,0,"Ground reference maneuvers, Zoë Lindqvist"
+2021-11-19,PA28,N794,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Rafael Mensah as safety pilot
+2021-11-26,PA28,N747,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2021-12-14,PA28,N794,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2021-12-28,PA28,N72N,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Quintero"
+2022-01-01,PA28,N794,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2022-01-01,PA28,N794,KFFZ,KHND,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Stage check w/ Lucía Nakashima
+2022-01-04,PA28,N794,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Bjorn Whitfield
+2022-01-17,PA28,N72N,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Priya Whitfield
+2022-02-01,PA28,N747,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.3,2,0,0,ILS and RNAV approaches
+2022-02-03,PA28,N794,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,4,0,0,"Hood work, VOR tracking"
+2022-02-16,PA28,N747,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,4,0,0,
+2022-02-17,PA28,N794,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2022-02-20,PA28,N747,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1.1,3,0,0,Pattern work with CFI Hank Lindqvist
+2022-02-27,PA28,N72N,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,7,0,0,Checkout with Theo Lindqvist before rental
+2022-03-07,PA28,N794,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.2,8,0,0,"Hood work, VOR tracking"
+2022-03-09,PA28,N747,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.8,6,0,0,Stage check w/ Theo Pruitt
+2022-03-11,PA28,N747,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.7,2,0,0,Checkout with Mei Castellano before rental
+2022-03-24,PA28,N72N,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2022-03-28,PA28,N747,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.3,5,0,0,Pattern work with CFI Ingrid Brennan
+2022-03-29,PA28,N747,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.8,7,0,0,"Practice area, smooth air"
+2022-04-12,PA28,N747,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1.1,3,0,0,Short and soft field landings
+2022-04-22,PA28,N72N,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2022-05-03,PA28,N747,KLGB,KFFZ,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.9,2,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Brennan"
+2022-05-30,PA28,N72N,KFFZ,KSBA,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,
+2022-06-19,PA28,N747,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2022-07-03,PA28,N72N,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2022-07-08,PA28,N747,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.6,8,0,0,
+2022-07-15,PA28,N747,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2022-07-17,PA28,N747,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2022-07-20,PA28,N794,KFFZ,KRAL,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.6,1,0,0,Night currency
+2022-07-22,PA28,N72N,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Bjorn Mensah as safety pilot
+2022-07-24,PA28,N72N,KFFZ,KHND,1.3,0.0,1.3,0.0,1.3,0.6,0.0,0.4,0,1,0,
+2022-07-26,PA28,N794,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2022-07-28,PA28,N72N,KFFZ,KSJC,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.4,1,0,0,"Practice area, smooth air"
+2022-08-12,PA28,N72N,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Olga Voss
+2022-08-13,PA28,N794,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Rafael Delacroix"
+2022-08-13,PA28,N747,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.1,8,0,0,
+2022-08-17,PA28,N794,KFFZ,KCHD,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.7,2,0,0,Checkout with Olga Quintero before rental
+2022-08-24,PA28,N794,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,1,0,0,Checkout with Hank Okafor before rental
+2022-08-25,PA28,N72N,KFFZ,KSJC,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,Engine out practice
+2022-08-30,PA28,N747,KFFZ,KHND,2.1,0.0,2.1,0.0,2.1,1.7,0.0,0.5,1,1,0,
+2022-09-01,PA28,N794,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2022-09-04,PA28,N794,KRAL,KFFZ,2.6,0.0,2.6,0.0,2.6,1.6,0.0,1.2,0,1,0,Stage check w/ Priya Voss
+2022-09-08,PA28,N747,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.4,4,0,0,Night currency
+2022-09-10,PA28,N72N,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Bjorn Mensah
+2022-09-16,PA28,N747,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.1,4,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Lindqvist"
+2022-09-20,PA28,N794,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Dana Raman"
+2022-09-22,PA28,N72N,KFFZ,KSJC,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Marcus Nakashima"
+2022-09-27,PA28,N794,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,4,0,0,Night currency
+2022-09-27,PA28,N747,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Rafael Okafor
+2022-09-27,PA28,N747,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Lucía Whitfield"
+2022-10-03,PA28,N72N,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,3,0,0,Night currency
+2022-10-14,PA28,N72N,KFFZ,KFFZ,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2022-10-16,PA28,N747,KSBA,KFFZ,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,1,0,0,Pattern work with CFI Priya Whitfield
+2022-10-20,PA28,N72N,KFFZ,KFFZ,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2022-10-21,PA28,N747,KFFZ,KFFZ,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,5,0,0,Checkout with Marcus Castellano before rental
+2022-11-02,PA28,N72N,KHND,KFFZ,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,2,0,0,Solo pattern work
+2022-11-04,PA28,N747,KFFZ,KFFZ,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Theo Halvorsen
+2022-11-07,PA28,N747,KCHD,KFFZ,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,
+2022-11-08,PA28,N72N,KSJC,KFFZ,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Dana Nakashima"
+2022-11-13,PA28,N794,KFFZ,KFFZ,1.4,1.4,0.0,1.4,0.0,0.6,0.0,0.0,0,1,0,
+2022-11-26,PA28,N794,KFFZ,KFFZ,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,6,0,0,
+2022-11-26,PA28,N747,KSBA,KFFZ,1.5,0.0,1.5,0.0,1.5,0.0,0.0,1.2,1,0,0,Flew with Bjorn Brennan as safety pilot
+2022-11-27,PA28,N72N,KFFZ,KFFZ,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,8,0,0,
+2022-12-04,PA28,N72N,KSJC,KFFZ,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Voss"
+2022-12-06,PA28,N794,KFFZ,KSBA,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2022-12-07,PA28,N747,KFFZ,KLAX,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,
+2022-12-08,PA28,N72N,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2022-12-09,PA28,N794,KFFZ,KFFZ,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,6,0,0,Checkout with Zoë Halvorsen before rental
+2022-12-16,PA28,N747,KFFZ,KFFZ,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
+2022-12-18,PA28,N794,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2022-12-20,PA28,N72N,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.4,1,0,0,"Hood work, VOR tracking"
+2022-12-26,PA28,N72N,KFFZ,KFFZ,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,3,0,0,
+2022-12-26,PA28,N747,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2022-12-28,PA28,N794,KFFZ,KLGB,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2022-12-29,PA28,N794,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2022-12-30,PA28,N72N,KHWD,KFFZ,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,
+2022-12-31,PA28,N794,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.4,2,0,0,Stage check w/ Olga Pruitt
+2023-01-03,PA28,N747,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,1,0,0,"Hood work, VOR tracking"
+2023-01-05,PA28,N72N,KFFZ,KFFZ,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2023-01-08,PA28,N72N,KFFZ,KFFZ,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,6,0,0,Flew with Dana Castellano as safety pilot
+2023-01-10,PA28,N747,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,2,0,0,Pattern work with CFI Rafael Raman
+2023-01-16,PA28,N747,KFFZ,KFFZ,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2023-01-20,PA28,N72N,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2023-01-21,PA28,N72N,KFFZ,KHND,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Priya Mensah"
+2023-01-24,PA28,N794,KFFZ,KHWD,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,Engine out practice
+2023-01-30,PA28,N747,KFFZ,KFFZ,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2023-02-02,PA28,N72N,KFFZ,KFFZ,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2023-02-07,PA28,N794,KFFZ,KLAX,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,2,0,0,Solo pattern work
+2023-02-10,PA28,N72N,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Nakashima"
+2023-02-23,PA28,N747,KFFZ,KSJC,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.4,1,0,0,Engine out practice
+2023-02-23,PA28,N794,KFFZ,KHWD,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,2,0,0,Stage check w/ Olga Lindqvist
+2023-03-08,PA28,N794,KFFZ,KHWD,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,Flew with Bjorn Abernathy as safety pilot
+2023-03-11,PA28,N747,KSJC,KFFZ,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Raman"
+2023-03-16,PA28,N747,KFFZ,KSJC,2.9,2.9,0.0,2.9,2.9,1.0,0.0,0.0,1,1,0,Solo pattern work
+2023-03-19,PA28,N794,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Rafael Voss"
+2023-04-11,PA28,N794,KFFZ,KSJC,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Lucía Lindqvist"
+2023-04-12,PA28,N794,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.8,7,0,0,Gusty crosswind
+2023-04-22,PA28,N747,KFFZ,KSBA,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,1,0,0,Night currency
+2023-04-26,PA28,N747,KFFZ,KFFZ,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Olga Delacroix"
+2023-05-09,PA28,N72N,KFFZ,KFFZ,0.6,0.0,0.6,0.0,0.0,0.4,0.0,0.0,2,1,0,"Ground reference maneuvers, Jules Castellano"
+2023-05-10,PA28,N72N,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,1,0,0,Short and soft field landings
+2023-05-19,PA28,N72N,KSBA,KFFZ,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,1,0,0,Pattern work with CFI Ingrid Mensah
+2023-05-22,PA28,N747,KFFZ,KHWD,3.3,0.0,3.3,0.0,3.3,0.0,0.0,1.0,1,0,0,
+2023-05-22,PA28,N747,KSBA,KFFZ,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,1,0,0,
+2023-05-23,PA28,N72N,KHWD,KFFZ,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.9,2,0,0,Short and soft field landings
+2023-05-25,PA28,N747,KFFZ,KHND,2.0,0.0,2.0,0.0,2.0,1.6,0.0,0.0,0,1,0,
+2023-06-06,PA28,N72N,KFFZ,KFFZ,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2023-06-11,PA28,N72N,KFFZ,KLGB,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,2,0,0,
+2023-06-21,PA28,N72N,KLGB,KFFZ,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,1,0,0,Stage check w/ Jules Nakashima
+2023-06-22,PA28,N794,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2023-06-25,PA28,N747,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2023-06-26,PA28,N794,KFFZ,KFFZ,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2023-06-27,PA28,N747,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,2,0,3,Stage check w/ Mei Halvorsen
+2023-07-01,PA28,N747,KFFZ,KHND,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Nakashima"
+2023-07-16,PA28,N794,KFFZ,KLGB,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,1,0,0,Pattern work with CFI Bjorn Pruitt
+2023-07-21,PA28,N747,KFFZ,KRAL,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Flew with Dana Lindqvist as safety pilot
+2023-07-22,PA28,N794,KCHD,KFFZ,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,
+2023-07-23,PA28,N794,KSJC,KFFZ,1.6,1.6,0.0,0.0,1.6,0.4,0.0,0.0,0,1,0,Checkout with Lucía Abernathy before rental
+2023-08-06,PA28,N72N,KFFZ,KFFZ,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Bjorn Delacroix as safety pilot
+2023-08-07,PA28,N747,KFFZ,KLGB,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,Engine out practice
+2023-08-13,PA28,N747,KFFZ,KFFZ,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2023-08-23,PA28,N794,KFFZ,KFFZ,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Okafor"
+2023-09-03,PA28,N72N,KHWD,KFFZ,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,
+2023-09-06,PA28,N72N,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,1,0,4,"Hood work, VOR tracking"
+2023-09-08,PA28,N747,KFFZ,KFFZ,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Ingrid Okafor before rental
+2023-09-17,PA28,N794,KHWD,KFFZ,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.8,1,0,1,"Ground reference maneuvers, Hank Mensah"
+2023-09-21,PA28,N747,KFFZ,KFFZ,1.2,1.2,0.0,0.0,0.0,0.0,0.4,0.0,1,0,1,Night currency
+2023-09-22,PA28,N72N,KFFZ,KRAL,3.3,0.0,3.3,0.0,3.3,1.9,0.0,0.0,0,2,0,
+2023-09-23,PA28,N72N,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2023-09-30,PA28,N72N,KFFZ,KFFZ,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Halvorsen"
+2023-10-02,PA28,N747,KFFZ,KLAX,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
+2023-10-10,PA28,N794,KFFZ,KFFZ,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2023-10-11,PA28,N747,KFFZ,KFFZ,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2023-10-13,PA28,N794,KFFZ,KLAX,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Stage check w/ Olga Lindqvist
+2023-10-18,PA28,N794,KFFZ,KRAL,3.5,0.0,3.5,0.0,3.5,3.4,0.0,0.0,0,1,0,"Hood work, VOR tracking"
+2023-10-19,PA28,N72N,KHND,KFFZ,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Flew with Mei Lindqvist as safety pilot
+2023-10-24,PA28,N794,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2023-10-27,PA28,N72N,KFFZ,KFFZ,1.6,1.6,0.0,0.0,0.0,0.0,0.1,0.0,1,0,1,"Practice area, smooth air"
+2023-11-28,PA28,N72N,KFFZ,KFFZ,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2023-11-28,PA28,N747,KFFZ,KFFZ,1.3,1.3,0.0,0.0,0.0,1.2,0.0,0.0,0,1,0,
+2023-11-29,PA28,N794,KFFZ,KRAL,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Nakashima"
+2023-12-08,PA28,N72N,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.3,0.0,0.0,0,1,0,Night currency
+2023-12-08,PA28,N747,KFFZ,KFFZ,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2023-12-10,PA28,N747,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Brennan"
+2023-12-10,PA28,N794,KFFZ,KFFZ,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2023-12-17,PA28,N72N,KFFZ,KSJC,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,
+2023-12-27,PA28,N794,KFFZ,KHND,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2023-12-27,PA28,N72N,KFFZ,KFFZ,1.2,1.2,0.0,0.0,0.0,0.5,0.0,0.0,6,2,0,"Hood work, VOR tracking"
+2023-12-30,PA28,N747,KHND,KFFZ,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.8,1,0,2,"Ground reference maneuvers, Priya Voss"
+2023-12-30,PA28,N747,KFFZ,KHWD,2.9,2.9,0.0,0.0,2.9,0.3,0.0,0.0,1,1,0,"Steep turns, slow flight, stalls. Instructor: Marcus Mensah"
+2023-12-31,PA28,N794,KLAX,KFFZ,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,Night currency
+2024-01-03,PA28,N794,KFFZ,KFFZ,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Olga Brennan"
+2024-01-06,PA28,N72N,KFFZ,KSJC,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,1,0,0,
+2024-01-08,PA28,N794,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.3,1,0,3,Engine out practice
+2024-01-18,PA28,N794,KFFZ,KFFZ,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Kofi Halvorsen as safety pilot
+2024-01-24,PA28,N72N,KSBA,KFFZ,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
+2024-02-01,PA28,N747,KFFZ,KFFZ,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2024-02-07,PA28,N747,KFFZ,KFFZ,0.9,0.9,0.0,0.0,0.0,0.0,0.4,0.0,1,0,1,
+2024-02-07,PA28,N72N,KFFZ,KCHD,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-02-09,PA28,N72N,KFFZ,KFFZ,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2024-02-18,PA28,N794,KLAX,KFFZ,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-02-19,PA28,N794,KLGB,KFFZ,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.2,2,0,2,Short and soft field landings
+2024-02-23,PA28,N794,KFFZ,KRAL,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,Checkout with Hank Brennan before rental
+2024-02-25,PA28,N72N,KFFZ,KFFZ,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2024-02-25,PA28,N747,KFFZ,KFFZ,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2024-03-01,PA28,N72N,KSJC,KFFZ,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,1,0,0,
+2024-03-04,PA28,N794,KFFZ,KFFZ,1.8,1.8,0.0,0.0,0.0,0.0,0.2,0.0,2,0,1,Short and soft field landings
+2024-03-05,PA28,N794,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Abernathy"
+2024-03-07,PA28,N747,KFFZ,KFFZ,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Dana Mensah"
+2024-03-14,PA28,N794,KFFZ,KFFZ,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2024-03-17,PA28,N72N,KFFZ,KFFZ,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2024-03-20,PA28,N747,KHND,KFFZ,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-03-22,PA28,N747,KFFZ,KFFZ,1.6,1.6,0.0,0.0,0.0,0.0,0.8,0.0,1,0,1,Pattern work with CFI Ingrid Castellano
+2024-03-27,PA28,N794,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2024-04-03,PA28,N747,KFFZ,KFFZ,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Jules Raman
+2024-04-04,PA28,N794,KFFZ,KHWD,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-04-09,PA28,N747,KFFZ,KSBA,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,Checkout with Olga Whitfield before rental
+2024-04-16,PA28,N794,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2024-04-17,PA28,N72N,KFFZ,KCHD,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,Engine out practice
+2024-04-22,PA28,N72N,KFFZ,KHND,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,Stage check w/ Olga Quintero
+2024-04-27,PA28,N72N,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2024-05-06,PA28,N794,KFFZ,KFFZ,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2024-05-21,PA28,N794,KFFZ,KHWD,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2024-05-24,PA28,N747,KFFZ,KFFZ,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Marcus Lindqvist as safety pilot
+2024-05-29,PA28,N72N,KFFZ,KRAL,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.4,2,0,4,"Ground reference maneuvers, Tomás Lindqvist"
+2024-05-31,PA28,N72N,KLGB,KFFZ,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2024-06-01,PA28,N794,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,1,0,3,
+2024-06-02,PA28,N747,KFFZ,KFFZ,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2024-06-02,PA28,N747,KFFZ,KFFZ,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2024-06-07,PA28,N747,KFFZ,KFFZ,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2024-06-14,PA28,N794,KFFZ,KFFZ,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2024-06-15,PA28,N72N,KFFZ,KFFZ,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2024-06-16,PA28,N747,KFFZ,KFFZ,1.4,1.4,0.0,0.0,0.0,0.0,0.5,0.0,2,0,2,Gusty crosswind
+2024-06-21,PA28,N72N,KFFZ,KFFZ,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2024-06-22,PA28,N747,KFFZ,KSBA,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.4,2,0,1,
+2024-06-22,PA28,N72N,KFFZ,KLAX,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,Pattern work with CFI Olga Pruitt
+2024-06-28,PA28,N72N,KFFZ,KFFZ,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2024-06-30,PA28,N794,KFFZ,KHND,2.3,0.0,2.3,0.0,2.3,0.0,0.0,1.1,2,0,4,Pattern work with CFI Theo Quintero
+2024-07-02,PA28,N794,KFFZ,KRAL,1.5,0.0,1.5,0.0,1.5,0.0,0.0,1.1,1,0,1,"Practice area, smooth air"
+2024-07-03,PA28,N72N,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Amara Delacroix
+2024-07-03,PA28,N72N,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Dana Abernathy before rental
+2024-07-12,PA28,N747,KFFZ,KFFZ,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Theo Lindqvist before rental
+2024-07-20,PA28,N794,KFFZ,KLGB,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Engine out practice
+2024-08-14,PA28,N72N,KFFZ,KFFZ,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice

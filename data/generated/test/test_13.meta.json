@@ -1,0 +1,24 @@
+{
+  "file": "test_13.xlsx",
+  "split": "test",
+  "source": "handtyped",
+  "traps": [
+    "appended_exports",
+    "duplicates",
+    "units_in_header"
+  ],
+  "trap_details": {
+    "unit_suffix": " (hrs)",
+    "duplicates_added": 2,
+    "appended_cut": 110,
+    "appended_overlap": 3,
+    "second_date_format": "%m/%d/%Y",
+    "repeated_header": true
+  },
+  "n_flights": 305,
+  "rows_written": 312,
+  "encoding": "xlsx",
+  "delimiter": null,
+  "date_format": "%-m/%-d/%y",
+  "airport_style": "faa3"
+}

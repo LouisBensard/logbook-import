@@ -1,0 +1,256 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2021-10-05,BE36,N968GU,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Discovery flight with Hank Whitfield
+2021-10-08,C172,N9825D,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2021-10-12,BE36,N968GU,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.3,2,0,0,Short and soft field landings
+2021-10-13,BE36,N968GU,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Mei Nakashima as safety pilot
+2021-10-14,C172,N9825D,KBJC,KTRM,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,1,0,0,
+2021-10-15,BE36,N968GU,KSBA,KTRM,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2021-10-18,C172,N9825D,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Marcus Voss
+2021-10-19,BE36,N968GU,KTRM,KTRM,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2021-10-25,C172,N48,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1.1,4,0,0,Flew with Marcus Castellano as safety pilot
+2021-11-04,BE36,N968GU,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2021-11-11,C172,N9825D,KTRM,KBUR,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,Flew with Theo Halvorsen as safety pilot
+2021-11-12,C172,N9825D,KTRM,KTRM,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Rafael Pruitt"
+2021-11-12,BE36,N968GU,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2021-11-16,C172,N48,KONT,KTRM,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.3,1,0,0,
+2021-11-19,BE36,N968GU,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2021-11-23,C172,N9825D,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,1,0,0,Short and soft field landings
+2021-11-28,BE36,N968GU,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Hank Voss"
+2021-11-30,C172,N48,KSEA,KTRM,1.5,0.0,1.5,0.0,1.5,0.0,0.0,1.2,1,0,0,
+2021-12-01,BE36,N968GU,KTRM,KTRM,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2021-12-07,C172,N48,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2021-12-07,C172,N9825D,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.2,6,0,0,ILS and RNAV approaches
+2021-12-10,C172,N48,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Olga Lindqvist
+2021-12-15,C172,N48,KTRM,KTRM,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2021-12-16,C172,N9825D,KTRM,KBJC,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,Checkout with Tomás Mensah before rental
+2021-12-18,C172,N9825D,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Mei Castellano before rental
+2021-12-23,BE36,N968GU,KTRM,KBUR,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,1,0,0,Pattern work with CFI Bjorn Mensah
+2022-01-06,BE36,N968GU,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Olga Brennan before rental
+2022-01-11,BE36,N968GU,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2022-01-13,BE36,N968GU,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2022-01-15,BE36,N968GU,KTRM,KTRM,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,2,0,0,
+2022-01-17,BE36,N968GU,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2022-01-22,BE36,N968GU,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.4,6,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Quintero"
+2022-01-25,C172,N48,KTRM,KTRM,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.4,4,0,0,ILS and RNAV approaches
+2022-01-30,C172,N48,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.7,8,0,0,"Hood work, VOR tracking"
+2022-01-30,BE36,N968GU,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.4,3,0,0,Night currency
+2022-02-01,BE36,N968GU,KONT,KTRM,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,Flew with Mei Brennan as safety pilot
+2022-02-02,C172,N48,KBUR,KTRM,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Lucía Lindqvist
+2022-02-07,BE36,N968GU,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.7,7,0,0,"Ground reference maneuvers, Theo Mensah"
+2022-02-10,BE36,N968GU,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2022-02-13,C172,N48,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.3,1,0,0,Flew with Mei Mensah as safety pilot
+2022-02-23,BE36,N968GU,KRAL,KTRM,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
+2022-03-03,C172,N9825D,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2022-03-06,C172,N9825D,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Olga Delacroix before rental
+2022-03-07,C172,N48,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Jules Castellano"
+2022-03-12,C172,N9825D,KTRM,KSTS,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2022-03-14,C172,N48,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Zoë Lindqvist
+2022-03-15,C172,N48,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.2,2,0,0,ILS and RNAV approaches
+2022-03-21,C172,N48,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,6,0,0,"Ground reference maneuvers, Mei Nakashima"
+2022-04-06,C172,N9825D,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2022-04-15,C172,N48,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Marcus Halvorsen
+2022-04-19,BE36,N968GU,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Ingrid Voss before rental
+2022-05-01,BE36,N968GU,KTRM,KTRM,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Whitfield"
+2022-05-02,BE36,N968GU,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.2,1,0,0,Pattern work with CFI Amara Brennan
+2022-05-07,C172,N48,KTRM,KTRM,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,1,0,0,Stage check w/ Theo Delacroix
+2022-05-09,C172,N48,KTRM,KONT,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,Engine out practice
+2022-05-11,BE36,N968GU,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2022-05-13,C172,N9825D,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2022-05-19,C172,N48,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2022-05-20,BE36,N968GU,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Jules Okafor before rental
+2022-06-09,C172,N48,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Ingrid Castellano before rental
+2022-06-21,C172,N48,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2022-06-27,C172,N48,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Amara Lindqvist"
+2022-07-05,C172,N48,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2022-07-06,BE36,N968GU,KTRM,KTRM,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2022-07-06,C172,N48,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2022-07-08,BE36,N968GU,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Jules Halvorsen before rental
+2022-07-08,C172,N9825D,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.7,3,0,0,"Practice area, smooth air"
+2022-07-09,BE36,N968GU,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2022-07-10,C172,N48,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Dana Okafor
+2022-07-13,C172,N48,KTRM,KSEA,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2022-07-16,C172,N9825D,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Rafael Brennan as safety pilot
+2022-07-20,BE36,N968GU,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2022-07-21,C172,N9825D,KTRM,KBJC,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.5,1,0,0,Flew with Kofi Okafor as safety pilot
+2022-07-25,BE36,N968GU,KTRM,KBJC,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2022-07-29,C172,N48,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Whitfield"
+2022-08-03,C172,N48,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Jules Okafor as safety pilot
+2022-08-03,C172,N48,KSEA,KTRM,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Mei Raman"
+2022-08-05,C172,N48,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Rafael Lindqvist"
+2022-08-09,BE36,N968GU,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.5,7,0,0,
+2022-08-11,C172,N9825D,KTRM,KTRM,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.3,6,0,0,"Ground reference maneuvers, Zoë Raman"
+2022-08-17,BE36,N968GU,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2022-08-17,BE36,N968GU,KTRM,KTRM,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Marcus Voss
+2022-09-18,BE36,N968GU,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.7,6,0,0,Checkout with Olga Mensah before rental
+2022-09-26,C172,N48,KTRM,KTRM,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2022-09-28,C172,N48,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2022-09-30,C172,N9825D,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2022-10-01,C172,N9825D,KBJC,KTRM,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2022-10-06,C172,N48,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.3,2,0,0,ILS and RNAV approaches
+2022-10-11,BE36,N968GU,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2022-10-15,C172,N48,KTRM,KTRM,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2022-10-17,BE36,N968GU,KTRM,KBJC,1.8,1.8,0.0,1.8,1.8,0.5,0.0,0.0,0,1,0,Gusty crosswind
+2022-10-30,C172,N48,KTRM,KTRM,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2022-11-03,C172,N48,KTRM,KOXR,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,1,0,0,
+2022-11-13,C172,N9825D,KTRM,KTRM,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,7,0,0,
+2022-11-23,BE36,N968GU,KTRM,KSTS,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.9,1,0,0,ILS and RNAV approaches
+2022-11-23,BE36,N968GU,KTRM,KTRM,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Whitfield"
+2022-11-23,C172,N9825D,KTRM,KTRM,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,2,0,0,Flew with Tomás Quintero as safety pilot
+2022-11-29,C172,N9825D,KTRM,KOXR,2.7,0.0,2.7,0.0,2.7,0.5,0.0,0.5,1,1,0,Gusty crosswind
+2022-11-30,BE36,N968GU,KTRM,KONT,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,Night currency
+2022-12-07,C172,N9825D,KRAL,KTRM,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,1,0,0,
+2022-12-10,C172,N48,KTRM,KTRM,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,7,0,0,Flew with Kofi Pruitt as safety pilot
+2022-12-14,BE36,N968GU,KTRM,KTRM,0.6,0.6,0.0,0.6,0.0,0.5,0.0,0.0,1,1,0,Short and soft field landings
+2022-12-23,BE36,N968GU,KTRM,KRAL,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,2,0,0,Pattern work with CFI Kofi Whitfield
+2022-12-28,BE36,N968GU,KTRM,KTRM,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
+2022-12-30,BE36,N968GU,KTRM,KTRM,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2023-01-01,BE36,N968GU,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,6,0,0,
+2023-01-03,BE36,N968GU,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.4,0.0,0.4,0,1,0,Engine out practice
+2023-01-04,C172,N9825D,KSTS,KTRM,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Jules Okafor"
+2023-01-11,C172,N9825D,KTRM,KTRM,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2023-01-15,BE36,N968GU,KTRM,KSEA,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.0,1,0,0,Checkout with Tomás Delacroix before rental
+2023-01-17,C172,N48,KTRM,KTRM,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,7,0,0,
+2023-01-17,BE36,N968GU,KTRM,KTRM,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,5,0,0,Flew with Kofi Raman as safety pilot
+2023-01-20,C172,N9825D,KSEA,KTRM,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.4,2,0,0,"Hood work, VOR tracking"
+2023-01-22,BE36,N968GU,KTRM,KTRM,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2023-01-23,BE36,N968GU,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.6,0.0,0.4,0,2,0,"Practice area, smooth air"
+2023-01-27,BE36,N968GU,KTRM,KTRM,1.3,1.3,0.0,1.3,0.0,1.2,0.0,0.0,5,1,0,"Ground reference maneuvers, Amara Delacroix"
+2023-01-29,C172,N9825D,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.1,6,0,0,Short and soft field landings
+2023-01-30,C172,N9825D,KBJC,KTRM,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,Engine out practice
+2023-02-02,BE36,N968GU,KTRM,KSBA,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,
+2023-02-14,C172,N9825D,KTRM,KTRM,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2023-02-20,C172,N9825D,KTRM,KTRM,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Lucía Whitfield"
+2023-02-27,BE36,N968GU,KTRM,KTRM,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,2,0,0,Solo pattern work
+2023-02-28,C172,N9825D,KBUR,KTRM,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Halvorsen"
+2023-02-28,BE36,N968GU,KTRM,KONT,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,1,0,0,
+2023-03-05,BE36,N968GU,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.1,3,0,0,"Hood work, VOR tracking"
+2023-03-17,BE36,N968GU,KTRM,KTRM,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
+2023-03-18,C172,N48,KTRM,KTRM,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,8,0,0,Solo pattern work
+2023-03-23,BE36,N968GU,KRAL,KTRM,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,Flew with Tomás Abernathy as safety pilot
+2023-03-24,C172,N9825D,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2023-04-04,C172,N48,KTRM,KSEA,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Tomás Delacroix"
+2023-04-05,C172,N9825D,KTRM,KTRM,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,4,0,0,
+2023-04-17,BE36,N968GU,KTRM,KTRM,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2023-04-17,BE36,N968GU,KONT,KTRM,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,Flew with Lucía Lindqvist as safety pilot
+2023-04-19,C172,N48,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.6,0.0,0.8,2,3,0,"Ground reference maneuvers, Lucía Raman"
+2023-05-02,C172,N48,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.3,0.0,0.5,1,3,0,"Ground reference maneuvers, Rafael Okafor"
+2023-05-07,C172,N9825D,KTRM,KTRM,1.6,1.6,0.0,1.6,0.0,1.5,0.0,0.0,5,3,0,Solo pattern work
+2023-05-11,BE36,N968GU,KTRM,KTRM,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Rafael Delacroix before rental
+2023-05-16,C172,N48,KRAL,KTRM,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2023-05-27,C172,N48,KTRM,KSEA,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2023-05-31,BE36,N968GU,KTRM,KTRM,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.7,4,0,0,
+2023-06-05,BE36,N968GU,KTRM,KTRM,1.0,1.0,0.0,1.0,0.0,0.6,0.0,0.0,2,1,0,
+2023-06-13,C172,N9825D,KSEA,KTRM,2.6,2.6,0.0,2.6,2.6,1.3,0.0,0.0,0,2,0,Stage check w/ Tomás Castellano
+2023-06-17,BE36,N968GU,KTRM,KTRM,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Zoë Raman"
+2023-06-19,C172,N9825D,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.4,0.0,0.0,0,2,0,Flew with Tomás Voss as safety pilot
+2023-06-25,C172,N48,KTRM,KSTS,3.3,3.3,0.0,3.3,3.3,1.2,0.0,0.0,0,1,0,"Hood work, VOR tracking"
+2023-07-02,C172,N9825D,KTRM,KTRM,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Mei Whitfield"
+2023-07-06,C172,N48,KTRM,KSTS,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,2,0,0,Solo pattern work
+2023-07-07,C172,N9825D,KTRM,KBJC,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,Stage check w/ Priya Voss
+2023-07-12,C172,N9825D,KSBA,KTRM,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.8,2,0,0,
+2023-07-15,C172,N9825D,KRAL,KTRM,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,1,0,0,Checkout with Kofi Lindqvist before rental
+2023-07-17,C172,N48,KTRM,KBJC,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,2,0,0,Checkout with Ingrid Quintero before rental
+2023-07-23,BE36,N968GU,KOXR,KTRM,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,2,0,0,Night currency
+2023-07-23,BE36,N968GU,KTRM,KBUR,1.4,0.0,1.4,0.0,1.4,1.0,0.0,0.6,0,2,0,Stage check w/ Theo Whitfield
+2023-08-04,BE36,N968GU,KBJC,KTRM,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,Pattern work with CFI Theo Raman
+2023-08-16,C172,N9825D,KTRM,KTRM,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2023-08-23,BE36,N968GU,KTRM,KTRM,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2023-08-29,C172,N48,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Priya Castellano
+2023-09-01,C172,N48,KTRM,KTRM,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2023-09-04,C172,N48,KTRM,KTRM,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2023-09-05,C172,N48,KTRM,KTRM,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Pruitt"
+2023-09-05,C172,N48,KTRM,KTRM,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Amara Mensah as safety pilot
+2023-09-07,BE36,N968GU,KTRM,KONT,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,Stage check w/ Tomás Raman
+2023-09-09,C172,N48,KTRM,KOXR,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2023-09-10,C172,N9825D,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2023-09-18,BE36,N968GU,KSEA,KTRM,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor"
+2023-09-20,C172,N9825D,KTRM,KTRM,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Mei Delacroix
+2023-09-25,BE36,N968GU,KSBA,KTRM,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,1,0,0,Pattern work with CFI Priya Abernathy
+2023-09-26,C172,N48,KTRM,KTRM,1.3,1.3,0.0,0.0,0.0,0.0,0.1,0.0,1,0,1,Night currency
+2023-09-29,BE36,N968GU,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Rafael Whitfield"
+2023-10-02,BE36,N968GU,KTRM,KBUR,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,1,0,0,Flew with Marcus Raman as safety pilot
+2023-10-06,C172,N9825D,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.8,1,0,1,"Hood work, VOR tracking"
+2023-10-08,C172,N9825D,KTRM,KONT,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,
+2023-10-11,C172,N9825D,KTRM,KBJC,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2023-10-18,C172,N9825D,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.9,0.0,0.3,0,1,3,
+2023-10-27,C172,N48,KTRM,KBUR,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2023-10-29,C172,N9825D,KTRM,KTRM,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2023-10-31,BE36,N968GU,KTRM,KSTS,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2023-11-02,C172,N9825D,KTRM,KTRM,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2023-11-03,BE36,N968GU,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,1,0,2,Pattern work with CFI Hank Lindqvist
+2023-11-06,BE36,N968GU,KBJC,KTRM,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Lindqvist"
+2023-11-06,C172,N9825D,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Theo Nakashima"
+2023-11-12,C172,N48,KTRM,KTRM,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2023-11-25,C172,N48,KTRM,KSTS,1.4,0.0,1.4,0.0,1.4,1.1,0.0,0.0,0,1,0,
+2023-11-28,C172,N48,KTRM,KTRM,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2023-12-03,C172,N9825D,KTRM,KOXR,3.2,3.2,0.0,0.0,3.2,0.0,0.4,0.0,1,0,2,"Steep turns, slow flight, stalls. Instructor: Jules Abernathy"
+2023-12-06,BE36,N968GU,KTRM,KTRM,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Kofi Okafor
+2023-12-09,BE36,N968GU,KTRM,KTRM,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Zoë Pruitt as safety pilot
+2023-12-13,C172,N48,KTRM,KTRM,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2023-12-20,C172,N9825D,KSEA,KTRM,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2023-12-24,BE36,N968GU,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2023-12-25,BE36,N968GU,KOXR,KTRM,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,
+2023-12-26,BE36,N968GU,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.9,2,0,2,Short and soft field landings
+2023-12-28,C172,N48,KBUR,KTRM,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2023-12-28,C172,N48,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Theo Brennan before rental
+2024-01-06,BE36,N968GU,KSEA,KTRM,2.7,0.0,2.7,0.0,2.7,0.0,0.0,1.2,1,0,1,Stage check w/ Lucía Voss
+2024-01-07,C172,N48,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.6,2,0,4,Checkout with Kofi Whitfield before rental
+2024-01-12,BE36,N968GU,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2024-01-16,C172,N48,KBUR,KTRM,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2024-01-29,C172,N48,KTRM,KSEA,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Brennan"
+2024-02-08,C172,N9825D,KTRM,KBJC,2.3,0.0,2.3,0.0,2.3,0.0,0.0,1.0,1,0,4,ILS and RNAV approaches
+2024-02-17,BE36,N968GU,KBUR,KTRM,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.5,2,0,2,Gusty crosswind
+2024-02-18,C172,N48,KTRM,KTRM,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Tomás Castellano as safety pilot
+2024-02-20,C172,N9825D,KRAL,KTRM,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2024-02-22,C172,N48,KOXR,KTRM,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Flew with Olga Mensah as safety pilot
+2024-02-27,BE36,N968GU,KSEA,KTRM,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2024-02-27,C172,N9825D,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2024-02-27,C172,N9825D,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2024-02-29,C172,N9825D,KTRM,KTRM,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2024-03-01,C172,N48,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Castellano"
+2024-03-03,C172,N48,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.6,0.0,0.0,5,2,0,Gusty crosswind
+2024-03-04,C172,N9825D,KTRM,KBJC,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.3,1,0,3,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt"
+2024-03-06,BE36,N968GU,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2024-03-11,C172,N48,KTRM,KRAL,2.9,2.9,0.0,0.0,2.9,0.0,0.4,0.0,1,0,2,Flew with Rafael Voss as safety pilot
+2024-03-17,C172,N48,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,4,
+2024-03-19,C172,N9825D,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2024-03-20,BE36,N968GU,KTRM,KBJC,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,Stage check w/ Marcus Voss
+2024-03-25,C172,N48,KTRM,KBUR,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,2,0,0,Night currency
+2024-03-30,BE36,N968GU,KTRM,KTRM,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2024-04-07,BE36,N968GU,KTRM,KSTS,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,Engine out practice
+2024-04-13,BE36,N968GU,KTRM,KBUR,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,
+2024-04-14,C172,N9825D,KTRM,KTRM,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2024-04-21,C172,N9825D,KTRM,KSTS,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-04-28,C172,N48,KTRM,KBJC,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2024-05-01,BE36,N968GU,KTRM,KTRM,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2024-05-05,C172,N9825D,KTRM,KTRM,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2024-05-05,C172,N48,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,1,0,2,
+2024-05-12,C172,N9825D,KTRM,KTRM,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2024-05-16,C172,N9825D,KTRM,KTRM,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-05-16,C172,N9825D,KTRM,KBUR,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,
+2024-05-23,C172,N48,KRAL,KTRM,1.5,1.5,0.0,0.0,1.5,0.6,0.0,0.0,0,1,0,ILS and RNAV approaches
+2024-05-24,C172,N48,KTRM,KSBA,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,2,0,0,
+2024-05-31,BE36,N968GU,KTRM,KTRM,1.4,1.4,0.0,0.0,0.0,0.4,0.0,0.0,0,1,0,
+2024-06-04,C172,N9825D,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt"
+2024-06-05,C172,N48,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.0,0.6,0.0,1,0,2,Gusty crosswind
+2024-06-10,C172,N9825D,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2024-06-13,C172,N9825D,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Amara Halvorsen before rental
+2024-06-16,BE36,N968GU,KTRM,KTRM,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2024-06-16,C172,N48,KTRM,KOXR,3.4,3.4,0.0,0.0,3.4,2.7,0.0,0.0,1,1,0,
+2024-06-22,C172,N9825D,KTRM,KRAL,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,Night currency
+2024-06-23,C172,N48,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Mei Okafor as safety pilot
+2024-07-05,BE36,N968GU,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Marcus Abernathy
+2024-07-07,C172,N9825D,KSTS,KTRM,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2024-07-08,C172,N48,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Marcus Raman before rental
+2024-07-10,BE36,N968GU,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.8,0.0,0.0,3,3,0,"Steep turns, slow flight, stalls. Instructor: Dana Halvorsen"
+2024-07-14,BE36,N968GU,KTRM,KTRM,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Hank Abernathy"
+2024-07-17,C172,N9825D,KTRM,KTRM,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2024-07-18,C172,N9825D,KSTS,KTRM,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Rafael Raman"
+2024-07-28,C172,N9825D,KTRM,KBJC,3.8,3.8,0.0,0.0,3.8,0.0,0.7,0.0,1,0,2,Night currency
+2024-08-03,C172,N48,KTRM,KONT,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Stage check w/ Kofi Pruitt
+2024-08-13,C172,N9825D,KTRM,KRAL,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,Flew with Bjorn Voss as safety pilot
+2024-08-14,C172,N9825D,KTRM,KTRM,0.6,0.6,0.0,0.0,0.0,0.4,0.0,0.0,0,1,0,Gusty crosswind
+2024-08-19,C172,N48,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Theo Mensah
+2024-08-27,C172,N9825D,KTRM,KSEA,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.4,1,0,4,"Ground reference maneuvers, Mei Nakashima"
+2024-08-28,C172,N48,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,2,0,4,"Hood work, VOR tracking"
+2024-08-31,C172,N9825D,KTRM,KTRM,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice

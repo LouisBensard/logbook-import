@@ -1,0 +1,389 @@
+ForeFlight Logbook Import,,,,,,,,,,,,,,,,,,,,,,,,
+
+Aircraft Table,,,,,,,,,,,,,,,,,,,,,,,,
+AircraftID,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,,,,,,,,,,,,,,,,
+N1770,SR22,1990,Cirrus,SR22,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,
+N3424H,SR22,2015,Cirrus,SR22,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,
+
+Flights Table,,,,,,,,,,,,,,,,,,,,,,,,
+Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,DualReceived,DayTakeoffs,DayLandingsFullStop,NightTakeoffs,NightLandingsFullStop,AllLandings,Approaches,InstructorName,PilotComments
+2014-11-04,N3424H,KSDL,KSDL,,,,1.5,,,,,,,0.9,,1.5,2,2,,,2,,Mei Whitfield,Discovery flight with Mei Whitfield
+2014-11-08,N1770,KSDL,KSDL,,,,1.6,,,,,,,0.6,,1.6,5,5,,,5,,Rafael Raman,ILS and RNAV approaches
+2014-11-10,N1770,KSDL,KSDL,,,,1.0,,,,,,,,,1.0,3,3,,,3,,Rafael Raman,"Ground reference maneuvers, Rafael Castellano"
+2014-11-17,N1770,KSDL,KFUL,,,,2.0,,,,,2.0,,,,2.0,1,1,,,1,,Rafael Raman,Flew with Tomás Quintero as safety pilot
+2014-11-19,N1770,KSDL,KSDL,,,,0.7,,,,,,,0.7,,0.7,6,6,,,6,,Mei Whitfield,Stage check w/ Hank Pruitt
+2014-11-22,N3424H,KSDL,KSDL,,,,1.4,,,,,,,,,1.4,1,1,,,1,,Mei Whitfield,"Steep turns, slow flight, stalls. Instructor: Olga Pruitt"
+2014-11-23,N1770,KSDL,KSDL,,,,0.7,,,,,,,,,0.7,8,8,,,8,,Mei Whitfield,ILS and RNAV approaches
+2014-11-24,N3424H,KFUL,KSDL,,,,3.8,,,,,3.8,,1.2,,3.8,1,1,,,1,,Mei Whitfield,"Hood work, VOR tracking"
+2014-11-25,N1770,KPHX,KSDL,,,,1.7,,,,,1.7,,,,1.7,1,1,,,1,,Mei Whitfield,Flew with Olga Whitfield as safety pilot
+2014-11-25,N1770,KSDL,KSDL,,,,0.7,,,,,,,,,0.7,2,2,,,2,,Mei Whitfield,ILS and RNAV approaches
+2014-11-26,N3424H,KSDL,K5DL,,,,1.7,,,,,,,,,1.7,3,3,,,3,,Rafael Raman,"Practice area, smooth air"
+2014-11-28,N3424H,KSDL,KSNS,,,,3.6,,,,,3.6,,1.0,,3.6,1,1,,,1,,Rafael Raman,Stage check w/ Tomás Brennan
+2014-11-30,N3424H,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,4,4,,,4,,Mei Whitfield,Short and soft field landings
+2014-12-05,N1770,KSDL,KSDL,,,,1.7,,,,,,,1.0,,1.7,2,2,,,2,,Mei Whitfield,
+2014-12-06,N1770,KSDL,KSDL,,,,1.0,,,,,,,1.0,,1.0,2,2,,,2,,Mei Whitfield,Stage check w/ Tomás Voss
+2014-12-06,N3424H,KSDL,KSDL,,,,1.1,,,,,,,,,1.1,3,3,,,3,,Mei Whitfield,Gusty crosswind
+2014-12-07,N3424H,K5DL,KSDL,,,,0.6,,,,,,,0.4,,0.6,5,5,,,5,,Rafael Raman,ILS and RNAV approaches
+2014-12-08,N1770,KSDL,KSDL,,,,1.4,,,,,,,,,1.4,8,8,,,8,,Mei Whitfield,Night currency
+2014-12-12,N1770,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,2,2,,,2,,Mei Whitfield,Engine out practice
+2014-12-13,N3424H,KSDL,KSDL,,,,1.1,,,,,,,,,1.1,3,3,,,3,,Rafael Raman,"Ground reference maneuvers, Zoë Abernathy"
+2014-12-15,N3424H,KSDL,K5DL,,,,0.7,,,,,,,0.5,,0.7,5,5,,,5,,Rafael Raman,Pattern work with CFI Amara Whitfield
+2014-12-18,N1770,KSDL,KSDL,,,,1.0,,,,,,,,,1.0,3,3,,,3,,Rafael Raman,Pattern work with CFI Olga Abernathy
+2014-12-18,N3424H,KSDL,KSDL,,,,1.0,,,,,,,,,1.0,6,6,,,6,,Mei Whitfield,Night currency
+2014-12-20,N1770,KSDL,KBFI,,,,3.6,,,,,3.6,,,,3.6,1,1,,,1,,Mei Whitfield,ILS and RNAV approaches
+2014-12-24,N1770,KSDL,KSDL,,,,1.8,,,,,,,1.1,,1.8,6,6,,,6,,Rafael Raman,"Ground reference maneuvers, Dana Brennan"
+2014-12-24,N1770,KSDL,KSDL,,,,1.1,,,,,,,,,1.1,3,3,,,3,,Mei Whitfield,Flew with Olga Lindqvist as safety pilot
+2014-12-28,N1770,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,7,7,,,7,,Rafael Raman,Stage check w/ Ingrid Delacroix
+2014-12-28,N3424H,KSDL,K5DL,,,,1.2,,,,,,,0.5,,1.2,8,8,,,8,,Rafael Raman,"Hood work, VOR tracking"
+2015-01-01,N1770,KSDL,KSDL,,,,0.8,,,,,,,0.8,,0.8,6,6,,,6,,Rafael Raman,Gusty crosswind
+2015-01-08,N3424H,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,4,4,,,4,,Rafael Raman,Gusty crosswind
+2015-01-08,N3424H,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,5,5,,,5,,Rafael Raman,
+2015-01-10,N1770,KSDL,KSDL,,,,1.0,,,,,,,,,1.0,6,6,,,6,,Mei Whitfield,"Hood work, VOR tracking"
+2015-01-10,N3424H,KSDL,K5DL,,,,1.2,,,,,,,1.0,,1.2,3,3,,,3,,Mei Whitfield,"Ground reference maneuvers, Jules Castellano"
+2015-01-14,N3424H,KSDL,KSDL,,,,1.6,,,,,,,,,1.6,5,5,,,5,,Rafael Raman,"Steep turns, slow flight, stalls. Instructor: Kofi Halvorsen"
+2015-01-14,N3424H,KSDL,KSDL,,,,1.2,,,,,,,,,1.2,7,7,,,7,,Rafael Raman,"Practice area, smooth air"
+2015-01-17,N1770,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,3,3,,,3,,Rafael Raman,"Practice area, smooth air"
+2015-01-18,N1770,KSDL,KSDL,,,,1.6,,,,,,,,,1.6,5,5,,,5,,Mei Whitfield,"Hood work, VOR tracking"
+2015-01-20,N1770,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,7,7,,,7,,Rafael Raman,Pattern work with CFI Amara Abernathy
+2015-01-24,N1770,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,4,4,,,4,,Mei Whitfield,"Ground reference maneuvers, Ingrid Nakashima"
+2015-01-25,N3424H,KSDL,KSDL,,,,1.5,,,,,,,,,1.5,8,8,,,8,,Mei Whitfield,"Practice area, smooth air"
+2015-01-31,N3424H,KSDL,KSDL,,,,1.1,,,,,,,,,1.1,1,1,,,1,,Mei Whitfield,"Hood work, VOR tracking"
+2015-02-01,N3424H,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,3,3,,,3,,Mei Whitfield,
+2015-02-02,N1770,KSDL,KSDL,,,,0.8,,,,,,,,,0.8,5,5,,,5,,Rafael Raman,Flew with Rafael Halvorsen as safety pilot
+2015-02-03,N1770,KSDL,KSDL,,,,0.8,,,,,,,,,0.8,6,6,,,6,,Rafael Raman,Stage check w/ Tomás Nakashima
+2015-02-04,N3424H,KSMF,KSDL,,,,2.0,,,,,2.0,,,,2.0,2,2,,,2,,Mei Whitfield,Engine out practice
+2015-02-07,N3424H,KSDL,KSDL,,,,0.7,,,,,,,,,0.7,5,5,,,5,,Mei Whitfield,
+2015-02-07,N1770,KSDL,KSDL,,,,0.7,,,,,,,,,0.7,7,7,,,7,,Mei Whitfield,"Ground reference maneuvers, Theo Brennan"
+2015-02-09,N1770,KSDL,KSDL,,,,1.7,,,,,,,0.9,,1.7,5,5,,,5,,Mei Whitfield,"Practice area, smooth air"
+2015-02-10,N1770,KSDL,KSDL,,,,1.3,,,,,,,0.6,,1.3,2,2,,,2,,Rafael Raman,Engine out practice
+2015-02-11,N1770,KOXR,KSDL,,,,3.5,,,,,3.5,,,,3.5,2,2,,,2,,Mei Whitfield,
+2015-02-11,N1770,KSDL,KSDL,,,,0.8,,,,,,,,,0.8,8,8,,,8,,Mei Whitfield,Pattern work with CFI Rafael Pruitt
+2015-02-15,N1770,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,2,2,,,2,,Rafael Raman,Engine out practice
+2015-02-15,N3424H,KSDL,KSDL,,,,0.8,,,,,,,,,0.8,3,3,,,3,,Mei Whitfield,Pattern work with CFI Hank Voss
+2015-02-18,N3424H,KSDL,KSDL,,,,1.6,,,,,,,,,1.6,8,8,,,8,,Mei Whitfield,Flew with Priya Nakashima as safety pilot
+2015-02-25,N3424H,KSDL,KSDL,,,,1.5,,,,,,,,,1.5,5,5,,,5,,Mei Whitfield,"Steep turns, slow flight, stalls. Instructor: Jules Mensah"
+2015-02-25,N3424H,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,2,2,,,2,,Rafael Raman,Flew with Jules Raman as safety pilot
+2015-02-28,N1770,KSDL,KSDL,,,,1.4,,,,,,,,,1.4,1,1,,,1,,Rafael Raman,Engine out practice
+2015-03-04,N3424H,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,5,5,,,5,,Mei Whitfield,Short and soft field landings
+2015-03-06,N1770,KSDL,KSDL,,,,1.5,,,,,,,,,1.5,8,8,,,8,,Mei Whitfield,Engine out practice
+2015-03-10,N3424H,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,4,4,,,4,,Mei Whitfield,
+2015-03-11,N3424H,KSDL,KSDL,,,,0.8,,,,,,,0.8,,0.8,8,8,,,8,,Rafael Raman,Stage check w/ Jules Mensah
+2015-03-13,N3424H,KSDL,KSDL,,,,0.8,,,,,,,,,0.8,6,6,,,6,,Mei Whitfield,"Ground reference maneuvers, Amara Voss"
+2015-03-15,N3424H,KSMF,KSDL,,,,2.9,,,,,2.9,,,,2.9,2,2,,,2,,Mei Whitfield,Gusty crosswind
+2015-03-15,N3424H,KSDL,KSDL,,,,0.7,,,,,,,,,0.7,4,4,,,4,,Mei Whitfield,
+2015-03-16,N3424H,K5DL,KSDL,,,,0.7,,,,,,,,,0.7,8,8,,,8,,Mei Whitfield,"Ground reference maneuvers, Lucía Mensah"
+2015-03-20,N3424H,KSDL,KSDL,,,,0.6,,,,,,,0.6,,0.6,7,7,,,7,,Mei Whitfield,Flew with Olga Raman as safety pilot
+2015-03-22,N1770,KSDL,KSDL,,,,1.4,,,,,,,,,1.4,2,2,,,2,,Rafael Raman,
+2015-03-22,N3424H,KSDL,KSDL,,,,0.7,,,,,,,0.5,,0.7,1,1,,,1,,Rafael Raman,ILS and RNAV approaches
+2015-03-25,N3424H,KSDL,KBFI,,,,2.4,,,,,2.4,,,,2.4,2,2,,,2,,Mei Whitfield,
+2015-03-26,N1770,KSDL,KSDL,,,,1.9,,,,,,,,,1.9,1,1,,,1,,Mei Whitfield,
+2015-03-26,N3424H,KOXR,KSDL,,,,2.9,,,,,2.9,,0.4,,2.9,2,2,,,2,,Mei Whitfield,Night currency
+2015-03-28,N1770,KSNS,KSDL,,,,2.8,,,,,2.8,,1.1,,2.8,1,1,,,1,,Rafael Raman,Short and soft field landings
+2015-03-30,N1770,KSDL,KBFI,,,,1.5,,,,,1.5,,,,1.5,1,1,,,1,,Mei Whitfield,ILS and RNAV approaches
+2015-03-31,N1770,KSDL,KSDL,,,,1.4,,,,,,,0.9,,1.4,2,2,,,2,,Rafael Raman,ILS and RNAV approaches
+2015-03-31,N1770,KSDL,KSDL,,,,1.6,,,,,,,1.0,,1.6,7,7,,,7,,Mei Whitfield,Pattern work with CFI Theo Quintero
+2015-04-02,N1770,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,7,7,,,7,,Mei Whitfield,Gusty crosswind
+2015-04-08,N1770,KSDL,KSDL,,,,0.6,,,,,,,0.5,,0.6,1,1,,,1,,Mei Whitfield,
+2015-04-09,N3424H,KSDL,KSNA,,,,2.6,,,,,2.6,,1.0,,2.6,1,1,,,1,,Rafael Raman,Checkout with Mei Whitfield before rental
+2015-04-09,N3424H,KSDL,KSDL,,,,1.0,,,,,,,,,1.0,4,4,,,4,,Mei Whitfield,Flew with Hank Okafor as safety pilot
+2015-04-15,N3424H,KSDL,KSDL,,,,0.8,,,,,,,0.3,,0.8,6,6,,,6,,Mei Whitfield,Engine out practice
+2015-04-15,N1770,KBFI,KSDL,,,,2.0,,,,,2.0,,,,2.0,1,1,,,1,,Mei Whitfield,Short and soft field landings
+2015-04-18,N1770,KSDL,KSDL,,,,1.1,,,,,,,,,1.1,4,4,,,4,,Mei Whitfield,Flew with Kofi Pruitt as safety pilot
+2015-04-23,N1770,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,7,7,,,7,,Mei Whitfield,Flew with Bjorn Whitfield as safety pilot
+2015-04-24,N3424H,KSDL,KSDL,,,,1.9,,,,,,,1.0,,1.9,5,5,,,5,,Mei Whitfield,
+2015-04-26,N1770,KSDL,KSDL,,,,1.4,,,,,,,,,1.4,7,7,,,7,,Mei Whitfield,Flew with Tomás Raman as safety pilot
+2015-04-26,N1770,KSDL,KSDL,,,,0.9,,,,,,,0.9,,0.9,5,5,,,5,,Mei Whitfield,"Hood work, VOR tracking"
+2015-05-01,N3424H,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,5,5,,,5,,Rafael Raman,"Steep turns, slow flight, stalls. Instructor: Kofi Quintero"
+2015-05-03,N1770,KOXR,KSDL,,,,1.5,,,,,1.5,,,,1.5,2,2,,,2,,Mei Whitfield,Gusty crosswind
+2015-05-04,N1770,KSDL,KSDL,,,,1.5,,,,,,,0.6,,1.5,2,2,,,2,,Mei Whitfield,Stage check w/ Hank Pruitt
+2015-05-05,N3424H,KSDL,KSDL,,,,1.9,,,,,,,0.3,,1.9,2,2,,,2,,Rafael Raman,Night currency
+2015-05-07,N1770,KSDL,KOXR,,,,1.2,,,,,1.2,,,,1.2,2,2,,,2,,Mei Whitfield,"Practice area, smooth air"
+2015-05-11,N3424H,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,3,3,,,3,,Rafael Raman,ILS and RNAV approaches
+2015-05-13,N1770,K8FI,KSDL,,,,2.7,,,,,2.7,,,,2.7,1,1,,,1,,Rafael Raman,Stage check w/ Dana Nakashima
+2015-05-15,N3424H,KSDL,KSDL,,,,1.5,,,,,,,,,1.5,7,7,,,7,,Rafael Raman,ILS and RNAV approaches
+2015-05-18,N3424H,K5DL,KSDL,,,,0.7,,,,,,,0.7,,0.7,1,1,,,1,,Mei Whitfield,Pattern work with CFI Dana Halvorsen
+2015-05-23,N3424H,KSDL,KSDL,,,,1.0,,,,,,,0.7,,1.0,8,8,,,8,,Rafael Raman,Engine out practice
+2015-05-31,N3424H,KSDL,KSDL,,,,1.8,,,,,,,,,1.8,4,4,,,4,,Mei Whitfield,Stage check w/ Mei Nakashima
+2015-06-01,N1770,KSDL,KSDL,,,,1.3,,,0.3,,,,,,1.3,3,3,1,1,4,,Mei Whitfield,
+2015-06-03,N1770,KSDL,KSDL,,,,1.9,,,,,,,1.2,,1.9,8,8,,,8,,Rafael Raman,Night currency
+2015-06-07,N1770,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,8,8,,,8,,Rafael Raman,Flew with Hank Delacroix as safety pilot
+2015-06-07,N3424H,KSDL,KSDL,,,,1.0,,,,,,,0.3,,1.0,5,5,,,5,,Rafael Raman,"Practice area, smooth air"
+2015-06-08,N1770,KSDL,KSDL,,,,1.8,,,,,,,,,1.8,3,3,,,3,,Rafael Raman,Night currency
+2015-06-10,N1770,KSNA,KSDL,,,,1.5,,,,,1.5,,,,1.5,2,2,,,2,,Mei Whitfield,Gusty crosswind
+2015-06-10,N3424H,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,1,1,,,1,,Mei Whitfield,"Practice area, smooth air"
+2015-06-11,N1770,KSDL,KSDL,,,,1.8,,,,,,,,,1.8,7,7,,,7,,Mei Whitfield,
+2015-06-13,N3424H,KSDL,KSDL,,,,1.4,,,,,,,,,1.4,8,8,,,8,,Mei Whitfield,Pattern work with CFI Kofi Halvorsen
+2015-06-15,N3424H,KSDL,KSDL,,,,1.6,,,,,,,0.7,,1.6,6,6,,,6,,Rafael Raman,
+2015-06-15,N1770,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,7,7,,,7,,Rafael Raman,Engine out practice
+2015-06-24,N3424H,KSDL,KSDL,,,,1.6,,,,,,,0.4,,1.6,1,1,,,1,,Mei Whitfield,"Practice area, smooth air"
+2015-06-30,N3424H,KSDL,KSDL,,,,1.0,,,,,,,0.9,,1.0,7,7,,,7,,Mei Whitfield,Flew with Hank Raman as safety pilot
+2015-07-04,N1770,KSDL,KSDL,,,,1.5,,,,,,,0.9,,1.5,5,5,,,5,,Rafael Raman,Checkout with Ingrid Okafor before rental
+2015-07-18,N3424H,KSDL,KSDL,,,,1.9,,,,,,,,,1.9,6,6,,,6,,Mei Whitfield,
+2015-07-18,N3424H,KSDL,KSDL,,,,1.0,,,,,,,1.0,,1.0,5,5,,,5,,Mei Whitfield,Checkout with Tomás Castellano before rental
+2015-07-21,N1770,KSMF,KSDL,,,,3.2,,,,,3.2,,0.3,,3.2,1,1,,,1,,Mei Whitfield,Night currency
+2015-07-22,N1770,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,2,2,,,2,,Rafael Raman,Short and soft field landings
+2015-07-27,N3424H,KLGB,KSDL,,,,3.0,,,,,3.0,,0.8,,3.0,1,1,,,1,,Rafael Raman,Short and soft field landings
+2015-07-27,N3424H,KLGB,KSDL,,,,2.3,,,,,2.3,,0.3,,2.3,2,2,,,2,,Mei Whitfield,Night currency
+2015-07-28,N3424H,KSDL,KSDL,,,,0.8,,,,,,,,,0.8,7,7,,,7,,Mei Whitfield,
+2015-07-29,N3424H,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,1,1,,,1,,Rafael Raman,Stage check w/ Olga Abernathy
+2015-07-30,N1770,KSDL,KSNS,,,,3.2,,,,,3.2,,,,3.2,2,2,,,2,,Mei Whitfield,ILS and RNAV approaches
+2015-07-31,N3424H,KSDL,KSDL,,,,1.4,,,,,,,0.3,,1.4,6,6,,,6,,Rafael Raman,Short and soft field landings
+2015-08-03,N3424H,KSDL,KLGB,,,,2.9,,,,,2.9,,0.9,,2.9,2,2,,,2,,Rafael Raman,Short and soft field landings
+2015-08-03,N3424H,KSDL,KSDL,,,,1.4,,,,,,,0.3,,1.4,4,4,,,4,,Mei Whitfield,Short and soft field landings
+2015-08-04,N1770,KSDL,KSDL,,,,1.5,,,,,,,,,1.5,2,2,,,2,,Rafael Raman,Night currency
+2015-08-06,N1770,KSDL,KSDL,,,,1.9,,,,,,,,,1.9,3,3,,,3,,Mei Whitfield,ILS and RNAV approaches
+2015-08-10,N1770,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,4,4,,,4,,Rafael Raman,Pattern work with CFI Olga Halvorsen
+2015-08-12,N1770,KSDL,KSDL,,,,1.2,,,,,,,,,1.2,1,1,,,1,,Rafael Raman,"Practice area, smooth air"
+2015-08-12,N1770,KSDL,KSMF,,,,3.7,,,,,3.7,,,,3.7,2,2,,,2,,Mei Whitfield,Stage check w/ Amara Okafor
+2015-08-12,N1770,K5DL,KSDL,,,,1.3,,,,,,,1.2,,1.3,7,7,,,7,,Mei Whitfield,"Ground reference maneuvers, Rafael Mensah"
+2015-08-13,N1770,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,1,1,,,1,,Mei Whitfield,Night currency
+2015-08-13,N1770,KSDL,KSDL,,,,0.7,,,,,,,0.7,,0.7,7,7,,,7,,Mei Whitfield,"Ground reference maneuvers, Priya Raman"
+2015-08-14,N3424H,KBFI,KSDL,,,,1.6,,,,,1.6,,,,1.6,1,1,,,1,,Rafael Raman,"Hood work, VOR tracking"
+2015-08-14,N1770,KSDL,KSDL,,,,0.7,,,,,,,0.7,,0.7,8,8,,,8,,Rafael Raman,ILS and RNAV approaches
+2015-08-14,N3424H,KSDL,KSDL,,,,1.1,1.1,,,1.1,,,,,,5,5,,,5,,,"Ground reference maneuvers, Dana Halvorsen"
+Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,DualReceived,DayTakeoffs,DayLandingsFullStop,NightTakeoffs,NightLandingsFullStop,AllLandings,Approaches,InstructorName,PilotComments
+08/13/2015,N1770,KSDL,KSDL,,,,0.7,,,,,,,0.7,,0.7,7,7,,,7,,Mei Whitfield,"Ground reference maneuvers, Priya Raman"
+08/14/2015,N3424H,KBFI,KSDL,,,,1.6,,,,,1.6,,,,1.6,1,1,,,1,,Rafael Raman,"Hood work, VOR tracking"
+08/14/2015,N1770,KSDL,KSDL,,,,0.7,,,,,,,0.7,,0.7,8,8,,,8,,Rafael Raman,ILS and RNAV approaches
+08/14/2015,N3424H,KSDL,KSDL,,,,1.1,1.1,,,1.1,,,,,,5,5,,,5,,,"Ground reference maneuvers, Dana Halvorsen"
+08/15/2015,N3424H,KSDL,KSN5,,,,2.8,2.8,,,2.8,2.8,,,,,1,1,,,1,,,"Hood work, VOR tracking"
+08/15/2015,N3424H,KLGB,KSDL,,,,3.6,3.6,,,3.6,3.6,,,,,2,2,,,2,,,Flew with Jules Raman as safety pilot
+08/19/2015,N1770,KPHX,KSDL,,,,3.3,3.3,,,3.3,3.3,,,,,2,2,,,2,,,Stage check w/ Mei Okafor
+08/21/2015,N3424H,KSDL,KSNS,,,,2.6,2.6,,,2.6,2.6,,,,,1,1,,,1,,,Night currency
+08/24/2015,N1770,KSDL,KFUL,,,,1.5,,,,,1.5,,,,1.5,1,1,,,1,,Rafael Raman,
+08/25/2015,N3424H,K5DL,KSDL,,,,1.4,1.4,,,1.4,,,,,,2,2,,,2,,,"Hood work, VOR tracking"
+08/26/2015,N1770,KSDL,KSDL,,,,0.7,,,,,,,0.7,,0.7,4,4,,,4,,Mei Whitfield,"Steep turns, slow flight, stalls. Instructor: Theo Nakashima"
+08/31/2015,N1770,K8FI,KSDL,,,,1.7,,,,,1.7,,,,1.7,2,2,,,2,,Mei Whitfield,Pattern work with CFI Kofi Whitfield
+08/31/2015,N1770,KSDL,KSDL,,,,1.5,1.5,,,1.5,,,,,,2,2,,,2,,,"Ground reference maneuvers, Mei Delacroix"
+08/31/2015,N3424H,KSDL,KSDL,,,,1.8,1.8,,,1.8,,,,,,4,4,,,4,,,ILS and RNAV approaches
+09/01/2015,N3424H,KSDL,KSDL,,,,1.7,1.7,,,1.7,,,,,,1,1,,,1,,,
+09/02/2015,N1770,KSDL,KPHX,,,,1.6,,,,,1.6,,0.8,,1.6,2,2,,,2,,Rafael Raman,"Practice area, smooth air"
+09/05/2015,N1770,KSDL,KSDL,,,,0.6,0.6,,,0.6,,,,,,1,1,,,1,,,
+09/06/2015,N1770,KSDL,KLGB,,,,1.4,1.4,,,1.4,1.4,,,,,1,1,,,1,,,Gusty crosswind
+09/10/2015,N1770,KSDL,KSDL,,,,1.1,1.1,,,1.1,,,,,,7,7,,,7,,,Solo pattern work
+09/11/2015,N1770,KSDL,KSDL,,,,0.9,0.9,,,0.9,,,,,,5,5,,,5,,,Flew with Hank Castellano as safety pilot
+09/12/2015,N1770,KSDL,KSDL,,,,1.8,1.8,,,1.8,,,,,,5,5,,,5,,,ILS and RNAV approaches
+09/15/2015,N1770,KSDL,KSDL,,,,1.1,,,,,,,,,1.1,7,7,,,7,,Rafael Raman,Stage check w/ Rafael Lindqvist
+09/15/2015,N3424H,KLGB,K5DL,,,,2.6,2.6,,,2.6,2.6,,,,,2,2,,,2,,,
+09/18/2015,N3424H,KSNA,KSDL,,,,1.6,,,,,1.6,,,,1.6,2,2,,,2,,Mei Whitfield,Pattern work with CFI Amara Mensah
+09/19/2015,N3424H,KSNS,KSDL,,,,1.3,1.3,,,1.3,1.3,,,,,2,2,,,2,,,"Hood work, VOR tracking"
+10/04/2015,N3424H,KSDL,KSDL,,,,1.9,1.9,,,1.9,,,,,,7,7,,,7,,,Stage check w/ Tomás Pruitt
+10/08/2015,N3424H,KSDL,KSNA,,,,2.3,2.3,,,2.3,2.3,,,,,2,2,,,2,,,Pattern work with CFI Marcus Halvorsen
+10/14/2015,N3424H,KSDL,KSDL,,,,0.7,,,,,,,,,0.7,1,1,,,1,,Rafael Raman,
+10/18/2015,N3424H,KSDL,KSDL,,,,0.9,0.9,,,0.9,,,,,,1,1,,,1,,,
+10/19/2015,N1770,KSDL,KSDL,,,,1.5,,,,,,,1.2,,1.5,5,5,,,5,,Mei Whitfield,Night currency
+10/19/2015,N3424H,KPHX,KSDL,,,,2.8,2.8,,,2.8,2.8,,,,,1,1,,,1,,,"Ground reference maneuvers, Jules Delacroix"
+10/28/2015,N1770,KSDL,KLGB,,,,1.5,,,,,1.5,,,,1.5,1,1,,,1,,Mei Whitfield,Gusty crosswind
+10/28/2015,N1770,KSNS,KSDL,,,,2.4,,,,,2.4,,,,2.4,2,2,,,2,,Rafael Raman,Short and soft field landings
+10/30/2015,N3424H,KBFI,K5DL,,,,2.5,,,,,2.5,,,,2.5,2,2,,,2,,Mei Whitfield,Engine out practice
+10/31/2015,N3424H,KSDL,KBFI,,,,1.9,,,,,1.9,,,,1.9,2,2,,,2,,Rafael Raman,"Ground reference maneuvers, Priya Voss"
+10/31/2015,N1770,KSDL,KBFI,,,,3.2,3.2,,,3.2,3.2,,,,,2,2,,,2,,,Engine out practice
+11/01/2015,N1770,KSDL,KSMF,,,,1.8,1.8,,,1.8,1.8,,,,,1,1,,,1,,,Gusty crosswind
+11/03/2015,N3424H,KSDL,KSDL,,,,1.0,,,,,,,0.9,,1.0,8,8,,,8,,Rafael Raman,Engine out practice
+11/05/2015,N3424H,KSDL,KSDL,,,,0.8,0.8,,,0.8,,,,,,1,1,,,1,,,
+11/07/2015,N3424H,KSDL,KSDL,,,,1.5,1.5,,,1.5,,,,,,6,6,,,6,,,ILS and RNAV approaches
+11/12/2015,N1770,KOXR,KSDL,,,,2.4,2.4,,,2.4,2.4,,,,,1,1,,,1,,,"Practice area, smooth air"
+11/20/2015,N3424H,KSDL,KSDL,,,,1.1,1.1,,,1.1,,,,,,5,5,,,5,,,"Hood work, VOR tracking"
+11/21/2015,N1770,KOXR,KSDL,,,,2.4,2.4,,,2.4,2.4,,,,,2,2,,,2,,,Solo pattern work
+11/22/2015,N1770,KSDL,KSDL,,,,1.9,,,,,,,,,1.9,8,8,,,8,,Rafael Raman,Flew with Lucía Castellano as safety pilot
+11/23/2015,N1770,KSDL,KSDL,,,,1.1,,,,,,,,,1.1,7,7,,,7,,Mei Whitfield,
+11/24/2015,N1770,KSDL,KSDL,,,,1.5,1.5,,,1.5,,,,,,1,1,,,1,,,
+11/29/2015,N3424H,KSDL,KSDL,,,,1.3,1.3,,,1.3,,,,,,3,3,,,3,,,Pattern work with CFI Theo Brennan
+12/01/2015,N1770,KSDL,KLGB,,,,1.5,1.5,,,1.5,1.5,,,,,2,2,,,2,,,Short and soft field landings
+12/03/2015,N1770,KSDL,KSDL,,,,1.6,,,,,,,,,1.6,7,7,,,7,,Mei Whitfield,"Practice area, smooth air"
+12/04/2015,N3424H,KSDL,KSDL,,,,1.1,1.1,,,1.1,,,,,,3,3,,,3,,,Short and soft field landings
+12/08/2015,N3424H,KSDL,KSDL,,,,1.7,1.7,,,1.7,,,,,,5,5,,,5,,,Pattern work with CFI Jules Nakashima
+12/09/2015,N3424H,KSDL,KSNA,,,,1.8,1.8,,,1.8,1.8,,,,,1,1,,,1,,,
+12/11/2015,N3424H,K5DL,KSDL,,,,1.5,,,0.4,,,,,,1.5,7,7,1,1,8,,Rafael Raman,"Practice area, smooth air"
+12/11/2015,N3424H,KSDL,KSDL,,,,1.6,,,,,,,,,1.6,6,6,,,6,,Mei Whitfield,
+12/11/2015,N3424H,KSDL,KSDL,,,,1.0,,,,,,,0.4,,1.0,8,8,,,8,,Rafael Raman,Short and soft field landings
+12/13/2015,N3424H,KSDL,KSDL,,,,1.4,1.4,,0.7,1.4,,,,,,2,2,1,1,3,,,Short and soft field landings
+12/14/2015,N1770,KSDL,KSDL,,,,1.9,,,1.6,,,,,,1.9,2,2,2,2,4,,Mei Whitfield,Pattern work with CFI Marcus Castellano
+12/18/2015,N3424H,KSDL,KSDL,,,,1.1,,,,,,,1.0,,1.1,6,6,,,6,,Mei Whitfield,Flew with Jules Whitfield as safety pilot
+12/19/2015,N3424H,KSDL,KSDL,,,,0.8,0.8,,,0.8,,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Ingrid Brennan"
+12/22/2015,N3424H,KSDL,KSDL,,,,1.5,1.5,,,1.5,,,,,,1,1,,,1,,,Gusty crosswind
+12/22/2015,N3424H,KSDL,KSDL,,,,0.7,0.7,,,0.7,,,,,,4,4,,,4,,,
+12/23/2015,N3424H,KSDL,K5DL,,,,1.1,1.1,,1.0,1.1,,,,,,2,2,1,1,3,,,Engine out practice
+12/23/2015,N1770,KSDL,KSDL,,,,1.1,1.1,,0.4,1.1,,,,,,2,2,1,1,3,,,Engine out practice
+12/24/2015,N1770,KSDL,KSDL,,,,1.8,1.8,,,1.8,,,,,,2,2,,,2,,,Checkout with Kofi Pruitt before rental
+12/31/2015,N1770,KBFI,KSDL,,,,2.2,,,1.6,,2.2,,1.0,,2.2,1,1,1,1,2,,Rafael Raman,Short and soft field landings
+12/31/2015,N3424H,KSDL,KSDL,,,,1.4,1.4,,,1.4,,,,,,3,3,,,3,,,Stage check w/ Rafael Brennan
+01/02/2016,N3424H,KSDL,KSDL,,,,1.4,,,,,,,,,1.4,8,8,,,8,,Rafael Raman,Stage check w/ Theo Castellano
+01/05/2016,N1770,KSDL,KSDL,,,,1.4,,,,,,,,,1.4,2,2,,,2,,Rafael Raman,"Ground reference maneuvers, Jules Lindqvist"
+01/06/2016,N1770,KSDL,KOXR,,,,3.8,3.8,,1.3,3.8,3.8,,,,,,,1,1,1,,,Short and soft field landings
+01/13/2016,N3424H,KSDL,KSDL,,,,1.4,1.4,,0.3,1.4,,,,,,1,1,3,3,4,,,Engine out practice
+01/17/2016,N3424H,KSDL,KSDL,,,,1.5,,,,,,,,,1.5,3,3,,,3,,Rafael Raman,ILS and RNAV approaches
+01/18/2016,N3424H,KOXR,KSDL,,,,2.8,2.8,,2.2,2.8,2.8,,,,,1,1,1,1,2,,,Short and soft field landings
+01/19/2016,N3424H,KSDL,KSDL,,,,0.7,0.7,,0.7,0.7,,,,,,,,1,1,1,,,"Hood work, VOR tracking"
+01/20/2016,N3424H,KSDL,KSDL,,,,1.6,1.6,,,1.6,,,,,,4,4,,,4,,,Pattern work with CFI Amara Halvorsen
+01/20/2016,N3424H,KSDL,KSDL,,,,1.7,1.7,,,1.7,,,,,,1,1,,,1,,,Short and soft field landings
+01/21/2016,N3424H,KSDL,KBFI,,,,2.3,,,,,2.3,,,,2.3,2,2,,,2,,Mei Whitfield,Flew with Marcus Okafor as safety pilot
+01/23/2016,N3424H,KSDL,KSDL,,,,0.8,0.8,,,0.8,,,,,,5,5,,,5,,,Solo pattern work
+01/25/2016,N3424H,KSDL,KSDL,,,,1.3,1.3,,,1.3,,,,,,2,2,,,2,,,Checkout with Theo Whitfield before rental
+01/27/2016,N3424H,KSDL,KSDL,,,,1.2,1.2,,0.7,1.2,,,,,,1,1,1,1,2,,,Gusty crosswind
+01/29/2016,N1770,KSDL,KSDL,,,,1.1,1.1,,,1.1,,,,,,5,5,,,5,,,"Hood work, VOR tracking"
+02/10/2016,N3424H,KSDL,KSDL,,,,1.3,1.3,,,1.3,,,,,,2,2,,,2,,,"Steep turns, slow flight, stalls. Instructor: Kofi Quintero"
+02/10/2016,N3424H,KSMF,KSDL,,,,1.9,1.9,,,1.9,1.9,,,,,1,1,,,1,,,Solo pattern work
+02/11/2016,N3424H,KSNS,KSDL,,,,1.4,1.4,,,1.4,1.4,,,,,2,2,,,2,,,Night currency
+02/14/2016,N3424H,KSDL,KSDL,,,,1.4,1.4,,,1.4,,,,,,3,3,,,3,,,Pattern work with CFI Jules Lindqvist
+02/15/2016,N3424H,KFUL,KSDL,,,,1.4,1.4,,0.8,1.4,1.4,,,,,,,2,2,2,,,"Practice area, smooth air"
+02/16/2016,N1770,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,5,5,,,5,,Rafael Raman,Short and soft field landings
+02/17/2016,N3424H,KSNS,KSDL,,,,3.3,3.3,,,3.3,3.3,,,,,2,2,,,2,,,
+02/21/2016,N3424H,KSDL,KSDL,,,,1.7,,,,,,,,,1.7,1,1,,,1,,Mei Whitfield,Flew with Kofi Mensah as safety pilot
+02/23/2016,N1770,KPHX,KSDL,,,,2.2,,,,,2.2,,0.3,,2.2,2,2,,,2,,Mei Whitfield,ILS and RNAV approaches
+02/26/2016,N1770,KSDL,KSDL,,,,0.9,0.9,,0.7,0.9,,,,,,3,3,1,1,4,,,Flew with Marcus Okafor as safety pilot
+02/29/2016,N3424H,KSDL,KSDL,,,,1.8,,,,,,,,,1.8,6,6,,,6,,Rafael Raman,Gusty crosswind
+03/02/2016,N1770,KSDL,KSDL,,,,1.9,1.9,,,1.9,,,,,,4,4,,,4,,,Flew with Ingrid Abernathy as safety pilot
+03/02/2016,N3424H,KSDL,KOXR,,,,1.9,,,0.9,,1.9,,,,1.9,,,2,2,2,,Mei Whitfield,
+03/06/2016,N3424H,KSDL,KSDL,,,,0.6,0.6,,,0.6,,,,,,7,7,,,7,,,ILS and RNAV approaches
+03/11/2016,N3424H,K5DL,KSMF,,,,2.4,2.4,,,,2.4,,,,,1,1,,,1,,,"Practice area, smooth air"
+03/15/2016,N1770,KSDL,KSNA,,,,2.5,2.5,,,,2.5,,,,,1,1,,,1,,,"Hood work, VOR tracking"
+03/16/2016,N3424H,KSDL,KSDL,,,,1.0,,,,,,,0.9,,1.0,1,1,,,1,4,Mei Whitfield,"Ground reference maneuvers, Marcus Pruitt"
+03/17/2016,N3424H,KSNS,KSDL,,,,1.8,,,,,1.8,,0.4,,1.8,2,2,,,2,1,Mei Whitfield,ILS and RNAV approaches
+03/17/2016,N1770,KSMF,KSDL,,,,2.0,,,,,2.0,,,,2.0,1,1,,,1,,Mei Whitfield,ILS and RNAV approaches
+03/19/2016,N3424H,KSDL,KSDL,,,,0.6,,,,,,,,,0.6,4,4,,,4,,Mei Whitfield,Engine out practice
+03/19/2016,N3424H,KSDL,KSNA,,,,1.4,,,,,1.4,,,,1.4,2,2,,,2,,Mei Whitfield,
+03/19/2016,N1770,KLGB,KSDL,,,,3.6,3.6,,,,3.6,,,,,2,2,,,2,,,Engine out practice
+03/20/2016,N3424H,KSDL,KSDL,,,,1.8,,,,,,,,,1.8,6,6,,,6,,Rafael Raman,
+03/21/2016,N3424H,KSDL,KSDL,,,,0.8,0.8,,0.7,,,,,,,2,2,1,1,3,,,"Practice area, smooth air"
+03/22/2016,N3424H,KBFI,KSDL,,,,2.4,,,,,2.4,,,,2.4,1,1,,,1,,Rafael Raman,
+03/26/2016,N1770,KSDL,KSDL,,,,1.8,1.8,,,,,,,,,2,2,,,2,,,Night currency
+03/27/2016,N1770,KSDL,KSDL,,,,0.9,,,,,,,0.6,,0.9,2,2,,,2,4,Mei Whitfield,Pattern work with CFI Olga Delacroix
+04/01/2016,N1770,KSDL,KSDL,,,,1.0,1.0,,,,,,,,,7,7,,,7,,,"Steep turns, slow flight, stalls. Instructor: Amara Nakashima"
+04/09/2016,N3424H,KSNS,KSDL,,,,2.3,2.3,,,,2.3,0.7,,,,2,2,,,2,1,,ILS and RNAV approaches
+04/10/2016,N1770,KSDL,KPHX,,,,1.5,1.5,,,,1.5,,,,,1,1,,,1,,,"Hood work, VOR tracking"
+04/13/2016,N1770,KSDL,KSMF,,,,1.4,1.4,,,,1.4,,,,,1,1,,,1,,,Checkout with Dana Halvorsen before rental
+04/13/2016,N1770,KSDL,KSDL,,,,1.2,1.2,,,,,,,,,8,8,,,8,,,ILS and RNAV approaches
+04/20/2016,N1770,KSDL,KOXR,,,,1.4,1.4,,,,1.4,,,,,1,1,,,1,,,
+04/26/2016,N3424H,KSDL,KSDL,,,,1.0,1.0,,,,,,,,,1,1,,,1,,,Flew with Lucía Quintero as safety pilot
+05/03/2016,N1770,KSDL,KSDL,,,,1.4,1.4,,,,,,,,,2,2,,,2,,,"Practice area, smooth air"
+05/07/2016,N3424H,KSDL,KSDL,,,,1.1,1.1,,,,,,,,,7,7,,,7,,,"Hood work, VOR tracking"
+05/10/2016,N1770,KSDL,KSDL,,,,0.7,0.7,,,,,,,,,7,7,,,7,,,Night currency
+05/10/2016,N1770,KSDL,KSDL,,,,0.9,0.9,,,,,,,,,7,7,,,7,,,Night currency
+05/10/2016,N3424H,KLGB,KSDL,,,,3.3,,,,,3.3,,0.9,,3.3,1,1,,,1,3,Mei Whitfield,"Ground reference maneuvers, Bjorn Raman"
+05/11/2016,N1770,KSDL,KSDL,,,,1.1,1.1,,,,,,,,,4,4,,,4,,,Night currency
+05/12/2016,N1770,KOXR,KSDL,,,,2.0,2.0,,,,2.0,0.5,,,,1,1,,,1,2,,Gusty crosswind
+05/15/2016,N3424H,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,5,5,,,5,,,ILS and RNAV approaches
+05/16/2016,N3424H,KSDL,KSDL,,,,1.5,1.5,,0.8,,,,,,,,,1,1,1,,,Pattern work with CFI Dana Quintero
+05/17/2016,N3424H,KSDL,KSDL,,,,1.2,1.2,,,,,,,,,6,6,,,6,,,Night currency
+05/20/2016,N3424H,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,7,7,,,7,,,"Hood work, VOR tracking"
+05/20/2016,N1770,KSDL,KSDL,,,,0.7,,,,,,,,,0.7,4,4,,,4,,Mei Whitfield,Engine out practice
+05/21/2016,N1770,KOXR,KSDL,,,,1.6,1.6,,,,1.6,,,,,1,1,,,1,,,Stage check w/ Bjorn Nakashima
+05/24/2016,N1770,KSDL,KPHX,,,,3.7,3.7,,0.8,,3.7,,,,,1,1,1,1,2,,,"Practice area, smooth air"
+05/27/2016,N3424H,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,4,4,,,4,,,Engine out practice
+05/30/2016,N1770,KSDL,KSDL,,,,1.4,1.4,,,,,,,,,8,8,,,8,,,Night currency
+06/04/2016,N3424H,KOXR,KSDL,,,,2.3,,,,,2.3,,,,2.3,1,1,,,1,,Mei Whitfield,"Steep turns, slow flight, stalls. Instructor: Dana Abernathy"
+06/05/2016,N3424H,KSDL,KSDL,,,,0.9,0.9,,,,,,,,,8,8,,,8,,,Checkout with Bjorn Voss before rental
+06/07/2016,N3424H,KSDL,KSDL,,,,1.0,1.0,,,,,,,,,6,6,,,6,,,
+06/08/2016,N3424H,KSDL,KSDL,,,,0.9,0.9,,,,,,,,,8,8,,,8,,,"Practice area, smooth air"
+06/09/2016,N1770,KSDL,KSNS,,,,3.2,3.2,,,,3.2,,,,,2,2,,,2,,,Night currency
+06/12/2016,N3424H,KSDL,KSDL,,,,0.6,0.6,,,,,,,,,4,4,,,4,,,Night currency
+06/14/2016,N3424H,KSDL,KSDL,,,,1.8,,,,,,,,,1.8,5,5,,,5,,Rafael Raman,Engine out practice
+06/20/2016,N1770,KSDL,KSDL,,,,1.0,,,,,,,,,1.0,5,5,,,5,,Rafael Raman,"Hood work, VOR tracking"
+06/21/2016,N1770,KFUL,KSDL,,,,1.9,1.9,,,,1.9,,,,,2,2,,,2,,,
+06/24/2016,N3424H,KPHX,KSDL,,,,1.9,1.9,,,,1.9,,,,,2,2,,,2,,,Engine out practice
+06/25/2016,N1770,KSDL,KSDL,,,,1.3,1.3,,,,,,,,,2,2,,,2,,,"Hood work, VOR tracking"
+06/27/2016,N1770,KSDL,KSDL,,,,1.2,1.2,,,,,,,,,5,5,,,5,,,Gusty crosswind
+06/29/2016,N3424H,KBFI,KSDL,,,,1.9,1.9,,,,1.9,,,,,2,2,,,2,,,Checkout with Tomás Whitfield before rental
+07/01/2016,N3424H,KSDL,KSDL,,,,1.7,,,,,,,0.5,,1.7,1,1,,,1,2,Mei Whitfield,Engine out practice
+07/03/2016,N3424H,KSDL,KOXR,,,,2.6,,,,,2.6,,,,2.6,1,1,,,1,,Mei Whitfield,
+07/03/2016,N1770,KSNA,KSDL,,,,1.9,1.9,,,,1.9,,,,,2,2,,,2,,,
+07/05/2016,N1770,KSDL,KFUL,,,,3.0,3.0,,,,3.0,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Ingrid Delacroix"
+07/10/2016,N3424H,KSDL,KLGB,,,,3.7,3.7,,,,3.7,,,,,1,1,,,1,,,"Practice area, smooth air"
+07/17/2016,N1770,KSDL,KSDL,,,,1.6,1.6,,,,,,,,,8,8,,,8,,,Flew with Tomás Okafor as safety pilot
+07/19/2016,N3424H,KSDL,KOXR,,,,3.6,3.6,,,,3.6,0.3,,,,2,2,,,2,2,,
+07/26/2016,N1770,KSDL,KSDL,,,,1.4,1.4,,,,,0.7,,,,2,2,,,2,1,,Gusty crosswind
+07/27/2016,N1770,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,5,5,,,5,,,"Steep turns, slow flight, stalls. Instructor: Ingrid Castellano"
+07/31/2016,N1770,KSDL,KOXR,,,,1.9,1.9,,,,1.9,,,,,2,2,,,2,,,"Steep turns, slow flight, stalls. Instructor: Olga Quintero"
+08/02/2016,N3424H,KSDL,KSDL,,,,1.0,1.0,,,,,,,,,3,3,,,3,,,
+08/12/2016,N3424H,KSDL,KSDL,,,,0.9,,,,,,,,,0.9,2,2,,,2,,Rafael Raman,Checkout with Olga Brennan before rental
+08/13/2016,N1770,KSDL,KSDL,,,,1.7,1.7,,,,,,,,,4,4,,,4,,,"Hood work, VOR tracking"
+08/13/2016,N1770,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,5,5,,,5,,,Checkout with Rafael Halvorsen before rental
+08/13/2016,N1770,KSDL,KOXR,,,,1.8,1.8,,,,1.8,,,,,1,1,,,1,,,Stage check w/ Olga Pruitt
+08/18/2016,N3424H,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,7,7,,,7,,,Stage check w/ Kofi Whitfield
+08/25/2016,N3424H,KSDL,KSDL,,,,1.3,1.3,,0.4,,,0.2,,,,,,2,2,2,2,,Short and soft field landings
+08/29/2016,N1770,KSDL,KPHX,,,,1.8,1.8,,,,1.8,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Bjorn Castellano"
+09/01/2016,N3424H,KSDL,KSMF,,,,3.2,3.2,,0.8,,3.2,,,,,1,1,1,1,2,,,Stage check w/ Marcus Nakashima
+09/01/2016,N3424H,KSDL,KSDL,,,,1.9,1.9,,,,,,,,,3,3,,,3,,,Flew with Lucía Halvorsen as safety pilot
+09/05/2016,N3424H,KSDL,KSDL,,,,1.9,1.9,,,,,,,,,6,6,,,6,,,Gusty crosswind
+09/09/2016,N1770,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,6,6,,,6,,Mei Whitfield,Stage check w/ Jules Halvorsen
+09/10/2016,N1770,KOXR,KSDL,,,,2.5,,,1.7,,2.5,,0.6,,2.5,,,2,2,2,1,Mei Whitfield,Engine out practice
+09/11/2016,N1770,KSDL,KBFI,,,,3.3,3.3,,,,3.3,0.6,,,,2,2,,,2,2,,"Steep turns, slow flight, stalls. Instructor: Marcus Delacroix"
+09/12/2016,N3424H,KSDL,KSDL,,,,1.8,1.8,,,,,,,,,5,5,,,5,,,
+09/13/2016,N1770,KPHX,KSDL,,,,1.7,1.7,,,,1.7,,,,,1,1,,,1,,,
+09/13/2016,N1770,KSDL,KSDL,,,,1.8,1.8,,,,,,,,,3,3,,,3,,,Gusty crosswind
+09/14/2016,N3424H,KSDL,KSDL,,,,1.5,,,,,,,,,1.5,3,3,,,3,,Mei Whitfield,Gusty crosswind
+09/14/2016,N1770,KSDL,KBFI,,,,3.8,3.8,,,,3.8,,,,,1,1,,,1,,,"Practice area, smooth air"
+09/21/2016,N1770,KSDL,KSMF,,,,3.8,3.8,,,,3.8,,,,,1,1,,,1,,,"Hood work, VOR tracking"
+09/26/2016,N3424H,KSDL,KFUL,,,,3.1,3.1,,,,3.1,,,,,2,2,,,2,,,Night currency
+09/26/2016,N3424H,KSDL,KSDL,,,,1.3,,,,,,,,,1.3,5,5,,,5,,Rafael Raman,Flew with Tomás Nakashima as safety pilot
+10/02/2016,N3424H,KSDL,KSDL,,,,0.9,0.9,,,,,,,,,4,4,,,4,,,Short and soft field landings
+10/07/2016,N1770,KSDL,KSDL,,,,1.7,1.7,,,,,,,,,4,4,,,4,,,
+10/08/2016,N3424H,KSDL,KSDL,,,,0.6,0.6,,,,,,,,,8,8,,,8,,,Flew with Jules Delacroix as safety pilot
+10/10/2016,N1770,KSDL,KSDL,,,,1.8,1.8,,,,,,,,,1,1,,,1,,,
+10/11/2016,N1770,KSDL,KSDL,,,,1.8,1.8,,,,,,,,,8,8,,,8,,,"Ground reference maneuvers, Theo Voss"
+10/13/2016,N3424H,KSDL,KSDL,,,,1.1,,,,,,,,,1.1,1,1,,,1,,Mei Whitfield,Pattern work with CFI Mei Voss
+10/15/2016,N3424H,KSNA,KSDL,,,,2.5,2.5,,,,2.5,,,,,2,2,,,2,,,"Hood work, VOR tracking"
+10/17/2016,N3424H,KSDL,KSDL,,,,0.9,0.9,,,,,,,,,2,2,,,2,,,Engine out practice
+10/18/2016,N3424H,KFUL,KSDL,,,,2.3,2.3,,,,2.3,,,,,1,1,,,1,,,"Ground reference maneuvers, Ingrid Mensah"
+10/18/2016,N3424H,KSDL,KSDL,,,,1.6,1.6,,1.1,,,,,,,5,5,1,1,6,,,
+10/20/2016,N3424H,KOXR,KSDL,,,,1.9,1.9,,,,1.9,,,,,1,1,,,1,,,
+10/20/2016,N3424H,KSDL,KSNS,,,,3.1,3.1,,,,3.1,,,,,1,1,,,1,,,"Ground reference maneuvers, Dana Lindqvist"
+10/22/2016,N3424H,KSDL,KSDL,,,,1.9,,,,,,,,,1.9,6,6,,,6,,Mei Whitfield,"Ground reference maneuvers, Olga Nakashima"
+10/24/2016,N3424H,KSDL,KSDL,,,,0.7,0.7,,,,,,,,,3,3,,,3,,,
+10/26/2016,N1770,KSDL,KSDL,,,,0.7,0.7,,,,,,,,,8,8,,,8,,,"Ground reference maneuvers, Jules Delacroix"
+10/29/2016,N3424H,KSDL,KSDL,,,,0.7,0.7,,,,,,,,,1,1,,,1,,,Checkout with Theo Nakashima before rental
+10/31/2016,N3424H,KSDL,KSDL,,,,0.7,0.7,,,,,,,,,5,5,,,5,,,Flew with Priya Castellano as safety pilot
+11/06/2016,N3424H,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,4,4,,,4,,,Gusty crosswind
+11/10/2016,N1770,KSDL,KSMF,,,,2.6,,,,,2.6,,,,2.6,2,2,,,2,,Rafael Raman,ILS and RNAV approaches
+11/13/2016,N3424H,KSDL,KSDL,,,,1.5,1.5,,0.8,,,,,,,4,4,2,2,6,,,
+11/16/2016,N3424H,KLGB,KSDL,,,,1.3,1.3,,,,1.3,,,,,1,1,,,1,,,Engine out practice
+11/17/2016,N3424H,KSDL,KSMF,,,,2.5,,,,,2.5,,,,2.5,2,2,,,2,,Rafael Raman,Stage check w/ Rafael Abernathy
+11/18/2016,N1770,KSDL,KSNA,,,,2.8,2.8,,,,2.8,,,,,1,1,,,1,,,Engine out practice
+11/18/2016,N1770,K5DL,KSNA,,,,1.6,1.6,,,,1.6,,,,,1,1,,,1,,,
+11/20/2016,N1770,KSDL,KSDL,,,,0.9,0.9,,,,,,,,,2,2,,,2,,,Short and soft field landings
+11/20/2016,N3424H,KSDL,KSMF,,,,1.3,1.3,,0.4,,1.3,,,,,,,1,1,1,,,Pattern work with CFI Theo Delacroix
+11/24/2016,N1770,KSDL,KSDL,,,,0.8,0.8,,,,,,,,,7,7,,,7,,,ILS and RNAV approaches
+11/26/2016,N1770,KSDL,KPHX,,,,2.1,2.1,,,,2.1,0.3,,,,1,1,,,1,1,,Stage check w/ Priya Nakashima
+12/01/2016,N3424H,KSDL,KSNS,,,,2.8,2.8,,2.0,,2.8,,,,,1,1,1,1,2,,,Checkout with Tomás Raman before rental
+12/03/2016,N1770,KSDL,K5NA,,,,3.6,3.6,,,,3.6,,,,,2,2,,,2,,,"Steep turns, slow flight, stalls. Instructor: Kofi Castellano"
+12/03/2016,N3424H,KSDL,KOXR,,,,1.8,1.8,,1.2,,1.8,,,,,,,1,1,1,,,"Ground reference maneuvers, Priya Whitfield"
+12/03/2016,N3424H,KSDL,KSMF,,,,3.0,3.0,,,,3.0,,,,,2,2,,,2,,,Flew with Bjorn Okafor as safety pilot
+12/16/2016,N1770,KSDL,KSDL,,,,1.6,1.6,,,,,,,,,6,6,,,6,,,Stage check w/ Kofi Pruitt
+12/16/2016,N3424H,KSDL,KSDL,,,,1.6,1.6,,,,,,,,,1,1,,,1,,,ILS and RNAV approaches
+12/24/2016,N1770,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,2,2,,,2,,,
+12/30/2016,N3424H,KSDL,KSDL,,,,1.1,1.1,,,,,,,,,6,6,,,6,,,Flew with Priya Okafor as safety pilot
+01/02/2017,N3424H,KSDL,K5DL,,,,0.7,0.7,,,,,,,,,8,8,,,8,,,ILS and RNAV approaches
+01/03/2017,N3424H,KSDL,KSDL,,,,1.2,1.2,,1.0,,,,,,,,,1,1,1,,,Engine out practice
+01/08/2017,N1770,KSNS,KSDL,,,,1.8,,,,,1.8,,0.7,,1.8,2,2,,,2,3,Mei Whitfield,Pattern work with CFI Dana Abernathy
+01/08/2017,N3424H,KSDL,KSDL,,,,1.8,,,,,,,1.0,,1.8,1,1,,,1,3,Mei Whitfield,"Practice area, smooth air"
+01/09/2017,N3424H,KSDL,KSDL,,,,1.0,1.0,,,,,,,,,5,5,,,5,,,Night currency
+01/10/2017,N3424H,KSDL,KFUL,,,,2.8,2.8,,,,2.8,,,,,1,1,,,1,,,Night currency
+01/13/2017,N3424H,KSDL,KSDL,,,,1.0,1.0,,,,,,,,,3,3,,,3,,,
+01/16/2017,N3424H,KSDL,KSMF,,,,1.5,1.5,,,,1.5,0.2,,,,1,1,,,1,1,,Night currency
+01/16/2017,N3424H,KSDL,K5DL,,,,1.3,1.3,,,,,,,,,3,3,,,3,,,Night currency
+01/17/2017,N1770,KSDL,KSDL,,,,0.8,,,,,,,0.8,,0.8,1,1,,,1,1,Mei Whitfield,
+01/17/2017,N3424H,KSDL,KSDL,,,,1.6,1.6,,,,,,,,,7,7,,,7,,,Pattern work with CFI Olga Voss
+01/18/2017,N1770,KSDL,KSDL,,,,0.6,,,,,,,0.6,,0.6,1,1,,,1,3,Rafael Raman,
+01/20/2017,N3424H,KSDL,KSDL,,,,0.6,0.6,,,,,,,,,3,3,,,3,,,"Practice area, smooth air"
+01/20/2017,N1770,KSDL,KSDL,,,,0.8,,,,,,,,,0.8,8,8,,,8,,Rafael Raman,Night currency
+01/20/2017,N1770,KSDL,KSDL,,,,1.7,1.7,,,,,0.6,,,,2,2,,,2,1,,"Ground reference maneuvers, Bjorn Lindqvist"
+01/24/2017,N3424H,KSDL,KSNS,,,,1.3,1.3,,,,1.3,,,,,2,2,,,2,,,Checkout with Mei Voss before rental
+01/25/2017,N3424H,KSDL,KSDL,,,,1.8,1.8,,,,,,,,,8,8,,,8,,,"Ground reference maneuvers, Olga Abernathy"
+01/27/2017,N1770,KSDL,KSDL,,,,1.3,1.3,,,,,,,,,7,7,,,7,,,Short and soft field landings
+01/28/2017,N1770,KBFI,KSDL,,,,3.6,3.6,,,,3.6,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Theo Brennan"
+01/31/2017,N3424H,KSDL,KSDL,,,,1.5,,,,,,,,,1.5,2,2,,,2,,Mei Whitfield,
+02/01/2017,N3424H,KSDL,KSDL,,,,1.2,1.2,,,,,,,,,6,6,,,6,,,
+02/04/2017,N1770,KSDL,KBFI,,,,1.2,1.2,,,,1.2,,,,,1,1,,,1,,,
+02/05/2017,N1770,KSDL,KSDL,,,,0.7,0.7,,,,,,,,,4,4,,,4,,,
+02/06/2017,N1770,KSDL,KSDL,,,,1.1,,,,,,,1.0,,1.1,2,2,,,2,2,Mei Whitfield,Gusty crosswind
+02/07/2017,N1770,KSNS,KSDL,,,,3.0,,,,,3.0,,0.5,,3.0,1,1,,,1,2,Mei Whitfield,
+02/08/2017,N3424H,KSDL,KSDL,,,,1.6,1.6,,,,,,,,,5,5,,,5,,,Checkout with Zoë Lindqvist before rental
+02/10/2017,N1770,KSDL,KSDL,,,,1.3,1.3,,,,,,,,,2,2,,,2,,,"Steep turns, slow flight, stalls. Instructor: Lucía Pruitt"
+02/10/2017,N1770,KSDL,KFUL,,,,2.0,,,,,2.0,,,,2.0,1,1,,,1,,Rafael Raman,
+02/11/2017,N1770,KSDL,KSDL,,,,1.5,1.5,,,,,,,,,6,6,,,6,,,Checkout with Hank Pruitt before rental
+02/12/2017,N1770,KSNA,KSDL,,,,2.6,2.6,,,,2.6,,,,,2,2,,,2,,,
+02/13/2017,N1770,KSDL,KSDL,,,,1.2,1.2,,,,,,,,,2,2,,,2,,,Night currency
+02/13/2017,N3424H,KSDL,KBFI,,,,3.6,3.6,,,,3.6,,,,,1,1,,,1,,,Gusty crosswind
+02/14/2017,N1770,KSDL,KPHX,,,,2.3,,,,,2.3,,,,2.3,2,2,,,2,,Rafael Raman,
+Totals,,,,,,,604.9,301.1,0.0,25.3,99.8,284.9,4.1,49.2,0.0,303.8,,,,,,,,

@@ -1,0 +1,190 @@
+ForeFlight Logbook Import,,,,,,,,,,,,,,,,,,,,,,,,
+
+Aircraft Table,,,,,,,,,,,,,,,,,,,,,,,,
+AircraftID,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,,,,,,,,,,,,,,,,
+N5877,BE36,2002,Beechcraft,A36,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,
+N7594,BE36,2000,Beechcraft,A36,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,
+
+Flights Table,,,,,,,,,,,,,,,,,,,,,,,,
+Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,DualReceived,DayTakeoffs,DayLandingsFullStop,NightTakeoffs,NightLandingsFullStop,AllLandings,Approaches,InstructorName,PilotComments
+2024-11-26,N7594,KRAL,KRAL,,,,0.6,,,,,,,,,0.6,5,5,,,5,,Amara Okafor,Discovery flight with Priya Pruitt
+2024-11-27,N7594,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,5,5,,,5,,Amara Okafor,
+2024-12-09,N7594,KRAL,KRAL,,,,0.7,,,,,,,,,0.7,6,6,,,6,,Amara Okafor,Checkout with Rafael Whitfield before rental
+2024-12-10,N7594,KRAL,KRAL,,,,1.3,,,,,,,,,1.3,1,1,,,1,,Ingrid Lindqvist,
+2024-12-16,N5877,KRAL,KRAL,,,,1.1,,,,,,,,,1.1,5,5,,,5,,Ingrid Lindqvist,Short and soft field landings
+2024-12-24,N5877,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,3,3,,,3,,Amara Okafor,Stage check w/ Rafael Mensah
+2024-12-24,N7594,KRAL,KRAL,,,,0.8,,,,,,,,,0.8,6,6,,,6,,Ingrid Lindqvist,"Practice area, smooth air"
+2024-12-31,N7594,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,2,2,,,2,,Ingrid Lindqvist,
+2025-01-01,N5877,KRAL,KRAL,,,,1.5,,,,,,,,,1.5,6,6,,,6,,Amara Okafor,Stage check w/ Amara Whitfield
+2025-01-01,N7594,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,5,5,,,5,,Amara Okafor,Gusty crosswind
+2025-01-05,N5877,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,6,6,,,6,,Amara Okafor,Night currency
+2025-01-08,N7594,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,3,3,,,3,,Amara Okafor,"Steep turns, slow flight, stalls. Instructor: Marcus Lindqvist"
+2025-01-11,N7594,KRAL,KCMA,,,,2.2,,,,,2.2,,,,2.2,2,2,,,2,,Ingrid Lindqvist,Short and soft field landings
+2025-01-16,N5877,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,5,5,,,5,,Amara Okafor,"Steep turns, slow flight, stalls. Instructor: Jules Delacroix"
+2025-01-19,N7594,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,6,6,,,6,,Ingrid Lindqvist,ILS and RNAV approaches
+2025-01-21,N7594,KRAL,KRAL,,,,0.8,,,,,,,,,0.8,8,8,,,8,,Amara Okafor,Stage check w/ Zoë Brennan
+2025-02-03,N5877,KRAL,KCMA,,,,3.2,,,,,3.2,,1.0,,3.2,1,1,,,1,,Ingrid Lindqvist,"Hood work, VOR tracking"
+2025-02-04,N5877,KRAL,KRAL,,,,1.4,,,,,,,1.2,,1.4,3,3,,,3,,Amara Okafor,"Practice area, smooth air"
+2025-02-09,N5877,KRAL,KFAT,,,,2.7,,,,,2.7,,0.5,,2.7,1,1,,,1,,Amara Okafor,
+2025-02-13,N5877,KRAL,KRAL,,,,1.6,,,,,,,,,1.6,2,2,,,2,,Amara Okafor,
+2025-02-15,N5877,KRAL,KRAL,,,,1.8,,,,,,,,,1.8,5,5,,,5,,Amara Okafor,
+2025-02-23,N7594,KRAL,KRAL,,,,1.2,,,,,,,0.9,,1.2,8,8,,,8,,Amara Okafor,Stage check w/ Priya Mensah
+2025-02-25,N5877,KRAL,KSQL,,,,2.2,,,,,2.2,,,,2.2,2,2,,,2,,Amara Okafor,
+2025-02-26,N5877,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,4,4,,,4,,Ingrid Lindqvist,
+2025-02-28,N7594,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,2,2,,,2,,Ingrid Lindqvist,Flew with Bjorn Mensah as safety pilot
+2025-03-05,N7594,KRAL,KRAL,,,,0.8,,,,,,,,,0.8,2,2,,,2,,Ingrid Lindqvist,Stage check w/ Priya Okafor
+2025-03-07,N7594,KCMA,KRAL,,,,2.6,,,,,2.6,,,,2.6,2,2,,,2,,Amara Okafor,"Ground reference maneuvers, Bjorn Mensah"
+2025-03-07,N7594,KRAL,KRAL,,,,1.5,,,,,,,,,1.5,5,5,,,5,,Ingrid Lindqvist,ILS and RNAV approaches
+2025-03-07,N5877,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,6,6,,,6,,Amara Okafor,ILS and RNAV approaches
+2025-03-12,N7594,KRAL,KRAL,,,,1.6,,,,,,,,,1.6,1,1,,,1,,Ingrid Lindqvist,"Practice area, smooth air"
+2025-03-21,N7594,KRAL,KRAL,,,,1.0,,,,,,,0.2,,1.0,3,3,,,3,,Amara Okafor,Gusty crosswind
+2025-03-23,N5877,KRAL,KSEE,,,,2.3,,,,,2.3,,0.6,,2.3,2,2,,,2,,Amara Okafor,Stage check w/ Marcus Raman
+2025-03-25,N5877,KRAL,KRAL,,,,0.7,,,,,,,0.6,,0.7,7,7,,,7,,Ingrid Lindqvist,
+2025-03-29,N7594,KRAL,KRAL,,,,1.3,,,,,,,0.3,,1.3,8,8,,,8,,Ingrid Lindqvist,Checkout with Marcus Delacroix before rental
+2025-04-03,N7594,KRAL,KRAL,,,,0.7,,,,,,,0.7,,0.7,3,3,,,3,,Ingrid Lindqvist,"Practice area, smooth air"
+2025-04-08,N5877,KCMA,KRAL,,,,1.5,,,,,1.5,,,,1.5,1,1,,,1,,Amara Okafor,ILS and RNAV approaches
+2025-04-13,N5877,KRAL,KRAL,,,,1.2,,,,,,,0.5,,1.2,7,7,,,7,,Ingrid Lindqvist,Gusty crosswind
+2025-04-20,N5877,KRAL,KRAL,,,,1.9,,,,,,,1.1,,1.9,8,8,,,8,,Amara Okafor,ILS and RNAV approaches
+2025-04-21,N5877,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,7,7,,,7,,Ingrid Lindqvist,Checkout with Olga Delacroix before rental
+2025-04-22,N7594,KRAL,KRAL,,,,0.7,,,,,,,,,0.7,4,4,,,4,,Ingrid Lindqvist,ILS and RNAV approaches
+2025-04-23,N5877,KRAL,KRAL,,,,0.8,,,,,,,0.8,,0.8,2,2,,,2,,Ingrid Lindqvist,Engine out practice
+2025-04-26,N7594,KRAL,KRAL,,,,1.7,,,,,,,,,1.7,6,6,,,6,,Amara Okafor,Flew with Ingrid Pruitt as safety pilot
+2025-04-29,N5877,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,1,1,,,1,,Ingrid Lindqvist,ILS and RNAV approaches
+2025-05-01,N7594,KRAL,KRAL,,,,0.7,,,,,,,,,0.7,2,2,,,2,,Amara Okafor,Stage check w/ Amara Pruitt
+2025-05-02,N5877,KRAL,KRAL,,,,1.7,,,,,,,,,1.7,6,6,,,6,,Ingrid Lindqvist,
+2025-05-06,N7594,KSQL,KRAL,,,,3.8,,,2.6,,3.8,,0.9,,3.8,1,1,1,1,2,,Amara Okafor,ILS and RNAV approaches
+2025-05-08,N7594,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,6,6,,,6,,Ingrid Lindqvist,Stage check w/ Olga Okafor
+2025-05-14,N7594,KRAL,KRAL,,,,1.5,,,,,,,,,1.5,3,3,,,3,,Amara Okafor,Flew with Priya Nakashima as safety pilot
+2025-05-18,N5877,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,3,3,,,3,,Amara Okafor,Stage check w/ Rafael Halvorsen
+2025-05-23,N7594,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,2,2,,,2,,Amara Okafor,
+2025-05-23,N7594,KRAL,KRAL,,,,1.8,,,,,,,,,1.8,4,4,,,4,,Amara Okafor,Night currency
+2025-05-28,N5877,KRAL,KRAL,,,,1.6,,,,,,,,,1.6,1,1,,,1,,Amara Okafor,Flew with Ingrid Nakashima as safety pilot
+2025-05-29,N7594,KRAL,KRAL,,,,0.8,,,,,,,,,0.8,3,3,,,3,,Amara Okafor,
+2025-06-05,N7594,KRAL,KRAL,,,,0.9,,,,,,,0.9,,0.9,8,8,,,8,,Amara Okafor,Night currency
+2025-06-06,N7594,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,8,8,,,8,,Amara Okafor,
+2025-06-08,N7594,KRAL,KRAL,,,,1.1,,,,,,,0.8,,1.1,5,5,,,5,,Ingrid Lindqvist,"Steep turns, slow flight, stalls. Instructor: Theo Voss"
+2025-06-21,N7594,KRAL,KRAL,,,,0.7,,,,,,,,,0.7,5,5,,,5,,Ingrid Lindqvist,Stage check w/ Kofi Lindqvist
+2025-07-13,N7594,KRAL,KRAL,,,,0.8,,,,,,,,,0.8,4,4,,,4,,Ingrid Lindqvist,
+2025-07-15,N7594,KRAL,KFAT,,,,2.2,,,0.7,,2.2,,0.3,,2.2,1,1,1,1,2,,Amara Okafor,Short and soft field landings
+2025-07-20,N7594,KRAL,KRAL,,,,0.8,,,,,,,,,0.8,1,1,,,1,,Amara Okafor,Stage check w/ Dana Lindqvist
+2025-07-22,N5877,KRAL,KRAL,,,,1.3,,,,,,,,,1.3,2,2,,,2,,Amara Okafor,Checkout with Hank Lindqvist before rental
+2025-07-23,N5877,KRAL,KPHX,,,,1.4,,,,,1.4,,,,1.4,1,1,,,1,,Ingrid Lindqvist,Night currency
+2025-07-27,N7594,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,2,2,,,2,,Amara Okafor,ILS and RNAV approaches
+2025-07-28,N5877,KRAL,KRAL,,,,0.7,0.7,,,0.7,,,,,,6,6,,,6,,,"Practice area, smooth air"
+2025-07-29,N7594,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,6,6,,,6,,Ingrid Lindqvist,Short and soft field landings
+2025-08-01,N7594,KPHX,KRAL,,,,3.8,3.8,,,3.8,3.8,,,,,1,1,,,1,,,Short and soft field landings
+2025-08-02,N7594,KRAL,KFAT,,,,3.5,,,,,3.5,,0.6,,3.5,2,2,,,2,,Amara Okafor,"Practice area, smooth air"
+2025-08-10,N5877,KSQL,KRAL,,,,1.9,1.9,,,1.9,1.9,,,,,2,2,,,2,,,Gusty crosswind
+2025-08-12,N5877,KRAL,KRAL,,,,1.1,1.1,,,1.1,,,,,,5,5,,,5,,,Stage check w/ Bjorn Okafor
+2025-08-23,N5877,KRAL,KSQL,,,,2.9,2.9,,,2.9,2.9,,,,,2,2,,,2,,,Engine out practice
+2025-08-25,N7594,KRAL,KRAL,,,,1.0,1.0,,,1.0,,,,,,1,1,,,1,,,Stage check w/ Amara Mensah
+2025-08-25,N5877,KPHX,KRAL,,,,1.3,,,1.1,,1.3,,,,1.3,1,1,1,1,2,,Ingrid Lindqvist,Short and soft field landings
+2025-08-27,N7594,KRAL,KRAL,,,,1.3,1.3,,,1.3,,,,,,7,7,,,7,,,Flew with Mei Delacroix as safety pilot
+2025-08-31,N5877,KRAL,KAPA,,,,1.9,1.9,,,1.9,1.9,,,,,2,2,,,2,,,"Hood work, VOR tracking"
+2025-09-03,N7594,KPHX,KRAL,,,,1.6,,,,,1.6,,,,1.6,2,2,,,2,,Ingrid Lindqvist,ILS and RNAV approaches
+2025-09-05,N7594,KRAL,KRAL,,,,1.5,1.5,,,1.5,,,,,,3,3,,,3,,,ILS and RNAV approaches
+2025-09-10,N5877,KRAL,KRAL,,,,0.6,,,,,,,,,0.6,3,3,,,3,,Ingrid Lindqvist,Stage check w/ Priya Lindqvist
+2025-09-15,N7594,KRAL,KRAL,,,,1.3,1.3,,,1.3,,,,,,2,2,,,2,,,Solo pattern work
+2025-09-15,N7594,KRAL,KRAL,,,,0.8,0.8,,,0.8,,,,,,3,3,,,3,,,Short and soft field landings
+2025-09-16,N5877,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,4,4,,,4,,Amara Okafor,ILS and RNAV approaches
+2025-09-19,N5877,KMYF,KRAL,,,,1.5,1.5,,,1.5,1.5,,,,,1,1,,,1,,,Engine out practice
+2025-09-21,N7594,KAPA,KRAL,,,,1.3,1.3,,,1.3,1.3,,,,,2,2,,,2,,,"Hood work, VOR tracking"
+2025-09-26,N7594,KRAL,KRAL,,,,1.4,1.4,,,1.4,,,,,,4,4,,,4,,,Solo pattern work
+2025-09-27,N5877,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,6,6,,,6,,Ingrid Lindqvist,Flew with Jules Castellano as safety pilot
+2025-10-09,N5877,KRAL,KRAL,,,,0.7,0.7,,,0.7,,,,,,2,2,,,2,,,"Practice area, smooth air"
+2025-10-13,N5877,KRAL,KRAL,,,,1.7,1.7,,,1.7,,,,,,3,3,,,3,,,Flew with Olga Delacroix as safety pilot
+2025-10-15,N7594,KRAL,KRAL,,,,1.7,1.7,,,1.7,,,,,,2,2,,,2,,,Gusty crosswind
+2025-10-16,N7594,KRAL,KPHX,,,,1.9,,,0.5,,1.9,,0.5,,1.9,,,2,2,2,,Amara Okafor,ILS and RNAV approaches
+2025-10-19,N5877,KRAL,KRAL,,,,1.1,1.1,,,1.1,,,,,,7,7,,,7,,,
+
+2025-10-20,N5877,KRAL,KRAL,,,,1.1,,,,,,,1.1,,1.1,3,3,,,3,,Amara Okafor,"Hood work, VOR tracking"
+2025-10-22,N5877,KPHX,KRAL,,,,2.6,,,,,2.6,,,,2.6,1,1,,,1,,Amara Okafor,Flew with Olga Raman as safety pilot
+2025-10-23,N7594,KRAL,KRAL,,,,1.0,1.0,,,1.0,,,,,,8,8,,,8,,,Solo pattern work
+2025-10-27,N7594,KRAL,KMYF,,,,3.3,3.3,,,3.3,3.3,,,,,1,1,,,1,,,
+2025-10-28,N5877,KRAL,KSEE,,,,1.6,1.6,,,1.6,1.6,,,,,1,1,,,1,,,"Ground reference maneuvers, Zoë Whitfield"
+2025-10-30,N7594,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,8,8,,,8,,Amara Okafor,"Steep turns, slow flight, stalls. Instructor: Ingrid Halvorsen"
+2025-10-31,N5877,KSEE,KRAL,,,,2.0,2.0,,,2.0,2.0,,,,,2,2,,,2,,,ILS and RNAV approaches
+2025-11-01,N5877,KRAL,KRAL,,,,0.9,0.9,,,0.9,,,,,,5,5,,,5,,,Checkout with Zoë Abernathy before rental
+2025-11-06,N7594,KMYF,KRAL,,,,1.9,1.9,,,1.9,1.9,,,,,2,2,,,2,,,Gusty crosswind
+2025-11-08,N7594,KSQL,KRAL,,,,3.6,,,,,3.6,,,,3.6,1,1,,,1,,Amara Okafor,"Hood work, VOR tracking"
+2025-11-13,N7594,KFAT,KRAL,,,,1.8,,,,,1.8,,,,1.8,1,1,,,1,,Ingrid Lindqvist,"Steep turns, slow flight, stalls. Instructor: Tomás Castellano"
+2025-11-16,N7594,KRAL,KRAL,,,,1.5,1.5,,,1.5,,,,,,3,3,,,3,,,
+2025-11-27,N7594,KRAL,KAPA,,,,2.9,2.9,,,2.9,2.9,,,,,1,1,,,1,,,Engine out practice
+2025-11-30,N5877,KRAL,KRAL,,,,0.8,0.8,,,0.8,,,,,,5,5,,,5,,,"Steep turns, slow flight, stalls. Instructor: Dana Lindqvist"
+2025-12-13,N5877,KPHX,KRAL,,,,3.5,3.5,,,3.5,3.5,,,,,2,2,,,2,,,"Practice area, smooth air"
+2025-12-16,N5877,KRAL,KRAL,,,,0.9,0.9,,,0.9,,,,,,6,6,,,6,,,Checkout with Zoë Raman before rental
+2025-12-19,N7594,KRAL,KRAL,,,,0.7,0.7,,,0.7,,,,,,3,3,,,3,,,Short and soft field landings
+2025-12-20,N5877,KRAL,KMYF,,,,3.7,3.7,,,,3.7,,,,,1,1,,,1,,,"Practice area, smooth air"
+2025-12-21,N5877,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,5,5,,,5,,,"Ground reference maneuvers, Rafael Mensah"
+2025-12-22,N5877,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,6,6,,,6,,,
+2025-12-22,N5877,KRAL,KRAL,,,,1.4,1.4,,,,,,,,,6,6,,,6,,,Stage check w/ Tomás Whitfield
+2025-12-25,N5877,KPHX,KRAL,,,,1.5,1.5,,,,1.5,,,,,1,1,,,1,,,
+2026-01-06,N5877,KRAL,KRAL,,,,0.7,,,,,,,,,0.7,1,1,,,1,,Amara Okafor,Gusty crosswind
+2026-01-09,N5877,KRAL,KRAL,,,,0.7,0.7,,,,,0.7,,,,2,2,,,2,1,,"Steep turns, slow flight, stalls. Instructor: Rafael Castellano"
+2026-01-12,N5877,KRAL,KRAL,,,,1.9,1.9,,,,,,,,,7,7,,,7,,,
+2026-01-16,N5877,KRAL,KRAL,,,,1.1,1.1,,,,,,,,,3,3,,,3,,,Night currency
+2026-01-17,N5877,KRAL,KRAL,,,,1.5,1.5,,,,,,,,,4,4,,,4,,,Night currency
+2026-01-18,N5877,KAPA,KRAL,,,,1.3,1.3,,,,1.3,,,,,1,1,,,1,,,Night currency
+2026-01-19,N5877,KRAL,KRAL,,,,1.5,1.5,,,,,,,,,1,1,,,1,,,Gusty crosswind
+2026-01-20,N5877,KFAT,KRAL,,,,3.3,3.3,,,,3.3,,,,,2,2,,,2,,,Night currency
+2026-01-20,N5877,KRAL,KCMA,,,,2.8,,,,,2.8,,,,2.8,2,2,,,2,,Ingrid Lindqvist,Gusty crosswind
+2026-01-22,N7594,KRAL,KPHX,,,,1.8,,,,,1.8,,,,1.8,1,1,,,1,,Ingrid Lindqvist,
+2026-01-23,N7594,KRAL,KRAL,,,,0.8,,,,,,,0.8,,0.8,2,2,,,2,4,Ingrid Lindqvist,Stage check w/ Zoë Whitfield
+2026-01-24,N7594,KRAL,KRAL,,,,1.4,,,,,,,1.0,,1.4,2,2,,,2,2,Ingrid Lindqvist,"Hood work, VOR tracking"
+2026-02-09,N5877,KRAL,KRAL,,,,1.9,1.9,,1.9,,,,,,,,,3,3,3,,,"Hood work, VOR tracking"
+2026-02-12,N7594,KRAL,KSQL,,,,2.0,2.0,,,,2.0,,,,,2,2,,,2,,,"Ground reference maneuvers, Theo Quintero"
+2026-02-14,N7594,KRAL,KFAT,,,,3.1,3.1,,1.8,,3.1,,,,,,,2,2,2,,,Short and soft field landings
+2026-02-16,N5877,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,6,6,,,6,,Amara Okafor,"Practice area, smooth air"
+2026-02-18,N7594,KCMA,KRAL,,,,1.6,,,,,1.6,,1.1,,1.6,1,1,,,1,1,Ingrid Lindqvist,Stage check w/ Marcus Quintero
+2026-02-20,N5877,KAPA,KRAL,,,,3.0,,,1.7,,3.0,,,,3.0,,,2,2,2,,Amara Okafor,Pattern work with CFI Dana Halvorsen
+2026-02-20,N7594,KMYF,KRAL,,,,1.2,1.2,,,,1.2,,,,,1,1,,,1,,,"Ground reference maneuvers, Tomás Halvorsen"
+2026-02-22,N5877,KRAL,KSQL,,,,1.9,1.9,,,,1.9,,,,,2,2,,,2,,,
+2026-02-25,N5877,KRAL,KRAL,,,,1.7,1.7,,,,,,,,,1,1,,,1,,,Stage check w/ Amara Castellano
+2026-03-05,N7594,KRAL,KCMA,,,,1.4,,,,,1.4,,,,1.4,2,2,,,2,,Ingrid Lindqvist,"Ground reference maneuvers, Marcus Delacroix"
+2026-03-06,N5877,KMYF,KRAL,,,,3.5,,,,,3.5,,1.1,,3.5,1,1,,,1,3,Amara Okafor,"Hood work, VOR tracking"
+2026-03-07,N7594,KRAL,KSEE,,,,3.0,3.0,,,,3.0,,,,,1,1,,,1,,,Stage check w/ Jules Whitfield
+2026-03-07,N5877,KRAL,KSEE,,,,3.7,,,,,3.7,,,,3.7,2,2,,,2,,Ingrid Lindqvist,
+2026-03-12,N7594,KRAL,KSEE,,,,1.4,,,,,1.4,,,,1.4,1,1,,,1,,Ingrid Lindqvist,Stage check w/ Mei Raman
+2026-03-12,N7594,KRAL,KRAL,,,,1.0,1.0,,0.3,,,,,,,4,4,2,2,6,,,"Ground reference maneuvers, Ingrid Okafor"
+2026-03-13,N5877,KRAL,KRAL,,,,1.3,,,,,,,0.6,,1.3,2,2,,,2,1,Amara Okafor,Gusty crosswind
+
+2026-03-20,N7594,KRAL,KRAL,,,,1.5,,,,,,,,,1.5,4,4,,,4,,Ingrid Lindqvist,Engine out practice
+2026-03-21,N5877,KRAL,KAPA,,,,1.6,1.6,,,,1.6,,,,,1,1,,,1,,,ILS and RNAV approaches
+2026-03-21,N7594,KRAL,KRAL,,,,0.8,0.8,,0.5,,,,,,,5,5,2,2,7,,,
+2026-03-23,N5877,KFAT,KRAL,,,,2.4,2.4,,,,2.4,,,,,2,2,,,2,,,Checkout with Theo Nakashima before rental
+2026-03-24,N5877,KSEE,KRAL,,,,2.1,2.1,,,,2.1,,,,,1,1,,,1,,,Pattern work with CFI Lucía Abernathy
+2026-04-03,N5877,KRAL,KRAL,,,,1.7,,,1.5,,,,,,1.7,7,7,1,1,8,,Ingrid Lindqvist,Checkout with Hank Lindqvist before rental
+2026-04-04,N5877,KRAL,KRAL,,,,0.7,,,,,,,,,0.7,7,7,,,7,,Ingrid Lindqvist,
+2026-04-05,N7594,KRAL,KSQL,,,,1.6,1.6,,,,1.6,,,,,2,2,,,2,,,Flew with Bjorn Okafor as safety pilot
+2026-04-08,N5877,KRAL,KFAT,,,,2.4,2.4,,,,2.4,,,,,1,1,,,1,,,ILS and RNAV approaches
+2026-04-10,N5877,KRAL,KRAL,,,,1.9,1.9,,1.8,,,,,,,3,3,2,2,5,,,
+2026-04-12,N7594,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,5,5,,,5,,,"Steep turns, slow flight, stalls. Instructor: Tomás Whitfield"
+2026-04-16,N7594,KRAL,KRAL,,,,0.8,0.8,,,,,,,,,3,3,,,3,,,Engine out practice
+2026-04-16,N7594,KRAL,KCMA,,,,1.7,,,,,1.7,,,,1.7,1,1,,,1,,Amara Okafor,
+2026-04-18,N5877,KAPA,KRAL,,,,2.7,2.7,,,,2.7,,,,,2,2,,,2,,,Flew with Zoë Pruitt as safety pilot
+2026-04-19,N5877,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,7,7,,,7,,,Gusty crosswind
+2026-04-19,N7594,KRAL,KRAL,,,,1.7,,,,,,,0.8,,1.7,1,1,,,1,1,Amara Okafor,Flew with Tomás Delacroix as safety pilot
+2026-04-23,N7594,KSEE,KRAL,,,,2.3,2.3,,,,2.3,,,,,1,1,,,1,,,
+2026-04-28,N5877,KRAL,KPHX,,,,2.8,,,,,2.8,,,,2.8,2,2,,,2,,Amara Okafor,Short and soft field landings
+2026-04-29,N7594,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,3,3,,,3,,Amara Okafor,Stage check w/ Dana Quintero
+2026-04-30,N5877,KRAL,KMYF,,,,1.6,1.6,,,,1.6,,,,,2,2,,,2,,,"Ground reference maneuvers, Tomás Lindqvist"
+2026-05-05,N7594,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,4,4,,,4,,,Checkout with Marcus Pruitt before rental
+2026-05-09,N7594,KRAL,KRAL,,,,0.7,0.7,,,,,,,,,4,4,,,4,,,"Hood work, VOR tracking"
+
+2026-05-10,N7594,KRAL,KRAL,,,,1.6,1.6,,,,,,,,,6,6,,,6,,,"Practice area, smooth air"
+2026-05-17,N7594,KRAL,KRAL,,,,1.8,1.8,,,,,,,,,2,2,,,2,,,Short and soft field landings
+2026-05-22,N7594,KRAL,KRAL,,,,0.8,0.8,,,,,,,,,4,4,,,4,,,Gusty crosswind
+2026-05-25,N7594,KRAL,KAPA,,,,2.2,,,,,2.2,,,,2.2,2,2,,,2,,Ingrid Lindqvist,
+2026-05-30,N5877,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,2,2,,,2,,,Gusty crosswind
+2026-06-02,N5877,KSQL,KRAL,,,,2.6,,,,,2.6,,,,2.6,2,2,,,2,,Amara Okafor,"Steep turns, slow flight, stalls. Instructor: Marcus Okafor"
+2026-06-03,N7594,KPHX,KRAL,,,,2.4,2.4,,,,2.4,,,,,1,1,,,1,,,Checkout with Kofi Voss before rental
+2026-06-04,N7594,KRAL,KRAL,,,,0.9,0.9,,,,,,,,,3,3,,,3,,,"Steep turns, slow flight, stalls. Instructor: Amara Brennan"
+2026-06-10,N7594,KRAL,KRAL,,,,0.7,0.7,,0.4,,,0.5,,,,,,1,1,1,2,,Flew with Tomás Voss as safety pilot
+2026-06-11,N7594,KRAL,KRAL,,,,0.9,0.9,,0.8,,,,,,,4,4,2,2,6,,,Short and soft field landings
+2026-06-12,N5877,KRAL,KCMA,,,,2.3,2.3,,,,2.3,,,,,1,1,,,1,,,
+2026-06-12,N5877,KRAL,KRAL,,,,0.8,0.8,,,,,,,,,6,6,,,6,,,
+2026-06-13,N5877,KRAL,KMYF,,,,3.2,3.2,,,,3.2,,,,,2,2,,,2,,,"Hood work, VOR tracking"
+2026-06-13,N7594,KRAL,KRAL,,,,1.6,1.6,,,,,,,,,7,7,,,7,,,"Ground reference maneuvers, Hank Pruitt"
+2026-06-27,N5877,KRAL,KRAL,,,,1.8,1.8,,,,,,,,,7,7,,,7,,,ILS and RNAV approaches
+2026-07-03,N7594,KRAL,KMYF,,,,1.8,1.8,,,,1.8,,,,,2,2,,,2,,,Checkout with Bjorn Castellano before rental
+PAGE TOTAL,,,,,,,278.9,131.0,0.0,15.6,48.6,144.8,1.2,18.9,0.0,147.9,,,,,,,,

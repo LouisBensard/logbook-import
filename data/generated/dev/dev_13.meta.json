@@ -1,0 +1,21 @@
+{
+  "file": "dev_13.txt",
+  "split": "dev",
+  "source": "logten",
+  "traps": [
+    "no_header",
+    "extra_columns"
+  ],
+  "trap_details": {
+    "extra_columns": [
+      "Hobbs In",
+      "Flight Review"
+    ]
+  },
+  "n_flights": 286,
+  "rows_written": 286,
+  "encoding": "utf-16",
+  "delimiter": "\t",
+  "date_format": "%m/%d/%Y",
+  "airport_style": "icao"
+}

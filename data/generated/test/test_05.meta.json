@@ -1,0 +1,26 @@
+{
+  "file": "test_05.csv",
+  "split": "test",
+  "source": "myflightbook",
+  "traps": [
+    "no_header",
+    "route_combined",
+    "blank_rows",
+    "extra_columns"
+  ],
+  "trap_details": {
+    "extra_columns": [
+      "Tach",
+      "Instructor",
+      "Custom: Endorsement"
+    ],
+    "blank_rows_added": 4,
+    "route_variant": "column"
+  },
+  "n_flights": 242,
+  "rows_written": 246,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%-m/%-d/%Y",
+  "airport_style": "icao"
+}

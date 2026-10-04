@@ -1,0 +1,18 @@
+{
+  "file": "dev_11.xlsx",
+  "split": "dev",
+  "source": "handtyped",
+  "traps": [
+    "hhmm_hours",
+    "duplicates"
+  ],
+  "trap_details": {
+    "duplicates_added": 2
+  },
+  "n_flights": 149,
+  "rows_written": 152,
+  "encoding": "xlsx",
+  "delimiter": null,
+  "date_format": "%-m/%-d/%y",
+  "airport_style": "mixed"
+}

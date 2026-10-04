@@ -1,0 +1,379 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2021-08-05,DA40,N2306S,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,Discovery flight with Theo Delacroix
+2021-08-06,DA40,N2306S,KLAX,KLAX,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2021-08-09,DA40,N2306S,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2021-08-10,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,3,0,0,ILS and RNAV approaches
+2021-08-25,DA40,N2306S,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Castellano"
+2021-08-25,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Olga Abernathy
+2021-08-28,DA40,N2306S,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Amara Mensah"
+2021-08-29,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,2,0,0,"Hood work, VOR tracking"
+2021-09-04,DA40,N2306S,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2021-09-16,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.6,8,0,0,
+2021-09-24,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2021-09-30,DA40,N2306S,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Kofi Lindqvist"
+2021-10-08,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Bjorn Brennan before rental
+2021-10-10,DA40,N2306S,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Zoë Okafor before rental
+2021-10-10,DA40,N2306S,KLAX,KLAX,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2021-10-12,DA40,N6460X,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2021-10-15,DA40,N2306S,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2021-10-17,DA40,N2306S,KLAX,KOXR,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.7,1,0,0,Engine out practice
+2021-10-18,DA40,N2306S,KOXR,KLAX,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Mensah"
+2021-10-22,DA40,N2306S,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.5,1,0,0,Gusty crosswind
+2021-10-23,DA40,N2306S,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.2,6,0,0,Checkout with Theo Lindqvist before rental
+2021-10-23,DA40,N2306S,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Theo Whitfield"
+2021-10-25,DA40,N2306S,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,4,0,0,
+2021-10-28,DA40,N6460X,KSFO,KLAX,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,Pattern work with CFI Priya Halvorsen
+2021-10-28,DA40,N6460X,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2021-11-06,DA40,N2306S,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,6,0,0,Gusty crosswind
+2021-11-11,DA40,N6460X,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2021-11-12,DA40,N6460X,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2021-11-14,DA40,N2306S,KLAX,KSDL,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,2,0,0,Stage check w/ Dana Castellano
+2021-11-15,DA40,N6460X,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2021-11-18,DA40,N6460X,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Theo Halvorsen before rental
+2021-11-26,DA40,N6460X,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.5,8,0,0,"Ground reference maneuvers, Rafael Castellano"
+2021-12-03,DA40,N2306S,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.3,5,0,0,
+2021-12-03,DA40,N6460X,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Jules Halvorsen"
+2021-12-03,DA40,N2306S,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.5,3,0,0,ILS and RNAV approaches
+2021-12-04,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Rafael Halvorsen before rental
+2021-12-19,DA40,N2306S,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.3,3,0,0,Flew with Olga Voss as safety pilot
+2021-12-21,DA40,N6460X,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2021-12-24,DA40,N6460X,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1.1,2,0,0,"Hood work, VOR tracking"
+2022-01-07,DA40,N2306S,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2022-01-08,DA40,N2306S,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2022-01-16,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2022-01-20,DA40,N2306S,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,3,0,0,"Hood work, VOR tracking"
+2022-01-23,DA40,N6460X,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Okafor"
+2022-01-25,DA40,N2306S,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.3,5,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Lindqvist"
+2022-02-07,DA40,N2306S,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2022-02-11,DA40,N6460X,KLAX,KLGB,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.4,1,0,0,Stage check w/ Tomás Voss
+2022-02-12,DA40,N2306S,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Tomás Delacroix
+2022-02-16,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2022-02-25,DA40,N6460X,KLAX,KLAX,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,2,0,0,
+2022-03-01,DA40,N2306S,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.9,2,0,0,Flew with Theo Okafor as safety pilot
+2022-03-02,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.2,8,0,0,Night currency
+2022-03-09,DA40,N6460X,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2022-03-11,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Ingrid Castellano"
+2022-03-14,DA40,N6460X,KLAX,KLAX,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Jules Delacroix
+2022-03-17,DA40,N6460X,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2022-03-21,DA40,N6460X,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2022-03-24,DA40,N6460X,KLAX,KCRQ,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,1,0,0,Pattern work with CFI Tomás Abernathy
+2022-03-26,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.4,6,0,0,Short and soft field landings
+2022-03-31,DA40,N2306S,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2022-03-31,DA40,N6460X,KLAX,KLAX,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,1,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor"
+2022-04-12,DA40,N6460X,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Halvorsen"
+2022-04-13,DA40,N6460X,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2022-04-20,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2022-04-26,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Olga Whitfield before rental
+2022-05-02,DA40,N2306S,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Amara Okafor as safety pilot
+2022-05-02,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2022-05-04,DA40,N6460X,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.5,6,0,0,Engine out practice
+2022-05-09,DA40,N6460X,KTUS,KLAX,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Pattern work with CFI Theo Nakashima
+2022-05-12,DA40,N2306S,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2022-05-12,DA40,N2306S,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2022-05-16,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2022-05-19,DA40,N2306S,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Olga Lindqvist"
+2022-05-28,DA40,N2306S,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Rafael Halvorsen
+2022-05-28,DA40,N6460X,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.6,8,0,0,Engine out practice
+2022-05-28,DA40,N2306S,KLAX,KLAX,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2022-06-13,DA40,N2306S,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.4,5,0,0,
+2022-06-15,DA40,N2306S,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,3,0,0,"Practice area, smooth air"
+2022-06-15,DA40,N2306S,KLAX,KSFO,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.7,2,0,0,
+2022-06-19,DA40,N2306S,KLAX,KLAX,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2022-06-29,DA40,N6460X,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Priya Castellano before rental
+2022-07-06,DA40,N6460X,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2022-07-10,DA40,N2306S,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2022-07-11,DA40,N2306S,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2022-07-12,DA40,N2306S,KLAX,KLGB,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.8,2,0,0,ILS and RNAV approaches
+2022-07-14,DA40,N6460X,KLAX,KLAX,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,3,0,0,ILS and RNAV approaches
+2022-07-17,DA40,N6460X,KLAX,KLAX,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Lindqvist"
+2022-07-19,DA40,N6460X,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2022-07-22,DA40,N2306S,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Priya Voss before rental
+2022-07-23,DA40,N2306S,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.6,6,0,0,
+2022-07-23,DA40,N2306S,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Bjorn Voss as safety pilot
+2022-07-26,DA40,N2306S,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2022-07-29,DA40,N2306S,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.6,3,0,0,Pattern work with CFI Amara Delacroix
+2022-07-30,DA40,N6460X,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,3,0,0,
+2022-08-19,DA40,N6460X,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,6,0,0,Checkout with Zoë Okafor before rental
+2022-08-22,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Dana Halvorsen
+2022-08-24,DA40,N2306S,KLAX,KLAX,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Nakashima"
+2022-08-26,DA40,N6460X,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,1,0,0,
+2022-08-27,DA40,N6460X,KSFO,KLAX,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.9,2,0,0,Short and soft field landings
+2022-08-28,DA40,N2306S,KLAX,KLAX,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2022-09-07,DA40,N2306S,KSFO,KLAX,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,Stage check w/ Dana Pruitt
+2022-09-09,DA40,N2306S,KLAX,KLAX,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.6,7,0,0,"Practice area, smooth air"
+2022-09-14,DA40,N2306S,KPRB,KLAX,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,Pattern work with CFI Mei Halvorsen
+2022-09-15,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2022-09-15,DA40,N6460X,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.7,3,0,0,"Practice area, smooth air"
+2022-09-22,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.6,7,0,0,Checkout with Mei Nakashima before rental
+2022-09-26,DA40,N6460X,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2022-09-29,DA40,N2306S,KLAX,KHIO,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,1,0,0,
+2022-10-03,DA40,N6460X,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.9,3,0,0,"Ground reference maneuvers, Jules Okafor"
+2022-10-06,DA40,N2306S,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2022-10-12,DA40,N2306S,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Rafael Brennan
+2022-10-13,DA40,N2306S,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Priya Pruitt
+2022-10-19,DA40,N6460X,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.2,8,0,0,Flew with Ingrid Delacroix as safety pilot
+2022-10-20,DA40,N2306S,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Amara Lindqvist
+2022-10-21,DA40,N2306S,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.4,7,0,0,Gusty crosswind
+2022-10-21,DA40,N2306S,KLAX,KTUS,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2022-10-25,DA40,N6460X,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Bjorn Quintero
+2022-11-05,DA40,N6460X,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.5,8,0,0,Night currency
+2022-11-09,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2022-11-10,DA40,N2306S,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.4,0.0,0.3,5,2,0,"Ground reference maneuvers, Lucía Brennan"
+2022-11-16,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,8,0,0,Engine out practice
+2022-11-20,DA40,N6460X,KLAX,KLGB,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2022-11-21,DA40,N2306S,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,7,0,0,Pattern work with CFI Dana Castellano
+2022-11-24,DA40,N2306S,KPRB,KLAX,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,2,0,0,Checkout with Jules Abernathy before rental
+2022-11-27,DA40,N6460X,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,4,0,0,Pattern work with CFI Zoë Pruitt
+2022-11-28,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Rafael Quintero
+2022-12-06,DA40,N6460X,KLAX,KCRQ,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,
+2022-12-07,DA40,N6460X,KLAX,KLAX,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Dana Okafor as safety pilot
+2022-12-14,DA40,N6460X,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Theo Castellano"
+2022-12-16,DA40,N6460X,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2022-12-23,DA40,N2306S,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.9,0.0,0.0,7,1,0,
+2023-01-30,DA40,N6460X,KLAX,KSFO,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,2,0,0,
+2023-02-01,DA40,N6460X,KLAX,KLAX,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2023-02-07,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Bjorn Pruitt"
+2023-02-13,DA40,N2306S,KLAX,KLGB,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,1,0,0,Stage check w/ Olga Castellano
+2023-02-18,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2023-02-21,DA40,N2306S,KPRB,KLAX,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Marcus Halvorsen"
+2023-02-28,DA40,N2306S,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Ingrid Brennan"
+2023-03-02,DA40,N6460X,KLAX,KLAX,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Hank Voss
+2023-03-12,DA40,N6460X,KLAX,KLAX,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2023-03-23,DA40,N6460X,KLAX,KTUS,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,Pattern work with CFI Lucía Raman
+2023-03-31,DA40,N2306S,KLAX,KLAX,1.8,1.8,0.0,1.8,0.0,0.8,0.0,0.0,1,2,0,Solo pattern work
+2023-04-04,DA40,N2306S,KLGB,KLAX,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,2,0,0,Flew with Jules Whitfield as safety pilot
+2023-04-17,DA40,N2306S,KLAX,KLAX,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2023-04-18,DA40,N6460X,KLAX,KOXR,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.7,2,0,0,Flew with Kofi Whitfield as safety pilot
+2023-05-16,DA40,N2306S,KLAX,KLAX,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Marcus Voss"
+2023-05-22,DA40,N6460X,KCRQ,KLAX,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.5,1,0,0,Night currency
+2023-05-25,DA40,N6460X,KLAX,KLAX,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2023-05-25,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Priya Whitfield
+2023-05-25,DA40,N2306S,KLAX,KTUS,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2023-05-28,DA40,N6460X,KLAX,KLAX,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2023-06-11,DA40,N2306S,KLAX,KLAX,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,8,0,0,
+2023-06-14,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2023-06-14,DA40,N6460X,KLAX,KOXR,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,Checkout with Rafael Delacroix before rental
+2023-06-17,DA40,N6460X,KLAX,KHIO,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2023-06-18,DA40,N2306S,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Bjorn Castellano
+2023-06-21,DA40,N2306S,KLAX,KPRB,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,1,0,0,Pattern work with CFI Rafael Halvorsen
+2023-06-23,DA40,N2306S,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2023-06-30,DA40,N2306S,KLAX,KPRB,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.8,2,0,0,Pattern work with CFI Olga Castellano
+2023-07-09,DA40,N2306S,KLAX,KTUS,1.9,1.9,0.0,1.9,1.9,0.5,0.0,0.0,0,1,0,Short and soft field landings
+2023-07-31,DA40,N2306S,KLAX,KLAX,1.5,1.5,0.0,1.5,0.0,1.5,0.0,0.0,2,1,0,Checkout with Amara Okafor before rental
+2023-08-01,DA40,N6460X,KCRQ,KLAX,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,1,0,0,
+2023-08-07,DA40,N6460X,KLAX,KLAX,0.7,0.7,0.0,0.7,0.0,0.6,0.0,0.0,0,1,0,"Ground reference maneuvers, Hank Quintero"
+2023-08-11,DA40,N2306S,KLAX,KLAX,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2023-08-23,DA40,N2306S,KLAX,KLAX,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Lucía Voss
+2023-08-30,DA40,N2306S,KLGB,KLAX,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2023-09-04,DA40,N2306S,KLAX,KLAX,0.7,0.7,0.0,0.7,0.0,0.6,0.0,0.0,0,3,0,"Practice area, smooth air"
+2023-09-05,DA40,N6460X,KLAX,KLAX,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2023-09-21,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,1.1,0.0,0.0,0,1,0,Pattern work with CFI Dana Brennan
+2023-09-28,DA40,N2306S,KLAX,KLAX,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,7,0,0,Solo pattern work
+2023-10-01,DA40,N6460X,KTUS,KLAX,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,1,0,0,Pattern work with CFI Tomás Pruitt
+2023-10-03,DA40,N2306S,KLGB,KLAX,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,1,0,0,Stage check w/ Rafael Quintero
+2023-10-28,DA40,N2306S,KLAX,KLAX,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Zoë Voss
+2023-11-04,DA40,N2306S,KLAX,KLAX,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,3,0,0,Solo pattern work
+2023-11-17,DA40,N6460X,KLAX,KLAX,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2023-11-17,DA40,N6460X,KLAX,KLAX,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,Flew with Bjorn Voss as safety pilot
+2023-11-18,DA40,N6460X,KLAX,KLAX,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Castellano"
+2023-11-24,DA40,N6460X,KLAX,KCRQ,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,1,0,0,
+2023-11-26,DA40,N6460X,KHIO,KLAX,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2023-11-29,DA40,N6460X,KLAX,KLAX,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.8,8,0,0,"Ground reference maneuvers, Lucía Nakashima"
+2023-11-30,DA40,N2306S,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2023-12-01,DA40,N6460X,KCRQ,KLAX,1.5,0.0,1.5,0.0,1.5,0.4,0.0,0.0,1,1,0,
+2023-12-02,DA40,N2306S,KCRQ,KLAX,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,1,0,0,
+2023-12-16,DA40,N2306S,KLAX,KLAX,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,5,0,0,ILS and RNAV approaches
+2023-12-20,DA40,N6460X,KHIO,KLAX,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,Checkout with Ingrid Raman before rental
+2024-01-02,DA40,N6460X,KLAX,KLAX,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Halvorsen"
+2024-01-03,DA40,N2306S,KSFO,KLAX,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,2,0,0,
+2024-01-05,DA40,N6460X,KLAX,KCRQ,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,
+2024-01-09,DA40,N2306S,KLAX,KLAX,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2024-01-11,DA40,N2306S,KLAX,KCRQ,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Delacroix"
+2024-01-23,DA40,N2306S,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2024-02-02,DA40,N6460X,KTUS,KLAX,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.4,2,0,0,Night currency
+2024-02-04,DA40,N6460X,KLAX,KTUS,3.5,3.5,0.0,3.5,3.5,0.8,0.0,0.0,0,1,0,"Hood work, VOR tracking"
+2024-02-10,DA40,N6460X,KLAX,KSFO,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,1,0,0,Flew with Hank Whitfield as safety pilot
+2024-02-13,DA40,N6460X,KLAX,KLAX,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.3,8,0,0,Stage check w/ Kofi Halvorsen
+2024-02-16,DA40,N6460X,KLAX,KLAX,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,3,0,0,Flew with Jules Halvorsen as safety pilot
+2024-02-19,DA40,N6460X,KLAX,KHIO,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,2,0,0,Night currency
+2024-02-20,DA40,N6460X,KLGB,KLAX,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,1,0,0,Checkout with Lucía Halvorsen before rental
+2024-02-21,DA40,N2306S,KLAX,KLAX,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,7,0,0,
+2024-02-23,DA40,N6460X,KLAX,KLGB,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,Checkout with Priya Quintero before rental
+2024-02-29,DA40,N2306S,KLAX,KSFO,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.9,2,0,0,"Hood work, VOR tracking"
+2024-03-03,DA40,N6460X,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Theo Brennan
+2024-03-06,DA40,N2306S,KSFO,KLAX,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,2,0,0,Solo pattern work
+2024-03-16,DA40,N2306S,KLAX,KLAX,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Jules Raman
+2024-03-17,DA40,N2306S,KLAX,KLAX,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,6,0,0,Flew with Hank Castellano as safety pilot
+2024-03-18,DA40,N6460X,KLAX,KLAX,1.0,1.0,0.0,1.0,0.0,0.8,0.0,0.0,2,1,0,Flew with Amara Castellano as safety pilot
+2024-03-22,DA40,N6460X,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.6,0.0,0.0,4,1,0,Engine out practice
+2024-03-24,DA40,N2306S,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.5,0.0,0.0,5,2,0,"Hood work, VOR tracking"
+2024-03-27,DA40,N2306S,KLAX,KOXR,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2024-04-14,DA40,N6460X,KSFO,KLAX,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,
+2024-04-15,DA40,N6460X,KPRB,KLAX,1.9,1.9,0.0,1.9,1.9,0.5,0.0,0.0,0,1,0,Night currency
+2024-04-18,DA40,N6460X,KLAX,KLAX,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2024-04-19,DA40,N2306S,KTUS,KLAX,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Amara Abernathy"
+2024-04-23,DA40,N2306S,KLGB,KLAX,2.9,0.0,2.9,0.0,2.9,2.2,0.0,0.0,0,2,0,"Ground reference maneuvers, Jules Okafor"
+2024-04-23,DA40,N2306S,KLAX,KLAX,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,5,0,0,Solo pattern work
+2024-04-23,DA40,N6460X,KLAX,KSFO,2.2,2.2,0.0,2.2,2.2,0.5,0.0,0.0,0,1,0,Solo pattern work
+2024-05-10,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2024-05-10,DA40,N6460X,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.9,0.0,0.0,1,2,0,ILS and RNAV approaches
+2024-05-15,DA40,N2306S,KLAX,KLAX,1.2,1.2,0.0,1.2,0.0,0.9,0.0,0.0,0,2,0,Checkout with Lucía Whitfield before rental
+2024-05-15,DA40,N2306S,KLAX,KLAX,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2024-05-24,DA40,N2306S,KLAX,KLAX,1.5,1.5,0.0,1.5,0.0,1.5,0.0,0.0,1,1,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Halvorsen"
+2024-05-31,DA40,N6460X,KLAX,KLAX,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,7,0,0,
+2024-06-15,DA40,N6460X,KLAX,KSDL,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,1,0,0,Stage check w/ Mei Brennan
+2024-06-29,DA40,N2306S,KLAX,KLAX,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2024-07-02,DA40,N6460X,KLAX,KLAX,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,3,0,0,Flew with Kofi Brennan as safety pilot
+2024-07-02,DA40,N6460X,KLAX,KLAX,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2024-07-16,DA40,N2306S,KCRQ,KLAX,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Mensah"
+2024-07-24,DA40,N6460X,KLAX,KHIO,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,Flew with Ingrid Lindqvist as safety pilot
+2024-07-29,DA40,N6460X,KLAX,KLAX,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2024-07-31,DA40,N2306S,KLAX,KLAX,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2024-08-05,DA40,N6460X,KLAX,KSFO,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,Stage check w/ Kofi Nakashima
+2024-08-07,DA40,N2306S,KLAX,KLAX,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2024-08-17,DA40,N2306S,KLAX,KSFO,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-09-01,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.2,1,0,4,Gusty crosswind
+2024-09-02,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Lucía Lindqvist before rental
+2024-09-04,DA40,N6460X,KLAX,KPRB,1.7,0.0,1.7,0.0,1.7,0.0,0.0,1.1,2,0,3,Gusty crosswind
+2024-09-11,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Amara Nakashima"
+2024-10-03,DA40,N2306S,KLAX,KLAX,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2024-10-13,DA40,N2306S,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,1,0,1,"Practice area, smooth air"
+2024-10-18,DA40,N2306S,KLAX,KOXR,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-10-22,DA40,N2306S,KLAX,KLGB,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,2,0,0,
+2024-10-25,DA40,N6460X,KLAX,KTUS,3.0,3.0,0.0,0.0,3.0,0.8,0.0,0.0,0,1,0,
+2024-10-25,DA40,N6460X,KLAX,KOXR,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-10-26,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Kofi Okafor"
+2024-10-30,DA40,N6460X,KLAX,KSDL,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,Pattern work with CFI Marcus Lindqvist
+2024-11-06,DA40,N2306S,KLAX,KHIO,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,
+2024-11-18,DA40,N6460X,KSDL,KLAX,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-11-19,DA40,N6460X,KTUS,KLAX,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2024-11-19,DA40,N6460X,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,1.1,0.0,0.0,5,1,0,ILS and RNAV approaches
+2024-11-21,DA40,N6460X,KLAX,KCRQ,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Amara Lindqvist"
+2024-11-22,DA40,N2306S,KLAX,KLAX,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2024-11-22,DA40,N2306S,KLAX,KLAX,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Theo Brennan"
+2024-11-23,DA40,N2306S,KCRQ,KLAX,1.5,1.5,0.0,0.0,1.5,0.0,0.8,0.0,2,0,2,"Practice area, smooth air"
+2024-11-26,DA40,N6460X,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Olga Voss
+2024-11-29,DA40,N2306S,KLAX,KLAX,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2024-12-14,DA40,N6460X,KLAX,KSDL,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2024-12-26,DA40,N6460X,KLAX,KLAX,0.6,0.0,0.6,0.0,0.0,0.5,0.0,0.0,5,2,0,ILS and RNAV approaches
+2024-12-28,DA40,N2306S,KLAX,KPRB,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
+2024-12-29,DA40,N6460X,KLAX,KLAX,1.7,1.7,0.0,0.0,0.0,0.0,0.3,0.0,2,0,1,
+2024-12-30,DA40,N6460X,KOXR,KLAX,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Voss"
+2024-12-31,DA40,N6460X,KOXR,KLAX,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.9,2,0,3,Gusty crosswind
+2025-01-01,DA40,N6460X,KLAX,KLAX,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Marcus Voss as safety pilot
+2025-01-07,DA40,N6460X,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2025-01-10,DA40,N2306S,KCRQ,KLAX,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2025-01-13,DA40,N6460X,KLAX,KSDL,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Night currency
+2025-01-14,DA40,N2306S,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Lucía Voss
+2025-01-29,DA40,N6460X,KLAX,KLAX,1.2,1.2,0.0,0.0,0.0,0.4,0.0,0.0,3,1,0,
+2025-01-31,DA40,N2306S,KTUS,KLAX,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2025-02-07,DA40,N6460X,KLAX,KLAX,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2025-02-10,DA40,N2306S,KLAX,KLAX,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2025-02-10,DA40,N6460X,KLAX,KLGB,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Night currency
+2025-02-11,DA40,N6460X,KLAX,KSDL,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Marcus Delacroix"
+2025-02-11,DA40,N2306S,KSFO,KLAX,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-02-22,DA40,N6460X,KLAX,KLAX,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Mei Brennan
+2025-02-26,DA40,N6460X,KLAX,KLAX,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2025-03-05,DA40,N2306S,KLAX,KLAX,1.2,1.2,0.0,0.0,0.0,0.8,0.2,0.0,1,1,1,Flew with Priya Mensah as safety pilot
+2025-03-08,DA40,N6460X,KLGB,KLAX,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Tomás Raman"
+2025-03-14,DA40,N6460X,KLAX,KLGB,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,Flew with Amara Raman as safety pilot
+2025-03-16,DA40,N6460X,KLAX,KLAX,0.8,0.0,0.8,0.0,0.0,0.6,0.0,0.3,1,1,4,ILS and RNAV approaches
+2025-03-22,DA40,N6460X,KPRB,KLAX,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,1,0,0,Checkout with Priya Lindqvist before rental
+2025-03-27,DA40,N6460X,KLAX,KLAX,1.4,1.4,0.0,0.0,0.0,0.6,0.0,0.0,0,1,0,Checkout with Theo Quintero before rental
+2025-03-27,DA40,N2306S,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2025-04-07,DA40,N2306S,KLAX,KLAX,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2025-04-10,DA40,N2306S,KSDL,KLAX,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Olga Brennan"
+2025-04-23,DA40,N2306S,KLAX,KLGB,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Checkout with Marcus Pruitt before rental
+2025-04-29,DA40,N6460X,KSDL,KLAX,2.0,2.0,0.0,0.0,2.0,0.9,0.0,0.0,0,2,0,Pattern work with CFI Tomás Castellano
+2025-05-13,DA40,N6460X,KLAX,KOXR,2.3,2.3,0.0,0.0,2.3,0.0,0.6,0.0,1,0,2,
+2025-05-15,DA40,N6460X,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2025-05-16,DA40,N6460X,KSFO,KLAX,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.6,1,0,3,Engine out practice
+2025-05-28,DA40,N6460X,KLAX,KLAX,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2025-05-30,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.6,0.0,2,0,1,
+2025-06-06,DA40,N6460X,KLAX,KTUS,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2025-06-12,DA40,N6460X,KLAX,KLAX,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2025-06-13,DA40,N2306S,KLAX,KLGB,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,Stage check w/ Marcus Castellano
+2025-06-13,DA40,N6460X,KLAX,KLAX,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2025-06-16,DA40,N2306S,KTUS,KLAX,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Delacroix"
+2025-06-21,DA40,N6460X,KTUS,KLAX,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Tomás Brennan"
+2025-06-22,DA40,N2306S,KSDL,KLAX,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2025-07-02,DA40,N6460X,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2025-07-13,DA40,N2306S,KLAX,KSFO,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-08-03,DA40,N6460X,KLAX,KLAX,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2025-08-09,DA40,N2306S,KLAX,KSFO,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,Engine out practice
+2025-08-09,DA40,N6460X,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.4,2,0,1,"Practice area, smooth air"
+2025-08-11,DA40,N2306S,KLAX,KLAX,1.3,1.3,0.0,0.0,0.0,0.0,0.3,0.0,1,0,1,"Practice area, smooth air"
+2025-08-12,DA40,N2306S,KLAX,KLAX,0.9,0.9,0.0,0.0,0.0,0.7,0.0,0.0,4,2,0,Stage check w/ Mei Abernathy
+2025-08-30,DA40,N2306S,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2025-09-06,DA40,N6460X,KLAX,KCRQ,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2025-09-09,DA40,N6460X,KTUS,KLAX,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2025-09-10,DA40,N6460X,KLAX,KLAX,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Dana Lindqvist before rental
+2025-09-11,DA40,N2306S,KLAX,KLAX,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2025-09-14,DA40,N6460X,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.2,0.0,1,0,2,"Ground reference maneuvers, Dana Quintero"
+2025-09-15,DA40,N2306S,KLAX,KOXR,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Olga Voss"
+2025-09-20,DA40,N2306S,KPRB,KLAX,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Brennan"
+2025-09-21,DA40,N2306S,KLAX,KLAX,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2025-10-04,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Theo Raman"
+2025-10-25,DA40,N2306S,KSDL,KLAX,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Raman"
+2025-10-27,DA40,N6460X,KLAX,KLAX,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Jules Okafor before rental
+2025-10-31,DA40,N6460X,KLAX,KLAX,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Ingrid Quintero
+2025-10-31,DA40,N2306S,KLAX,KPRB,3.3,3.3,0.0,0.0,3.3,1.6,0.0,0.0,0,1,0,Flew with Ingrid Raman as safety pilot
+2025-11-01,DA40,N6460X,KLAX,KTUS,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2025-11-08,DA40,N6460X,KLAX,KLAX,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2025-11-12,DA40,N6460X,KSDL,KLAX,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2025-11-17,DA40,N2306S,KLAX,KLAX,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2025-11-20,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2025-11-25,DA40,N2306S,KLAX,KLAX,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Hank Okafor
+2025-12-05,DA40,N2306S,KLAX,KOXR,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.6,2,0,3,Pattern work with CFI Rafael Okafor
+2025-12-08,DA40,N2306S,KLAX,KLAX,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2025-12-15,DA40,N6460X,KLAX,KLAX,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2025-12-21,DA40,N6460X,KLAX,KLAX,1.1,1.1,0.0,0.0,0.0,0.6,0.0,0.0,0,2,0,
+2025-12-26,DA40,N6460X,KTUS,KLAX,1.7,0.0,1.7,0.0,1.7,0.4,0.0,0.0,1,1,0,Night currency
+2025-12-29,DA40,N2306S,KLAX,KLGB,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2026-01-02,DA40,N2306S,KLAX,KLGB,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.6,2,0,2,Gusty crosswind
+2026-01-04,DA40,N2306S,KLAX,KLAX,1.6,1.6,0.0,0.0,0.0,1.3,0.0,0.0,5,2,0,"Steep turns, slow flight, stalls. Instructor: Rafael Raman"
+2026-01-05,DA40,N2306S,KSFO,KLAX,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,1,0,0,Flew with Lucía Quintero as safety pilot
+2026-01-06,DA40,N2306S,KTUS,KLAX,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2026-01-07,DA40,N6460X,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2026-01-09,DA40,N6460X,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Kofi Abernathy
+2026-01-13,DA40,N6460X,KLAX,KLAX,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Theo Whitfield"
+2026-01-18,DA40,N6460X,KLAX,KLAX,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Jules Okafor as safety pilot
+2026-01-29,DA40,N6460X,KHIO,KLAX,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,Pattern work with CFI Ingrid Voss
+2026-01-30,DA40,N2306S,KLAX,KCRQ,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,
+2026-02-03,DA40,N6460X,KTUS,KLAX,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,Flew with Theo Delacroix as safety pilot
+2026-02-04,DA40,N6460X,KLAX,KOXR,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2026-02-12,DA40,N6460X,KLAX,KLAX,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,2,0,4,"Practice area, smooth air"
+2026-02-13,DA40,N2306S,KLAX,KPRB,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,Engine out practice
+2026-02-25,DA40,N6460X,KLAX,KLAX,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2026-02-25,DA40,N6460X,KLAX,KLAX,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Ingrid Mensah
+2026-03-03,DA40,N6460X,KLAX,KOXR,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2026-03-15,DA40,N2306S,KLAX,KLAX,1.4,0.0,1.4,0.0,0.0,1.1,0.0,0.9,1,1,2,ILS and RNAV approaches
+2026-03-31,DA40,N2306S,KLAX,KLAX,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2026-04-02,DA40,N6460X,KLAX,KSDL,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,Engine out practice
+2026-04-03,DA40,N6460X,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Tomás Okafor
+2026-04-05,DA40,N2306S,KCRQ,KLAX,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,
+2026-04-06,DA40,N6460X,KCRQ,KLAX,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,Pattern work with CFI Jules Quintero
+2026-04-14,DA40,N2306S,KLGB,KLAX,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,Pattern work with CFI Bjorn Whitfield
+2026-04-20,DA40,N2306S,KLAX,KSDL,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2026-04-27,DA40,N6460X,KLAX,KLAX,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2026-05-06,DA40,N2306S,KOXR,KLAX,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,2,0,0,Engine out practice
+2026-05-13,DA40,N2306S,KLAX,KOXR,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2026-05-17,DA40,N2306S,KLAX,KLAX,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Zoë Halvorsen before rental
+2026-05-27,DA40,N2306S,KLAX,KLAX,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Tomás Pruitt"
+2026-05-28,DA40,N2306S,KLAX,KOXR,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2026-06-12,DA40,N2306S,KCRQ,KLAX,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,Engine out practice
+2026-06-13,DA40,N2306S,KLAX,KLAX,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2026-06-18,DA40,N2306S,KLAX,KLAX,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2026-06-21,DA40,N6460X,KLAX,KLAX,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2026-07-02,DA40,N2306S,KLAX,KLGB,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2026-07-13,DA40,N2306S,KLAX,KLAX,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2026-07-16,DA40,N6460X,KLAX,KLAX,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.6,2,0,2,ILS and RNAV approaches
+2026-07-17,DA40,N2306S,KLAX,KLAX,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2026-07-23,DA40,N2306S,KLAX,KLAX,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2026-07-24,DA40,N6460X,KSDL,KLAX,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Stage check w/ Amara Lindqvist
+2026-07-26,DA40,N2306S,KLAX,KCRQ,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,2,0,0,Flew with Olga Delacroix as safety pilot
+2026-07-27,DA40,N2306S,KLAX,KLAX,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2026-08-03,DA40,N6460X,KLAX,KHIO,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,Checkout with Ingrid Voss before rental
+2026-08-05,DA40,N6460X,KLAX,KLAX,1.8,1.8,0.0,0.0,0.0,1.3,0.2,0.0,0,2,2,Flew with Jules Castellano as safety pilot
+2026-08-09,DA40,N2306S,KLAX,KLAX,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Jules Nakashima"
+2026-08-09,DA40,N2306S,KOXR,KLAX,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,2,0,0,Night currency

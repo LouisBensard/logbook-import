@@ -1,0 +1,388 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2021-01-09,C152,N156VH,KTRK,KAPC,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,2,0,0,Discovery flight with Jules Whitfield
+2021-01-10,C152,N156VH,KTRK,KTRK,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2021-01-13,C152,N57ZN,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Ingrid Lindqvist
+2021-01-14,C152,N156VH,KTUS,KTRK,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,
+2021-01-19,C152,N57ZN,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2021-01-25,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.6,8,0,0,Short and soft field landings
+2021-01-26,C152,N156VH,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,5,0,0,
+2021-02-09,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2021-02-10,C152,N156VH,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2021-02-11,C152,N57ZN,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Raman"
+2021-02-12,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2021-02-15,C152,N156VH,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2021-02-16,C152,N156VH,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.2,6,0,0,Night currency
+2021-02-21,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.4,2,0,0,
+2021-02-21,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Marcus Whitfield
+2021-02-23,C152,N156VH,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.4,5,0,0,Checkout with Mei Delacroix before rental
+2021-02-28,C152,N57ZN,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2021-03-02,C152,N57ZN,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1.1,8,0,0,Gusty crosswind
+2021-03-05,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Theo Okafor as safety pilot
+2021-03-09,C152,N57ZN,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2021-03-09,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2021-03-15,C152,N156VH,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Amara Mensah before rental
+2021-03-18,C152,N156VH,KTRK,KVNY,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,1,0,0,Checkout with Mei Quintero before rental
+2021-03-20,C152,N156VH,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2021-03-22,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.9,4,0,0,Flew with Tomás Pruitt as safety pilot
+2021-03-23,C152,N156VH,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2021-03-24,C152,N156VH,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2021-03-24,C152,N156VH,KTUS,KTRK,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2021-03-26,C152,N156VH,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Kofi Raman
+2021-04-04,C152,N57ZN,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.7,6,0,0,"Hood work, VOR tracking"
+2021-04-06,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,3,0,0,
+2021-04-06,C152,N57ZN,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.3,8,0,0,Short and soft field landings
+2021-04-07,C152,N57ZN,KTUS,KTRK,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2021-04-08,C152,N156VH,KVNY,KTRK,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Pattern work with CFI Lucía Quintero
+2021-04-11,C152,N156VH,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Halvorsen"
+2021-04-18,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2021-04-21,C152,N156VH,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2021-04-26,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.2,5,0,0,"Hood work, VOR tracking"
+2021-04-28,C152,N57ZN,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Olga Nakashima as safety pilot
+2021-04-29,C152,N57ZN,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.7,3,0,0,Gusty crosswind
+2021-05-04,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.6,3,0,0,
+2021-05-10,C152,N156VH,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2021-05-12,C152,N156VH,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2021-05-13,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,7,0,0,Stage check w/ Marcus Castellano
+2021-05-15,C152,N156VH,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2021-05-16,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Bjorn Nakashima
+2021-05-16,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Abernathy"
+2021-05-17,C152,N57ZN,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2021-05-19,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,4,0,0,
+2021-05-19,C152,N57ZN,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2021-05-21,C152,N57ZN,KTRK,KSAN,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.4,1,0,0,ILS and RNAV approaches
+2021-05-22,C152,N57ZN,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Rafael Quintero
+2021-05-25,C152,N57ZN,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.2,4,0,0,"Ground reference maneuvers, Bjorn Pruitt"
+2021-05-28,C152,N57ZN,KTRK,KSAN,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Lucía Pruitt"
+2021-05-28,C152,N156VH,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Tomás Brennan
+2021-05-29,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,4,0,0,Engine out practice
+2021-05-30,C152,N156VH,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,8,0,0,"Ground reference maneuvers, Jules Okafor"
+2021-06-01,C152,N156VH,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Lucía Brennan"
+2021-06-08,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2021-06-11,C152,N57ZN,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.8,1,0,0,"Hood work, VOR tracking"
+2021-06-13,C152,N57ZN,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,1,0,0,Pattern work with CFI Jules Voss
+2021-06-16,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2021-06-20,C152,N156VH,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2021-06-24,C152,N57ZN,KTRK,KSAN,3.1,0.0,3.1,0.0,3.1,0.0,0.0,1.2,1,0,0,Engine out practice
+2021-06-26,C152,N57ZN,KSBA,KTRK,2.4,0.0,2.4,0.0,2.4,0.0,0.0,1.0,2,0,0,
+2021-06-28,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.6,5,0,0,Engine out practice
+2021-06-29,C152,N57ZN,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,0,
+2021-07-11,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Mei Quintero
+2021-07-13,C152,N57ZN,KTRK,KABQ,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.7,2,0,0,Engine out practice
+2021-07-16,C152,N156VH,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2021-07-17,C152,N156VH,KTRK,KTUS,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2021-07-18,C152,N57ZN,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.9,1,0,0,Stage check w/ Theo Raman
+2021-07-19,C152,N156VH,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2021-07-21,C152,N57ZN,KTUS,KTRK,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,1,0,0,Engine out practice
+2021-07-22,C152,N57ZN,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.6,1,0,0,Stage check w/ Marcus Mensah
+2021-07-24,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.3,8,0,0,"Practice area, smooth air"
+2021-07-28,C152,N57ZN,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2021-07-31,C152,N156VH,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2021-08-01,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,2,0,0,Night currency
+2021-08-09,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Bjorn Pruitt as safety pilot
+2021-08-10,C152,N156VH,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,3,0,0,"Practice area, smooth air"
+2021-08-15,C152,N57ZN,KTRK,KAPC,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,Flew with Priya Pruitt as safety pilot
+2021-08-30,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Mei Abernathy
+2021-09-02,C152,N156VH,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2021-09-03,C152,N57ZN,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,6,0,0,Engine out practice
+2021-09-06,C152,N156VH,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2021-09-08,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2021-09-09,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2021-09-09,C152,N156VH,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,6,0,0,Gusty crosswind
+2021-09-13,C152,N57ZN,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2021-09-15,C152,N57ZN,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2021-09-15,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.6,4,0,0,"Practice area, smooth air"
+2021-09-18,C152,N156VH,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2021-09-19,C152,N156VH,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2021-09-19,C152,N156VH,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.6,2,0,0,Checkout with Zoë Lindqvist before rental
+2021-09-21,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.5,5,0,0,Checkout with Olga Pruitt before rental
+2021-09-25,C152,N156VH,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2021-10-01,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,1.2,0.0,1.1,3,2,0,Engine out practice
+2021-10-02,C152,N156VH,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2021-10-09,C152,N57ZN,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2021-10-12,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.6,2,0,0,Night currency
+2021-10-14,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,1.7,0.0,0.0,1,2,0,Flew with Zoë Okafor as safety pilot
+2021-10-14,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2021-10-15,C152,N156VH,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.5,7,0,0,Pattern work with CFI Bjorn Castellano
+2021-10-15,C152,N156VH,KTRK,KSBA,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.3,1,0,0,Stage check w/ Theo Nakashima
+2021-10-22,C152,N57ZN,KTRK,KTRK,0.6,0.0,0.6,0.0,0.0,0.5,0.0,0.0,3,3,0,Pattern work with CFI Tomás Okafor
+2021-10-26,C152,N57ZN,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.2,5,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt"
+2021-10-26,C152,N57ZN,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2021-10-28,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2021-11-07,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2021-11-13,C152,N57ZN,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,1,0,0,
+2021-11-13,C152,N156VH,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2021-11-14,C152,N156VH,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2021-11-18,C152,N156VH,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.5,8,0,0,
+2021-11-19,C152,N57ZN,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Nakashima"
+2021-11-21,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Mensah"
+2021-11-21,C152,N156VH,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2021-11-22,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Theo Mensah
+2021-11-25,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.4,0.0,0.0,1,2,0,Checkout with Rafael Okafor before rental
+2021-11-28,C152,N57ZN,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2021-11-29,C152,N156VH,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2021-12-01,C152,N156VH,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2021-12-02,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Raman as safety pilot
+2021-12-05,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2021-12-07,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2021-12-08,C152,N57ZN,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2021-12-15,C152,N57ZN,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.3,0.0,0.0,0,2,0,Stage check w/ Ingrid Lindqvist
+2021-12-21,C152,N57ZN,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,6,0,0,Stage check w/ Zoë Brennan
+2021-12-22,C152,N156VH,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.3,3,0,0,
+2021-12-22,C152,N156VH,KTRK,KPAE,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.6,1,0,0,
+2021-12-25,C152,N156VH,KTRK,KSBA,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2021-12-28,C152,N57ZN,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Delacroix"
+2021-12-31,C152,N57ZN,KVNY,KTRK,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.6,2,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Brennan"
+2022-01-01,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,1.0,0.0,0.0,0,1,0,Stage check w/ Marcus Nakashima
+2022-01-01,C152,N57ZN,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2022-01-02,C152,N57ZN,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2022-01-03,C152,N57ZN,KLGB,KTRK,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2022-01-04,C152,N57ZN,KTRK,KSAN,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.8,1,0,0,"Hood work, VOR tracking"
+2022-01-09,C152,N57ZN,KLGB,KTRK,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.9,1,0,0,
+2022-01-10,C152,N156VH,KTRK,KSBA,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,1,0,0,Flew with Tomás Abernathy as safety pilot
+2022-01-10,C152,N156VH,KTRK,KTRK,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,7,0,0,Checkout with Hank Abernathy before rental
+2022-01-12,C152,N57ZN,KTRK,KTRK,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Nakashima"
+2022-01-14,C152,N156VH,KTRK,KAPC,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,1,0,0,Night currency
+2022-01-19,C152,N156VH,KTRK,KTRK,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Rafael Voss
+2022-01-20,C152,N57ZN,KTRK,KTRK,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Amara Brennan as safety pilot
+2022-01-21,C152,N156VH,KTRK,KTUS,3.3,3.3,0.0,3.3,3.3,1.1,0.0,0.0,1,1,0,Checkout with Ingrid Voss before rental
+2022-01-29,C152,N156VH,KTRK,KTRK,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Theo Quintero
+2022-01-31,C152,N156VH,KSBA,KTRK,2.4,0.0,2.4,0.0,2.4,2.3,0.0,0.0,0,1,0,
+2022-02-01,C152,N156VH,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.9,2,0,0,
+2022-02-03,C152,N57ZN,KTRK,KTRK,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,Solo pattern work
+2022-02-05,C152,N156VH,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2022-02-09,C152,N156VH,KTRK,KTRK,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2022-02-11,C152,N156VH,KTRK,KTRK,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Castellano"
+2022-02-11,C152,N57ZN,KTRK,KSAN,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,2,0,0,Stage check w/ Bjorn Castellano
+2022-02-12,C152,N156VH,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Olga Nakashima
+2022-02-15,C152,N156VH,KTRK,KLGB,1.8,1.8,0.0,1.8,1.8,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2022-02-18,C152,N156VH,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,3,0,0,
+2022-02-19,C152,N156VH,KTRK,KTRK,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,8,0,0,Checkout with Theo Nakashima before rental
+2022-02-19,C152,N156VH,KTRK,KTUS,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2022-02-19,C152,N57ZN,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2022-02-26,C152,N57ZN,KTRK,KPAE,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,1,0,0,Stage check w/ Bjorn Delacroix
+2022-03-02,C152,N57ZN,KTRK,KSBA,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2022-03-05,C152,N156VH,KABQ,KTRK,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,2,0,0,Solo pattern work
+2022-03-05,C152,N156VH,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2022-03-08,C152,N57ZN,KTRK,KTRK,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2022-03-12,C152,N57ZN,KTRK,KTRK,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Hank Voss
+2022-03-15,C152,N57ZN,KTRK,KTRK,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
+2022-03-15,C152,N156VH,KTRK,KTRK,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2022-03-16,C152,N156VH,KSBA,KTRK,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,2,0,0,Checkout with Theo Raman before rental
+2022-03-22,C152,N57ZN,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.2,4,0,0,
+2022-03-22,C152,N57ZN,KTRK,KTRK,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,
+2022-03-23,C152,N57ZN,KTRK,KTRK,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,5,0,0,Flew with Ingrid Voss as safety pilot
+2022-03-23,C152,N156VH,KTRK,KTRK,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2022-03-23,C152,N156VH,KAPC,KTRK,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2022-03-23,C152,N156VH,KTRK,KTRK,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
+2022-03-24,C152,N57ZN,KTRK,KTRK,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,2,0,0,Solo pattern work
+2022-03-25,C152,N156VH,KTRK,KTRK,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2022-03-27,C152,N156VH,KPAE,KTRK,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2022-03-28,C152,N156VH,KTRK,KTRK,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2022-03-31,C152,N156VH,KTRK,KTRK,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Jules Nakashima
+2022-04-10,C152,N156VH,KTRK,KTRK,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
+2022-04-13,C152,N57ZN,KTRK,KTRK,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,1,0,0,
+2022-04-15,C152,N156VH,KTRK,KABQ,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2022-04-15,C152,N57ZN,KTRK,KTRK,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2022-04-17,C152,N156VH,KTRK,KTRK,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Zoë Brennan
+2022-04-18,C152,N156VH,KTRK,KTRK,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,7,0,0,
+2022-04-18,C152,N57ZN,KTRK,KTRK,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2022-04-25,C152,N156VH,KTRK,KTUS,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,1,0,0,Flew with Mei Castellano as safety pilot
+2022-04-28,C152,N156VH,KTRK,KTRK,1.5,1.5,0.0,1.5,0.0,0.7,0.0,0.0,4,3,0,"Ground reference maneuvers, Marcus Voss"
+2022-04-29,C152,N57ZN,KTRK,KAPC,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.5,2,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Nakashima"
+2022-05-01,C152,N156VH,KTRK,KLGB,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,2,0,0,Solo pattern work
+2022-05-05,C152,N57ZN,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.6,4,0,0,Checkout with Theo Lindqvist before rental
+2022-05-10,C152,N57ZN,KTRK,KTRK,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2022-05-12,C152,N156VH,KTRK,KTUS,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2022-05-12,C152,N156VH,KTRK,KTRK,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Marcus Delacroix
+2022-05-16,C152,N156VH,KTRK,KVNY,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Quintero"
+2022-05-19,C152,N57ZN,KTRK,KTRK,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2022-05-22,C152,N156VH,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2022-05-23,C152,N57ZN,KTRK,KTRK,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,8,0,0,Checkout with Rafael Brennan before rental
+2022-05-26,C152,N57ZN,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.0,4,0,0,
+2022-05-26,C152,N156VH,KTRK,KPAE,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,2,0,0,Stage check w/ Olga Okafor
+2022-05-26,C152,N57ZN,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.7,0.0,0.0,6,2,0,Stage check w/ Ingrid Abernathy
+2022-05-30,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Lucía Lindqvist as safety pilot
+2022-06-01,C152,N57ZN,KTRK,KTRK,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2022-06-02,C152,N156VH,KTRK,KTRK,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,5,0,0,
+2022-06-02,C152,N156VH,KTRK,KSBA,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,2,0,0,Flew with Hank Pruitt as safety pilot
+2022-06-02,C152,N156VH,KVNY,KTRK,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Flew with Ingrid Abernathy as safety pilot
+2022-06-09,C152,N156VH,KTRK,KTRK,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2022-06-20,C152,N57ZN,KTRK,KTRK,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2022-06-23,C152,N156VH,KTRK,KTRK,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1,0,0,
+2022-06-24,C152,N57ZN,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2022-06-24,C152,N156VH,KSAN,KTRK,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,Night currency
+2022-06-26,C152,N156VH,KTRK,KPAE,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,
+2022-06-27,C152,N57ZN,KTRK,KTRK,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,3,0,0,Solo pattern work
+2022-06-28,C152,N57ZN,KTRK,KTRK,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,7,0,0,
+2022-06-30,C152,N57ZN,KTRK,KTRK,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,8,0,0,
+2022-07-03,C152,N57ZN,KTRK,KTRK,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2022-07-05,C152,N57ZN,KTRK,KPAE,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,Engine out practice
+2022-07-08,C152,N156VH,KTRK,KVNY,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,1,0,0,Flew with Hank Okafor as safety pilot
+2022-07-08,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,3,0,0,
+2022-07-09,C152,N156VH,KVNY,KTRK,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2022-07-09,C152,N156VH,KTRK,KSAN,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,2,0,0,Flew with Amara Lindqvist as safety pilot
+2022-07-10,C152,N57ZN,KTRK,KTRK,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2022-07-11,C152,N156VH,KTRK,KTRK,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2022-07-14,C152,N57ZN,KTRK,KVNY,2.2,0.0,2.2,0.0,2.2,0.6,0.0,0.0,0,1,0,Night currency
+2022-07-16,C152,N156VH,KTRK,KTRK,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,8,0,0,Solo pattern work
+2022-07-18,C152,N57ZN,KTRK,KTRK,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2022-07-26,C152,N57ZN,KTRK,KTRK,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2022-07-30,C152,N57ZN,KTRK,KTRK,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2022-08-03,C152,N57ZN,KTRK,KSBA,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Raman"
+2022-08-06,C152,N57ZN,KTRK,KTRK,0.6,0.6,0.0,0.6,0.0,0.4,0.0,0.0,5,1,0,"Ground reference maneuvers, Amara Voss"
+2022-08-08,C152,N156VH,KTRK,KSBA,2.8,2.8,0.0,2.8,2.8,0.0,0.0,0.0,2,0,0,Flew with Theo Voss as safety pilot
+2022-08-11,C152,N57ZN,KTRK,KTRK,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2022-08-13,C152,N156VH,KTRK,KTRK,0.6,0.6,0.0,0.0,0.0,0.3,0.0,0.0,7,1,0,ILS and RNAV approaches
+2022-08-13,C152,N57ZN,KTRK,KTRK,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2022-08-14,C152,N156VH,KTRK,KTRK,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2022-08-16,C152,N156VH,KAPC,KTRK,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,Checkout with Kofi Raman before rental
+2022-08-25,C152,N57ZN,KTRK,KTRK,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Raman"
+2022-08-26,C152,N57ZN,KTRK,KTRK,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2022-08-28,C152,N57ZN,KTRK,KTRK,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Hank Nakashima
+2022-09-01,C152,N156VH,KAPC,KTRK,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2022-09-03,C152,N57ZN,KTRK,KTRK,1.0,1.0,0.0,0.0,0.0,0.9,0.0,0.0,2,2,0,Gusty crosswind
+2022-09-04,C152,N57ZN,KSAN,KTRK,3.1,3.1,0.0,0.0,3.1,0.9,0.4,0.0,0,1,2,
+2022-09-06,C152,N57ZN,KTRK,KTRK,1.7,1.7,0.0,0.0,0.0,0.0,0.7,0.0,1,0,2,Flew with Dana Voss as safety pilot
+2022-09-06,C152,N156VH,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Theo Lindqvist"
+2022-09-11,C152,N156VH,KTRK,KTRK,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Theo Lindqvist"
+2022-09-13,C152,N57ZN,KTRK,KSBA,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,Flew with Theo Quintero as safety pilot
+2022-09-14,C152,N57ZN,KTRK,KSBA,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2022-09-17,C152,N57ZN,KTRK,KTRK,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Zoë Castellano
+2022-09-18,C152,N57ZN,KVNY,KTRK,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Amara Whitfield"
+2022-09-18,C152,N57ZN,KTRK,KTRK,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2022-09-20,C152,N156VH,KSBA,KTRK,1.7,1.7,0.0,0.0,1.7,0.0,0.3,0.0,1,0,2,Night currency
+2022-09-26,C152,N156VH,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2022-09-29,C152,N156VH,KTRK,KTRK,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2022-10-02,C152,N156VH,KLGB,KTRK,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,
+2022-10-05,C152,N156VH,KTRK,KTRK,1.5,1.5,0.0,0.0,0.0,0.0,0.6,0.0,2,0,1,
+2022-10-14,C152,N156VH,KTRK,KTRK,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2022-10-16,C152,N57ZN,KTRK,KTRK,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Marcus Halvorsen"
+2022-10-16,C152,N57ZN,KTRK,KTRK,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2022-10-19,C152,N156VH,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2022-10-23,C152,N156VH,KTRK,KAPC,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Halvorsen"
+2022-10-25,C152,N156VH,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2022-10-27,C152,N156VH,KTRK,KTRK,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2022-11-01,C152,N156VH,KLGB,KTRK,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Jules Brennan"
+2022-11-04,C152,N156VH,KPAE,KTRK,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2022-11-05,C152,N156VH,KTRK,KTRK,1.9,1.9,0.0,0.0,0.0,1.6,0.0,0.0,3,2,0,"Ground reference maneuvers, Mei Abernathy"
+2022-11-06,C152,N156VH,KVNY,KTRK,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,Night currency
+2022-11-08,C152,N156VH,KTRK,KTRK,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2022-11-08,C152,N156VH,KVNY,KTRK,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2022-11-12,C152,N156VH,KTRK,KTRK,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2022-11-16,C152,N156VH,KTRK,KTRK,1.2,1.2,0.0,0.0,0.0,0.4,0.0,0.0,1,3,0,Short and soft field landings
+2022-11-19,C152,N57ZN,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,1,0,1,
+2022-11-20,C152,N57ZN,KSAN,KTRK,2.2,2.2,0.0,0.0,2.2,0.0,0.2,0.0,2,0,1,Gusty crosswind
+2022-11-23,C152,N156VH,KTRK,KTRK,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2022-11-25,C152,N156VH,KTRK,KTRK,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2022-11-28,C152,N57ZN,KTRK,KLGB,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,1,0,0,Engine out practice
+2022-11-30,C152,N57ZN,KSBA,KTRK,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,Checkout with Bjorn Lindqvist before rental
+2022-12-01,C152,N156VH,KTRK,KVNY,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Castellano"
+2022-12-01,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2022-12-04,C152,N57ZN,KABQ,KTRK,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,
+2022-12-06,C152,N156VH,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,0.5,0.0,0.0,4,1,0,"Ground reference maneuvers, Bjorn Nakashima"
+2022-12-08,C152,N156VH,KSBA,KTRK,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,2,0,0,Stage check w/ Hank Halvorsen
+2022-12-08,C152,N57ZN,KTRK,KTRK,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2022-12-09,C152,N156VH,KTRK,KLGB,1.3,1.3,0.0,0.0,1.3,1.0,0.0,0.0,1,1,0,ILS and RNAV approaches
+2022-12-11,C152,N156VH,KTRK,KTRK,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2022-12-14,C152,N156VH,KTRK,KTRK,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2022-12-15,C152,N57ZN,KTRK,KSAN,1.4,1.4,0.0,0.0,1.4,1.2,0.0,0.0,0,2,0,Stage check w/ Zoë Pruitt
+2022-12-19,C152,N156VH,KAPC,KTRK,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,Flew with Dana Brennan as safety pilot
+2022-12-19,C152,N57ZN,KTRK,KTRK,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,4,Gusty crosswind
+2022-12-22,C152,N57ZN,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,2,0,3,"Steep turns, slow flight, stalls. Instructor: Tomás Whitfield"
+2022-12-26,C152,N57ZN,KTRK,KTRK,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Delacroix"
+2022-12-30,C152,N156VH,KTRK,KTRK,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2023-01-02,C152,N57ZN,KTRK,KTRK,1.4,0.0,1.4,0.0,0.0,0.3,0.0,0.0,3,3,0,Pattern work with CFI Olga Voss
+2023-01-04,C152,N57ZN,KTRK,KVNY,3.1,3.1,0.0,0.0,3.1,3.1,0.0,0.0,0,1,0,Night currency
+2023-01-04,C152,N156VH,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2023-01-11,C152,N156VH,KTRK,KLGB,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.6,2,0,4,"Practice area, smooth air"
+2023-01-12,C152,N57ZN,KTRK,KTRK,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2023-01-15,C152,N156VH,KTRK,KTRK,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Kofi Castellano
+2023-01-19,C152,N57ZN,KTRK,KVNY,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,
+2023-01-23,C152,N156VH,KLGB,KTRK,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Delacroix"
+2023-01-24,C152,N156VH,KTRK,KTRK,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Zoë Quintero as safety pilot
+2023-01-27,C152,N57ZN,KTRK,KTRK,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2023-01-30,C152,N57ZN,KTRK,KSAN,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,Flew with Amara Okafor as safety pilot
+2023-01-31,C152,N57ZN,KTRK,KTRK,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2023-02-02,C152,N156VH,KTRK,KTRK,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2023-02-02,C152,N156VH,KTRK,KSAN,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,
+2023-02-06,C152,N57ZN,KTRK,KTRK,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,1,0,1,ILS and RNAV approaches
+2023-02-11,C152,N156VH,KAPC,KTRK,3.5,3.5,0.0,0.0,3.5,3.1,0.0,0.0,0,1,0,Short and soft field landings
+2023-02-13,C152,N57ZN,KTRK,KTRK,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2023-02-18,C152,N57ZN,KTRK,KTRK,1.4,1.4,0.0,0.0,0.0,0.5,0.0,0.0,0,2,0,
+2023-02-21,C152,N57ZN,KTRK,KTRK,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Okafor"
+2023-03-09,C152,N57ZN,KTRK,KVNY,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,Pattern work with CFI Priya Brennan
+2023-03-10,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Ingrid Raman before rental
+2023-03-18,C152,N156VH,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2023-03-19,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,1,0,3,Stage check w/ Tomás Lindqvist
+2023-03-21,C152,N156VH,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2023-03-21,C152,N57ZN,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2023-03-26,C152,N156VH,KTRK,KTRK,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Hank Raman as safety pilot
+2023-03-31,C152,N57ZN,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2023-04-04,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2023-04-04,C152,N57ZN,KTRK,KTRK,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2023-04-05,C152,N156VH,KSAN,KTRK,3.7,0.0,3.7,0.0,3.7,2.4,0.0,0.0,0,2,0,
+2023-04-05,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2023-04-05,C152,N156VH,KTRK,KTRK,1.6,1.6,0.0,0.0,0.0,1.0,0.0,0.0,0,1,0,"Ground reference maneuvers, Mei Raman"
+2023-04-09,C152,N156VH,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.5,1,0,3,"Practice area, smooth air"
+2023-04-12,C152,N156VH,KPAE,KTRK,2.9,0.0,2.9,0.0,2.9,2.2,0.0,0.0,0,2,0,Engine out practice
+2023-04-17,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2023-04-17,C152,N57ZN,KTRK,KTRK,0.9,0.9,0.0,0.0,0.0,0.9,0.0,0.0,0,2,0,Flew with Priya Raman as safety pilot
+2023-04-19,C152,N57ZN,KSAN,KTRK,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,
+2023-04-20,C152,N57ZN,KTRK,KTRK,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2023-04-21,C152,N57ZN,KABQ,KTRK,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Stage check w/ Kofi Voss
+2023-04-21,C152,N57ZN,KPAE,KTRK,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,2,0,0,
+2023-04-23,C152,N57ZN,KTRK,KTRK,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2023-04-23,C152,N57ZN,KTRK,KTUS,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2023-04-25,C152,N156VH,KTRK,KTRK,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0,1,0,Night currency
+2023-04-25,C152,N156VH,KLGB,KTRK,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.9,2,0,2,Night currency
+2023-04-26,C152,N156VH,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2023-05-01,C152,N156VH,KTRK,KTRK,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Marcus Brennan
+2023-05-01,C152,N156VH,KLGB,KTRK,3.3,3.3,0.0,0.0,3.3,2.3,0.0,0.0,0,1,0,
+2023-05-11,C152,N156VH,KSAN,KTRK,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,Night currency
+2023-05-11,C152,N57ZN,KTRK,KTRK,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2023-05-13,C152,N57ZN,KTRK,KPAE,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Olga Lindqvist"
+2023-05-16,C152,N57ZN,KTUS,KTRK,1.8,0.0,1.8,0.0,1.8,0.0,0.0,1.2,1,0,4,
+2023-05-24,C152,N57ZN,KTRK,KVNY,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,Stage check w/ Mei Raman
+2023-05-25,C152,N156VH,KTRK,KTRK,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2023-05-30,C152,N57ZN,KTRK,KAPC,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,
+2023-05-31,C152,N57ZN,KTRK,KTRK,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2023-06-04,C152,N156VH,KTUS,KTRK,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,
+2023-06-05,C152,N156VH,KTRK,KSAN,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.7,1,0,1,"Ground reference maneuvers, Jules Abernathy"
+2023-06-05,C152,N57ZN,KTRK,KTRK,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Olga Halvorsen
+2023-06-05,C152,N57ZN,KTRK,KPAE,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,2,0,0,
+2023-06-05,C152,N156VH,KTRK,KTRK,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2023-06-08,C152,N156VH,KTRK,KTUS,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,Night currency
+2023-06-11,C152,N57ZN,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Jules Whitfield
+2023-06-13,C152,N57ZN,KTRK,KTRK,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Marcus Mensah as safety pilot
+2023-06-21,C152,N57ZN,KTRK,KTRK,0.6,0.6,0.0,0.0,0.0,0.0,0.4,0.0,1,0,2,
+2023-06-22,C152,N57ZN,KTRK,KABQ,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Priya Pruitt"
+2023-06-24,C152,N156VH,KTRK,KTRK,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,2,0,3,Checkout with Jules Brennan before rental
+2023-06-25,C152,N156VH,KTRK,KVNY,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,2,0,0,Stage check w/ Bjorn Delacroix
+2023-06-30,C152,N156VH,KTRK,KABQ,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2023-06-30,C152,N156VH,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2023-07-01,C152,N156VH,KTRK,KPAE,2.9,2.9,0.0,0.0,2.9,0.5,0.0,0.0,0,2,0,ILS and RNAV approaches
+2023-07-05,C152,N57ZN,KTRK,KPAE,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,Checkout with Kofi Lindqvist before rental
+2023-07-12,C152,N156VH,KTRK,KTRK,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2023-07-13,C152,N156VH,KTRK,KTUS,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,Pattern work with CFI Amara Quintero
+2023-07-14,C152,N57ZN,KTRK,KTRK,0.8,0.8,0.0,0.0,0.0,0.0,0.4,0.0,2,0,2,
+2023-07-19,C152,N156VH,KTRK,KTRK,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2023-07-29,C152,N57ZN,KTRK,KTRK,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Olga Whitfield as safety pilot
+2023-07-31,C152,N57ZN,KTRK,KPAE,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,Stage check w/ Dana Pruitt
+2023-08-01,C152,N57ZN,KTRK,KTRK,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2023-08-05,C152,N57ZN,KTRK,KLGB,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,
+2023-08-06,C152,N156VH,KLGB,KTRK,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Whitfield"
+2023-08-08,C152,N156VH,KTRK,KTRK,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2023-08-10,C152,N156VH,KTRK,KTRK,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Jules Okafor
+2023-08-11,C152,N57ZN,KTRK,KTRK,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Amara Halvorsen as safety pilot
+2023-08-13,C152,N57ZN,KTRK,KTRK,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2023-08-15,C152,N57ZN,KAPC,KTRK,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Bjorn Abernathy
+2023-08-17,C152,N57ZN,KTRK,KTRK,1.3,1.3,0.0,0.0,0.0,0.0,0.5,0.0,2,0,1,"Ground reference maneuvers, Bjorn Pruitt"
+2023-08-19,C152,N57ZN,KTRK,KTRK,1.2,1.2,0.0,0.0,0.0,0.0,0.4,0.0,2,0,2,ILS and RNAV approaches
+2023-08-21,C152,N57ZN,KSAN,KTRK,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,
+2023-08-21,C152,N57ZN,KTRK,KLGB,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,
+2023-08-22,C152,N156VH,KTRK,KTRK,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Ingrid Lindqvist
+2023-08-30,C152,N57ZN,KTRK,KTRK,0.7,0.7,0.0,0.0,0.0,0.5,0.0,0.0,2,3,0,Night currency
+2023-08-30,C152,N156VH,KTRK,KTRK,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Jules Brennan as safety pilot
+2023-08-31,C152,N156VH,KPAE,KTRK,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Voss"
+2023-09-03,C152,N156VH,KTRK,KTRK,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2023-09-08,C152,N57ZN,KTUS,KTRK,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,1,0,0,Night currency

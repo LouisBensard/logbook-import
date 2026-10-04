@@ -1,0 +1,106 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2019-05-01,BE36,N511U,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.5,7,0,0,Discovery flight with Dana Raman
+2019-05-05,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.2,1,0,0,ILS and RNAV approaches
+2019-05-14,BE36,N511U,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Hank Mensah
+2019-05-14,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2019-05-20,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.6,3,0,0,"Hood work, VOR tracking"
+2019-06-09,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Theo Raman
+2019-06-14,BE36,N511U,KSMF,KSMF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,5,0,0,"Practice area, smooth air"
+2019-06-15,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.7,7,0,0,"Ground reference maneuvers, Dana Halvorsen"
+2019-06-15,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,8,0,0,Stage check w/ Olga Lindqvist
+2019-06-18,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2019-06-21,BE36,N511U,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Ingrid Abernathy as safety pilot
+2019-07-02,BE36,N511U,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.6,7,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Mensah"
+2019-07-07,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Kofi Voss before rental
+2019-07-09,BE36,N511U,KSMF,KSMF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Delacroix as safety pilot
+2019-07-10,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2019-07-22,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,0,
+2019-07-30,BE36,N511U,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,3,0,0,Short and soft field landings
+2019-08-11,BE36,N511U,KSMF,KSMF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Kofi Quintero as safety pilot
+2019-08-19,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.8,1,0,0,
+2019-08-24,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2019-09-07,BE36,N511U,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2019-09-09,BE36,N511U,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.2,4,0,0,Night currency
+2019-09-09,BE36,N511U,KSMF,KMYF,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,Checkout with Lucía Abernathy before rental
+2019-09-13,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.2,8,0,0,ILS and RNAV approaches
+2019-09-13,BE36,N511U,KSMF,KRHV,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.7,1,0,0,ILS and RNAV approaches
+2019-09-15,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Dana Whitfield"
+2019-09-18,BE36,N511U,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2019-09-25,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,3,0,0,
+2019-09-27,BE36,N511U,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2019-10-01,BE36,N511U,KSMF,KSMF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,6,0,0,Night currency
+2019-10-06,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.3,2,0,0,"Ground reference maneuvers, Mei Brennan"
+2019-10-11,BE36,N511U,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1.0,1,0,0,Checkout with Jules Quintero before rental
+2019-10-14,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2019-10-18,BE36,N511U,KSMF,KSMF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Kofi Okafor as safety pilot
+2019-11-01,BE36,N511U,KSMF,KSMF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2019-11-07,BE36,N511U,KSMF,KSMF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.6,8,0,0,
+2019-11-13,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2019-11-16,BE36,N511U,KSMF,KLVK,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,1,0,0,Flew with Tomás Castellano as safety pilot
+2019-11-17,BE36,N511U,KVGT,KSMF,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,Pattern work with CFI Kofi Halvorsen
+2019-11-19,BE36,N511U,KSMF,KSJC,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2019-11-21,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Flew with Tomás Pruitt as safety pilot
+2019-11-23,BE36,N511U,KSMF,KSMF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2019-11-24,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2019-11-25,BE36,N511U,KSMF,KMYF,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt"
+2019-12-07,BE36,N511U,KSMF,KSAC,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,Flew with Tomás Quintero as safety pilot
+2019-12-07,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2019-12-15,BE36,N511U,KSMF,KSMF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2019-12-23,BE36,N511U,KSMF,KSMF,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,7,0,0,
+2019-12-24,BE36,N511U,KSMF,KSMF,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,5,0,0,Flew with Zoë Delacroix as safety pilot
+2019-12-29,BE36,N511U,KRHV,KSMF,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Jules Halvorsen"
+2019-12-29,BE36,N511U,KSMF,KSMF,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Tomás Whitfield
+2020-01-01,BE36,N511U,KSMF,KRHV,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Delacroix"
+2020-01-16,BE36,N511U,KSMF,KSMF,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2020-01-17,BE36,N511U,KSMF,KSMF,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Abernathy"
+2020-01-24,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2020-02-07,BE36,N511U,KSAC,KSMF,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2020-02-09,BE36,N511U,KSMF,KSMF,1.8,1.8,0.0,1.8,0.0,1.7,0.0,0.0,0,1,0,
+2020-02-11,BE36,N511U,KSMF,KSAC,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,2,0,0,Stage check w/ Jules Delacroix
+2020-02-17,BE36,N511U,KSMF,KPDX,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Jules Pruitt"
+2020-02-19,BE36,N511U,KSMF,KSMF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2020-02-20,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,1.2,0.0,1.1,0.0,0.0,2,2,0,Stage check w/ Tomás Raman
+2020-02-28,BE36,N511U,KSJC,KSMF,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2020-03-01,BE36,N511U,KSMF,KSMF,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Priya Whitfield
+2020-03-01,BE36,N511U,KSMF,KSMF,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2020-03-06,BE36,N511U,KSMF,KSMF,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Jules Halvorsen
+2020-03-09,BE36,N511U,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.8,0.0,0.0,4,3,0,Pattern work with CFI Theo Raman
+2020-03-20,BE36,N511U,KSMF,KSMF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Jules Whitfield before rental
+2020-03-25,BE36,N511U,KSMF,KVGT,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2020-04-07,BE36,N511U,KMYF,KSMF,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,
+2020-04-09,BE36,N511U,KPDX,KSMF,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Rafael Nakashima"
+2020-04-12,BE36,N511U,KSMF,KMYF,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,2,0,0,
+2020-04-14,BE36,N511U,KSMF,KSMF,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2020-04-15,BE36,N511U,KSMF,KSAC,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2020-04-17,BE36,N511U,KSMF,KSMF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2020-05-02,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2020-05-08,BE36,N511U,KSMF,KSJC,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2020-05-09,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2020-05-10,BE36,N511U,KSMF,KLVK,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,Flew with Tomás Abernathy as safety pilot
+2020-05-17,BE36,N511U,KSMF,KSMF,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2020-05-17,BE36,N511U,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2020-05-25,BE36,N511U,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2020-05-28,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Hank Whitfield
+2020-05-29,BE36,N511U,KSMF,KRHV,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Pattern work with CFI Rafael Okafor
+2020-05-31,BE36,N511U,KSMF,KSMF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.6,1,0,2,"Practice area, smooth air"
+2020-05-31,BE36,N511U,KSMF,KSMF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.2,1,0,4,"Ground reference maneuvers, Kofi Pruitt"
+2020-06-04,BE36,N511U,KDEN,KSMF,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2020-06-16,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2020-06-19,BE36,N511U,KSMF,KSMF,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2020-06-20,BE36,N511U,KSMF,KSMF,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2020-06-29,BE36,N511U,KSMF,KLVK,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,
+2020-07-06,BE36,N511U,KSMF,KLVK,3.2,0.0,3.2,0.0,3.2,0.0,0.0,1.1,1,0,1,
+2020-07-07,BE36,N511U,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2020-07-12,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2020-07-12,BE36,N511U,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,1,0,1,
+2020-07-15,BE36,N511U,KSJC,KSMF,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,Engine out practice
+2020-07-17,BE36,N511U,KSMF,KSMF,1.1,1.1,0.0,0.0,0.0,0.0,0.6,0.0,2,0,1,ILS and RNAV approaches
+2020-07-18,BE36,N511U,KSMF,KSMF,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2020-07-18,BE36,N511U,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.7,0.0,0.0,2,3,0,
+2020-07-23,BE36,N511U,KSMF,KSMF,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2020-07-27,BE36,N511U,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.5,1,0,3,"Practice area, smooth air"
+2020-08-04,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,1.6,0.0,0.0,5,1,0,"Practice area, smooth air"
+2020-08-06,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.4,2,0,2,Short and soft field landings
+2020-08-08,BE36,N511U,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.7,2,0,3,"Practice area, smooth air"
+2020-08-10,BE36,N511U,KSMF,KDEN,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2020-08-18,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"

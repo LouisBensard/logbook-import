@@ -1,0 +1,25 @@
+{
+  "file": "dev_04.txt",
+  "split": "dev",
+  "source": "logten",
+  "traps": [
+    "appended_exports",
+    "extra_columns"
+  ],
+  "trap_details": {
+    "extra_columns": [
+      "Fuel Added (gal)",
+      "Tach"
+    ],
+    "appended_cut": 45,
+    "appended_overlap": 2,
+    "second_date_format": "%Y-%m-%d",
+    "repeated_header": true
+  },
+  "n_flights": 105,
+  "rows_written": 109,
+  "encoding": "utf-16",
+  "delimiter": "\t",
+  "date_format": "%m/%d/%Y",
+  "airport_style": "icao"
+}

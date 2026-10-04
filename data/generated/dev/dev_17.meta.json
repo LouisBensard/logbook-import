@@ -1,0 +1,21 @@
+{
+  "file": "dev_17.csv",
+  "split": "dev",
+  "source": "myflightbook",
+  "traps": [
+    "day_first_dates",
+    "route_combined",
+    "airport_typos"
+  ],
+  "trap_details": {
+    "day_first_format": "%d/%m/%Y",
+    "typo_rows": 2,
+    "route_variant": "column"
+  },
+  "n_flights": 387,
+  "rows_written": 388,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%-m/%-d/%Y",
+  "airport_style": "icao"
+}

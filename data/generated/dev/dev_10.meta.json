@@ -1,0 +1,16 @@
+{
+  "file": "dev_10.csv",
+  "split": "dev",
+  "source": "garmin",
+  "traps": [
+    "hhmm_hours",
+    "totals_row"
+  ],
+  "trap_details": {},
+  "n_flights": 100,
+  "rows_written": 102,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%Y-%m-%d %H:%M",
+  "airport_style": "icao"
+}

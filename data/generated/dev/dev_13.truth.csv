@@ -1,0 +1,287 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2017-05-11,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,8,0,0,Discovery flight with Rafael Abernathy
+2017-05-12,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2017-05-13,PA28,N319,KFUL,KFUL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,7,0,0,Pattern work with CFI Amara Okafor
+2017-05-15,PA28,N319,KFUL,KFUL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.7,5,0,0,ILS and RNAV approaches
+2017-05-15,PA28,N319,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2017-05-17,PA28,N319,KFUL,KDEN,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.9,1,0,0,Gusty crosswind
+2017-05-17,DA40,N8576P,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Dana Halvorsen as safety pilot
+2017-05-18,DA40,N8576P,KFUL,KFUL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.5,4,0,0,Checkout with Dana Quintero before rental
+2017-05-23,PA28,N319,KFUL,KFUL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.3,6,0,0,Flew with Hank Voss as safety pilot
+2017-05-27,DA40,N8576P,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.7,1,0,0,Gusty crosswind
+2017-06-02,DA40,N8576P,KFUL,KFUL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.4,8,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Quintero"
+2017-06-02,PA28,N319,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2017-06-03,PA28,N319,KFUL,KFUL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2017-06-04,PA28,N319,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Lucía Raman
+2017-06-05,PA28,N319,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Rafael Okafor
+2017-06-08,DA40,N8576P,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.3,4,0,0,Engine out practice
+2017-06-09,PA28,N319,KFUL,KFUL,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.4,3,0,0,ILS and RNAV approaches
+2017-06-10,PA28,N319,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2017-06-11,PA28,N319,KFUL,KDEN,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.4,2,0,0,Night currency
+2017-06-16,DA40,N8576P,KFUL,KDEN,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.8,2,0,0,
+2017-06-17,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-06-18,DA40,N8576P,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.6,3,0,0,Night currency
+2017-06-20,DA40,N8576P,KFUL,KFUL,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.4,7,0,0,
+2017-06-20,PA28,N319,KFUL,KFUL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2017-06-22,PA28,N319,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Lucía Pruitt
+2017-06-28,DA40,N8576P,KFUL,KFUL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.5,8,0,0,
+2017-07-01,PA28,N319,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,6,0,0,
+2017-07-08,PA28,N319,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.4,2,0,0,Gusty crosswind
+2017-07-09,DA40,N8576P,KBJC,KFUL,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.4,1,0,0,"Hood work, VOR tracking"
+2017-07-15,DA40,N8576P,KFUL,KFUL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,5,0,0,ILS and RNAV approaches
+2017-07-17,DA40,N8576P,KFUL,KLVK,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.2,1,0,0,
+2017-07-23,PA28,N319,KFUL,KFUL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2017-07-25,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2017-07-26,DA40,N8576P,KFUL,KFUL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.7,4,0,0,
+2017-07-28,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.7,1,0,0,"Ground reference maneuvers, Tomás Quintero"
+2017-07-30,DA40,N8576P,KFUL,KFUL,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2017-08-02,DA40,N8576P,KFUL,KFUL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2017-08-02,PA28,N319,KFUL,KFUL,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.5,4,0,0,
+2017-08-05,DA40,N8576P,KFUL,KFUL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2017-08-06,DA40,N8576P,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,5,0,0,ILS and RNAV approaches
+2017-08-12,DA40,N8576P,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.6,3,0,0,
+2017-08-15,DA40,N8576P,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2017-08-17,DA40,N8576P,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2017-08-20,DA40,N8576P,KFUL,KFUL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-08-22,PA28,N319,KFUL,KBJC,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,1,0,0,Checkout with Jules Pruitt before rental
+2017-08-22,DA40,N8576P,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,1,0,0,
+2017-08-23,PA28,N319,KFUL,KFUL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.7,3,0,0,Night currency
+2017-08-26,PA28,N319,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Priya Abernathy as safety pilot
+2017-08-31,DA40,N8576P,KFUL,KFUL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2017-08-31,PA28,N319,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2017-08-31,PA28,N319,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Halvorsen"
+2017-09-05,DA40,N8576P,KFAT,KFUL,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,
+2017-09-05,PA28,N319,KFUL,KFUL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Zoë Castellano
+2017-09-05,PA28,N319,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.1,7,0,0,Short and soft field landings
+2017-09-07,DA40,N8576P,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Zoë Raman"
+2017-09-08,DA40,N8576P,KFUL,KFUL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.8,4,0,0,ILS and RNAV approaches
+2017-09-11,PA28,N319,KSEA,KFUL,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Halvorsen"
+2017-09-12,PA28,N319,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,4,0,0,Stage check w/ Jules Castellano
+2017-09-16,DA40,N8576P,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2017-09-17,PA28,N319,KFUL,KFUL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2017-09-18,PA28,N319,KFUL,KSQL,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,
+2017-09-21,PA28,N319,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.7,2,0,0,Gusty crosswind
+2017-09-23,PA28,N319,KFUL,KFUL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2017-09-25,PA28,N319,KFUL,KFUL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2017-09-29,PA28,N319,KFUL,KFUL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Olga Halvorsen
+2017-09-30,PA28,N319,KFUL,KFUL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2017-10-01,DA40,N8576P,KFUL,KFUL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.2,4,0,0,Engine out practice
+2017-10-03,DA40,N8576P,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Marcus Okafor as safety pilot
+2017-10-06,DA40,N8576P,KFUL,KFUL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2017-10-06,PA28,N319,KSQL,KFUL,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,Engine out practice
+2017-10-06,DA40,N8576P,KFUL,KFUL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Priya Brennan as safety pilot
+2017-10-08,DA40,N8576P,KFUL,KFUL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.3,6,0,0,Checkout with Bjorn Okafor before rental
+2017-10-12,PA28,N319,KFUL,KFAT,3.6,0.0,3.6,0.0,3.6,3.3,0.0,0.0,0,1,0,
+2017-10-15,PA28,N319,KFUL,KFUL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Rafael Raman"
+2017-10-16,DA40,N8576P,KRHV,KFUL,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.6,1,0,0,Short and soft field landings
+2017-10-16,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2017-10-22,DA40,N8576P,KFUL,KFUL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Theo Okafor"
+2017-10-25,DA40,N8576P,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2017-10-28,DA40,N8576P,KFUL,KFUL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.2,6,0,0,Short and soft field landings
+2017-10-29,DA40,N8576P,KFUL,KFUL,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2017-10-30,PA28,N319,KFUL,KLAS,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,
+2017-11-05,DA40,N8576P,KFUL,KFUL,0.9,0.0,0.9,0.0,0.0,0.4,0.0,0.0,1,1,0,Flew with Marcus Abernathy as safety pilot
+2017-11-05,PA28,N319,KFUL,KLVK,2.3,0.0,2.3,0.0,2.3,0.4,0.0,0.0,0,1,0,
+2017-11-05,DA40,N8576P,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.7,4,0,0,ILS and RNAV approaches
+2017-11-10,PA28,N319,KFUL,KBJC,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2017-11-11,PA28,N319,KFUL,KFUL,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2017-11-14,DA40,N8576P,KFUL,KSEA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,
+2017-11-15,PA28,N319,KFUL,KLVK,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.5,2,0,0,Pattern work with CFI Olga Okafor
+2017-11-22,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,7,0,0,"Hood work, VOR tracking"
+2017-11-23,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2017-11-24,PA28,N319,KFUL,KDEN,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,1,0,0,Stage check w/ Lucía Halvorsen
+2017-12-09,PA28,N319,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2017-12-19,DA40,N8576P,KFUL,KLVK,2.8,0.0,2.8,0.0,2.8,2.1,0.0,0.5,0,1,0,
+2017-12-22,PA28,N319,KFUL,KFUL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2017-12-23,DA40,N8576P,KFUL,KFUL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-12-23,DA40,N8576P,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1.2,2,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Brennan"
+2017-12-23,PA28,N319,KFUL,KFUL,1.6,0.0,1.6,0.0,0.0,1.1,0.0,0.0,1,3,0,
+2017-12-24,PA28,N319,KFUL,KFUL,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.6,4,0,0,
+2017-12-28,DA40,N8576P,KFUL,KFUL,1.6,0.0,1.6,0.0,0.0,1.4,0.0,0.0,0,2,0,
+2017-12-29,PA28,N319,KFUL,KFUL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2017-12-30,PA28,N319,KFUL,KFUL,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,3,0,0,
+2018-01-08,PA28,N319,KFUL,KFUL,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2018-01-10,DA40,N8576P,KFUL,KDEN,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,Flew with Tomás Raman as safety pilot
+2018-01-11,DA40,N8576P,KFUL,KFUL,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2018-01-13,PA28,N319,KDEN,KFUL,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Lucía Okafor"
+2018-01-17,DA40,N8576P,KFUL,KFUL,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2018-01-20,DA40,N8576P,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2018-01-21,PA28,N319,KLVK,KFUL,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2018-01-24,PA28,N319,KFUL,KFUL,0.6,0.0,0.6,0.0,0.0,0.6,0.0,0.2,0,3,0,"Practice area, smooth air"
+2018-01-30,PA28,N319,KFUL,KFUL,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2018-01-31,PA28,N319,KFUL,KFUL,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,8,0,0,"Hood work, VOR tracking"
+2018-02-02,DA40,N8576P,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.0,8,0,0,ILS and RNAV approaches
+2018-02-08,DA40,N8576P,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Amara Brennan before rental
+2018-02-12,DA40,N8576P,KFUL,KFUL,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,7,0,0,
+2018-02-13,DA40,N8576P,KFUL,KLAS,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2018-02-15,DA40,N8576P,KFUL,KFAT,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,2,0,0,Engine out practice
+2018-02-16,DA40,N8576P,KFUL,KFUL,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1,0,0,
+2018-02-18,PA28,N319,KFUL,KFUL,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2018-02-23,DA40,N8576P,KFUL,KFUL,1.7,1.7,0.0,1.7,0.0,0.3,0.0,0.0,3,2,0,Solo pattern work
+2018-02-23,PA28,N319,KFUL,KDEN,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2018-02-24,PA28,N319,KFUL,KFUL,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2018-02-24,PA28,N319,KFUL,KFUL,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,2,0,0,ILS and RNAV approaches
+2018-02-27,PA28,N319,KFUL,KFUL,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2018-02-28,PA28,N319,KFUL,KSEA,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,
+2018-02-28,PA28,N319,KFUL,KFUL,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Mei Voss
+2018-02-28,DA40,N8576P,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2018-03-02,PA28,N319,KFUL,KFAT,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,2,0,0,Checkout with Olga Okafor before rental
+2018-03-07,DA40,N8576P,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Priya Pruitt"
+2018-03-09,DA40,N8576P,KFUL,KFUL,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Raman"
+2018-03-10,PA28,N319,KFUL,KFUL,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2018-03-13,DA40,N8576P,KFUL,KFUL,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,3,0,0,
+2018-03-14,DA40,N8576P,KFUL,KFUL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2018-03-14,PA28,N319,KFUL,KFUL,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Hank Nakashima
+2018-03-25,PA28,N319,KFUL,KFUL,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1,0,0,Flew with Ingrid Voss as safety pilot
+2018-03-27,DA40,N8576P,KLVK,KFUL,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Halvorsen"
+2018-04-01,PA28,N319,KFUL,KLVK,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,2,0,0,Checkout with Jules Whitfield before rental
+2018-04-05,PA28,N319,KLAS,KFUL,1.8,1.8,0.0,1.8,1.8,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2018-04-09,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.5,0.0,1.0,1,3,0,Checkout with Hank Castellano before rental
+2018-04-12,DA40,N8576P,KFUL,KFUL,0.7,0.0,0.7,0.0,0.0,0.6,0.0,0.7,6,2,0,"Ground reference maneuvers, Tomás Mensah"
+2018-04-14,PA28,N319,KFUL,KBJC,2.8,2.8,0.0,2.8,2.8,0.0,0.0,0.0,2,0,0,Stage check w/ Lucía Delacroix
+2018-04-15,PA28,N319,KDEN,KFUL,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,1,0,0,Engine out practice
+2018-04-18,DA40,N8576P,KFUL,KFUL,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,8,0,0,
+2018-04-20,DA40,N8576P,KFUL,KFUL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2018-04-23,PA28,N319,KFUL,KDEN,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.8,1,0,0,
+2018-04-27,DA40,N8576P,KFUL,KSQL,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Brennan"
+2018-04-27,DA40,N8576P,KFUL,KFUL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2018-04-30,PA28,N319,KFUL,KFUL,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Delacroix"
+2018-05-01,PA28,N319,KFUL,KSQL,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Halvorsen"
+2018-05-01,PA28,N319,KFUL,KLVK,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.8,1,0,0,Stage check w/ Amara Halvorsen
+2018-05-04,PA28,N319,KFUL,KFUL,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2018-05-11,DA40,N8576P,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2018-05-12,PA28,N319,KFUL,KLAS,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,2,0,0,Pattern work with CFI Lucía Okafor
+2018-05-13,DA40,N8576P,KFUL,KDEN,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Kofi Delacroix"
+2018-05-15,DA40,N8576P,KFUL,KFUL,0.7,0.0,0.7,0.0,0.0,0.6,0.0,0.0,2,3,0,Checkout with Jules Lindqvist before rental
+2018-05-17,DA40,N8576P,KFUL,KFUL,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2018-05-17,DA40,N8576P,KFUL,KLAS,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2018-05-19,DA40,N8576P,KFUL,KRHV,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.2,2,0,0,
+2018-05-20,PA28,N319,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1.2,3,0,0,Short and soft field landings
+2018-05-23,DA40,N8576P,KFUL,KSEA,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,1,0,0,
+2018-05-26,PA28,N319,KFUL,KFUL,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Rafael Raman"
+2018-06-01,PA28,N319,KFUL,KLAS,2.8,2.8,0.0,2.8,2.8,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2018-06-02,DA40,N8576P,KFUL,KRHV,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2018-06-05,PA28,N319,KFUL,KBJC,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.9,1,0,0,ILS and RNAV approaches
+2018-06-08,PA28,N319,KFUL,KFUL,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,3,0,0,
+2018-06-11,PA28,N319,KDEN,KFUL,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Priya Halvorsen"
+2018-06-13,PA28,N319,KFUL,KFAT,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2018-06-13,DA40,N8576P,KFUL,KFUL,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,5,0,0,
+2018-06-25,PA28,N319,KLAS,KFUL,2.5,2.5,0.0,2.5,2.5,1.5,0.0,0.0,0,2,0,
+2018-06-26,PA28,N319,KFUL,KFUL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2018-06-27,DA40,N8576P,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2018-06-28,DA40,N8576P,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Zoë Halvorsen
+2018-06-30,PA28,N319,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.4,1,0,0,
+2018-07-01,DA40,N8576P,KLVK,KFUL,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,
+2018-07-02,PA28,N319,KFUL,KFUL,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Marcus Delacroix before rental
+2018-07-03,DA40,N8576P,KFUL,KFUL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Bjorn Voss as safety pilot
+2018-07-04,PA28,N319,KFAT,KFUL,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Lucía Quintero"
+2018-07-05,DA40,N8576P,KFUL,KFUL,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2018-07-15,DA40,N8576P,KFUL,KFUL,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2018-07-20,DA40,N8576P,KFUL,KFUL,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Hank Okafor as safety pilot
+2018-07-27,DA40,N8576P,KFUL,KFAT,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.0,2,0,0,Flew with Marcus Brennan as safety pilot
+2018-07-27,DA40,N8576P,KBJC,KFUL,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Lucía Pruitt"
+2018-07-31,PA28,N319,KFUL,KFUL,1.6,1.6,0.0,0.0,0.0,0.8,0.7,0.0,1,1,1,
+2018-08-06,DA40,N8576P,KSEA,KFUL,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,Engine out practice
+2018-08-08,DA40,N8576P,KFUL,KFUL,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2018-08-08,PA28,N319,KLAS,KFUL,3.5,0.0,3.5,0.0,3.5,2.8,0.0,0.4,0,1,3,Engine out practice
+2018-08-12,DA40,N8576P,KFUL,KFUL,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Bjorn Brennan"
+2018-08-15,PA28,N319,KFUL,KFUL,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Theo Mensah before rental
+2018-08-16,PA28,N319,KFUL,KFUL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Olga Okafor before rental
+2018-08-18,PA28,N319,KFUL,KLAS,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Engine out practice
+2018-08-19,PA28,N319,KFUL,KFUL,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2018-08-28,DA40,N8576P,KFUL,KSEA,1.4,1.4,0.0,0.0,1.4,1.2,0.0,0.0,0,1,0,Night currency
+2018-08-28,DA40,N8576P,KFUL,KLVK,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,1,0,0,Checkout with Hank Delacroix before rental
+2018-08-30,DA40,N8576P,KFUL,KFUL,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2018-09-02,DA40,N8576P,KFUL,KFUL,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2018-09-04,PA28,N319,KFUL,KDEN,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2018-09-05,PA28,N319,KFUL,KFUL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Zoë Mensah as safety pilot
+2018-09-09,PA28,N319,KFUL,KFUL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Marcus Quintero
+2018-09-19,DA40,N8576P,KFUL,KBJC,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2018-09-20,DA40,N8576P,KFUL,KFUL,1.1,1.1,0.0,0.0,0.0,0.9,0.0,0.0,0,1,0,"Steep turns, slow flight, stalls. Instructor: Priya Voss"
+2018-09-23,DA40,N8576P,KFUL,KFUL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,1,0,4,Flew with Amara Pruitt as safety pilot
+2018-09-30,DA40,N8576P,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,1,0,4,"Ground reference maneuvers, Amara Pruitt"
+2018-10-01,DA40,N8576P,KFUL,KFUL,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2018-10-03,DA40,N8576P,KFUL,KFUL,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Bjorn Castellano as safety pilot
+2018-10-05,PA28,N319,KFUL,KSEA,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,Engine out practice
+2018-10-08,DA40,N8576P,KFUL,KLVK,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Flew with Theo Castellano as safety pilot
+2018-10-10,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.6,2,0,2,Night currency
+2018-10-13,PA28,N319,KFUL,KFAT,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.3,2,0,2,Gusty crosswind
+2018-10-14,PA28,N319,KFUL,KFUL,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2018-10-14,DA40,N8576P,KFUL,KSQL,2.3,0.0,2.3,0.0,2.3,0.7,0.0,0.0,0,2,0,Checkout with Zoë Brennan before rental
+2018-10-16,DA40,N8576P,KFUL,KFUL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Priya Brennan"
+2018-10-25,PA28,N319,KFUL,KRHV,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,
+2018-10-28,PA28,N319,KBJC,KFUL,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2018-10-30,DA40,N8576P,KFUL,KFUL,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2018-10-30,DA40,N8576P,KFUL,KFUL,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2018-11-04,PA28,N319,KFUL,KFUL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2018-11-09,DA40,N8576P,KFUL,KLVK,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,2,0,0,Stage check w/ Rafael Nakashima
+2018-11-10,DA40,N8576P,KFUL,KSQL,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Quintero"
+2018-11-14,PA28,N319,KFUL,KFUL,1.0,1.0,0.0,0.0,0.0,0.6,0.0,0.0,2,1,0,Checkout with Mei Mensah before rental
+2018-11-15,PA28,N319,KFUL,KFUL,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2018-11-16,PA28,N319,KFUL,KFUL,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Marcus Abernathy
+2018-11-22,PA28,N319,KFUL,KFUL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2018-11-24,PA28,N319,KFUL,KFUL,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2018-11-26,DA40,N8576P,KFUL,KFUL,1.2,1.2,0.0,0.0,0.0,0.9,0.0,0.0,5,3,0,Pattern work with CFI Mei Abernathy
+2018-11-28,DA40,N8576P,KRHV,KFUL,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2018-11-28,DA40,N8576P,KLAS,KFUL,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,1,0,0,Pattern work with CFI Kofi Nakashima
+2018-11-29,PA28,N319,KFUL,KFUL,1.0,0.0,1.0,0.0,0.0,0.5,0.0,0.0,1,3,0,
+2018-11-30,PA28,N319,KFUL,KLAS,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,
+2018-11-30,PA28,N319,KFUL,KFUL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Ingrid Whitfield before rental
+2018-11-30,PA28,N319,KFUL,KFUL,1.0,1.0,0.0,0.0,0.0,0.9,0.0,0.0,0,3,0,Night currency
+2018-12-02,PA28,N319,KFUL,KFUL,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2018-12-03,DA40,N8576P,KFUL,KFAT,3.6,0.0,3.6,0.0,3.6,2.5,0.0,0.6,0,1,3,
+2018-12-14,PA28,N319,KSQL,KFUL,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,Flew with Marcus Quintero as safety pilot
+2018-12-22,DA40,N8576P,KFUL,KFUL,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Amara Pruitt"
+2018-12-28,DA40,N8576P,KFUL,KLAS,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Delacroix"
+2018-12-30,PA28,N319,KFUL,KFUL,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Kofi Okafor before rental
+2019-01-05,DA40,N8576P,KFUL,KFUL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.8,1,0,1,Stage check w/ Olga Raman
+2019-01-05,DA40,N8576P,KSEA,KFUL,3.1,3.1,0.0,0.0,3.1,1.0,0.0,0.0,0,2,0,"Hood work, VOR tracking"
+2019-01-06,DA40,N8576P,KFUL,KSEA,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Mensah"
+2019-01-09,DA40,N8576P,KFUL,KRHV,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Kofi Nakashima"
+2019-01-10,PA28,N319,KFUL,KFUL,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Lindqvist"
+2019-01-11,PA28,N319,KRHV,KFUL,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Raman"
+2019-01-11,DA40,N8576P,KFUL,KFUL,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2019-01-12,DA40,N8576P,KFUL,KFUL,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2019-01-13,PA28,N319,KFUL,KFUL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2019-01-13,DA40,N8576P,KFUL,KBJC,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.2,2,0,4,Flew with Theo Abernathy as safety pilot
+2019-01-19,PA28,N319,KFUL,KFUL,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Rafael Mensah
+2019-01-19,PA28,N319,KDEN,KFUL,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Amara Whitfield
+2019-01-20,DA40,N8576P,KLVK,KFUL,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,
+2019-01-24,DA40,N8576P,KFUL,KSEA,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,
+2019-01-27,DA40,N8576P,KSQL,KFUL,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,
+2019-01-28,DA40,N8576P,KFUL,KFUL,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Zoë Castellano
+2019-01-29,PA28,N319,KFUL,KFUL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Zoë Halvorsen"
+2019-02-04,DA40,N8576P,KFUL,KFUL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Dana Delacroix
+2019-02-05,PA28,N319,KSEA,KFUL,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,2,0,0,Night currency
+2019-02-12,DA40,N8576P,KLAS,KFUL,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,Night currency
+2019-02-12,PA28,N319,KFUL,KFUL,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Abernathy"
+2019-02-17,PA28,N319,KFUL,KFUL,1.1,1.1,0.0,0.0,0.0,0.7,0.0,0.0,4,3,0,
+2019-02-21,PA28,N319,KLVK,KFUL,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Zoë Raman"
+2019-02-22,PA28,N319,KFUL,KSQL,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,2,0,0,
+2019-02-22,DA40,N8576P,KFUL,KFUL,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2019-02-23,DA40,N8576P,KFUL,KSQL,2.9,0.0,2.9,0.0,2.9,1.5,0.0,0.0,1,1,0,
+2019-02-25,DA40,N8576P,KSEA,KFUL,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,
+2019-02-25,PA28,N319,KFUL,KFUL,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2019-02-26,DA40,N8576P,KFUL,KFUL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2019-02-27,PA28,N319,KFUL,KFUL,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Amara Quintero"
+2019-03-04,PA28,N319,KBJC,KFUL,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2019-03-10,PA28,N319,KFUL,KFUL,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2019-03-10,PA28,N319,KFUL,KFUL,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2019-03-12,PA28,N319,KFUL,KFUL,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2019-03-12,DA40,N8576P,KFUL,KFUL,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2019-03-14,PA28,N319,KFUL,KFUL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2019-03-16,DA40,N8576P,KSEA,KFUL,2.8,2.8,0.0,0.0,2.8,1.8,0.0,0.0,0,2,0,
+2019-03-17,DA40,N8576P,KFUL,KSQL,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,Night currency
+2019-03-18,DA40,N8576P,KFUL,KLVK,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.5,2,0,3,
+2019-03-20,DA40,N8576P,KFUL,KFUL,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Tomás Nakashima
+2019-03-20,PA28,N319,KFUL,KFUL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Tomás Quintero before rental
+2019-03-20,DA40,N8576P,KRHV,KFUL,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,1,0,0,Flew with Theo Lindqvist as safety pilot
+2019-03-21,DA40,N8576P,KFUL,KFUL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Jules Mensah
+2019-03-24,DA40,N8576P,KFUL,KFUL,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2019-03-24,DA40,N8576P,KFUL,KFUL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,1,Gusty crosswind
+2019-03-29,PA28,N319,KFUL,KBJC,1.5,1.5,0.0,0.0,1.5,0.4,0.0,0.0,0,2,0,
+2019-03-30,PA28,N319,KFUL,KFUL,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2019-03-31,DA40,N8576P,KFUL,KFUL,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2019-04-27,PA28,N319,KFUL,KFUL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.9,1,0,2,Short and soft field landings
+2019-04-27,DA40,N8576P,KFUL,KFUL,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2019-04-27,DA40,N8576P,KFUL,KFUL,0.7,0.7,0.0,0.0,0.0,0.0,0.7,0.0,1,0,2,"Hood work, VOR tracking"

@@ -1,0 +1,18 @@
+{
+  "file": "dev_21.txt",
+  "split": "dev",
+  "source": "logten",
+  "traps": [
+    "no_header",
+    "airport_typos"
+  ],
+  "trap_details": {
+    "typo_rows": 4
+  },
+  "n_flights": 49,
+  "rows_written": 49,
+  "encoding": "utf-16",
+  "delimiter": "\t",
+  "date_format": "%m/%d/%Y",
+  "airport_style": "icao"
+}

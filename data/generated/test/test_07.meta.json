@@ -1,0 +1,19 @@
+{
+  "file": "test_07.csv",
+  "split": "test",
+  "source": "handtyped",
+  "traps": [
+    "hhmm_hours",
+    "two_header_rows",
+    "airport_typos"
+  ],
+  "trap_details": {
+    "typo_rows": 1
+  },
+  "n_flights": 26,
+  "rows_written": 28,
+  "encoding": "cp1252",
+  "delimiter": ",",
+  "date_format": "%-m/%-d/%y",
+  "airport_style": "faa3"
+}

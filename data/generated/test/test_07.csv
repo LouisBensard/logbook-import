@@ -1,0 +1,28 @@
+Flight,,,Route of flight,,Instrument,Notes,Landings,,Time,,,,,,,
+DATE,AIRCRAFT MAKE & MODEL,AIRCRAFT IDENT,FROM,TO,NR INST APP,"REMARKS, PROCEDURES, MANEUVERS",NR DAY LDG,NR NIGHT LDG,CROSS COUNTRY,NIGHT,ACTUAL INSTRUMENT,SIMULATED INSTRUMENT,DUAL RECEIVED,SOLO,PILOT IN COMMAND,TOTAL DURATION OF FLIGHT
+4/27/16,PA-28,N5420J,SMO,SMO,,Discovery flight with Lucía Voss,4,,,,,,1:18,,,1:18
+5/4/16,PA-28,N5420J,SM0,SMO,,Flew with Tomás Voss as safety pilot,7,,,,,0.18,0.54,,,0:54
+5/4/16,PA28,N562,SMO,SMO,,Night currency,8,,,,,,1:12,,,1:12
+5/6/16,PA-28,N562,SMO,CRQ,,,2,,3:18,,,,3:18,,,3:18
+5/13/16,PA28,n357vr,SMO,SMO,,,6,,,,,0:36,1:12,,,1:12
+5/13/16,PA-28,N5420J,SMO,SMO,,ILS and RNAV approaches,1,,,,,0:18,1:30,,,1:30
+5/24/16,PA-28,N357VR,SMO,SMO,,"Steep turns, slow flight, stalls. Instructor: Ingrid Lindqvist",8,,,,,,0:48,,,0:48
+6/27/16,PA28,N357VR,SMO,SMO,,Gusty crosswind,3,,,,,,1:48,,,1:48
+6/27/16,PA-28,N562,SMO,SMO,,Short and soft field landings,3,,,,,0:30,1:48,,,1:48
+7/7/16,PA-28,N5420J,SMO,SMO,,Engine out practice,1,,,,,,,1:42,1:42,1:42
+7/10/16,PA-28,N5420J,SMO,STS,,Checkout with Mei Castellano before rental,2,,1:12,,,,,1:12,1.12,1:12
+7/14/16,PA28,N5420J,SMO,SMO,,,2,,,,,,1:30,,,1:30
+7/14/16,PA-28,N5420J,SMO,SMO,,Pattern work with CFI Mei Voss,3,,,,,,,0:54,0:54,0:54
+7/17/16,PA28,N357VR,RHV,SMO,,Short and soft field landings,1,,3.48,,,,,3.48,3:48,3:48
+7/17/16,PA-28,N357VR,SMO,SMO,,ILS and RNAV approaches,8,,,,,,,1:00,1:00,1.00
+7/22/16,PA-28,N357VR,SMO,SMO,,"Ground reference maneuvers, Hank Whitfield",5,,,,,,1.42,,,1:42
+7/29/16,PA28,N5420J,SMO,SCK,1,"Practice area, smooth air",1,,2:06,,,0:48,2:06,,,2.06
+7/30/16,PA28,n562,SMO,SMO,,Gusty crosswind,6,,,,,,,,1.42,1:42
+7/31/16,PA28,N5420J,SMO,SMO,,Night currency,2,,,,,,,,1:24,1:24
+7/31/16,PA28,N562,SMO,SMO,,,6,,,,,,,,0:48,0.48
+8/3/16,PA28,N562,SMO,SMO,,Flew with Hank Pruitt as safety pilot,5,,,,,,,,1:00,1:00
+8/6/16,PA-28,N5420J,SMO,SMO,,,6,,,,,,,,1:42,1:42
+8/10/16,PA28,N357VR,SMO,CRQ,2,Gusty crosswind,2,,1:36,,0:30,,,,1:36,1:36
+8/11/16,PA28,N562,LGB,SMO,,,,1,2:00,1:12,,,,,2:00,2:00
+8/11/16,PA-28,N5420J,SMO,LVK,1,,2,,3:36,,0:36,,,,3.36,3.36
+8/16/16,PA-28,N562,SMO,SMO,,"Practice area, smooth air",8,,,,,,,,1:24,1:24

@@ -1,0 +1,38 @@
+ForeFlight Logbook Import,,,,,,,,,,,,,,,,,,,,,,,,,,
+
+Aircraft Table,,,,,,,,,,,,,,,,,,,,,,,,,,
+AircraftID,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,,,,,,,,,,,,,,,,,,
+N50GM,C172,1987,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,,,
+N9934L,C172,1986,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,,,
+
+Flights Table,,,,,,,,,,,,,,,,,,,,,,,,,,
+Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,DualReceived,DayTakeoffs,Hobbs Out,Flight Review,DayLandingsFullStop,NightTakeoffs,NightLandingsFullStop,AllLandings,Approaches,InstructorName,PilotComments
+2024-09-04,N9934L,KTUS,KTUS,,,,1.4,,,,,,,0.6,,1.4,2,4553.7,,2,,,2,,Tomás Halvorsen,Discovery flight with Lucía Halvorsen
+2024-09-05,N9934L,KTUS,KTUS,,,,1.5,,,,,,,0.6,,1.5,5,4553.7,,5,,,5,,Lucía Whitfield,Flew with Priya Castellano as safety pilot
+2024-09-05,N9934L,KTU5,KTUS,,,,1.8,,,,,,,,,1.8,6,4553.7,yes,6,,,6,,Tomás Halvorsen,
+2024-09-14,N9934L,KTUS,KTUS,,,,1.0,,,,,,,,,1.0,5,4553.7,yes,5,,,5,,Lucía Whitfield,"Ground reference maneuvers, Bjorn Halvorsen"
+2024-09-28,N50GM,KTUS,KTUS,,,,0.8,,,,,,,0.3,,0.8,5,4553.7,yes,5,,,5,,Tomás Halvorsen,
+2024-10-03,N50GM,KTUS,KTUS,,,,0.6,,,,,,,0.6,,0.6,6,4553.7,,6,,,6,,Lucía Whitfield,Flew with Rafael Lindqvist as safety pilot
+2024-10-14,N50GM,KTU5,KTUS,,,,1.8,,,,,,,,,1.8,2,4553.7,yes,2,,,2,,Tomás Halvorsen,Engine out practice
+2024-10-14,N50GM,KTU5,KTUS,,,,1.9,,,,,,,,,1.9,3,4553.7,,3,,,3,,Tomás Halvorsen,Pattern work with CFI Theo Nakashima
+2024-10-16,N50GM,KTUS,KTUS,,,,1.4,,,,,,,,,1.4,7,4553.7,,7,,,7,,Tomás Halvorsen,"Ground reference maneuvers, Hank Castellano"
+2024-10-17,N9934L,KTUS,KTUS,,,,0.9,,,,,,,,,0.9,3,4553.7,,3,,,3,,Lucía Whitfield,Flew with Ingrid Nakashima as safety pilot
+2024-10-21,N9934L,K5FO,KTUS,,,,3.6,3.6,,1.0,3.6,3.6,,,,,,4553.7,yes,,1,1,1,,,Gusty crosswind
+2024-10-23,N9934L,KTUS,KTUS,,,,0.7,0.7,,0.7,0.7,,,,,,,4553.7,yes,,1,1,1,,,"Ground reference maneuvers, Marcus Mensah"
+2024-10-29,N50GM,KTUS,KOXR,,,,2.0,2.0,,,2.0,2.0,,,,,2,4553.7,,2,,,2,,,
+2024-11-08,N9934L,KSQL,KTUS,,,,3.3,3.3,,,3.3,3.3,,,,,1,4553.7,yes,1,,,1,,,Solo pattern work
+2024-11-09,N9934L,KPAO,KTUS,,,,1.5,1.5,,1.0,1.5,1.5,,,,,1,4553.7,,1,1,1,2,,,Solo pattern work
+Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,DualReceived,DayTakeoffs,Hobbs Out,Flight Review,DayLandingsFullStop,NightTakeoffs,NightLandingsFullStop,AllLandings,Approaches,InstructorName,PilotComments
+11/09/2024,N9934L,KPAO,KTUS,,,,1.5,1.5,,1.0,1.5,1.5,,,,,1,4553.7,,1,1,1,2,,,Solo pattern work
+11/13/2024,N9934L,KTUS,KTUS,,,,0.8,,,,,,,0.8,,0.8,5,4553.7,,5,,,5,,Tomás Halvorsen,Stage check w/ Tomás Halvorsen
+11/14/2024,N9934L,KTUS,KTUS,,,,0.8,0.8,,,,,,,,,2,4553.7,,2,,,2,,,
+11/17/2024,N50GM,KTUS,KTUS,,,,0.9,0.9,,0.5,,,,,,,3,4553.7,,3,3,3,6,,,ILS and RNAV approaches
+11/18/2024,N50GM,KTUS,KTUS,,,,1.8,,,,,,,,,1.8,8,4553.7,,8,,,8,,Tomás Halvorsen,Gusty crosswind
+11/19/2024,N50GM,KTUS,KOXR,,,,1.9,,,,,1.9,,,,1.9,2,4553.7,,2,,,2,,Tomás Halvorsen,Night currency
+11/19/2024,N9934L,KTUS,KTUS,,,,1.5,1.5,,,,,,,,,3,4553.7,,3,,,3,,,
+11/22/2024,N50GM,KTUS,KTU5,,,,1.3,,,0.6,,,,1.0,,1.3,1,4553.7,,1,1,1,2,1,Lucía Whitfield,Short and soft field landings
+11/22/2024,N9934L,KBJC,KTUS,,,,2.9,2.9,,,,2.9,,,,,2,4553.7,,2,,,2,,,Short and soft field landings
+11/23/2024,N50GM,KTUS,KPR8,,,,1.4,,,,,1.4,,1.1,,1.4,2,4553.7,,2,,,2,2,Lucía Whitfield,
+11/27/2024,N50GM,KTUS,KTUS,,,,1.3,,,,,,,0.4,,1.3,1,4553.7,,1,,,1,3,Tomás Halvorsen,Pattern work with CFI Ingrid Okafor
+11/27/2024,N9934L,KTUS,KTUS,,,,0.8,0.8,,,,,,,,,4,4553.7,,4,,,4,,,"Ground reference maneuvers, Olga Nakashima"
+11/30/2024,N50GM,KTUS,KTRK,,,,1.3,1.3,,,,1.3,,,,,2,4553.7,,2,,,2,,,Short and soft field landings

@@ -1,0 +1,282 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2017-02-14,BE36,N6567W,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.2,4,0,0,Discovery flight with Ingrid Lindqvist
+2017-02-19,BE36,N47,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2017-02-20,BE36,N6567W,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2017-02-26,BE36,N47,KSEE,KSEE,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Hank Castellano
+2017-02-27,BE36,N47,KSEE,KSEE,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Priya Abernathy before rental
+2017-02-28,BE36,N8296,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,7,0,0,Night currency
+2017-03-05,BE36,N47,KSEE,KSEE,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2017-03-12,BE36,N8296,KSEE,KSEE,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2017-03-13,BE36,N47,KSEE,KSEE,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2017-03-14,BE36,N47,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.8,7,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Raman"
+2017-03-23,BE36,N8296,KSEE,KSEE,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2017-03-28,BE36,N6567W,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,2,0,0,Gusty crosswind
+2017-04-05,BE36,N6567W,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Dana Delacroix before rental
+2017-04-14,BE36,N47,KSEE,KSEE,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.4,5,0,0,Stage check w/ Kofi Castellano
+2017-04-16,BE36,N47,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.9,6,0,0,Flew with Tomás Whitfield as safety pilot
+2017-04-22,BE36,N47,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Theo Voss
+2017-04-23,BE36,N47,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2017-04-23,BE36,N8296,KLAS,KSEE,2.7,0.0,2.7,0.0,2.7,0.0,0.0,1.1,1,0,0,Gusty crosswind
+2017-04-30,BE36,N8296,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2017-05-01,BE36,N47,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Amara Whitfield as safety pilot
+2017-05-06,BE36,N8296,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Marcus Nakashima"
+2017-05-11,BE36,N8296,KSEE,KMOD,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,Stage check w/ Olga Delacroix
+2017-05-11,BE36,N6567W,KSEE,KSEE,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Rafael Abernathy before rental
+2017-05-16,BE36,N8296,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Zoë Delacroix before rental
+2017-05-16,BE36,N47,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Lucía Mensah as safety pilot
+2017-05-20,BE36,N8296,KSEE,KSEE,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2017-05-29,BE36,N6567W,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Bjorn Nakashima before rental
+2017-05-30,BE36,N8296,KSEE,KSEE,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2017-06-11,BE36,N47,KSEE,KDEN,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,
+2017-06-21,BE36,N6567W,KSAN,KSEE,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Raman"
+2017-06-22,BE36,N47,KSEE,KSEE,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Zoë Okafor before rental
+2017-06-24,BE36,N47,KSEE,KSEE,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,6,0,0,Flew with Lucía Nakashima as safety pilot
+2017-06-25,BE36,N47,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2017-06-26,BE36,N47,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.8,7,0,0,ILS and RNAV approaches
+2017-06-27,BE36,N47,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,2,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Okafor"
+2017-06-30,BE36,N6567W,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2017-07-03,BE36,N6567W,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2017-07-08,BE36,N6567W,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.7,2,0,0,Short and soft field landings
+2017-07-11,BE36,N47,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.4,5,0,0,Checkout with Zoë Halvorsen before rental
+2017-07-15,BE36,N47,KSEE,KSEE,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2017-07-16,BE36,N47,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2017-07-16,BE36,N8296,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Hank Mensah"
+2017-07-17,BE36,N47,KCMA,KSEE,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2017-07-21,BE36,N6567W,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Ingrid Pruitt as safety pilot
+2017-07-23,BE36,N47,KSEE,KSEE,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,3,0,0,
+2017-07-24,BE36,N8296,KSEE,KSEE,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2017-07-28,BE36,N6567W,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2017-08-05,BE36,N47,KSEE,KSEE,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.1,6,0,0,
+2017-08-06,BE36,N6567W,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.4,4,0,0,Engine out practice
+2017-08-07,BE36,N8296,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Amara Voss before rental
+2017-08-07,BE36,N6567W,KSTS,KSEE,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,2,0,0,
+2017-08-09,BE36,N47,KSEE,KSEE,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.4,7,0,0,"Hood work, VOR tracking"
+2017-08-12,BE36,N6567W,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Bjorn Lindqvist before rental
+2017-08-12,BE36,N6567W,KSEE,KSEE,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-08-23,BE36,N8296,KSEE,KSEE,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2017-08-28,BE36,N6567W,KMOD,KSEE,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,1,0,0,Stage check w/ Kofi Voss
+2017-08-29,BE36,N47,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Dana Quintero
+2017-09-01,BE36,N47,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Dana Lindqvist as safety pilot
+2017-09-04,BE36,N47,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Nakashima"
+2017-09-12,BE36,N6567W,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2017-09-12,BE36,N8296,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,5,0,0,Short and soft field landings
+2017-09-14,BE36,N47,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2017-09-23,BE36,N47,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2017-09-24,BE36,N8296,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,2,0,0,"Practice area, smooth air"
+2017-09-30,BE36,N8296,KSEE,KSEE,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1.1,3,0,0,ILS and RNAV approaches
+2017-10-15,BE36,N8296,KSEE,KSEE,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.5,8,0,0,Night currency
+2017-10-18,BE36,N8296,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,6,0,0,ILS and RNAV approaches
+2017-10-25,BE36,N47,KDEN,KSEE,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,
+2017-10-26,BE36,N6567W,KSEE,KSEE,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,3,0,0,"Ground reference maneuvers, Rafael Brennan"
+2017-11-05,BE36,N6567W,KSEE,KSEE,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1.0,5,0,0,Engine out practice
+2017-11-09,BE36,N47,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Theo Abernathy
+2017-11-13,BE36,N47,KCMA,KSEE,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.3,2,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Brennan"
+2017-12-02,BE36,N8296,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.9,3,0,0,"Practice area, smooth air"
+2017-12-14,BE36,N8296,KSEE,KSEE,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2017-12-17,BE36,N47,KMOD,KSEE,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,
+2017-12-18,BE36,N8296,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.4,0.0,0.0,5,2,0,Night currency
+2017-12-20,BE36,N6567W,KSEE,KSEE,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,3,0,0,"Hood work, VOR tracking"
+2017-12-26,BE36,N8296,KSEE,KSEE,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Zoë Nakashima as safety pilot
+2017-12-27,BE36,N6567W,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2018-01-05,BE36,N6567W,KSEE,KLAS,3.2,0.0,3.2,0.0,3.2,0.0,0.0,1.1,2,0,0,Short and soft field landings
+2018-01-06,BE36,N8296,KSEE,KSEE,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2018-01-06,BE36,N47,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.7,0.0,0.7,4,2,0,
+2018-01-09,BE36,N47,KSEE,KSEE,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.4,4,0,0,
+2018-01-21,BE36,N47,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2018-01-28,BE36,N8296,KSEE,KSEE,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2018-01-28,BE36,N6567W,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2018-02-03,BE36,N47,KSEE,KSEE,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Castellano"
+2018-02-05,BE36,N47,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.2,7,0,0,"Practice area, smooth air"
+2018-02-06,BE36,N8296,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2018-02-08,BE36,N8296,KSEE,KSEE,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Priya Raman"
+2018-02-24,BE36,N6567W,KSEE,KSEE,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.9,2,0,0,Gusty crosswind
+2018-02-26,BE36,N8296,KMOD,KSEE,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,
+2018-02-26,BE36,N6567W,KSEE,KSEE,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2018-02-27,BE36,N6567W,KSEE,KMOD,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.3,1,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Voss"
+2018-03-01,BE36,N8296,KSEE,KSEE,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2018-03-05,BE36,N8296,KSEE,KSMF,1.5,0.0,1.5,0.0,1.5,0.0,0.0,1.1,2,0,0,Gusty crosswind
+2018-03-09,BE36,N8296,KSEE,KMOD,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,2,0,0,
+2018-03-10,BE36,N8296,KSEE,KDEN,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.9,2,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Brennan"
+2018-03-11,BE36,N6567W,KSEE,KMOD,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,2,0,0,Flew with Jules Pruitt as safety pilot
+2018-03-14,BE36,N8296,KSEE,KSMF,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2018-03-17,BE36,N6567W,KSEE,KSEE,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,4,0,0,
+2018-03-18,BE36,N8296,KDEN,KSEE,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2018-03-19,BE36,N47,KSEE,KDEN,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2018-03-24,BE36,N8296,KMOD,KSEE,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,1,0,0,
+2018-03-29,BE36,N6567W,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2018-04-01,BE36,N6567W,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Marcus Quintero
+2018-04-01,BE36,N47,KSEE,KSEE,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1,0,0,
+2018-04-05,BE36,N8296,KSEE,KSMF,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,2,0,0,Solo pattern work
+2018-04-08,BE36,N8296,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.8,0.0,1.2,6,2,0,
+2018-04-09,BE36,N6567W,KSTS,KSEE,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.2,1,0,0,Gusty crosswind
+2018-04-14,BE36,N47,KCMA,KSEE,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2018-04-29,BE36,N8296,KSEE,KSEE,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.7,7,0,0,
+2018-05-04,BE36,N6567W,KSEE,KSEE,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Abernathy"
+2018-05-05,BE36,N47,KSEE,KDEN,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2018-05-12,BE36,N47,KSAN,KSEE,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2018-05-16,BE36,N47,KSEE,KSEE,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Priya Mensah
+2018-05-16,BE36,N47,KSEE,KSEE,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2018-05-27,BE36,N47,KSEE,KSEE,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2018-05-28,BE36,N47,KSMF,KSEE,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2018-05-29,BE36,N8296,KSEE,KMOD,1.8,0.0,1.8,0.0,1.8,0.0,0.0,1.2,2,0,0,
+2018-05-31,BE36,N8296,KSAN,KSEE,3.0,0.0,3.0,0.0,3.0,0.0,0.0,1.0,2,0,0,Checkout with Hank Whitfield before rental
+2018-06-01,BE36,N47,KSEE,KSMF,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,2,0,0,
+2018-06-01,BE36,N47,KSEE,KSEE,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,1,0,0,Checkout with Jules Lindqvist before rental
+2018-06-06,BE36,N47,KSEE,KSMF,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.7,1,0,0,
+2018-06-06,BE36,N6567W,KSTS,KSEE,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,2,0,0,
+2018-06-14,BE36,N6567W,KSEE,KSEE,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Bjorn Nakashima"
+2018-06-16,BE36,N8296,KSEE,KLAS,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,2,0,0,Flew with Mei Brennan as safety pilot
+2018-06-20,BE36,N47,KSEE,KSEE,0.6,0.6,0.0,0.6,0.0,0.5,0.0,0.0,6,2,0,Flew with Marcus Pruitt as safety pilot
+2018-06-25,BE36,N8296,KSEE,KSEE,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Kofi Pruitt"
+2018-06-26,BE36,N8296,KSEE,KSEE,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2018-06-28,BE36,N47,KSMF,KSEE,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Theo Castellano"
+2018-06-29,BE36,N8296,KSEE,KSEE,1.6,1.6,0.0,1.6,0.0,1.1,0.0,0.0,1,1,0,"Ground reference maneuvers, Rafael Brennan"
+2018-07-06,BE36,N6567W,KSEE,KSEE,1.5,1.5,0.0,1.5,0.0,0.5,0.0,0.0,2,2,0,"Practice area, smooth air"
+2018-07-08,BE36,N47,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.6,8,0,0,"Ground reference maneuvers, Olga Castellano"
+2018-07-08,BE36,N47,KSEE,KSEE,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Lucía Lindqvist"
+2018-07-09,BE36,N47,KSEE,KSMF,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,1,0,0,Engine out practice
+2018-07-10,BE36,N6567W,KSEE,KSEE,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Abernathy"
+2018-07-11,BE36,N8296,KSEE,KMOD,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,Pattern work with CFI Kofi Delacroix
+2018-07-20,BE36,N8296,KSEE,KSEE,1.9,1.9,0.0,1.9,0.0,0.3,0.0,0.0,0,1,0,Pattern work with CFI Tomás Voss
+2018-07-20,BE36,N47,KDEN,KSEE,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2018-07-20,BE36,N8296,KSBP,KSEE,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,1,0,0,Solo pattern work
+2018-08-03,BE36,N47,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2018-08-04,BE36,N8296,KSEE,KLAS,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,1,0,0,
+2018-08-05,BE36,N47,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2018-08-08,BE36,N8296,KSEE,KSEE,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2018-08-10,BE36,N47,KSEE,KSBP,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2018-08-15,BE36,N8296,KSEE,KSEE,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2018-08-16,BE36,N47,KSEE,KDEN,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2018-08-27,BE36,N6567W,KSEE,KSEE,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Priya Castellano before rental
+2018-09-03,BE36,N8296,KSEE,KSEE,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2018-09-03,BE36,N47,KSEE,KSEE,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.8,5,0,0,Flew with Rafael Halvorsen as safety pilot
+2018-09-08,BE36,N47,KSEE,KDEN,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2018-09-10,BE36,N6567W,KSEE,KSEE,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1,0,0,Solo pattern work
+2018-09-12,BE36,N47,KSEE,KLAS,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,Flew with Jules Voss as safety pilot
+2018-09-18,BE36,N8296,KSEE,KSEE,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,5,0,0,
+2018-09-22,BE36,N47,KSEE,KSEE,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2018-09-23,BE36,N47,KSEE,KSEE,1.5,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0,1,0,"Steep turns, slow flight, stalls. Instructor: Amara Brennan"
+2018-09-24,BE36,N6567W,KSEE,KSEE,1.6,1.6,0.0,1.6,0.0,1.5,0.0,0.0,5,3,0,
+2018-10-09,BE36,N8296,KSEE,KDEN,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,2,0,0,
+2018-10-16,BE36,N6567W,KDEN,KSEE,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,2,0,0,Night currency
+2018-10-21,BE36,N47,KSEE,KCMA,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,1,0,0,Engine out practice
+2018-10-31,BE36,N47,KSEE,KSEE,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2018-10-31,BE36,N8296,KSEE,KSEE,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,7,0,0,Flew with Amara Halvorsen as safety pilot
+2018-11-06,BE36,N47,KSEE,KSEE,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2018-11-09,BE36,N47,KSEE,KDEN,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2018-11-11,BE36,N8296,KSEE,KSEE,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,Checkout with Lucía Whitfield before rental
+2018-11-14,BE36,N6567W,KSEE,KSEE,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,7,0,0,Solo pattern work
+2018-11-23,BE36,N47,KSEE,KSEE,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Zoë Halvorsen"
+2018-12-02,BE36,N8296,KSEE,KSBP,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2018-12-07,BE36,N47,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.2,2,0,1,
+2018-12-13,BE36,N6567W,KSEE,KDEN,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Mei Delacroix"
+2018-12-14,BE36,N47,KSEE,KSEE,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2018-12-18,BE36,N47,KSEE,KSEE,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2019-01-07,BE36,N47,KSEE,KSEE,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Kofi Abernathy as safety pilot
+2019-01-09,BE36,N6567W,KSEE,KSEE,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.5,1,0,1,
+2019-01-11,BE36,N8296,KSEE,KCMA,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,
+2019-01-18,BE36,N47,KSEE,KSEE,1.1,1.1,0.0,0.0,0.0,0.3,0.0,0.0,7,1,0,"Ground reference maneuvers, Hank Mensah"
+2019-01-19,BE36,N47,KCMA,KSEE,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Lindqvist"
+2019-01-21,BE36,N8296,KSEE,KSEE,0.7,0.7,0.0,0.0,0.0,0.5,0.0,0.0,6,2,0,"Hood work, VOR tracking"
+2019-01-27,BE36,N8296,KSEE,KSEE,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2019-01-28,BE36,N8296,KDEN,KSEE,3.7,3.7,0.0,0.0,3.7,2.4,0.0,0.0,0,1,0,"Practice area, smooth air"
+2019-02-08,BE36,N8296,KMOD,KSEE,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2019-02-28,BE36,N8296,KSEE,KSEE,1.3,1.3,0.0,0.0,0.0,0.0,0.2,0.0,1,0,1,ILS and RNAV approaches
+2019-03-02,BE36,N47,KSEE,KSEE,1.7,1.7,0.0,0.0,0.0,0.5,0.0,0.0,4,3,0,ILS and RNAV approaches
+2019-03-04,BE36,N47,KSEE,KSEE,0.8,0.8,0.0,0.0,0.0,0.7,0.0,0.0,2,2,0,Checkout with Theo Raman before rental
+2019-03-19,BE36,N6567W,KSEE,KLAS,3.3,3.3,0.0,0.0,3.3,0.0,0.4,0.0,1,0,1,Night currency
+2019-03-28,BE36,N8296,KSEE,KSEE,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2019-04-05,BE36,N47,KSEE,KSMF,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2019-04-11,BE36,N6567W,KSEE,KSEE,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Voss"
+2019-04-13,BE36,N8296,KSEE,KSEE,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2019-04-20,BE36,N47,KDEN,KSEE,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Lucía Quintero"
+2019-05-05,BE36,N8296,KMOD,KSEE,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2019-05-07,BE36,N8296,KSEE,KSEE,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.4,1,0,2,"Practice area, smooth air"
+2019-05-08,BE36,N6567W,KSEE,KSAN,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Hank Castellano"
+2019-05-16,BE36,N6567W,KSEE,KSEE,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2019-05-17,BE36,N6567W,KSMF,KSEE,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2019-05-18,BE36,N6567W,KSEE,KSEE,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2019-05-20,BE36,N6567W,KSEE,KDEN,1.2,1.2,0.0,0.0,1.2,0.4,0.0,0.0,0,1,0,"Practice area, smooth air"
+2019-05-22,BE36,N6567W,KSEE,KSEE,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.4,2,0,3,"Ground reference maneuvers, Theo Castellano"
+2019-05-22,BE36,N6567W,KSEE,KSEE,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Marcus Quintero before rental
+2019-05-24,BE36,N47,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.5,1,0,2,
+2019-05-27,BE36,N6567W,KMOD,KSEE,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.3,2,0,3,
+2019-05-29,BE36,N6567W,KSEE,KSEE,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.3,2,0,3,
+2019-05-31,BE36,N47,KSEE,KSEE,0.9,0.9,0.0,0.0,0.0,0.0,0.4,0.0,1,0,1,Engine out practice
+2019-06-07,BE36,N6567W,KSEE,KSEE,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2019-06-10,BE36,N8296,KSEE,KDEN,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Mei Lindqvist"
+2019-06-10,BE36,N6567W,KSBP,KSEE,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,2,0,0,
+2019-06-11,BE36,N47,KSEE,KSEE,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2019-06-17,BE36,N47,KCMA,KSEE,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2019-06-18,BE36,N47,KSEE,KSEE,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Hank Quintero as safety pilot
+2019-06-26,BE36,N6567W,KSEE,KLAS,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2019-07-04,BE36,N47,KSEE,KMOD,3.5,3.5,0.0,0.0,3.5,1.7,0.0,0.0,0,2,0,
+2019-07-09,BE36,N47,KCMA,KSEE,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2019-07-16,BE36,N47,KSEE,KSEE,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2019-07-17,BE36,N6567W,KSEE,KSEE,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Marcus Quintero"
+2019-07-18,BE36,N8296,KSEE,KSEE,0.8,0.8,0.0,0.0,0.0,0.0,0.4,0.0,2,0,2,
+2019-07-20,BE36,N47,KSEE,KSEE,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2019-07-21,BE36,N8296,KSEE,KSEE,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Bjorn Mensah
+2019-07-28,BE36,N8296,KSEE,KSAN,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
+2019-07-29,BE36,N6567W,KSEE,KSAN,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Pattern work with CFI Jules Delacroix
+2019-07-31,BE36,N47,KSEE,KSEE,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2019-08-06,BE36,N8296,KSEE,KMOD,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Brennan"
+2019-08-11,BE36,N47,KSEE,KSEE,0.7,0.7,0.0,0.0,0.0,0.3,0.2,0.0,0,1,2,Gusty crosswind
+2019-08-11,BE36,N6567W,KSEE,KSEE,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2019-08-13,BE36,N6567W,KSEE,KSEE,1.6,1.6,0.0,0.0,0.0,0.5,0.0,0.0,0,2,0,Engine out practice
+2019-08-19,BE36,N47,KCMA,KSEE,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,
+2019-08-20,BE36,N8296,KLAS,KSEE,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,Flew with Marcus Castellano as safety pilot
+2019-08-26,BE36,N8296,KSEE,KSEE,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Mei Halvorsen"
+2019-08-27,BE36,N6567W,KSEE,KSEE,1.0,1.0,0.0,0.0,0.0,0.5,0.0,0.0,1,2,0,
+2019-09-02,BE36,N6567W,KSEE,KMOD,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,
+2019-09-07,BE36,N47,KSEE,KSEE,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Marcus Castellano"
+2019-09-15,BE36,N6567W,KSEE,KSEE,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2019-09-15,BE36,N6567W,KSEE,KSEE,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2019-09-18,BE36,N6567W,KSEE,KSEE,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Dana Halvorsen before rental
+2019-09-28,BE36,N47,KSEE,KSEE,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Hank Voss as safety pilot
+2019-10-05,BE36,N6567W,KSMF,KSEE,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2019-10-07,BE36,N47,KSTS,KSEE,3.6,3.6,0.0,0.0,3.6,2.9,0.0,0.0,0,1,0,Checkout with Priya Mensah before rental
+2019-10-10,BE36,N47,KSEE,KSEE,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Castellano"
+2019-10-10,BE36,N8296,KSEE,KSEE,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2019-10-11,BE36,N6567W,KSEE,KSBP,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2019-10-13,BE36,N6567W,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2019-10-18,BE36,N8296,KSEE,KSEE,1.8,1.8,0.0,0.0,0.0,0.0,0.5,0.0,2,0,1,Stage check w/ Hank Delacroix
+2019-10-25,BE36,N47,KSEE,KSEE,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2019-10-27,BE36,N47,KSEE,KSEE,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Tomás Brennan as safety pilot
+2019-10-27,BE36,N6567W,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,1.3,0.0,0.0,4,3,0,
+2019-11-06,BE36,N6567W,KSEE,KDEN,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2019-11-08,BE36,N8296,KSEE,KSEE,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Castellano"
+2019-11-11,BE36,N47,KSEE,KSEE,1.2,0.0,1.2,0.0,0.0,0.9,0.0,0.0,0,1,0,Flew with Marcus Brennan as safety pilot
+2019-11-13,BE36,N47,KSEE,KSEE,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Mensah"
+2019-11-16,BE36,N8296,KSEE,KCMA,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,Stage check w/ Amara Whitfield
+2019-11-19,BE36,N8296,KSEE,KSEE,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2019-11-30,BE36,N47,KSEE,KSEE,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2019-12-11,BE36,N8296,KSAN,KSEE,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Theo Castellano"
+2019-12-11,BE36,N8296,KDEN,KSEE,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Olga Voss"
+2019-12-18,BE36,N8296,KSEE,KSEE,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Voss"
+2019-12-18,BE36,N47,KSEE,KDEN,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2019-12-20,BE36,N8296,KSEE,KSEE,1.0,1.0,0.0,0.0,0.0,0.5,0.0,0.0,6,2,0,"Hood work, VOR tracking"
+2019-12-22,BE36,N6567W,KSEE,KDEN,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,Pattern work with CFI Tomás Whitfield
+2019-12-25,BE36,N6567W,KSEE,KSEE,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2019-12-26,BE36,N47,KSEE,KSEE,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Amara Castellano"
+2019-12-27,BE36,N6567W,KSEE,KSEE,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2019-12-28,BE36,N47,KSEE,KSEE,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2020-01-06,BE36,N6567W,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,1,0,1,Gusty crosswind
+2020-01-06,BE36,N6567W,KSEE,KSEE,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Amara Halvorsen as safety pilot
+2020-01-07,BE36,N47,KSEE,KSEE,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2020-01-10,BE36,N6567W,KSEE,KSEE,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Rafael Lindqvist
+2020-01-12,BE36,N8296,KSEE,KSEE,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2020-01-14,BE36,N6567W,KSEE,KSEE,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2020-01-16,BE36,N47,KSEE,KSEE,0.8,0.8,0.0,0.0,0.0,0.0,0.3,0.0,2,0,1,Flew with Kofi Voss as safety pilot
+2020-01-19,BE36,N6567W,KSAN,KSEE,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Bjorn Pruitt"
+2020-01-23,BE36,N8296,KSEE,KSEE,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2020-01-25,BE36,N47,KSEE,KSEE,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2020-01-28,BE36,N47,KSEE,KSEE,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Olga Whitfield before rental
+2020-02-02,BE36,N47,KSEE,KSEE,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2020-02-04,BE36,N47,KSEE,KSEE,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2020-02-05,BE36,N8296,KSEE,KSMF,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,
+2020-02-11,BE36,N47,KSEE,KSEE,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Priya Mensah
+2020-02-11,BE36,N6567W,KSEE,KSEE,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2020-02-13,BE36,N47,KSMF,KSEE,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,2,0,0,
+2020-02-17,BE36,N8296,KSEE,KSEE,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2020-02-21,BE36,N47,KSEE,KSEE,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Olga Whitfield as safety pilot

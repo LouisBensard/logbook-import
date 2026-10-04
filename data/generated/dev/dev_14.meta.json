@@ -1,0 +1,19 @@
+{
+  "file": "dev_14.csv",
+  "split": "dev",
+  "source": "myflightbook",
+  "traps": [
+    "route_combined",
+    "landings_slash",
+    "two_header_rows"
+  ],
+  "trap_details": {
+    "route_variant": "column"
+  },
+  "n_flights": 218,
+  "rows_written": 220,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%-m/%-d/%Y",
+  "airport_style": "icao"
+}

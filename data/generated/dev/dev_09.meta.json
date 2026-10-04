@@ -1,0 +1,18 @@
+{
+  "file": "dev_09.csv",
+  "split": "dev",
+  "source": "garmin",
+  "traps": [
+    "no_header",
+    "airport_typos"
+  ],
+  "trap_details": {
+    "typo_rows": 2
+  },
+  "n_flights": 257,
+  "rows_written": 257,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%Y-%m-%d %H:%M",
+  "airport_style": "icao"
+}

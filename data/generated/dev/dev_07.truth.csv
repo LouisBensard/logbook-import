@@ -1,0 +1,214 @@
+date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
+2015-04-20,PA28,N669J,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.4,8,0,0,Discovery flight with Lucía Castellano
+2015-04-20,PA28,N669J,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2015-04-25,PA28,N795D,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2015-04-26,PA28,N669J,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.9,4,0,0,
+2015-04-26,PA28,N49ZL,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2015-05-05,PA28,N669J,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,2,0,0,Gusty crosswind
+2015-05-17,PA28,N49ZL,KLGB,KPSP,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,1,0,0,
+2015-05-18,PA28,N669J,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2015-05-22,PA28,N669J,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2015-05-31,PA28,N795D,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2015-06-10,PA28,N795D,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2015-06-13,PA28,N795D,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Kofi Delacroix
+2015-06-13,PA28,N669J,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2015-06-13,PA28,N669J,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Okafor"
+2015-06-14,PA28,N669J,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2015-06-15,PA28,N795D,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2015-06-21,PA28,N49ZL,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2015-06-25,PA28,N669J,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.0,1,0,0,ILS and RNAV approaches
+2015-06-27,PA28,N795D,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2015-07-11,PA28,N49ZL,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Lucía Castellano
+2015-07-15,PA28,N795D,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,5,0,0,"Ground reference maneuvers, Tomás Pruitt"
+2015-07-16,PA28,N669J,KPSP,KCCR,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2015-07-17,PA28,N669J,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2015-07-19,PA28,N795D,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Marcus Mensah
+2015-07-27,PA28,N49ZL,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2015-07-28,PA28,N795D,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2015-07-29,PA28,N795D,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2015-08-07,PA28,N669J,KPSP,KTRM,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,Night currency
+2015-08-15,PA28,N669J,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Theo Whitfield
+2015-08-22,PA28,N49ZL,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2015-08-24,PA28,N669J,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Bjorn Whitfield as safety pilot
+2015-08-26,PA28,N669J,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,1,0,0,Pattern work with CFI Hank Voss
+2015-08-28,PA28,N669J,KPSP,KPDX,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.8,1,0,0,Checkout with Ingrid Nakashima before rental
+2015-09-05,PA28,N49ZL,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.5,4,0,0,
+2015-09-06,PA28,N669J,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2015-09-08,PA28,N795D,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.6,8,0,0,"Practice area, smooth air"
+2015-09-08,PA28,N669J,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.8,2,0,0,ILS and RNAV approaches
+2015-09-09,PA28,N669J,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Theo Voss
+2015-09-10,PA28,N669J,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.2,1,0,0,"Practice area, smooth air"
+2015-09-13,PA28,N669J,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.4,3,0,0,
+2015-09-14,PA28,N49ZL,KCCR,KPSP,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2015-09-20,PA28,N669J,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Halvorsen"
+2015-09-25,PA28,N49ZL,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.2,8,0,0,
+2015-09-25,PA28,N49ZL,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1.1,5,0,0,"Practice area, smooth air"
+2015-10-03,PA28,N795D,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.5,5,0,0,"Practice area, smooth air"
+2015-10-14,PA28,N49ZL,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.4,8,0,0,Pattern work with CFI Lucía Whitfield
+2015-10-24,PA28,N49ZL,KPSP,KTRM,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2015-11-07,PA28,N49ZL,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.1,3,0,0,Night currency
+2015-11-10,PA28,N795D,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2015-11-10,PA28,N795D,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2015-11-11,PA28,N49ZL,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.3,8,0,0,"Ground reference maneuvers, Priya Delacroix"
+2015-11-15,PA28,N669J,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Bjorn Lindqvist
+2015-11-28,PA28,N669J,KSNA,KPSP,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,
+2015-11-30,PA28,N669J,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Zoë Quintero"
+2015-12-04,PA28,N49ZL,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2015-12-24,PA28,N795D,KMYF,KPSP,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,
+2015-12-30,PA28,N795D,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2016-01-01,PA28,N795D,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2016-01-02,PA28,N795D,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2016-01-12,PA28,N795D,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2016-01-21,PA28,N669J,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2016-01-22,PA28,N49ZL,KPSP,KPDX,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,1,0,0,
+2016-02-03,PA28,N669J,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2016-02-04,PA28,N49ZL,KPSP,KTRK,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2016-02-09,PA28,N795D,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,1.4,0.0,0.0,1,1,0,Stage check w/ Jules Pruitt
+2016-02-10,PA28,N49ZL,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2016-02-11,PA28,N669J,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2016-02-11,PA28,N669J,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.8,0.0,0.0,5,2,0,Flew with Amara Mensah as safety pilot
+2016-02-14,PA28,N669J,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2016-02-15,PA28,N795D,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.7,4,0,0,Engine out practice
+2016-02-18,PA28,N795D,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.4,3,0,0,Pattern work with CFI Marcus Halvorsen
+2016-02-22,PA28,N795D,KPSP,KPSP,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.4,7,0,0,
+2016-02-22,PA28,N49ZL,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2016-02-23,PA28,N669J,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.6,2,0,0,Night currency
+2016-02-23,PA28,N669J,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Marcus Castellano as safety pilot
+2016-02-24,PA28,N669J,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Hank Raman
+2016-02-26,PA28,N669J,KPSP,KLGB,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2016-02-27,PA28,N795D,KPSP,KPSP,0.6,0.6,0.0,0.6,0.0,0.5,0.0,0.0,1,3,0,Engine out practice
+2016-03-03,PA28,N795D,KPSP,KPSP,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,3,0,0,Checkout with Hank Lindqvist before rental
+2016-03-03,PA28,N49ZL,KPSP,KLGB,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,
+2016-03-05,PA28,N49ZL,KTRK,KPSP,2.1,0.0,2.1,0.0,2.1,0.0,0.0,1.1,2,0,0,
+2016-03-15,PA28,N49ZL,KPSP,KPSP,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1,0,0,Flew with Mei Brennan as safety pilot
+2016-03-24,PA28,N49ZL,KPSP,KPSP,0.9,0.9,0.0,0.9,0.0,0.6,0.0,0.0,2,2,0,"Steep turns, slow flight, stalls. Instructor: Rafael Pruitt"
+2016-03-26,PA28,N795D,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,1.6,0.0,0.0,0,3,0,Pattern work with CFI Amara Okafor
+2016-04-12,PA28,N795D,KPSP,KPSP,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2016-04-14,PA28,N669J,KVGT,KPSP,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,2,0,0,
+2016-04-16,PA28,N669J,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Lindqvist"
+2016-04-17,PA28,N49ZL,KTRM,KPSP,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2016-04-20,PA28,N795D,KPSP,KPSP,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Dana Abernathy
+2016-05-06,PA28,N795D,KPSP,KMYF,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.5,1,0,0,Checkout with Mei Pruitt before rental
+2016-05-08,PA28,N669J,KLGB,KPSP,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.6,2,0,0,
+2016-05-19,PA28,N795D,KPSP,KLGB,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,1,0,0,
+2016-05-26,PA28,N49ZL,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.6,0.0,0.8,1,1,0,Engine out practice
+2016-06-01,PA28,N49ZL,KPSP,KLGB,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Theo Lindqvist"
+2016-06-05,PA28,N795D,KPSP,KPSP,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Mei Abernathy
+2016-06-13,PA28,N795D,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,6,0,0,
+2016-06-19,PA28,N795D,KPSP,KTRK,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Kofi Delacroix"
+2016-06-23,PA28,N669J,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2016-06-24,PA28,N49ZL,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2016-06-25,PA28,N49ZL,KPSP,KPSP,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2016-06-30,PA28,N49ZL,KPSP,KPSP,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Olga Castellano
+2016-07-03,PA28,N49ZL,KPSP,KPSP,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.3,8,0,0,Flew with Tomás Whitfield as safety pilot
+2016-07-05,PA28,N795D,KPSP,KPSP,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2016-07-09,PA28,N49ZL,KPSP,KPSP,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2016-07-10,PA28,N795D,KPSP,KTRK,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,Flew with Mei Quintero as safety pilot
+2016-07-15,PA28,N795D,KPSP,KPSP,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2016-07-27,PA28,N669J,KPSP,KPSP,0.6,0.0,0.6,0.0,0.0,0.6,0.0,0.6,0,3,0,Checkout with Tomás Delacroix before rental
+2016-08-03,PA28,N795D,KPSP,KLGB,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,2,0,0,Stage check w/ Zoë Raman
+2016-08-04,PA28,N49ZL,KPSP,KLGB,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-08-04,PA28,N49ZL,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2016-08-05,PA28,N669J,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.6,0.0,0.6,2,3,0,Pattern work with CFI Mei Whitfield
+2016-08-09,PA28,N795D,KPSP,KPSP,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2016-08-09,PA28,N795D,KPSP,KPSP,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,8,0,0,Solo pattern work
+2016-08-11,PA28,N795D,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Brennan"
+2016-08-16,PA28,N795D,KVGT,KPSP,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,1,0,0,Flew with Olga Abernathy as safety pilot
+2016-08-25,PA28,N669J,KPSP,KPSP,1.1,1.1,0.0,1.1,0.0,0.8,0.0,0.0,4,3,0,"Steep turns, slow flight, stalls. Instructor: Priya Delacroix"
+2016-08-28,PA28,N795D,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.4,7,0,0,Engine out practice
+2016-08-30,PA28,N49ZL,KPSP,KTRK,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-09-01,PA28,N49ZL,KPSP,KPSP,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-09-08,PA28,N795D,KTRM,KPSP,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.6,2,0,0,Engine out practice
+2016-09-15,PA28,N795D,KPSP,KPSP,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2016-09-16,PA28,N49ZL,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2016-09-24,PA28,N795D,KPSP,KMYF,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2016-09-25,PA28,N795D,KPSP,KPSP,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,5,0,0,Solo pattern work
+2016-09-29,PA28,N669J,KPSP,KPSP,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2016-10-01,PA28,N669J,KPSP,KPSP,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2016-10-06,PA28,N795D,KPSP,KPDX,2.4,0.0,2.4,0.0,2.4,0.0,0.0,1.0,2,0,0,
+2016-10-10,PA28,N669J,KPSP,KPSP,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,7,0,0,Checkout with Marcus Delacroix before rental
+2016-10-27,PA28,N795D,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2016-10-29,PA28,N795D,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Rafael Quintero
+2016-11-07,PA28,N669J,KPSP,KPSP,0.8,0.8,0.0,0.0,0.0,0.4,0.0,0.0,3,2,0,Stage check w/ Kofi Delacroix
+2016-11-11,PA28,N669J,KPSP,KSNA,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.7,1,0,4,
+2016-11-12,PA28,N49ZL,KPSP,KPSP,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2016-11-14,PA28,N795D,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2016-11-15,PA28,N669J,KPSP,KCCR,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2016-11-17,PA28,N669J,KPSP,KMYF,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,
+2016-11-19,PA28,N49ZL,KTRK,KPSP,2.4,2.4,0.0,0.0,2.4,1.7,0.0,0.0,1,1,0,Engine out practice
+2016-11-19,PA28,N795D,KPSP,KPSP,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Castellano"
+2016-11-20,PA28,N49ZL,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Jules Okafor as safety pilot
+2016-12-02,PA28,N669J,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.5,1,0,3,
+2016-12-04,PA28,N49ZL,KLGB,KPSP,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,
+2016-12-08,PA28,N49ZL,KPSP,KPSP,0.8,0.8,0.0,0.0,0.0,0.0,0.3,0.0,1,0,1,ILS and RNAV approaches
+2016-12-09,PA28,N795D,KPSP,KTRK,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2016-12-17,PA28,N795D,KPSP,KPSP,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Mensah"
+2016-12-18,PA28,N49ZL,KTRK,KPSP,2.2,2.2,0.0,0.0,2.2,0.0,0.7,0.0,2,0,2,Gusty crosswind
+2016-12-21,PA28,N795D,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,1.5,0.0,0.0,1,3,0,"Practice area, smooth air"
+2017-01-08,PA28,N795D,KPSP,KPSP,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2017-01-14,PA28,N795D,KPSP,KPSP,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2017-01-17,PA28,N49ZL,KPSP,KSNA,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,Stage check w/ Rafael Abernathy
+2017-01-17,PA28,N795D,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Olga Mensah as safety pilot
+2017-01-22,PA28,N49ZL,KLGB,KPSP,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2017-01-22,PA28,N795D,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Rafael Quintero before rental
+2017-01-31,PA28,N49ZL,KPSP,KPSP,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,2,0,4,Pattern work with CFI Rafael Halvorsen
+2017-02-03,PA28,N795D,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Amara Delacroix"
+2017-02-13,PA28,N669J,KPSP,KPSP,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2017-02-24,PA28,N669J,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2017-02-28,PA28,N49ZL,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,2,0,4,Pattern work with CFI Olga Quintero
+2017-03-01,PA28,N49ZL,KPSP,KPSP,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2017-03-06,PA28,N669J,KTRK,KPSP,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Night currency
+2017-03-10,PA28,N795D,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,1.2,0.0,0.0,4,3,0,"Hood work, VOR tracking"
+2017-03-11,PA28,N49ZL,KTRM,KPSP,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
+2017-03-14,PA28,N795D,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Kofi Delacroix as safety pilot
+2017-03-15,PA28,N49ZL,KPSP,KMYF,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,
+2017-03-17,PA28,N795D,KPSP,KPSP,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2017-03-19,PA28,N49ZL,KLGB,KPSP,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Kofi Mensah"
+2017-03-21,PA28,N49ZL,KPSP,KLGB,1.7,1.7,0.0,0.0,1.7,1.2,0.7,0.0,0,1,2,Flew with Rafael Abernathy as safety pilot
+2017-03-24,PA28,N49ZL,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2017-03-27,PA28,N669J,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-03-30,PA28,N49ZL,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2017-04-07,PA28,N669J,KPSP,KSNA,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,
+2017-04-18,PA28,N795D,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2017-04-19,PA28,N49ZL,KSNA,KPSP,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.8,1,0,1,ILS and RNAV approaches
+2017-04-23,PA28,N795D,KPSP,KPSP,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2017-04-25,PA28,N669J,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.2,1,0,1,
+2017-05-09,PA28,N49ZL,KPSP,KPSP,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2017-05-16,PA28,N49ZL,KPSP,KTRK,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,1,0,0,Night currency
+2017-05-17,PA28,N795D,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.8,2,0,2,"Ground reference maneuvers, Lucía Okafor"
+2017-05-17,PA28,N49ZL,KPSP,KLGB,2.0,2.0,0.0,0.0,2.0,1.0,0.0,0.0,1,1,0,
+2017-06-01,PA28,N49ZL,KPSP,KPSP,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2017-06-01,PA28,N49ZL,KPSP,KPSP,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Theo Pruitt as safety pilot
+2017-06-09,PA28,N669J,KPSP,KVGT,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2017-06-13,PA28,N669J,KPSP,KLGB,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,Flew with Kofi Delacroix as safety pilot
+2017-06-14,PA28,N49ZL,KPSP,KPSP,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2017-06-15,PA28,N49ZL,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.9,2,0,3,Checkout with Bjorn Nakashima before rental
+2017-06-29,PA28,N49ZL,KCCR,KPSP,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2017-07-02,PA28,N795D,KVGT,KPSP,3.4,3.4,0.0,0.0,3.4,1.6,0.0,0.0,0,1,0,
+2017-07-03,PA28,N669J,KLGB,KPSP,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,
+2017-07-16,PA28,N795D,KPSP,KSNA,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,1,0,0,
+2017-07-21,PA28,N669J,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2017-07-22,PA28,N669J,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Ingrid Quintero
+2017-07-24,PA28,N669J,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2017-07-29,PA28,N669J,KPSP,KVGT,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.3,2,0,4,Gusty crosswind
+2017-08-08,PA28,N669J,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.7,0.5,0.0,0,2,2,Flew with Priya Abernathy as safety pilot
+2017-08-12,PA28,N669J,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2017-08-16,PA28,N669J,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Raman as safety pilot
+2017-08-20,PA28,N795D,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2017-08-21,PA28,N795D,KPSP,KMYF,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,
+2017-08-26,PA28,N795D,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2017-09-01,PA28,N669J,KPSP,KPSP,1.8,1.8,0.0,0.0,0.0,0.5,0.0,0.0,0,2,0,Flew with Hank Brennan as safety pilot
+2017-09-08,PA28,N669J,KPSP,KVGT,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2017-09-15,PA28,N49ZL,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2017-09-21,PA28,N669J,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2017-10-01,PA28,N49ZL,KPSP,KPSP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2017-10-02,PA28,N669J,KPSP,KMYF,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,Stage check w/ Bjorn Voss
+2017-10-02,PA28,N795D,KMYF,KPSP,3.5,3.5,0.0,0.0,3.5,3.4,0.0,0.0,1,1,0,Short and soft field landings
+2017-10-04,PA28,N795D,KPSP,KLGB,3.2,3.2,0.0,0.0,3.2,2.6,0.0,0.0,0,2,0,
+2017-10-05,PA28,N669J,KPSP,KPSP,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2017-10-20,PA28,N669J,KPSP,KPSP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Dana Quintero as safety pilot
+2017-10-22,PA28,N669J,KPSP,KPDX,3.6,3.6,0.0,0.0,3.6,1.5,0.0,0.0,0,1,0,"Ground reference maneuvers, Dana Mensah"
+2017-10-27,PA28,N669J,KPSP,KPSP,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2017-10-31,PA28,N795D,KPSP,KVGT,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,
+2017-11-03,PA28,N795D,KPSP,KPDX,1.8,1.8,0.0,0.0,1.8,0.4,0.0,0.0,0,1,0,Night currency
+2017-11-09,PA28,N795D,KVGT,KPSP,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Brennan"
