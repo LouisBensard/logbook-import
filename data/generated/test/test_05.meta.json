@@ -3,22 +3,19 @@
   "split": "test",
   "source": "myflightbook",
   "traps": [
-    "no_header",
+    "day_first_dates",
     "route_combined",
-    "blank_rows",
-    "extra_columns"
+    "duplicates",
+    "airport_typos"
   ],
   "trap_details": {
-    "extra_columns": [
-      "Tach",
-      "Instructor",
-      "Custom: Endorsement"
-    ],
-    "blank_rows_added": 4,
+    "day_first_format": "%d/%m/%Y",
+    "duplicates_added": 2,
+    "typo_rows": 1,
     "route_variant": "column"
   },
-  "n_flights": 242,
-  "rows_written": 246,
+  "n_flights": 65,
+  "rows_written": 68,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%-m/%-d/%Y",

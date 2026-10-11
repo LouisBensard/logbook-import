@@ -5,15 +5,21 @@
   "traps": [
     "hhmm_hours",
     "two_header_rows",
-    "airport_typos"
+    "extra_columns"
   ],
   "trap_details": {
-    "typo_rows": 1
+    "hours_style": "hhmm_dot",
+    "extra_columns": [
+      "Instructor",
+      "Flight Review",
+      "Custom: Endorsement",
+      "Hobbs Out"
+    ]
   },
-  "n_flights": 26,
-  "rows_written": 28,
+  "n_flights": 95,
+  "rows_written": 97,
   "encoding": "cp1252",
   "delimiter": ",",
   "date_format": "%-m/%-d/%y",
-  "airport_style": "faa3"
+  "airport_style": "mixed"
 }

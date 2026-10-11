@@ -2,388 +2,92 @@ ForeFlight Logbook Import,,,,,,,,,,,,,,,,,,,,,,,,
 
 Aircraft Table,,,,,,,,,,,,,,,,,,,,,,,,
 AircraftID,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,,,,,,,,,,,,,,,,
-N2306S,DA40,1979,Diamond,DA40,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,
-N6460X,DA40,1989,Diamond,DA40,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,
+N652,BE36,1985,Beechcraft,A36,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,,
 
 Flights Table,,,,,,,,,,,,,,,,,,,,,,,,
 Flight,,Route,,,Times,,Time,,,,,,,,,,Landings,,,,,Instrument,People,Notes
 Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,DualReceived,DayTakeoffs,DayLandingsFullStop,NightTakeoffs,NightLandingsFullStop,AllLandings,Approaches,InstructorName,PilotComments
-2021-08-05,N2306S,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,2,2,,,2,,Zoë Abernathy,Discovery flight with Theo Delacroix
-2021-08-06,N2306S,KLAX,KLAX,,,,0.6,,,,,,,,,0.6,4,4,,,4,,Zoë Abernathy,Short and soft field landings
-2021-08-09,N2306S,KLAX,KLAX,,,,0.7,,,,,,,,,0.7,5,5,,,5,,Jules Voss,Engine out practice
-2021-08-10,N2306S,KLAX,KLAX,,,,1.2,,,,,,,0.9,,1.2,3,3,,,3,,Zoë Abernathy,ILS and RNAV approaches
-2021-08-25,N2306S,KLAX,KLAX,,,,0.7,,,,,,,,,0.7,6,6,,,6,,Zoë Abernathy,"Steep turns, slow flight, stalls. Instructor: Rafael Castellano"
-2021-08-25,N6460X,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,4,4,,,4,,Zoë Abernathy,Stage check w/ Olga Abernathy
-2021-08-28,N2306S,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,1,1,,,1,,Jules Voss,"Ground reference maneuvers, Amara Mensah"
-2021-08-29,N6460X,KLAX,KLAX,,,,1.1,,,,,,,0.8,,1.1,2,2,,,2,,Zoë Abernathy,"Hood work, VOR tracking"
-2021-09-04,N2306S,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,4,4,,,4,,Jules Voss,Night currency
-2021-09-16,N6460X,KLAX,KLAX,,,,1.1,,,,,,,0.6,,1.1,8,8,,,8,,Jules Voss,
-2021-09-24,N6460X,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,2,2,,,2,,Jules Voss,"Hood work, VOR tracking"
-2021-09-30,N2306S,KLAX,KLAX,,,,0.8,,,,,,,,,0.8,2,2,,,2,,Jules Voss,"Ground reference maneuvers, Kofi Lindqvist"
-2021-10-08,N2306S,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,1,1,,,1,,Zoë Abernathy,Checkout with Bjorn Brennan before rental
-2021-10-10,N2306S,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,1,1,,,1,,Zoë Abernathy,Checkout with Zoë Okafor before rental
-2021-10-10,N2306S,KLAX,KLAX,,,,0.9,,,,,,,,,0.9,6,6,,,6,,Jules Voss,
-2021-10-12,N6460X,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,8,8,,,8,,Zoë Abernathy,
-2021-10-15,N2306S,KLAX,KLAX,,,,1.0,,,,,,,,,1.0,4,4,,,4,,Zoë Abernathy,
-2021-10-17,N2306S,KLAX,KOXR,,,,2.8,,,,,2.8,,0.7,,2.8,1,1,,,1,,Jules Voss,Engine out practice
-2021-10-18,N2306S,KOXR,KLAX,,,,2.3,,,,,2.3,,,,2.3,1,1,,,1,,Zoë Abernathy,"Steep turns, slow flight, stalls. Instructor: Olga Mensah"
-2021-10-22,N2306S,KLAX,KLAX,,,,1.3,,,,,,,0.5,,1.3,1,1,,,1,,Jules Voss,Gusty crosswind
-2021-10-23,N2306S,KLAX,KLAX,,,,1.8,,,,,,,1.2,,1.8,6,6,,,6,,Jules Voss,Checkout with Theo Lindqvist before rental
-2021-10-23,N2306S,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,6,6,,,6,,Zoë Abernathy,"Ground reference maneuvers, Theo Whitfield"
-2021-10-25,N2306S,KLAX,KLAX,,,,0.8,,,,,,,0.8,,0.8,4,4,,,4,,Zoë Abernathy,
-2021-10-28,N6460X,KSFO,KLAX,,,,3.2,,,,,3.2,,,,3.2,1,1,,,1,,Jules Voss,Pattern work with CFI Priya Halvorsen
-2021-10-28,N6460X,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,7,7,,,7,,Jules Voss,"Hood work, VOR tracking"
-2021-11-06,N2306S,KLAX,KLAX,,,,1.1,,,,,,,1.1,,1.1,6,6,,,6,,Jules Voss,Gusty crosswind
-2021-11-11,N6460X,KLAX,KLAX,,,,1.0,,,,,,,,,1.0,2,2,,,2,,Jules Voss,"Hood work, VOR tracking"
-2021-11-12,N6460X,KLAX,KLAX,,,,1.0,,,,,,,,,1.0,7,7,,,7,,Jules Voss,
-2021-11-14,N2306S,KLAX,KSDL,,,,1.4,,,,,1.4,,,,1.4,2,2,,,2,,Zoë Abernathy,Stage check w/ Dana Castellano
-2021-11-15,N6460X,KLAX,KLAX,,,,1.3,,,,,,,,,1.3,3,3,,,3,,Zoë Abernathy,"Hood work, VOR tracking"
-2021-11-18,N6460X,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,5,5,,,5,,Jules Voss,Checkout with Theo Halvorsen before rental
-2021-11-26,N6460X,KLAX,KLAX,,,,1.6,,,,,,,0.5,,1.6,8,8,,,8,,Jules Voss,"Ground reference maneuvers, Rafael Castellano"
-2021-12-03,N2306S,KLAX,KLAX,,,,1.5,,,,,,,0.3,,1.5,5,5,,,5,,Zoë Abernathy,
-2021-12-03,N6460X,KLAX,KLAX,,,,1.3,,,,,,,,,1.3,8,8,,,8,,Jules Voss,"Ground reference maneuvers, Jules Halvorsen"
-2021-12-03,N2306S,KLAX,KLAX,,,,0.8,,,,,,,0.5,,0.8,3,3,,,3,,Zoë Abernathy,ILS and RNAV approaches
-2021-12-04,N6460X,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,1,1,,,1,,Zoë Abernathy,Checkout with Rafael Halvorsen before rental
-2021-12-19,N2306S,KLAX,KLAX,,,,1.6,,,,,,,0.3,,1.6,3,3,,,3,,Zoë Abernathy,Flew with Olga Voss as safety pilot
-2021-12-21,N6460X,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,6,6,,,6,,Zoë Abernathy,Short and soft field landings
-2021-12-24,N6460X,KLAX,KLAX,,,,1.2,,,,,,,1.1,,1.2,2,2,,,2,,Jules Voss,"Hood work, VOR tracking"
-2022-01-07,N2306S,KLAX,KLAX,,,,1.6,,,,,,,,,1.6,2,2,,,2,,Zoë Abernathy,
-2022-01-08,N2306S,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,5,5,,,5,,Zoë Abernathy,ILS and RNAV approaches
-2022-01-16,N6460X,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,6,6,,,6,,Zoë Abernathy,Engine out practice
-2022-01-20,N2306S,KLAX,KLAX,,,,1.7,,,,,,,0.4,,1.7,3,3,,,3,,Zoë Abernathy,"Hood work, VOR tracking"
-2022-01-23,N6460X,KLAX,KLAX,,,,1.6,,,,,,,1.0,,1.6,7,7,,,7,,Jules Voss,"Steep turns, slow flight, stalls. Instructor: Zoë Okafor"
-2022-01-25,N2306S,KLAX,KLAX,,,,1.3,,,,,,,0.3,,1.3,5,5,,,5,,Jules Voss,"Steep turns, slow flight, stalls. Instructor: Priya Lindqvist"
-2022-02-07,N2306S,KLAX,KLAX,,,,1.6,,,,,,,,,1.6,4,4,,,4,,Zoë Abernathy,"Hood work, VOR tracking"
-2022-02-11,N6460X,KLAX,KLGB,,,,3.7,,,,,3.7,,0.4,,3.7,1,1,,,1,,Jules Voss,Stage check w/ Tomás Voss
-2022-02-12,N2306S,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,3,3,,,3,,Zoë Abernathy,Pattern work with CFI Tomás Delacroix
-2022-02-16,N6460X,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,2,2,,,2,,Jules Voss,Engine out practice
-2022-02-25,N6460X,KLAX,KLAX,,,,0.9,,,,,,,0.9,,0.9,2,2,,,2,,Zoë Abernathy,
-2022-03-01,N2306S,KLAX,KLAX,,,,1.1,,,,,,,0.9,,1.1,2,2,,,2,,Jules Voss,Flew with Theo Okafor as safety pilot
-2022-03-02,N6460X,KLAX,KLAX,,,,1.4,,,,,,,1.2,,1.4,8,8,,,8,,Jules Voss,Night currency
-2022-03-09,N6460X,KLAX,KLAX,,,,0.7,,,,,,,,,0.7,8,8,,,8,,Jules Voss,ILS and RNAV approaches
-2022-03-11,N6460X,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,2,2,,,2,,Zoë Abernathy,"Ground reference maneuvers, Ingrid Castellano"
-2022-03-14,N6460X,KLAX,KLAX,,,,1.9,,,,,,,,,1.9,3,3,,,3,,Zoë Abernathy,Stage check w/ Jules Delacroix
-2022-03-17,N6460X,KLAX,KLAX,,,,1.7,,,,,,,,,1.7,4,4,,,4,,Zoë Abernathy,
-2022-03-21,N6460X,KLAX,KLAX,,,,1.6,,,,,,,,,1.6,6,6,,,6,,Zoë Abernathy,
-2022-03-24,N6460X,KLAX,KCRQ,,,,1.9,,,,,1.9,,,,1.9,1,1,,,1,,Jules Voss,Pattern work with CFI Tomás Abernathy
-2022-03-26,N2306S,KLAX,KLAX,,,,1.2,,,,,,,0.4,,1.2,6,6,,,6,,Jules Voss,Short and soft field landings
-2022-03-31,N2306S,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,8,8,,,8,,Jules Voss,
-2022-03-31,N6460X,KLAX,KLAX,,,,0.9,,,,,,,0.9,,0.9,1,1,,,1,,Zoë Abernathy,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor"
-2022-04-12,N6460X,KLAX,KLAX,,,,1.7,,,,,,,,,1.7,1,1,,,1,,Jules Voss,"Steep turns, slow flight, stalls. Instructor: Kofi Halvorsen"
-2022-04-13,N6460X,KLAX,KLAX,,,,0.8,,,,,,,,,0.8,5,5,,,5,,Zoë Abernathy,Gusty crosswind
-2022-04-20,N2306S,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,8,8,,,8,,Zoë Abernathy,
-2022-04-26,N2306S,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,6,6,,,6,,Jules Voss,Checkout with Olga Whitfield before rental
-2022-05-02,N2306S,KLAX,KLAX,,,,0.8,,,,,,,,,0.8,1,1,,,1,,Jules Voss,Flew with Amara Okafor as safety pilot
-2022-05-02,N6460X,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,4,4,,,4,,Zoë Abernathy,Night currency
-2022-05-04,N6460X,KLAX,KLAX,,,,1.8,,,,,,,0.5,,1.8,6,6,,,6,,Jules Voss,Engine out practice
-2022-05-09,N6460X,KTUS,KLAX,,,,2.7,,,,,2.7,,,,2.7,2,2,,,2,,Zoë Abernathy,Pattern work with CFI Theo Nakashima
-2022-05-12,N2306S,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,2,2,,,2,,Zoë Abernathy,
-2022-05-12,N2306S,KLAX,KLAX,,,,1.3,,,,,,,,,1.3,6,6,,,6,,Jules Voss,Engine out practice
-2022-05-16,N6460X,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,2,2,,,2,,Zoë Abernathy,"Hood work, VOR tracking"
-2022-05-19,N2306S,KLAX,KLAX,,,,1.3,,,,,,,,,1.3,2,2,,,2,,Zoë Abernathy,"Ground reference maneuvers, Olga Lindqvist"
-2022-05-28,N2306S,KLAX,KLAX,,,,1.3,,,,,,,,,1.3,6,6,,,6,,Zoë Abernathy,Stage check w/ Rafael Halvorsen
-2022-05-28,N6460X,KLAX,KLAX,,,,1.3,,,,,,,0.6,,1.3,8,8,,,8,,Zoë Abernathy,Engine out practice
-2022-05-28,N2306S,KLAX,KLAX,,,,0.9,,,,,,,,,0.9,8,8,,,8,,Jules Voss,"Practice area, smooth air"
-2022-06-13,N2306S,KLAX,KLAX,,,,1.1,,,,,,,0.4,,1.1,5,5,,,5,,Zoë Abernathy,
-2022-06-15,N2306S,KLAX,KLAX,,,,1.7,,,,,,,0.5,,1.7,3,3,,,3,,Jules Voss,"Practice area, smooth air"
-2022-06-15,N2306S,KLAX,KSFO,,,,3.3,,,,,3.3,,0.7,,3.3,2,2,,,2,,Zoë Abernathy,
-2022-06-19,N2306S,KLAX,KLAX,,,,0.6,,,,,,,,,0.6,5,5,,,5,,Jules Voss,Engine out practice
-2022-06-29,N6460X,KLAX,KLAX,,,,0.7,,,,,,,,,0.7,6,6,,,6,,Jules Voss,Checkout with Priya Castellano before rental
-2022-07-06,N6460X,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,3,3,,,3,,Jules Voss,Night currency
-2022-07-10,N2306S,KLAX,KLAX,,,,1.7,,,,,,,,,1.7,5,5,,,5,,Jules Voss,
-2022-07-11,N2306S,KLAX,KLAX,,,,1.0,,,,,,,,,1.0,7,7,,,7,,Zoë Abernathy,Night currency
-2022-07-12,N2306S,KLAX,KLGB,,,,2.3,,,,,2.3,,0.8,,2.3,2,2,,,2,,Zoë Abernathy,ILS and RNAV approaches
-2022-07-14,N6460X,KLAX,KLAX,,,,0.9,,,,,,,0.9,,0.9,3,3,,,3,,Jules Voss,ILS and RNAV approaches
-2022-07-17,N6460X,KLAX,KLAX,,,,0.6,,,,,,,,,0.6,1,1,,,1,,Jules Voss,"Steep turns, slow flight, stalls. Instructor: Hank Lindqvist"
-2022-07-19,N6460X,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,2,2,,,2,,Zoë Abernathy,Night currency
-2022-07-22,N2306S,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,5,5,,,5,,Zoë Abernathy,Checkout with Priya Voss before rental
-2022-07-23,N2306S,KLAX,KLAX,,,,1.7,,,,,,,0.6,,1.7,6,6,,,6,,Jules Voss,
-2022-07-23,N2306S,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,7,7,,,7,,Jules Voss,Flew with Bjorn Voss as safety pilot
-2022-07-26,N2306S,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,6,6,,,6,,Jules Voss,
-2022-07-29,N2306S,KLAX,KLAX,,,,1.4,,,,,,,0.6,,1.4,3,3,,,3,,Zoë Abernathy,Pattern work with CFI Amara Delacroix
-2022-07-30,N6460X,KLAX,KLAX,,,,0.7,,,,,,,0.7,,0.7,3,3,,,3,,Jules Voss,
-2022-08-19,N6460X,KLAX,KLAX,,,,0.8,,,,,,,0.8,,0.8,6,6,,,6,,Jules Voss,Checkout with Zoë Okafor before rental
-2022-08-22,N6460X,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,4,4,,,4,,Jules Voss,Pattern work with CFI Dana Halvorsen
-2022-08-24,N2306S,KLAX,KLAX,,,,1.9,,,,,,,,,1.9,3,3,,,3,,Zoë Abernathy,"Steep turns, slow flight, stalls. Instructor: Amara Nakashima"
-2022-08-26,N6460X,KLAX,KLAX,,,,0.8,,,,,,,0.8,,0.8,1,1,,,1,,Zoë Abernathy,
-2022-08-27,N6460X,KSFO,KLAX,,,,3.7,,,,,3.7,,0.9,,3.7,2,2,,,2,,Jules Voss,Short and soft field landings
-2022-08-28,N2306S,KLAX,KLAX,,,,1.9,,,,,,,,,1.9,7,7,,,7,,Jules Voss,Engine out practice
-2022-09-07,N2306S,KSFO,KLAX,,,,2.8,,,,,2.8,,,,2.8,2,2,,,2,,Zoë Abernathy,Stage check w/ Dana Pruitt
-2022-09-09,N2306S,KLAX,KLAX,,,,1.9,,,,,,,0.6,,1.9,7,7,,,7,,Jules Voss,"Practice area, smooth air"
-2022-09-14,N2306S,KPRB,KLAX,,,,3.6,,,,,3.6,,,,3.6,1,1,,,1,,Zoë Abernathy,Pattern work with CFI Mei Halvorsen
-2022-09-15,N6460X,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,1,1,,,1,,Jules Voss,Engine out practice
-2022-09-15,N6460X,KLAX,KLAX,,,,1.7,,,,,,,0.7,,1.7,3,3,,,3,,Zoë Abernathy,"Practice area, smooth air"
-2022-09-22,N2306S,KLAX,KLAX,,,,1.2,,,,,,,0.6,,1.2,7,7,,,7,,Jules Voss,Checkout with Mei Nakashima before rental
-2022-09-26,N6460X,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,8,8,,,8,,Jules Voss,Short and soft field landings
-2022-09-29,N2306S,KLAX,KHIO,,,,2.4,,,,,2.4,,,,2.4,1,1,,,1,,Jules Voss,
-2022-10-03,N6460X,KLAX,KLAX,,,,1.3,,,,,,,0.9,,1.3,3,3,,,3,,Zoë Abernathy,"Ground reference maneuvers, Jules Okafor"
-2022-10-06,N2306S,KLAX,KLAX,,,,0.8,,,,,,,,,0.8,5,5,,,5,,Zoë Abernathy,"Hood work, VOR tracking"
-2022-10-12,N2306S,KLAX,KLAX,,,,0.7,,,,,,,,,0.7,6,6,,,6,,Zoë Abernathy,Pattern work with CFI Rafael Brennan
-2022-10-13,N2306S,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,3,3,,,3,,Zoë Abernathy,Pattern work with CFI Priya Pruitt
-2022-10-19,N6460X,KLAX,KLAX,,,,1.8,,,,,,,1.2,,1.8,8,8,,,8,,Zoë Abernathy,Flew with Ingrid Delacroix as safety pilot
-2022-10-20,N2306S,KLAX,KLAX,,,,1.0,,,,,,,,,1.0,7,7,,,7,,Zoë Abernathy,Stage check w/ Amara Lindqvist
-2022-10-21,N2306S,KLAX,KLAX,,,,1.6,,,,,,,0.4,,1.6,7,7,,,7,,Zoë Abernathy,Gusty crosswind
-2022-10-21,N2306S,KLAX,KTUS,,,,3.1,,,,,3.1,,,,3.1,1,1,,,1,,Zoë Abernathy,ILS and RNAV approaches
-2022-10-25,N6460X,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,7,7,,,7,,Jules Voss,Stage check w/ Bjorn Quintero
-2022-11-05,N6460X,KLAX,KLAX,,,,1.2,,,,,,,0.5,,1.2,8,8,,,8,,Zoë Abernathy,Night currency
-2022-11-09,N2306S,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,3,3,,,3,,Zoë Abernathy,Short and soft field landings
-2022-11-10,N2306S,KLAX,KLAX,,,,1.0,,,0.4,,,,0.3,,1.0,5,5,2,2,7,,Zoë Abernathy,"Ground reference maneuvers, Lucía Brennan"
-2022-11-16,N6460X,KLAX,KLAX,,,,1.4,,,,,,,0.9,,1.4,8,8,,,8,,Jules Voss,Engine out practice
-2022-11-20,N6460X,KLAX,KLGB,,,,2.0,,,,,2.0,,,,2.0,2,2,,,2,,Zoë Abernathy,"Practice area, smooth air"
-2022-11-21,N2306S,KLAX,KLAX,,,,0.7,,,,,,,0.7,,0.7,7,7,,,7,,Jules Voss,Pattern work with CFI Dana Castellano
-2022-11-24,N2306S,KPRB,KLAX,,,,3.0,,,,,3.0,,,,3.0,2,2,,,2,,Jules Voss,Checkout with Jules Abernathy before rental
-2022-11-27,N6460X,KLAX,KLAX,,,,0.7,,,,,,,0.7,,0.7,4,4,,,4,,Jules Voss,Pattern work with CFI Zoë Pruitt
-2022-11-28,N2306S,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,4,4,,,4,,Zoë Abernathy,Stage check w/ Rafael Quintero
-2022-12-06,N6460X,KLAX,KCRQ,,,,1.6,,,,,1.6,,,,1.6,2,2,,,2,,Zoë Abernathy,
-2022-12-07,N6460X,KLAX,KLAX,,,,0.9,,,,,,,,,0.9,1,1,,,1,,Jules Voss,Flew with Dana Okafor as safety pilot
-2022-12-14,N6460X,KLAX,KLAX,,,,1.7,,,,,,,,,1.7,5,5,,,5,,Jules Voss,"Steep turns, slow flight, stalls. Instructor: Theo Castellano"
-2022-12-16,N6460X,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,8,8,,,8,,Zoë Abernathy,Night currency
-2022-12-23,N2306S,KLAX,KLAX,,,,1.0,,,0.9,,,,,,1.0,7,7,1,1,8,,Zoë Abernathy,
-2023-01-30,N6460X,KLAX,KSFO,,,,2.4,,,,,2.4,,,,2.4,2,2,,,2,,Zoë Abernathy,
-2023-02-01,N6460X,KLAX,KLAX,,,,1.5,1.5,,,1.5,,,,,,8,8,,,8,,,Engine out practice
-2023-02-07,N2306S,KLAX,KLAX,,,,0.8,0.8,,,0.8,,,,,,8,8,,,8,,,"Ground reference maneuvers, Bjorn Pruitt"
-2023-02-13,N2306S,KLAX,KLGB,,,,2.1,2.1,,,2.1,2.1,,,,,1,1,,,1,,,Stage check w/ Olga Castellano
-2023-02-18,N2306S,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,1,1,,,1,,Jules Voss,"Practice area, smooth air"
-2023-02-21,N2306S,KPRB,KLAX,,,,3.7,3.7,,,3.7,3.7,,,,,1,1,,,1,,,"Ground reference maneuvers, Marcus Halvorsen"
-2023-02-28,N2306S,KLAX,KLAX,,,,0.8,,,,,,,,,0.8,8,8,,,8,,Jules Voss,"Ground reference maneuvers, Ingrid Brennan"
-2023-03-02,N6460X,KLAX,KLAX,,,,0.8,0.8,,,0.8,,,,,,7,7,,,7,,,Pattern work with CFI Hank Voss
-2023-03-12,N6460X,KLAX,KLAX,,,,0.7,0.7,,,0.7,,,,,,7,7,,,7,,,ILS and RNAV approaches
-2023-03-23,N6460X,KLAX,KTUS,,,,3.5,,,,,3.5,,,,3.5,2,2,,,2,,Jules Voss,Pattern work with CFI Lucía Raman
-2023-03-31,N2306S,KLAX,KLAX,,,,1.8,1.8,,0.8,1.8,,,,,,1,1,2,2,3,,,Solo pattern work
-2023-04-04,N2306S,KLGB,KLAX,,,,2.3,2.3,,,2.3,2.3,,,,,2,2,,,2,,,Flew with Jules Whitfield as safety pilot
-2023-04-17,N2306S,KLAX,KLAX,,,,1.4,1.4,,,1.4,,,,,,8,8,,,8,,,ILS and RNAV approaches
-2023-04-18,N6460X,KLAX,KOXR,,,,2.6,,,,,2.6,,0.7,,2.6,2,2,,,2,,Zoë Abernathy,Flew with Kofi Whitfield as safety pilot
-2023-05-16,N2306S,KLAX,KLAX,,,,0.9,0.9,,,0.9,,,,,,7,7,,,7,,,"Ground reference maneuvers, Marcus Voss"
-2023-05-22,N6460X,KCRQ,KLAX,,,,2.4,,,,,2.4,,0.5,,2.4,1,1,,,1,,Zoë Abernathy,Night currency
-2023-05-25,N6460X,KLAX,KLAX,,,,1.5,1.5,,,1.5,,,,,,7,7,,,7,,,Night currency
-2023-05-25,N2306S,KLAX,KLAX,,,,0.8,0.8,,,0.8,,,,,,7,7,,,7,,,Stage check w/ Priya Whitfield
-2023-05-25,N2306S,KLAX,KTUS,,,,2.7,2.7,,,2.7,2.7,,,,,2,2,,,2,,,"Practice area, smooth air"
-2023-05-28,N6460X,KLAX,KLAX,,,,1.2,1.2,,,1.2,,,,,,3,3,,,3,,,Short and soft field landings
-2023-06-11,N2306S,KLAX,KLAX,,,,1.3,1.3,,,1.3,,,,,,8,8,,,8,,,
-2023-06-14,N6460X,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,1,1,,,1,,Zoë Abernathy,Short and soft field landings
-2023-06-14,N6460X,KLAX,KOXR,,,,1.6,1.6,,,1.6,1.6,,,,,1,1,,,1,,,Checkout with Rafael Delacroix before rental
-2023-06-17,N6460X,KLAX,KHIO,,,,2.3,,,,,2.3,,,,2.3,2,2,,,2,,Jules Voss,Gusty crosswind
-2023-06-18,N2306S,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,6,6,,,6,,Jules Voss,Stage check w/ Bjorn Castellano
-2023-06-21,N2306S,KLAX,KPRB,,,,3.1,3.1,,,3.1,3.1,,,,,1,1,,,1,,,Pattern work with CFI Rafael Halvorsen
-2023-06-23,N2306S,KLAX,KLAX,,,,1.3,,,,,,,,,1.3,4,4,,,4,,Zoë Abernathy,
-2023-06-30,N2306S,KLAX,KPRB,,,,1.4,,,,,1.4,,0.8,,1.4,2,2,,,2,,Zoë Abernathy,Pattern work with CFI Olga Castellano
-2023-07-09,N2306S,KLAX,KTUS,,,,1.9,1.9,,0.5,1.9,1.9,,,,,,,1,1,1,,,Short and soft field landings
-2023-07-31,N2306S,KLAX,KLAX,,,,1.5,1.5,,1.5,1.5,,,,,,2,2,1,1,3,,,Checkout with Amara Okafor before rental
-2023-08-01,N6460X,KCRQ,KLAX,,,,1.3,1.3,,,1.3,1.3,,,,,1,1,,,1,,,
-2023-08-07,N6460X,KLAX,KLAX,,,,0.7,0.7,,0.6,0.7,,,,,,,,1,1,1,,,"Ground reference maneuvers, Hank Quintero"
-2023-08-11,N2306S,KLAX,KLAX,,,,1.2,1.2,,,1.2,,,,,,4,4,,,4,,,Short and soft field landings
-2023-08-23,N2306S,KLAX,KLAX,,,,1.8,1.8,,,1.8,,,,,,1,1,,,1,,,Pattern work with CFI Lucía Voss
-2023-08-30,N2306S,KLGB,KLAX,,,,2.8,,,,,2.8,,,,2.8,2,2,,,2,,Jules Voss,"Hood work, VOR tracking"
-2023-09-04,N2306S,KLAX,KLAX,,,,0.7,0.7,,0.6,0.7,,,,,,,,3,3,3,,,"Practice area, smooth air"
-2023-09-05,N6460X,KLAX,KLAX,,,,1.4,1.4,,,1.4,,,,,,8,8,,,8,,,"Practice area, smooth air"
-2023-09-21,N6460X,KLAX,KLAX,,,,1.4,,,1.1,,,,,,1.4,,,1,1,1,,Zoë Abernathy,Pattern work with CFI Dana Brennan
-2023-09-28,N2306S,KLAX,KLAX,,,,1.5,1.5,,,1.5,,,,,,7,7,,,7,,,Solo pattern work
-2023-10-01,N6460X,KTUS,KLAX,,,,3.4,3.4,,,3.4,3.4,,,,,1,1,,,1,,,Pattern work with CFI Tomás Pruitt
-2023-10-03,N2306S,KLGB,KLAX,,,,3.0,3.0,,,3.0,3.0,,,,,1,1,,,1,,,Stage check w/ Rafael Quintero
-2023-10-28,N2306S,KLAX,KLAX,,,,0.6,0.6,,,0.6,,,,,,4,4,,,4,,,Pattern work with CFI Zoë Voss
-2023-11-04,N2306S,KLAX,KLAX,,,,1.2,1.2,,,1.2,,,,,,3,3,,,3,,,Solo pattern work
-2023-11-17,N6460X,KLAX,KLAX,,,,1.7,1.7,,,1.7,,,,,,5,5,,,5,,,"Hood work, VOR tracking"
-2023-11-17,N6460X,KLAX,KLAX,,,,1.2,1.2,,,1.2,,,,,,1,1,,,1,,,Flew with Bjorn Voss as safety pilot
-2023-11-18,N6460X,KLAX,KLAX,,,,1.2,,,,,,,,,1.2,4,4,,,4,,Zoë Abernathy,"Steep turns, slow flight, stalls. Instructor: Mei Castellano"
-2023-11-24,N6460X,KLAX,KCRQ,,,,3.5,3.5,,,3.5,3.5,,,,,1,1,,,1,,,
-2023-11-26,N6460X,KHIO,KLAX,,,,2.4,2.4,,,2.4,2.4,,,,,2,2,,,2,,,"Practice area, smooth air"
-2023-11-29,N6460X,KLAX,KLAX,,,,1.3,,,,,,,0.8,,1.3,8,8,,,8,,Zoë Abernathy,"Ground reference maneuvers, Lucía Nakashima"
-2023-11-30,N2306S,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,2,2,,,2,,Jules Voss,Short and soft field landings
-2023-12-01,N6460X,KCRQ,KLAX,,,,1.5,,,0.4,,1.5,,,,1.5,1,1,1,1,2,,Jules Voss,
-2023-12-02,N2306S,KCRQ,KLAX,,,,2.1,2.1,,,2.1,2.1,,,,,1,1,,,1,,,
-2023-12-16,N2306S,KLAX,KLAX,,,,0.7,,,,,,,0.7,,0.7,5,5,,,5,,Zoë Abernathy,ILS and RNAV approaches
-2023-12-20,N6460X,KHIO,KLAX,,,,1.5,,,,,1.5,,,,1.5,2,2,,,2,,Zoë Abernathy,Checkout with Ingrid Raman before rental
-2024-01-02,N6460X,KLAX,KLAX,,,,1.0,1.0,,,1.0,,,,,,3,3,,,3,,,"Steep turns, slow flight, stalls. Instructor: Hank Halvorsen"
-2024-01-03,N2306S,KSFO,KLAX,,,,3.2,3.2,,,3.2,3.2,,,,,2,2,,,2,,,
-2024-01-05,N6460X,KLAX,KCRQ,,,,2.4,2.4,,,2.4,2.4,,,,,1,1,,,1,,,
-2024-01-09,N2306S,KLAX,KLAX,,,,0.9,0.9,,,0.9,,,,,,6,6,,,6,,,Gusty crosswind
-2024-01-11,N2306S,KLAX,KCRQ,,,,1.6,1.6,,,1.6,1.6,,,,,2,2,,,2,,,"Steep turns, slow flight, stalls. Instructor: Dana Delacroix"
-2024-01-23,N2306S,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,3,3,,,3,,Jules Voss,"Hood work, VOR tracking"
-2024-02-02,N6460X,KTUS,KLAX,,,,2.9,,,,,2.9,,0.4,,2.9,2,2,,,2,,Jules Voss,Night currency
-2024-02-04,N6460X,KLAX,KTUS,,,,3.5,3.5,,0.8,3.5,3.5,,,,,,,1,1,1,,,"Hood work, VOR tracking"
-2024-02-10,N6460X,KLAX,KSFO,,,,3.4,3.4,,,3.4,3.4,,,,,1,1,,,1,,,Flew with Hank Whitfield as safety pilot
-2024-02-13,N6460X,KLAX,KLAX,,,,1.9,,,,,,,0.3,,1.9,8,8,,,8,,Jules Voss,Stage check w/ Kofi Halvorsen
-2024-02-16,N6460X,KLAX,KLAX,,,,1.1,1.1,,,1.1,,,,,,3,3,,,3,,,Flew with Jules Halvorsen as safety pilot
-2024-02-19,N6460X,KLAX,KHIO,,,,1.7,1.7,,,1.7,1.7,,,,,2,2,,,2,,,Night currency
-2024-02-20,N6460X,KLGB,KLAX,,,,2.6,2.6,,,2.6,2.6,,,,,1,1,,,1,,,Checkout with Lucía Halvorsen before rental
-2024-02-21,N2306S,KLAX,KLAX,,,,1.0,1.0,,,1.0,,,,,,7,7,,,7,,,
-2024-02-23,N6460X,KLAX,KLGB,,,,2.9,2.9,,,2.9,2.9,,,,,1,1,,,1,,,Checkout with Priya Quintero before rental
-2024-02-29,N2306S,KLAX,KSFO,,,,2.1,,,,,2.1,,0.9,,2.1,2,2,,,2,,Zoë Abernathy,"Hood work, VOR tracking"
-2024-03-03,N6460X,KLAX,KLAX,,,,1.0,,,,,,,,,1.0,7,7,,,7,,Zoë Abernathy,Pattern work with CFI Theo Brennan
-2024-03-06,N2306S,KSFO,KLAX,,,,2.4,2.4,,,2.4,2.4,,,,,2,2,,,2,,,Solo pattern work
-2024-03-16,N2306S,KLAX,KLAX,,,,1.5,1.5,,,1.5,,,,,,8,8,,,8,,,Pattern work with CFI Jules Raman
-2024-03-17,N2306S,KLAX,KLAX,,,,0.6,0.6,,,0.6,,,,,,6,6,,,6,,,Flew with Hank Castellano as safety pilot
-2024-03-18,N6460X,KLAX,KLAX,,,,1.0,1.0,,0.8,1.0,,,,,,2,2,1,1,3,,,Flew with Amara Castellano as safety pilot
-2024-03-22,N6460X,KLAX,KLAX,,,,0.8,,,0.6,,,,,,0.8,4,4,1,1,5,,Jules Voss,Engine out practice
-2024-03-24,N2306S,KLAX,KLAX,,,,1.4,,,0.5,,,,,,1.4,5,5,2,2,7,,Zoë Abernathy,"Hood work, VOR tracking"
-2024-03-27,N2306S,KLAX,KOXR,,,,2.0,2.0,,,2.0,2.0,,,,,2,2,,,2,,,Engine out practice
-2024-04-14,N6460X,KSFO,KLAX,,,,1.5,1.5,,,1.5,1.5,,,,,2,2,,,2,,,
-2024-04-15,N6460X,KPRB,KLAX,,,,1.9,1.9,,0.5,1.9,1.9,,,,,,,1,1,1,,,Night currency
-2024-04-18,N6460X,KLAX,KLAX,,,,1.6,1.6,,,1.6,,,,,,8,8,,,8,,,ILS and RNAV approaches
-2024-04-19,N2306S,KTUS,KLAX,,,,2.4,2.4,,,2.4,2.4,,,,,1,1,,,1,,,"Ground reference maneuvers, Amara Abernathy"
-2024-04-23,N2306S,KLGB,KLAX,,,,2.9,,,2.2,,2.9,,,,2.9,,,2,2,2,,Zoë Abernathy,"Ground reference maneuvers, Jules Okafor"
-2024-04-23,N2306S,KLAX,KLAX,,,,1.0,1.0,,,1.0,,,,,,5,5,,,5,,,Solo pattern work
-2024-04-23,N6460X,KLAX,KSFO,,,,2.2,2.2,,0.5,2.2,2.2,,,,,,,1,1,1,,,Solo pattern work
-2024-05-10,N2306S,KLAX,KLAX,,,,0.8,0.8,,,0.8,,,,,,3,3,,,3,,,Engine out practice
-2024-05-10,N6460X,KLAX,KLAX,,,,1.1,,,0.9,,,,,,1.1,1,1,2,2,3,,Zoë Abernathy,ILS and RNAV approaches
-2024-05-15,N2306S,KLAX,KLAX,,,,1.2,1.2,,0.9,1.2,,,,,,,,2,2,2,,,Checkout with Lucía Whitfield before rental
-2024-05-15,N2306S,KLAX,KLAX,,,,1.8,1.8,,,1.8,,,,,,4,4,,,4,,,"Hood work, VOR tracking"
-2024-05-24,N2306S,KLAX,KLAX,,,,1.5,1.5,,1.5,1.5,,,,,,1,1,1,1,2,,,"Steep turns, slow flight, stalls. Instructor: Bjorn Halvorsen"
-2024-05-31,N6460X,KLAX,KLAX,,,,0.8,0.8,,,0.8,,,,,,7,7,,,7,,,
-2024-06-15,N6460X,KLAX,KSDL,,,,1.2,1.2,,,1.2,1.2,,,,,1,1,,,1,,,Stage check w/ Mei Brennan
-2024-06-29,N2306S,KLAX,KLAX,,,,1.1,,,,,,,,,1.1,2,2,,,2,,Jules Voss,Engine out practice
-2024-07-02,N6460X,KLAX,KLAX,,,,1.5,1.5,,,1.5,,,,,,3,3,,,3,,,Flew with Kofi Brennan as safety pilot
-2024-07-02,N6460X,KLAX,KLAX,,,,1.0,1.0,,,1.0,,,,,,8,8,,,8,,,Gusty crosswind
-2024-07-16,N2306S,KCRQ,KLAX,,,,2.0,,,,,2.0,,,,2.0,1,1,,,1,,Jules Voss,"Steep turns, slow flight, stalls. Instructor: Ingrid Mensah"
-2024-07-24,N6460X,KLAX,KHIO,,,,1.8,1.8,,,,1.8,,,,,2,2,,,2,,,Flew with Ingrid Lindqvist as safety pilot
-2024-07-29,N6460X,KLAX,KLAX,,,,1.9,1.9,,,,,,,,,1,1,,,1,,,Night currency
-2024-07-31,N2306S,KLAX,KLAX,,,,1.8,1.8,,,,,,,,,4,4,,,4,,,Gusty crosswind
-2024-08-05,N6460X,KLAX,KSFO,,,,1.3,1.3,,,,1.3,,,,,1,1,,,1,,,Stage check w/ Kofi Nakashima
-2024-08-07,N2306S,KLAX,KLAX,,,,1.2,1.2,,,,,,,,,4,4,,,4,,,Night currency
-2024-08-17,N2306S,KLAX,KSFO,,,,1.9,1.9,,,,1.9,,,,,2,2,,,2,,,Gusty crosswind
-2024-09-01,N6460X,KLAX,KLAX,,,,1.4,,,,,,,1.2,,1.4,1,1,,,1,4,Zoë Abernathy,Gusty crosswind
-2024-09-02,N2306S,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,8,8,,,8,,,Checkout with Lucía Lindqvist before rental
-2024-09-04,N6460X,KLAX,KPRB,,,,1.7,,,,,1.7,,1.1,,1.7,2,2,,,2,3,Jules Voss,Gusty crosswind
-2024-09-11,N6460X,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,1,1,,,1,,Zoë Abernathy,"Ground reference maneuvers, Amara Nakashima"
-2024-10-03,N2306S,KLAX,KLAX,,,,1.8,1.8,,,,,,,,,6,6,,,6,,,
-2024-10-13,N2306S,KLAX,KLAX,,,,1.6,,,,,,,1.0,,1.6,1,1,,,1,1,Jules Voss,"Practice area, smooth air"
-2024-10-18,N2306S,KLAX,KOXR,,,,1.2,1.2,,,,1.2,,,,,2,2,,,2,,,Gusty crosswind
-2024-10-22,N2306S,KLAX,KLGB,,,,2.5,,,,,2.5,,,,2.5,2,2,,,2,,Zoë Abernathy,
-2024-10-25,N6460X,KLAX,KTUS,,,,3.0,3.0,,0.8,,3.0,,,,,,,1,1,1,,,
-2024-10-25,N6460X,KLAX,KOXR,,,,1.7,,,,,1.7,,,,1.7,2,2,,,2,,Zoë Abernathy,"Hood work, VOR tracking"
-2024-10-26,N2306S,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,8,8,,,8,,,"Ground reference maneuvers, Kofi Okafor"
-2024-10-30,N6460X,KLAX,KSDL,,,,1.3,1.3,,,,1.3,,,,,1,1,,,1,,,Pattern work with CFI Marcus Lindqvist
-2024-11-06,N2306S,KLAX,KHIO,,,,2.2,2.2,,,,2.2,,,,,2,2,,,2,,,
-2024-11-18,N6460X,KSDL,KLAX,,,,3.8,,,,,3.8,,,,3.8,2,2,,,2,,Zoë Abernathy,Gusty crosswind
-2024-11-19,N6460X,KTUS,KLAX,,,,3.1,3.1,,,,3.1,,,,,1,1,,,1,,,"Practice area, smooth air"
-2024-11-19,N6460X,KLAX,KLAX,,,,1.5,,,1.1,,,,,,1.5,5,5,1,1,6,,Jules Voss,ILS and RNAV approaches
-2024-11-21,N6460X,KLAX,KCRQ,,,,2.1,,,,,2.1,,,,2.1,2,2,,,2,,Zoë Abernathy,"Ground reference maneuvers, Amara Lindqvist"
-2024-11-22,N2306S,KLAX,KLAX,,,,1.7,1.7,,,,,,,,,1,1,,,1,,,Short and soft field landings
-2024-11-22,N2306S,KLAX,KLAX,,,,1.9,1.9,,,,,,,,,8,8,,,8,,,"Ground reference maneuvers, Theo Brennan"
-2024-11-23,N2306S,KCRQ,KLAX,,,,1.5,1.5,,,,1.5,0.8,,,,2,2,,,2,2,,"Practice area, smooth air"
-2024-11-26,N6460X,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,8,8,,,8,,Zoë Abernathy,Stage check w/ Olga Voss
-2024-11-29,N2306S,KLAX,KLAX,,,,1.1,1.1,,,,,,,,,7,7,,,7,,,
-2024-12-14,N6460X,KLAX,KSDL,,,,3.1,3.1,,,,3.1,,,,,1,1,,,1,,,ILS and RNAV approaches
-2024-12-26,N6460X,KLAX,KLAX,,,,0.6,,,0.5,,,,,,0.6,5,5,2,2,7,,Zoë Abernathy,ILS and RNAV approaches
-2024-12-28,N2306S,KLAX,KPRB,,,,2.0,2.0,,,,2.0,,,,,1,1,,,1,,,
-2024-12-29,N6460X,KLAX,KLAX,,,,1.7,1.7,,,,,0.3,,,,2,2,,,2,1,,
-2024-12-30,N6460X,KOXR,KLAX,,,,3.4,,,,,3.4,,,,3.4,1,1,,,1,,Zoë Abernathy,"Steep turns, slow flight, stalls. Instructor: Kofi Voss"
-2024-12-31,N6460X,KOXR,KLAX,,,,3.8,,,,,3.8,,0.9,,3.8,2,2,,,2,3,Zoë Abernathy,Gusty crosswind
-2025-01-01,N6460X,KLAX,KLAX,,,,0.9,0.9,,,,,,,,,3,3,,,3,,,Flew with Marcus Voss as safety pilot
-2025-01-07,N6460X,KLAX,KLAX,,,,1.4,,,,,,,,,1.4,3,3,,,3,,Jules Voss,"Hood work, VOR tracking"
-2025-01-10,N2306S,KCRQ,KLAX,,,,3.0,3.0,,,,3.0,,,,,2,2,,,2,,,Engine out practice
-2025-01-13,N6460X,KLAX,KSDL,,,,2.7,,,,,2.7,,,,2.7,2,2,,,2,,Jules Voss,Night currency
-2025-01-14,N2306S,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,7,7,,,7,,Jules Voss,Stage check w/ Lucía Voss
-2025-01-29,N6460X,KLAX,KLAX,,,,1.2,1.2,,0.4,,,,,,,3,3,1,1,4,,,
-2025-01-31,N2306S,KTUS,KLAX,,,,2.0,2.0,,,,2.0,,,,,1,1,,,1,,,Gusty crosswind
-2025-02-07,N6460X,KLAX,KLAX,,,,1.4,1.4,,,,,,,,,2,2,,,2,,,"Hood work, VOR tracking"
-2025-02-10,N2306S,KLAX,KLAX,,,,1.6,1.6,,,,,,,,,4,4,,,4,,,Engine out practice
-2025-02-10,N6460X,KLAX,KLGB,,,,2.1,2.1,,,,2.1,,,,,1,1,,,1,,,Night currency
-2025-02-11,N6460X,KLAX,KSDL,,,,2.6,,,,,2.6,,,,2.6,1,1,,,1,,Jules Voss,"Ground reference maneuvers, Marcus Delacroix"
-2025-02-11,N2306S,KSFO,KLAX,,,,3.7,3.7,,,,3.7,,,,,2,2,,,2,,,"Practice area, smooth air"
-2025-02-22,N6460X,KLAX,KLAX,,,,0.9,0.9,,,,,,,,,8,8,,,8,,,Stage check w/ Mei Brennan
-2025-02-26,N6460X,KLAX,KLAX,,,,0.7,0.7,,,,,,,,,4,4,,,4,,,ILS and RNAV approaches
-2025-03-05,N2306S,KLAX,KLAX,,,,1.2,1.2,,0.8,,,0.2,,,,1,1,1,1,2,1,,Flew with Priya Mensah as safety pilot
-2025-03-08,N6460X,KLGB,KLAX,,,,1.2,1.2,,,,1.2,,,,,2,2,,,2,,,"Ground reference maneuvers, Tomás Raman"
-2025-03-14,N6460X,KLAX,KLGB,,,,2.6,,,,,2.6,,,,2.6,1,1,,,1,,Jules Voss,Flew with Amara Raman as safety pilot
-2025-03-16,N6460X,KLAX,KLAX,,,,0.8,,,0.6,,,,0.3,,0.8,1,1,1,1,2,4,Jules Voss,ILS and RNAV approaches
-2025-03-22,N6460X,KPRB,KLAX,,,,2.5,,,,,2.5,,,,2.5,1,1,,,1,,Jules Voss,Checkout with Priya Lindqvist before rental
-2025-03-27,N6460X,KLAX,KLAX,,,,1.4,1.4,,0.6,,,,,,,,,1,1,1,,,Checkout with Theo Quintero before rental
-2025-03-27,N2306S,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,2,2,,,2,,Jules Voss,Gusty crosswind
-2025-04-07,N2306S,KLAX,KLAX,,,,1.5,1.5,,,,,,,,,1,1,,,1,,,
-2025-04-10,N2306S,KSDL,KLAX,,,,3.7,3.7,,,,3.7,,,,,2,2,,,2,,,"Ground reference maneuvers, Olga Brennan"
-2025-04-23,N2306S,KLAX,KLGB,,,,1.8,1.8,,,,1.8,,,,,1,1,,,1,,,Checkout with Marcus Pruitt before rental
-2025-04-29,N6460X,KSDL,KLAX,,,,2.0,2.0,,0.9,,2.0,,,,,,,2,2,2,,,Pattern work with CFI Tomás Castellano
-2025-05-13,N6460X,KLAX,KOXR,,,,2.3,2.3,,,,2.3,0.6,,,,1,1,,,1,2,,
-2025-05-15,N6460X,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,8,8,,,8,,,
-2025-05-16,N6460X,KSFO,KLAX,,,,1.5,,,,,1.5,,0.6,,1.5,1,1,,,1,3,Jules Voss,Engine out practice
-2025-05-28,N6460X,KLAX,KLAX,,,,1.3,1.3,,,,,,,,,6,6,,,6,,,Gusty crosswind
-2025-05-30,N2306S,KLAX,KLAX,,,,0.8,0.8,,,,,0.6,,,,2,2,,,2,1,,
-2025-06-06,N6460X,KLAX,KTUS,,,,1.8,1.8,,,,1.8,,,,,1,1,,,1,,,"Practice area, smooth air"
-2025-06-12,N6460X,KLAX,KLAX,,,,1.2,1.2,,,,,,,,,2,2,,,2,,,Engine out practice
-2025-06-13,N2306S,KLAX,KLGB,,,,3.8,3.8,,,,3.8,,,,,1,1,,,1,,,Stage check w/ Marcus Castellano
-2025-06-13,N6460X,KLAX,KLAX,,,,1.9,1.9,,,,,,,,,1,1,,,1,,,
-2025-06-16,N2306S,KTUS,KLAX,,,,1.8,1.8,,,,1.8,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Olga Delacroix"
-2025-06-21,N6460X,KTUS,KLAX,,,,1.7,,,,,1.7,,,,1.7,2,2,,,2,,Jules Voss,"Ground reference maneuvers, Tomás Brennan"
-2025-06-22,N2306S,KSDL,KLAX,,,,3.1,3.1,,,,3.1,,,,,1,1,,,1,,,"Practice area, smooth air"
-2025-07-02,N6460X,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,4,4,,,4,,,"Hood work, VOR tracking"
-2025-07-13,N2306S,KLAX,KSFO,,,,2.6,2.6,,,,2.6,,,,,2,2,,,2,,,"Practice area, smooth air"
-2025-08-03,N6460X,KLAX,KLAX,,,,0.7,0.7,,,,,,,,,1,1,,,1,,,Engine out practice
-2025-08-09,N2306S,KLAX,KSFO,,,,3.1,3.1,,,,3.1,,,,,1,1,,,1,,,Engine out practice
-2025-08-09,N6460X,KLAX,KLAX,,,,1.0,,,,,,,0.4,,1.0,2,2,,,2,1,Zoë Abernathy,"Practice area, smooth air"
-2025-08-11,N2306S,KLAX,KLAX,,,,1.3,1.3,,,,,0.3,,,,1,1,,,1,1,,"Practice area, smooth air"
-2025-08-12,N2306S,KLAX,KLAX,,,,0.9,0.9,,0.7,,,,,,,4,4,2,2,6,,,Stage check w/ Mei Abernathy
-2025-08-30,N2306S,KLAX,KLAX,,,,1.0,,,,,,,,,1.0,1,1,,,1,,Jules Voss,ILS and RNAV approaches
-2025-09-06,N6460X,KLAX,KCRQ,,,,3.1,3.1,,,,3.1,,,,,2,2,,,2,,,"Hood work, VOR tracking"
-2025-09-09,N6460X,KTUS,KLAX,,,,1.6,1.6,,,,1.6,,,,,2,2,,,2,,,Short and soft field landings
-2025-09-10,N6460X,KLAX,KLAX,,,,1.7,1.7,,,,,,,,,3,3,,,3,,,Checkout with Dana Lindqvist before rental
-2025-09-11,N2306S,KLAX,KLAX,,,,1.5,1.5,,,,,,,,,7,7,,,7,,,Night currency
-2025-09-14,N6460X,KLAX,KLAX,,,,0.8,0.8,,,,,0.2,,,,1,1,,,1,2,,"Ground reference maneuvers, Dana Quintero"
-2025-09-15,N2306S,KLAX,KOXR,,,,3.6,3.6,,,,3.6,,,,,1,1,,,1,,,"Ground reference maneuvers, Olga Voss"
-2025-09-20,N2306S,KPRB,KLAX,,,,3.3,3.3,,,,3.3,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Mei Brennan"
-2025-09-21,N2306S,KLAX,KLAX,,,,0.7,0.7,,,,,,,,,7,7,,,7,,,Short and soft field landings
-2025-10-04,N2306S,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,7,7,,,7,,,"Ground reference maneuvers, Theo Raman"
-2025-10-25,N2306S,KSDL,KLAX,,,,1.4,1.4,,,,1.4,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Ingrid Raman"
-2025-10-27,N6460X,KLAX,KLAX,,,,1.5,1.5,,,,,,,,,5,5,,,5,,,Checkout with Jules Okafor before rental
-2025-10-31,N6460X,KLAX,KLAX,,,,1.8,,,,,,,,,1.8,2,2,,,2,,Jules Voss,Pattern work with CFI Ingrid Quintero
-2025-10-31,N2306S,KLAX,KPRB,,,,3.3,3.3,,1.6,,3.3,,,,,,,1,1,1,,,Flew with Ingrid Raman as safety pilot
-2025-11-01,N6460X,KLAX,KTUS,,,,2.8,2.8,,,,2.8,,,,,1,1,,,1,,,Gusty crosswind
-2025-11-08,N6460X,KLAX,KLAX,,,,1.7,,,,,,,,,1.7,7,7,,,7,,Jules Voss,Night currency
-2025-11-12,N6460X,KSDL,KLAX,,,,2.7,2.7,,,,2.7,,,,,1,1,,,1,,,ILS and RNAV approaches
-2025-11-17,N2306S,KLAX,KLAX,,,,1.7,1.7,,,,,,,,,7,7,,,7,,,Night currency
-2025-11-20,N2306S,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,1,1,,,1,,,
-2025-11-25,N2306S,KLAX,KLAX,,,,1.4,1.4,,,,,,,,,3,3,,,3,,,Stage check w/ Hank Okafor
-2025-12-05,N2306S,KLAX,KOXR,,,,3.1,,,,,3.1,,0.6,,3.1,2,2,,,2,3,Jules Voss,Pattern work with CFI Rafael Okafor
-2025-12-08,N2306S,KLAX,KLAX,,,,0.6,0.6,,,,,,,,,1,1,,,1,,,Gusty crosswind
-2025-12-15,N6460X,KLAX,KLAX,,,,1.3,1.3,,,,,,,,,3,3,,,3,,,"Practice area, smooth air"
-2025-12-21,N6460X,KLAX,KLAX,,,,1.1,1.1,,0.6,,,,,,,,,2,2,2,,,
-2025-12-26,N6460X,KTUS,KLAX,,,,1.7,,,0.4,,1.7,,,,1.7,1,1,1,1,2,,Zoë Abernathy,Night currency
-2025-12-29,N2306S,KLAX,KLGB,,,,1.7,1.7,,,,1.7,,,,,1,1,,,1,,,"Practice area, smooth air"
-2026-01-02,N2306S,KLAX,KLGB,,,,1.2,,,,,1.2,,0.6,,1.2,2,2,,,2,2,Jules Voss,Gusty crosswind
-2026-01-04,N2306S,KLAX,KLAX,,,,1.6,1.6,,1.3,,,,,,,5,5,2,2,7,,,"Steep turns, slow flight, stalls. Instructor: Rafael Raman"
-2026-01-05,N2306S,KSFO,KLAX,,,,3.5,,,,,3.5,,,,3.5,1,1,,,1,,Zoë Abernathy,Flew with Lucía Quintero as safety pilot
-2026-01-06,N2306S,KTUS,KLAX,,,,1.3,1.3,,,,1.3,,,,,1,1,,,1,,,"Hood work, VOR tracking"
-2026-01-07,N6460X,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,2,2,,,2,,,
-2026-01-09,N6460X,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,2,2,,,2,,,Stage check w/ Kofi Abernathy
-2026-01-13,N6460X,KLAX,KLAX,,,,1.9,1.9,,,,,,,,,3,3,,,3,,,"Ground reference maneuvers, Theo Whitfield"
-2026-01-18,N6460X,KLAX,KLAX,,,,1.7,1.7,,,,,,,,,6,6,,,6,,,Flew with Jules Okafor as safety pilot
-2026-01-29,N6460X,KHIO,KLAX,,,,2.8,,,,,2.8,,,,2.8,1,1,,,1,,Zoë Abernathy,Pattern work with CFI Ingrid Voss
-2026-01-30,N2306S,KLAX,KCRQ,,,,1.8,1.8,,,,1.8,,,,,2,2,,,2,,,
-2026-02-03,N6460X,KTUS,KLAX,,,,3.2,3.2,,,,3.2,,,,,2,2,,,2,,,Flew with Theo Delacroix as safety pilot
-2026-02-04,N6460X,KLAX,KOXR,,,,3.7,3.7,,,,3.7,,,,,1,1,,,1,,,Gusty crosswind
-2026-02-12,N6460X,KLAX,KLAX,,,,0.9,,,,,,,0.9,,0.9,2,2,,,2,4,Jules Voss,"Practice area, smooth air"
-2026-02-13,N2306S,KLAX,KPRB,,,,3.5,3.5,,,,3.5,,,,,2,2,,,2,,,Engine out practice
-2026-02-25,N6460X,KLAX,KLAX,,,,1.0,1.0,,,,,,,,,8,8,,,8,,,
-2026-02-25,N6460X,KLAX,KLAX,,,,1.3,1.3,,,,,,,,,4,4,,,4,,,Stage check w/ Ingrid Mensah
-2026-03-03,N6460X,KLAX,KOXR,,,,2.5,2.5,,,,2.5,,,,,2,2,,,2,,,"Practice area, smooth air"
-2026-03-15,N2306S,KLAX,KLAX,,,,1.4,,,1.1,,,,0.9,,1.4,1,1,1,1,2,2,Zoë Abernathy,ILS and RNAV approaches
-2026-03-31,N2306S,KLAX,KLAX,,,,0.6,0.6,,,,,,,,,2,2,,,2,,,
-2026-04-02,N6460X,KLAX,KSDL,,,,1.5,1.5,,,,1.5,,,,,1,1,,,1,,,Engine out practice
-2026-04-03,N6460X,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,2,2,,,2,,Zoë Abernathy,Stage check w/ Tomás Okafor
-2026-04-05,N2306S,KCRQ,KLAX,,,,2.8,,,,,2.8,,,,2.8,2,2,,,2,,Jules Voss,
-2026-04-06,N6460X,KCRQ,KLAX,,,,2.1,,,,,2.1,,,,2.1,2,2,,,2,,Jules Voss,Pattern work with CFI Jules Quintero
-2026-04-14,N2306S,KLGB,KLAX,,,,3.4,3.4,,,,3.4,,,,,1,1,,,1,,,Pattern work with CFI Bjorn Whitfield
-2026-04-20,N2306S,KLAX,KSDL,,,,2.1,2.1,,,,2.1,,,,,1,1,,,1,,,Gusty crosswind
-2026-04-27,N6460X,KLAX,KLAX,,,,1.4,1.4,,,,,,,,,3,3,,,3,,,Gusty crosswind
-2026-05-06,N2306S,KOXR,KLAX,,,,2.5,,,,,2.5,,,,2.5,2,2,,,2,,Zoë Abernathy,Engine out practice
-2026-05-13,N2306S,KLAX,KOXR,,,,1.3,1.3,,,,1.3,,,,,1,1,,,1,,,Gusty crosswind
-2026-05-17,N2306S,KLAX,KLAX,,,,1.6,,,,,,,,,1.6,4,4,,,4,,Zoë Abernathy,Checkout with Zoë Halvorsen before rental
-2026-05-27,N2306S,KLAX,KLAX,,,,1.5,,,,,,,,,1.5,1,1,,,1,,Jules Voss,"Ground reference maneuvers, Tomás Pruitt"
-2026-05-28,N2306S,KLAX,KOXR,,,,1.4,1.4,,,,1.4,,,,,1,1,,,1,,,Gusty crosswind
-2026-06-12,N2306S,KCRQ,KLAX,,,,1.7,,,,,1.7,,,,1.7,2,2,,,2,,Jules Voss,Engine out practice
-2026-06-13,N2306S,KLAX,KLAX,,,,1.4,1.4,,,,,,,,,6,6,,,6,,,ILS and RNAV approaches
-2026-06-18,N2306S,KLAX,KLAX,,,,0.9,0.9,,,,,,,,,1,1,,,1,,,Short and soft field landings
-2026-06-21,N6460X,KLAX,KLAX,,,,0.6,0.6,,,,,,,,,3,3,,,3,,,"Practice area, smooth air"
-2026-07-02,N2306S,KLAX,KLGB,,,,2.4,2.4,,,,2.4,,,,,2,2,,,2,,,"Hood work, VOR tracking"
-2026-07-13,N2306S,KLAX,KLAX,,,,0.7,0.7,,,,,,,,,3,3,,,3,,,"Hood work, VOR tracking"
-2026-07-16,N6460X,KLAX,KLAX,,,,1.0,,,,,,,0.6,,1.0,2,2,,,2,2,Zoë Abernathy,ILS and RNAV approaches
-2026-07-17,N2306S,KLAX,KLAX,,,,0.9,0.9,,,,,,,,,6,6,,,6,,,Gusty crosswind
-2026-07-23,N2306S,KLAX,KLAX,,,,0.8,0.8,,,,,,,,,6,6,,,6,,,ILS and RNAV approaches
-2026-07-24,N6460X,KSDL,KLAX,,,,1.8,1.8,,,,1.8,,,,,1,1,,,1,,,Stage check w/ Amara Lindqvist
-2026-07-26,N2306S,KLAX,KCRQ,,,,2.7,2.7,,,,2.7,,,,,2,2,,,2,,,Flew with Olga Delacroix as safety pilot
-2026-07-27,N2306S,KLAX,KLAX,,,,1.2,1.2,,,,,,,,,2,2,,,2,,,
-2026-08-03,N6460X,KLAX,KHIO,,,,2.9,,,,,2.9,,,,2.9,2,2,,,2,,Zoë Abernathy,Checkout with Ingrid Voss before rental
-2026-08-05,N6460X,KLAX,KLAX,,,,1.8,1.8,,1.3,,,0.2,,,,,,2,2,2,2,,Flew with Jules Castellano as safety pilot
-2026-08-09,N2306S,KLAX,KLAX,,,,0.7,0.7,,,,,,,,,8,8,,,8,,,"Ground reference maneuvers, Jules Nakashima"
-2026-08-09,N2306S,KOXR,KLAX,,,,1.5,1.5,,,,1.5,,,,,2,2,,,2,,,Night currency
-TOTAL,,,,,,,623.9,299.7,0.0,28.7,112.5,319.0,3.2,46.2,0.0,324.2,,,,,,,,
+2017-12-12,N652,KCCR,KCCR,,,,1.8,,,,,,,,,1.8,5,5,,,5,,Jules Okafor,Discovery flight with Marcus Pruitt
+2017-12-12,N652,KCCR,KCCR,,,,1.6,,,,,,,1.1,,1.6,4,4,,,4,,Jules Okafor,Night currency
+2017-12-13,N652,KCCR,KCCR,,,,0.9,,,,,,,0.9,,0.9,2,2,,,2,,Kofi Whitfield,Short and soft field landings
+2017-12-19,N652,KCCR,KCCR,,,,1.4,,,,,,,,,1.4,8,8,,,8,,Kofi Whitfield,"Ground reference maneuvers, Marcus Mensah"
+2017-12-20,N652,KCCR,KCCR,,,,0.8,,,,,,,0.4,,0.8,4,4,,,4,,Kofi Whitfield,
+2017-12-22,N652,KCCR,KCCR,,,,1.7,,,,,,,1.1,,1.7,4,4,,,4,,Jules Okafor,
+2017-12-24,N652,KCCR,KCCR,,,,1.2,,,,,,,0.7,,1.2,5,5,,,5,,Kofi Whitfield,Checkout with Mei Voss before rental
+2018-01-08,N652,KCCR,KCCR,,,,1.5,,,,,,,,,1.5,8,8,,,8,,Jules Okafor,"Ground reference maneuvers, Kofi Pruitt"
+2018-01-12,N652,KCCR,KCCR,,,,1.9,,,,,,,,,1.9,3,3,,,3,,Jules Okafor,Engine out practice
+2018-01-24,N652,KCCR,KCCR,,,,0.7,,,,,,,,,0.7,6,6,,,6,,Jules Okafor,Engine out practice
+2018-02-05,N652,KCCR,KCCR,,,,0.9,,,,,,,,,0.9,6,6,,,6,,Kofi Whitfield,
+2018-02-09,N652,KCCR,KCCR,,,,0.9,,,,,,,,,0.9,6,6,,,6,,Jules Okafor,Engine out practice
+2018-02-15,N652,KCCR,KCCR,,,,1.7,,,,,,,,,1.7,3,3,,,3,,Jules Okafor,Flew with Theo Brennan as safety pilot
+2018-02-19,N652,KCCR,KCCR,,,,1.0,,,,,,,,,1.0,8,8,,,8,,Kofi Whitfield,Checkout with Jules Raman before rental
+2018-02-19,N652,KCCR,KCCR,,,,1.1,,,,,,,,,1.1,8,8,,,8,,Jules Okafor,Checkout with Bjorn Nakashima before rental
+2018-02-19,N652,KCCR,KCCR,,,,0.6,,,,,,,,,0.6,1,1,,,1,,Jules Okafor,
+2018-02-20,N652,KCCR,KCCR,,,,1.6,,,,,,,0.9,,1.6,4,4,,,4,,Kofi Whitfield,"Practice area, smooth air"
+2018-02-23,N652,KCCR,KHIO,,,,2.0,,,,,2.0,,,,2.0,1,1,,,1,,Jules Okafor,"Hood work, VOR tracking"
+2018-02-23,N652,KCCR,KRAL,,,,3.1,,,,,3.1,,,,3.1,2,2,,,2,,Kofi Whitfield,"Steep turns, slow flight, stalls. Instructor: Amara Abernathy"
+2018-02-25,N652,KCCR,KCCR,,,,1.9,,,,,,,,,1.9,1,1,,,1,,Jules Okafor,"Ground reference maneuvers, Marcus Brennan"
+2018-03-02,N652,KCCR,KCCR,,,,1.1,,,,,,,,,1.1,2,2,,,2,,Jules Okafor,
+2018-03-03,N652,KCCR,KCCR,,,,1.6,,,,,,,0.4,,1.6,5,5,,,5,,Kofi Whitfield,"Hood work, VOR tracking"
+2018-03-05,N652,KCCR,KCCR,,,,1.3,,,,,,,,,1.3,5,5,,,5,,Jules Okafor,Pattern work with CFI Ingrid Quintero
+2018-03-16,N652,KCCR,KCCR,,,,1.5,,,,,,,,,1.5,6,6,,,6,,Jules Okafor,
+2018-03-19,N652,KCCR,KCCR,,,,1.2,,,,,,,,,1.2,5,5,,,5,,Jules Okafor,"Practice area, smooth air"
+2018-03-21,N652,KCCR,KCCR,,,,1.2,,,,,,,,,1.2,1,1,,,1,,Kofi Whitfield,ILS and RNAV approaches
+2018-03-24,N652,KCCR,KCCR,,,,1.8,,,,,,,0.7,,1.8,5,5,,,5,,Kofi Whitfield,Flew with Priya Abernathy as safety pilot
+2018-03-29,N652,KCCR,KCCR,,,,1.9,,,,,,,,,1.9,2,2,,,2,,Jules Okafor,
+2018-03-30,N652,KCCR,KCCR,,,,1.2,,,,,,,,,1.2,3,3,,,3,,Kofi Whitfield,Flew with Priya Raman as safety pilot
+2018-03-31,N652,KCCR,KCCR,,,,1.5,1.5,,,1.5,,,,,,7,7,,,7,,,Pattern work with CFI Amara Nakashima
+2018-04-01,N652,KCCR,KTRK,,,,1.9,,,,,1.9,,,,1.9,2,2,,,2,,Jules Okafor,
+2018-04-01,N652,KCCR,KCCR,,,,0.8,0.8,,,0.8,,,,,,4,4,,,4,,,Solo pattern work
+2018-04-10,N652,KCCR,KCCR,,,,1.8,,,,,,,0.4,,1.8,4,4,,,4,,Jules Okafor,"Hood work, VOR tracking"
+2018-04-16,N652,KRAL,KCCR,,,,1.3,1.3,,,1.3,1.3,,,,,2,2,,,2,,,"Ground reference maneuvers, Amara Whitfield"
+2018-04-17,N652,KCCR,KCHD,,,,1.7,1.7,,,1.7,1.7,,,,,1,1,,,1,,,Stage check w/ Kofi Halvorsen
+2018-04-17,N652,KCCR,KCCR,,,,0.8,,,,,,,,,0.8,6,6,,,6,,Jules Okafor,
+2018-04-18,N652,KCCR,KSLC,,,,3.7,3.7,,1.6,3.7,3.7,,,,,,,2,2,2,,,"Ground reference maneuvers, Jules Mensah"
+2018-04-25,N652,KCCR,KCCR,,,,1.4,1.4,,,1.4,,,,,,2,2,,,2,,,Gusty crosswind
+2018-04-27,N652,KCCR,KCCR,,,,1.0,1.0,,,1.0,,,,,,4,4,,,4,,,Engine out practice
+2018-05-02,N652,KCCR,KCCR,,,,0.7,0.7,,,0.7,,,,,,4,4,,,4,,,Checkout with Jules Nakashima before rental
+2018-05-04,N652,KTRK,KCCR,,,,3.1,3.1,,,3.1,3.1,,,,,1,1,,,1,,,ILS and RNAV approaches
+2018-05-04,N652,KAPA,KCCR,,,,2.8,,,0.4,,2.8,,0.7,,2.8,,,1,1,1,,Kofi Whitfield,"Steep turns, slow flight, stalls. Instructor: Amara Quintero"
+2018-05-05,N652,KCCR,KCHD,,,,1.4,,,,,1.4,,0.7,,1.4,2,2,,,2,,Jules Okafor,
+2018-05-06,N652,KCCR,KCCR,,,,1.8,1.8,,,1.8,,,,,,6,6,,,6,,,ILS and RNAV approaches
+2018-05-10,N652,KCCR,KTRK,,,,1.8,,,0.4,,1.8,,,,1.8,,,1,1,1,,Jules Okafor,Night currency
+2018-05-11,N652,KCCR,KCCR,,,,1.2,1.2,,,1.2,,,,,,5,5,,,5,,,Short and soft field landings
+2018-05-12,N652,KCCR,KCCR,,,,1.7,1.7,,,1.7,,,,,,7,7,,,7,,,Solo pattern work
+2018-05-13,N652,KCCR,KABQ,,,,2.5,,,,,2.5,,,,2.5,2,2,,,2,,Kofi Whitfield,
+2018-05-15,N652,KCCR,KCCR,,,,1.6,1.6,,,1.6,,,,,,6,6,,,6,,,Flew with Kofi Lindqvist as safety pilot
+2018-05-23,N652,KCCR,KCCR,,,,0.7,0.7,,,0.7,,,,,,5,5,,,5,,,Stage check w/ Jules Castellano
+2018-05-24,N652,KCCR,KSLC,,,,1.5,1.5,,,,1.5,,,,,2,2,,,2,,,Checkout with Lucía Castellano before rental
+2018-05-30,N652,KCHD,KCCR,,,,1.6,1.6,,,,1.6,,,,,1,1,,,1,,,ILS and RNAV approaches
+2018-05-30,N652,KCCR,KCCR,,,,1.5,1.5,,,,,,,,,3,3,,,3,,,"Ground reference maneuvers, Kofi Brennan"
+2018-05-31,N652,KCCR,KCCR,,,,1.8,1.8,,,,,,,,,1,1,,,1,,,Gusty crosswind
+2018-06-06,N652,KCCR,KCCR,,,,0.8,,,,,,,0.5,,0.8,1,1,,,1,3,Kofi Whitfield,Stage check w/ Marcus Quintero
+2018-06-09,N652,KCHD,KCCR,,,,2.2,2.2,,,,2.2,,,,,1,1,,,1,,,Night currency
+2018-06-10,N652,KCCR,KTRK,,,,1.7,1.7,,,,1.7,,,,,2,2,,,2,,,Pattern work with CFI Tomás Halvorsen
+2018-06-10,N652,KCCR,KCCR,,,,1.4,1.4,,,,,,,,,2,2,,,2,,,
+2018-06-13,N652,KCCR,KCCR,,,,0.7,0.7,,,,,,,,,8,8,,,8,,,
+2018-06-15,N652,KCCR,KRAL,,,,1.8,1.8,,,,1.8,,,,,2,2,,,2,,,
+2018-06-17,N652,KCCR,KCCR,,,,1.6,1.6,,,,,,,,,6,6,,,6,,,
+2018-06-18,N652,KCHD,KCCR,,,,2.7,2.7,,,,2.7,,,,,2,2,,,2,,,"Ground reference maneuvers, Theo Halvorsen"
+2018-06-20,N652,KCCR,KSLC,,,,2.7,,,2.1,,2.7,,,,2.7,,,2,2,2,,Kofi Whitfield,"Steep turns, slow flight, stalls. Instructor: Jules Brennan"
+2018-07-01,N652,KCCR,KCCR,,,,1.3,,,,,,,,,1.3,7,7,,,7,,Kofi Whitfield,Pattern work with CFI Zoë Nakashima
+2018-07-19,N652,KCCR,KCCR,,,,1.0,1.0,,,,,,,,,1,1,,,1,,,
+2018-07-21,N652,KCCR,KCCR,,,,0.9,0.9,,,,,0.4,,,,1,1,,,1,2,,"Hood work, VOR tracking"
+2018-07-24,N652,KCCR,KCCR,,,,0.8,0.8,,,,,,,,,6,6,,,6,,,Night currency
+2018-07-28,N652,KCCR,KCCR,,,,0.7,0.7,,,,,,,,,3,3,,,3,,,Gusty crosswind
+2018-07-29,N652,KCCR,KRAL,,,,3.2,3.2,,,,3.2,,,,,1,1,,,1,,,"Hood work, VOR tracking"
+2018-08-06,N652,KCHD,KCCR,,,,1.4,1.4,,,,1.4,,,,,2,2,,,2,,,"Practice area, smooth air"
+2018-08-07,N652,KSLC,KCCR,,,,3.4,3.4,,,,3.4,,,,,2,2,,,2,,,Stage check w/ Olga Delacroix
+2018-08-09,N652,KCCR,KAPA,,,,1.3,1.3,,,,1.3,,,,,1,1,,,1,,,Night currency
+2018-08-10,N652,KCCR,KSNS,,,,3.4,3.4,,,,3.4,,,,,1,1,,,1,,,
+2018-08-11,N652,KCCR,KCCR,,,,1.5,,,,,,,,,1.5,5,5,,,5,,Jules Okafor,
+2018-08-14,N652,KCCR,KCCR,,,,0.7,0.7,,,,,,,,,4,4,,,4,,,Short and soft field landings
+2018-08-18,N652,KCHD,KCCR,,,,3.1,3.1,,,,3.1,,,,,1,1,,,1,,,
+2018-08-19,N652,KCCR,KCCR,,,,1.2,,,,,,,,,1.2,3,3,,,3,,Jules Okafor,Pattern work with CFI Lucía Halvorsen
+2018-08-23,N652,KCCR,KCCR,,,,1.5,1.5,,0.7,,,,,,,2,2,3,3,5,,,"Practice area, smooth air"
+2018-08-27,N652,KCCR,KCCR,,,,1.8,,,,,,,0.7,,1.8,2,2,,,2,3,Kofi Whitfield,Night currency
+2018-08-30,N652,KCCR,KCCR,,,,0.7,0.7,,,,,,,,,2,2,,,2,,,Stage check w/ Bjorn Abernathy
+2018-08-30,N652,KTRK,KCCR,,,,3.4,3.4,,3.2,,3.4,,,,,1,1,1,1,2,,,"Ground reference maneuvers, Amara Nakashima"
+2018-08-31,N652,KCCR,KRAL,,,,1.7,,,,,1.7,,0.6,,1.7,2,2,,,2,3,Jules Okafor,Stage check w/ Kofi Lindqvist
+2018-08-31,N652,KSLC,KCCR,,,,2.1,2.1,,,,2.1,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Marcus Brennan"
+Totals,,,,,,,133.4,68.3,0.0,8.4,22.2,62.5,0.4,9.8,0.0,65.1,,,,,,,,

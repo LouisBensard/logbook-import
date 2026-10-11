@@ -1,218 +1,86 @@
 date;tail;type;dep;arr;total;pic;dual_rcvd;solo;xc;night;imc;hood;ldg_day;ldg_night;apps;notes
-08.03.2022;N1851J;C152;KFFZ;KMRY;2.4;0.0;2.4;0.0;2.4;0.0;0.0;0.0;1;0;0;Discovery flight with Marcus Delacroix
-09.03.2022;N9859;C152;KFFZ;KFFZ;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.0;8;0;0;Stage check w/ Bjorn Brennan
-09.03.2022;N25PD;C152;KFFZ;KFFZ;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.0;6;0;0;
-11.03.2022;N1851J;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.0;4;0;0;Pattern work with CFI Theo Halvorsen
-11.03.2022;N1851J;C152;KFFZ;KFFZ;1.2;0.0;1.2;0.0;0.0;0.0;0.0;0.0;1;0;0;Gusty crosswind
-20.03.2022;N9859;C152;KFFZ;KFFZ;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.0;6;0;0;Gusty crosswind
-21.03.2022;N9859;C152;KFFZ;KFFZ;1.5;0.0;1.5;0.0;0.0;0.0;0.0;0.7;1;0;0;Engine out practice
-22.03.2022;N1851J;C152;KFFZ;KCCR;2.3;0.0;2.3;0.0;2.3;0.0;0.0;1.1;2;0;0;Gusty crosswind
-27.03.2022;N25PD;C152;KFFZ;KFFZ;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.0;5;0;0;
-31.03.2022;N1851J;C152;KFFZ;KMYF;3.4;0.0;3.4;0.0;3.4;0.0;0.0;0.8;2;0;0;Stage check w/ Kofi Delacroix
-07.04.2022;N25PD;C152;KFFZ;KFFZ;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.0;7;0;0;
-08.04.2022;N9859;C152;KFFZ;KFFZ;1.6;0.0;1.6;0.0;0.0;0.0;0.0;0.0;3;0;0;
-08.04.2022;N9859;C152;KFFZ;KCCR;3.8;0.0;3.8;0.0;3.8;0.0;0.0;0.0;1;0;0;Pattern work with CFI Theo Pruitt
-11.04.2022;N25PD;C152;KFFZ;KFFZ;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;1;0;0;
-11.04.2022;N25PD;C152;KFFZ;KFFZ;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.0;6;0;0;ILS and RNAV approaches
-16.04.2022;N9859;C152;KFFZ;KFFZ;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.0;3;0;0;
-17.04.2022;N25PD;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.5;6;0;0;
-28.04.2022;N1851J;C152;KFFZ;KFFZ;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;3;0;0;Engine out practice
-29.04.2022;N9859;C152;KFFZ;KFFZ;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.0;5;0;0;Steep turns, slow flight, stalls. Instructor: Ingrid Mensah
-02.05.2022;N9859;C152;KFFZ;KFFZ;1.8;0.0;1.8;0.0;0.0;0.0;0.0;0.0;4;0;0;
-05.05.2022;N1851J;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
-06.05.2022;N9859;C152;KFFZ;KFFZ;1.4;0.0;1.4;0.0;0.0;0.0;0.0;0.6;6;0;0;Gusty crosswind
-13.05.2022;N9859;C152;KFFZ;KFFZ;1.8;0.0;1.8;0.0;0.0;0.0;0.0;0.9;8;0;0;Night currency
-14.05.2022;N25PD;C152;KFFZ;KFFZ;1.7;0.0;1.7;0.0;0.0;0.0;0.0;0.0;3;0;0;Checkout with Olga Mensah before rental
-15.05.2022;N25PD;C152;KFFZ;KFFZ;1.5;0.0;1.5;0.0;0.0;0.0;0.0;0.9;7;0;0;Engine out practice
-15.05.2022;N25PD;C152;KFFZ;KFFZ;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.0;5;0;0;Engine out practice
-18.05.2022;N1851J;C152;KFFZ;KFFZ;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.0;6;0;0;Hood work, VOR tracking
-19.05.2022;N1851J;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.0;4;0;0;Pattern work with CFI Tomás Delacroix
-21.05.2022;N25PD;C152;KFFZ;KFFZ;1.2;0.0;1.2;0.0;0.0;0.0;0.0;0.0;7;0;0;Short and soft field landings
-24.05.2022;N9859;C152;KFFZ;KFFZ;1.4;0.0;1.4;0.0;0.0;0.0;0.0;1.1;2;0;0;Steep turns, slow flight, stalls. Instructor: Dana Okafor
-25.05.2022;N9859;C152;KFFZ;KFFZ;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.9;6;0;0;Gusty crosswind
-25.05.2022;N1851J;C152;KFFZ;KFFZ;1.2;0.0;1.2;0.0;0.0;0.0;0.0;1.0;2;0;0;Flew with Amara Mensah as safety pilot
-29.05.2022;N25PD;C152;KFFZ;KFFZ;1.4;0.0;1.4;0.0;0.0;0.0;0.0;0.0;5;0;0;ILS and RNAV approaches
-04.06.2022;N25PD;C152;KFFZ;KFFZ;1.3;0.0;1.3;0.0;0.0;0.0;0.0;0.0;1;0;0;Flew with Olga Brennan as safety pilot
-07.06.2022;N1851J;C152;KFFZ;KFFZ;1.1;0.0;1.1;0.0;0.0;0.0;0.0;0.0;2;0;0;
-07.06.2022;N25PD;C152;KFFZ;KFFZ;1.8;0.0;1.8;0.0;0.0;0.0;0.0;0.0;2;0;0;Night currency
-08.06.2022;N25PD;C152;KFFZ;KFFZ;1.6;0.0;1.6;0.0;0.0;0.0;0.0;0.0;6;0;0;Short and soft field landings
-08.06.2022;N25PD;C152;KFFZ;KFFZ;1.4;0.0;1.4;0.0;0.0;0.0;0.0;0.0;2;0;0;Gusty crosswind
-16.06.2022;N1851J;C152;KFFZ;KFFZ;1.5;0.0;1.5;0.0;0.0;0.0;0.0;1.0;6;0;0;
-21.06.2022;N9859;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.7;3;0;0;
-24.06.2022;N25PD;C152;KFFZ;KFFZ;1.2;0.0;1.2;0.0;0.0;0.0;0.0;0.9;3;0;0;Checkout with Marcus Delacroix before rental
-05.07.2022;N25PD;C152;KFFZ;KFFZ;1.7;0.0;1.7;0.0;0.0;0.0;0.0;1.1;3;0;0;Checkout with Rafael Whitfield before rental
-07.07.2022;N25PD;C152;KFFZ;KFFZ;1.4;0.0;1.4;0.0;0.0;0.0;0.0;0.0;7;0;0;Night currency
-09.07.2022;N1851J;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Jules Abernathy
-11.07.2022;N25PD;C152;KFFZ;KFFZ;1.2;0.0;1.2;0.0;0.0;0.0;0.0;0.8;1;0;0;Checkout with Theo Nakashima before rental
-12.07.2022;N9859;C152;KMYF;KFFZ;3.6;0.0;3.6;0.0;3.6;0.0;0.0;0.6;1;0;0;Stage check w/ Tomás Delacroix
-13.07.2022;N9859;C152;KFFZ;KFFZ;1.5;0.0;1.5;0.0;0.0;0.0;0.0;1.0;6;0;0;
-14.07.2022;N1851J;C152;KFFZ;KFFZ;1.5;0.0;1.5;0.0;0.0;0.0;0.0;0.0;3;0;0;
-14.07.2022;N9859;C152;KFFZ;KDVT;3.3;0.0;3.3;0.0;3.3;0.0;0.0;0.3;1;0;0;Engine out practice
-15.07.2022;N25PD;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.3;5;0;0;Steep turns, slow flight, stalls. Instructor: Kofi Nakashima
-17.07.2022;N25PD;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.0;2;0;0;Gusty crosswind
-19.07.2022;N9859;C152;KFFZ;KFFZ;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.0;1;0;0;Short and soft field landings
-20.07.2022;N1851J;C152;KFFZ;KFFZ;1.1;0.0;1.1;0.0;0.0;0.0;0.0;0.0;4;0;0;Ground reference maneuvers, Lucía Raman
-23.07.2022;N1851J;C152;KFFZ;KFFZ;1.7;0.0;1.7;0.0;0.0;0.0;0.0;0.0;5;0;0;Stage check w/ Theo Okafor
-25.07.2022;N1851J;C152;KFFZ;KFFZ;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;2;0;0;
-27.07.2022;N9859;C152;KFFZ;KFFZ;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.4;4;0;0;Practice area, smooth air
-27.07.2022;N9859;C152;KFFZ;KFFZ;1.8;0.0;1.8;0.0;0.0;1.6;0.0;0.0;5;2;0;Steep turns, slow flight, stalls. Instructor: Theo Pruitt
-27.07.2022;N9859;C152;KFFZ;KFFZ;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.0;3;0;0;Night currency
-28.07.2022;N9859;C152;KFFZ;KFFZ;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;8;0;0;Stage check w/ Priya Brennan
-29.07.2022;N25PD;C152;KFFZ;KFFZ;1.6;0.0;1.6;0.0;0.0;0.0;0.0;0.0;8;0;0;Pattern work with CFI Zoë Quintero
-31.07.2022;N25PD;C152;KFFZ;KFFZ;1.7;0.0;1.7;0.0;0.0;0.0;0.0;0.0;8;0;0;Pattern work with CFI Dana Mensah
-04.08.2022;N25PD;C152;KFFZ;KFFZ;1.1;0.0;1.1;0.0;0.0;0.0;0.0;0.0;7;0;0;Gusty crosswind
-04.08.2022;N25PD;C152;KMYF;KFFZ;3.0;0.0;3.0;0.0;3.0;1.6;0.0;0.0;1;1;0;Pattern work with CFI Theo Voss
-04.08.2022;N1851J;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.4;4;0;0;Pattern work with CFI Amara Mensah
-04.08.2022;N25PD;C152;KFFZ;KFFZ;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.0;4;0;0;Engine out practice
-05.08.2022;N9859;C152;KFFZ;KFFZ;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.6;6;0;0;Short and soft field landings
-10.08.2022;N9859;C152;KFFZ;KFFZ;1.1;0.0;1.1;0.0;0.0;0.0;0.0;0.8;2;0;0;
-15.08.2022;N9859;C152;KFFZ;KFFZ;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.0;4;0;0;
-22.08.2022;N25PD;C152;KFFZ;KFFZ;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;1;0;0;Practice area, smooth air
-22.08.2022;N9859;C152;KFFZ;KFFZ;1.3;0.0;1.3;0.0;0.0;0.0;0.0;0.0;5;0;0;
-23.08.2022;N9859;C152;KFFZ;KSCK;1.5;0.0;1.5;0.0;1.5;0.0;0.0;0.5;1;0;0;
-23.08.2022;N1851J;C152;KFFZ;KDVT;1.2;0.0;1.2;0.0;1.2;1.0;0.0;1.0;0;2;0;Engine out practice
-24.08.2022;N9859;C152;KFFZ;KFFZ;1.5;0.0;1.5;0.0;0.0;0.0;0.0;0.7;2;0;0;Ground reference maneuvers, Rafael Castellano
-25.08.2022;N1851J;C152;KFFZ;KFFZ;1.7;0.0;1.7;0.0;0.0;1.0;0.0;0.9;0;1;0;Flew with Olga Abernathy as safety pilot
-25.08.2022;N25PD;C152;KFFZ;KDVT;1.7;1.7;0.0;1.7;1.7;0.0;0.0;0.0;1;0;0;Gusty crosswind
-26.08.2022;N1851J;C152;KFFZ;KFFZ;1.9;1.9;0.0;1.9;0.0;0.0;0.0;0.0;4;0;0;Checkout with Mei Brennan before rental
-30.08.2022;N9859;C152;KFFZ;KFFZ;1.1;1.1;0.0;1.1;0.0;0.0;0.0;0.0;7;0;0;Pattern work with CFI Dana Delacroix
-31.08.2022;N1851J;C152;KFFZ;KFFZ;1.1;0.0;1.1;0.0;0.0;0.0;0.0;1.0;4;0;0;Gusty crosswind
-01.09.2022;N25PD;C152;KFFZ;KFFZ;1.4;0.0;1.4;0.0;0.0;0.0;0.0;0.0;4;0;0;Gusty crosswind
-07.09.2022;N9859;C152;KFFZ;KFFZ;0.7;0.7;0.0;0.7;0.0;0.0;0.0;0.0;8;0;0;Solo pattern work
-15.09.2022;N25PD;C152;KFFZ;KFFZ;1.1;1.1;0.0;1.1;0.0;0.0;0.0;0.0;6;0;0;Steep turns, slow flight, stalls. Instructor: Tomás Okafor
-20.09.2022;N25PD;C152;KFFZ;KFFZ;1.6;1.6;0.0;1.6;0.0;0.0;0.0;0.0;4;0;0;Practice area, smooth air
-28.09.2022;N25PD;C152;KFFZ;KFFZ;0.6;0.6;0.0;0.6;0.0;0.0;0.0;0.0;3;0;0;
-01.10.2022;N9859;C152;KOXR;KFFZ;1.9;1.9;0.0;1.9;1.9;0.0;0.0;0.0;2;0;0;
-02.10.2022;N1851J;C152;KFFZ;KFFZ;1.2;1.2;0.0;1.2;0.0;0.0;0.0;0.0;6;0;0;
-05.10.2022;N25PD;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.0;2;0;0;
-07.10.2022;N9859;C152;KFFZ;KFFZ;1.6;1.6;0.0;1.6;0.0;0.0;0.0;0.0;6;0;0;Engine out practice
-07.10.2022;N9859;C152;KFFZ;KMRY;2.3;2.3;0.0;2.3;2.3;0.0;0.0;0.0;2;0;0;Solo pattern work
-09.10.2022;N1851J;C152;KFFZ;KFFZ;1.8;1.8;0.0;1.8;0.0;0.0;0.0;0.0;5;0;0;Flew with Lucía Castellano as safety pilot
-09.10.2022;N25PD;C152;KDVT;KFFZ;2.7;2.7;0.0;2.7;2.7;2.5;0.0;0.0;1;1;0;Night currency
-12.10.2022;N1851J;C152;KFFZ;KMRY;3.0;3.0;0.0;3.0;3.0;0.0;0.0;0.0;2;0;0;Gusty crosswind
-13.10.2022;N1851J;C152;KCCR;KFFZ;3.5;3.5;0.0;3.5;3.5;0.0;0.0;0.0;2;0;0;Solo pattern work
-15.10.2022;N25PD;C152;KSCK;KFFZ;3.4;3.4;0.0;3.4;3.4;0.0;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Mei Okafor
-21.10.2022;N1851J;C152;KFFZ;KFFZ;0.8;0.8;0.0;0.8;0.0;0.0;0.0;0.0;2;0;0;Stage check w/ Rafael Castellano
-21.10.2022;N9859;C152;KFFZ;KFFZ;1.9;1.9;0.0;1.9;0.0;0.0;0.0;0.0;4;0;0;Steep turns, slow flight, stalls. Instructor: Lucía Mensah
-24.10.2022;N1851J;C152;KFFZ;KFFZ;1.7;1.7;0.0;1.7;0.0;0.0;0.0;0.0;6;0;0;Engine out practice
-25.10.2022;N25PD;C152;KFFZ;KFFZ;1.3;1.3;0.0;1.3;0.0;0.0;0.0;0.0;8;0;0;
-25.10.2022;N25PD;C152;KFFZ;KFFZ;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.0;3;0;0;Stage check w/ Dana Halvorsen
-26.10.2022;N1851J;C152;KFFZ;KFFZ;1.3;0.0;1.3;0.0;0.0;0.0;0.0;0.0;7;0;0;
-27.10.2022;N25PD;C152;KMYF;KFFZ;2.6;2.6;0.0;2.6;2.6;0.0;0.0;0.0;2;0;0;
-29.10.2022;N25PD;C152;KFFZ;KSTS;3.4;3.4;0.0;3.4;3.4;0.0;0.0;0.0;2;0;0;Solo pattern work
-31.10.2022;N1851J;C152;KFFZ;KFFZ;0.7;0.7;0.0;0.7;0.0;0.0;0.0;0.0;7;0;0;Solo pattern work
-02.11.2022;N25PD;C152;KFFZ;KFFZ;1.8;0.0;1.8;0.0;0.0;0.0;0.0;0.5;3;0;0;
-02.11.2022;N9859;C152;KFFZ;KFFZ;1.1;1.1;0.0;1.1;0.0;0.0;0.0;0.0;7;0;0;ILS and RNAV approaches
-04.11.2022;N9859;C152;KFFZ;KFFZ;1.7;1.7;0.0;1.7;0.0;0.0;0.0;0.0;8;0;0;Short and soft field landings
-07.11.2022;N25PD;C152;KFFZ;KMRY;2.5;2.5;0.0;2.5;2.5;0.0;0.0;0.0;2;0;0;
-08.11.2022;N1851J;C152;KMRY;KFFZ;1.4;0.0;1.4;0.0;1.4;0.0;0.0;0.8;1;0;0;Steep turns, slow flight, stalls. Instructor: Zoë Raman
-09.11.2022;N25PD;C152;KFFZ;KFFZ;1.8;1.8;0.0;1.8;0.0;0.0;0.0;0.0;6;0;0;Solo pattern work
-15.11.2022;N25PD;C152;KFFZ;KFFZ;1.2;0.0;1.2;0.0;0.0;0.0;0.0;1.0;7;0;0;Night currency
-17.11.2022;N9859;C152;KDVT;KFFZ;2.4;2.4;0.0;2.4;2.4;0.0;0.0;0.0;2;0;0;Ground reference maneuvers, Ingrid Mensah
-19.11.2022;N1851J;C152;KFFZ;KFFZ;1.3;1.3;0.0;1.3;0.0;0.0;0.0;0.0;1;0;0;ILS and RNAV approaches
-24.11.2022;N9859;C152;KFFZ;KFFZ;0.9;0.9;0.0;0.9;0.0;0.0;0.0;0.0;4;0;0;Hood work, VOR tracking
-26.11.2022;N9859;C152;KFFZ;KFFZ;1.6;1.6;0.0;1.6;0.0;0.0;0.0;0.0;4;0;0;
-26.11.2022;N1851J;C152;KFFZ;KFFZ;0.8;0.8;0.0;0.8;0.0;0.0;0.0;0.0;4;0;0;Ground reference maneuvers, Marcus Delacroix
-27.11.2022;N25PD;C152;KFFZ;KFFZ;1.6;1.6;0.0;1.6;0.0;0.0;0.0;0.0;1;0;0;Pattern work with CFI Rafael Raman
-27.11.2022;N9859;C152;KFFZ;KDVT;1.7;0.0;1.7;0.0;1.7;0.0;0.0;0.0;1;0;0;Hood work, VOR tracking
-30.11.2022;N9859;C152;KFFZ;KFFZ;0.7;0.7;0.0;0.7;0.0;0.0;0.0;0.0;8;0;0;Pattern work with CFI Mei Pruitt
-02.12.2022;N1851J;C152;KFFZ;KFFZ;1.5;1.5;0.0;1.5;0.0;0.0;0.0;0.0;2;0;0;
-04.12.2022;N25PD;C152;KFFZ;KFFZ;1.4;0.0;1.4;0.0;0.0;0.0;0.0;0.0;6;0;0;Checkout with Rafael Abernathy before rental
-06.12.2022;N25PD;C152;KFFZ;KMYF;2.4;0.0;2.4;0.0;2.4;0.0;0.0;0.0;1;0;0;Flew with Zoë Abernathy as safety pilot
-08.12.2022;N1851J;C152;KFFZ;KFFZ;0.9;0.9;0.0;0.9;0.0;0.0;0.0;0.0;7;0;0;ILS and RNAV approaches
-09.12.2022;N1851J;C152;KFFZ;KFFZ;0.9;0.9;0.0;0.9;0.0;0.0;0.0;0.0;1;0;0;Night currency
-11.12.2022;N9859;C152;KFFZ;KFFZ;1.7;1.7;0.0;1.7;0.0;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
-12.12.2022;N25PD;C152;KFFZ;KCCR;3.7;3.7;0.0;3.7;3.7;0.0;0.0;0.0;1;0;0;Solo pattern work
-12.12.2022;N9859;C152;KFFZ;KFFZ;1.6;1.6;0.0;1.6;0.0;0.0;0.0;0.0;1;0;0;Gusty crosswind
-15.12.2022;N9859;C152;KFFZ;KFFZ;1.7;1.7;0.0;1.7;0.0;0.0;0.0;0.0;7;0;0;Night currency
-26.12.2022;N25PD;C152;KFFZ;KFFZ;0.6;0.6;0.0;0.0;0.0;0.0;0.0;0.0;3;0;0;
-29.12.2022;N1851J;C152;KFFZ;KCCR;1.8;1.8;0.0;0.0;1.8;0.0;0.0;0.0;2;0;0;Night currency
-29.12.2022;N9859;C152;KFFZ;KOXR;2.0;2.0;0.0;0.0;2.0;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
-30.12.2022;N9859;C152;KFFZ;KFFZ;0.9;0.9;0.0;0.0;0.0;0.7;0.0;0.0;0;3;0;
-02.01.2023;N25PD;C152;KMRY;KFFZ;2.1;0.0;2.1;0.0;2.1;0.0;0.0;0.0;1;0;0;Engine out practice
-09.01.2023;N1851J;C152;KFFZ;KFFZ;1.2;1.2;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;
-09.01.2023;N1851J;C152;KFFZ;KCCR;2.2;2.2;0.0;0.0;2.2;0.0;0.4;0.0;2;0;1;Checkout with Rafael Quintero before rental
-10.01.2023;N9859;C152;KFFZ;KFFZ;1.3;1.3;0.0;0.0;0.0;0.0;0.0;0.0;5;0;0;Stage check w/ Theo Castellano
-12.01.2023;N1851J;C152;KFFZ;KFFZ;1.2;1.2;0.0;0.0;0.0;0.0;0.0;0.0;6;0;0;Ground reference maneuvers, Dana Lindqvist
-13.01.2023;N9859;C152;KFFZ;KFFZ;1.5;0.0;1.5;0.0;0.0;0.0;0.0;0.0;5;0;0;Practice area, smooth air
-13.01.2023;N1851J;C152;KFFZ;KFFZ;1.6;1.6;0.0;0.0;0.0;0.0;0.0;0.0;6;0;0;Short and soft field landings
-15.01.2023;N9859;C152;KFFZ;KFFZ;1.8;0.0;1.8;0.0;0.0;0.6;0.0;0.0;2;3;0;
+11.02.2023;N90RM;C152;KHWD;KHWD;1.6;0.0;1.6;0.0;0.0;0.0;0.0;0.0;7;0;0;Discovery flight with Hank Raman
+13.02.2023;N90RM;C152;KHWD;KHWD;1.7;0.0;1.7;0.0;0.0;0.0;0.0;0.0;1;0;0;Night currency
+15.02.2023;N3473Y;C152;KHWD;KHWD;1.5;0.0;1.5;0.0;0.0;0.0;0.0;0.0;8;0;0;Checkout with Lucía Voss before rental
+18.02.2023;N3473Y;C152;KHWD;KHWD;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.0;1;0;0;
+20.02.2023;N3473Y;C152;KHWD;KHWD;1.1;0.0;1.1;0.0;0.0;0.0;0.0;0.0;7;0;0;
+21.02.2023;N37YS;C152;KHWD;KHWD;1.6;0.0;1.6;0.0;0.0;0.0;0.0;0.0;2;0;0;
+26.02.2023;N3473Y;C152;KHWD;KHWD;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.0;1;0;0;Hood work, VOR tracking
+06.03.2023;N90RM;C152;KHWD;KHWD;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.0;3;0;0;Gusty crosswind
+11.03.2023;N90RM;C152;KHIO;KHWD;2.1;0.0;2.1;0.0;2.1;0.0;0.0;0.0;2;0;0;
+13.03.2023;N90RM;C152;KHWD;KHWD;1.5;0.0;1.5;0.0;0.0;0.0;0.0;1.2;5;0;0;Steep turns, slow flight, stalls. Instructor: Amara Delacroix
+15.03.2023;N3473Y;C152;KHWD;KCRQ;2.9;0.0;2.9;0.0;2.9;0.0;0.0;0.6;2;0;0;ILS and RNAV approaches
+27.03.2023;N3473Y;C152;KHWD;KHWD;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;1;0;0;Steep turns, slow flight, stalls. Instructor: Jules Voss
+31.03.2023;N90RM;C152;KHWD;KHWD;1.8;0.0;1.8;0.0;0.0;0.0;0.0;0.0;4;0;0;Hood work, VOR tracking
+07.04.2023;N3473Y;C152;KHWD;KHWD;1.9;0.0;1.9;0.0;0.0;0.0;0.0;0.7;6;0;0;Gusty crosswind
+13.04.2023;N37YS;C152;KHWD;KHWD;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.0;4;0;0;
+20.04.2023;N3473Y;C152;KHWD;KHWD;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.9;8;0;0;Steep turns, slow flight, stalls. Instructor: Dana Halvorsen
+27.04.2023;N37YS;C152;KHWD;KHWD;0.8;0.0;0.8;0.0;0.0;0.0;0.0;0.8;1;0;0;Hood work, VOR tracking
+27.04.2023;N3473Y;C152;KHWD;KHWD;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;2;0;0;Hood work, VOR tracking
+02.05.2023;N3473Y;C152;KHWD;KHWD;1.9;0.0;1.9;0.0;0.0;0.0;0.0;0.8;1;0;0;Practice area, smooth air
+05.05.2023;N3473Y;C152;KHWD;KTOA;3.2;0.0;3.2;0.0;3.2;0.0;0.0;0.0;1;0;0;
+06.05.2023;N37YS;C152;KHWD;KHWD;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.0;7;0;0;Checkout with Jules Voss before rental
+10.05.2023;N37YS;C152;KHWD;KHWD;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.6;4;0;0;
+18.05.2023;N3473Y;C152;KHWD;KCRQ;2.8;0.0;2.8;0.0;2.8;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
+26.05.2023;N37YS;C152;KHWD;KHWD;1.3;0.0;1.3;0.0;0.0;0.0;0.0;0.0;1;0;0;Night currency
+01.06.2023;N37YS;C152;KHWD;KHWD;1.8;0.0;1.8;0.0;0.0;0.0;0.0;0.0;4;0;0;Stage check w/ Jules Whitfield
+15.06.2023;N90RM;C152;KHWD;KHWD;1.4;0.0;1.4;0.0;0.0;0.0;0.0;0.0;7;0;0;ILS and RNAV approaches
+18.07.2023;N90RM;C152;KHWD;KHWD;1.5;0.0;1.5;0.0;0.0;0.0;0.0;0.6;7;0;0;Steep turns, slow flight, stalls. Instructor: Amara Brennan
+01.08.2023;N3473Y;C152;KHWD;KHWD;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.5;7;0;0;Night currency
+04.08.2023;N37YS;C152;KHWD;KHWD;0.7;0.7;0.0;0.7;0.0;0.0;0.0;0.0;4;0;0;Flew with Kofi Lindqvist as safety pilot
+14.08.2023;N3473Y;C152;KHWD;KTOA;2.7;2.7;0.0;2.7;2.7;0.0;0.0;0.0;2;0;0;Checkout with Zoë Nakashima before rental
+14.08.2023;N3473Y;C152;KHWD;KHWD;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;1;0;0;Hood work, VOR tracking
+05.09.2023;N37YS;C152;KHWD;KHWD;1.2;1.2;0.0;1.2;0.0;0.0;0.0;0.0;6;0;0;Solo pattern work
+06.09.2023;N3473Y;C152;KHWD;KBFI;1.2;0.0;1.2;0.0;1.2;0.0;0.0;0.0;2;0;0;Hood work, VOR tracking
+06.09.2023;N3473Y;C152;KHWD;KHWD;1.9;0.0;1.9;0.0;0.0;0.0;0.0;0.0;8;0;0;Hood work, VOR tracking
+08.09.2023;N37YS;C152;KHWD;KHIO;2.7;0.0;2.7;0.0;2.7;0.0;0.0;0.9;1;0;0;Ground reference maneuvers, Tomás Whitfield
+08.09.2023;N37YS;C152;KHWD;KSDL;3.1;0.0;3.1;0.0;3.1;0.0;0.0;0.0;1;0;0;Short and soft field landings
+09.09.2023;N3473Y;C152;KHWD;KHWD;1.3;1.3;0.0;1.3;0.0;0.0;0.0;0.0;4;0;0;
+19.09.2023;N3473Y;C152;KHWD;KHWD;1.2;0.0;1.2;0.0;0.0;1.0;0.0;0.0;2;2;0;Ground reference maneuvers, Bjorn Lindqvist
+27.09.2023;N37YS;C152;KHWD;KHWD;1.4;1.4;0.0;1.4;0.0;0.0;0.0;0.0;1;0;0;Checkout with Jules Quintero before rental
+03.10.2023;N90RM;C152;KHWD;KHIO;1.9;1.9;0.0;1.9;1.9;0.0;0.0;0.0;1;0;0;Night currency
+04.10.2023;N90RM;C152;KHWD;KHWD;1.8;1.8;0.0;1.8;0.0;0.0;0.0;0.0;3;0;0;Pattern work with CFI Olga Castellano
+09.10.2023;N90RM;C152;KHWD;KHIO;3.1;3.1;0.0;3.1;3.1;0.0;0.0;0.0;1;0;0;
+10.10.2023;N3473Y;C152;KHWD;KHWD;1.1;0.0;1.1;0.0;0.0;0.0;0.0;0.2;3;0;0;Flew with Marcus Raman as safety pilot
+16.10.2023;N90RM;C152;KHWD;KHWD;1.3;0.0;1.3;0.0;0.0;0.0;0.0;0.0;5;0;0;Gusty crosswind
+09.11.2023;N90RM;C152;KHWD;KHWD;0.9;0.9;0.0;0.9;0.0;0.0;0.0;0.0;7;0;0;Flew with Kofi Okafor as safety pilot
+15.11.2023;N90RM;C152;KHWD;KTRK;2.5;2.5;0.0;2.5;2.5;1.4;0.0;0.0;0;1;0;Flew with Rafael Castellano as safety pilot
+19.11.2023;N3473Y;C152;KHWD;KSCK;1.8;1.8;0.0;1.8;1.8;0.0;0.0;0.0;2;0;0;Practice area, smooth air
+19.11.2023;N37YS;C152;KHWD;KHWD;1.7;0.0;1.7;0.0;0.0;0.0;0.0;0.3;6;0;0;Steep turns, slow flight, stalls. Instructor: Hank Abernathy
+22.11.2023;N37YS;C152;KHWD;KHWD;1.9;0.0;1.9;0.0;0.0;0.0;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Marcus Quintero
+24.11.2023;N3473Y;C152;KTRK;KHWD;1.8;1.8;0.0;0.0;1.8;0.0;0.0;0.0;2;0;0;Pattern work with CFI Tomás Voss
+24.11.2023;N90RM;C152;KHWD;KSCK;1.6;1.6;0.0;0.0;1.6;0.0;0.0;0.0;1;0;0;Pattern work with CFI Tomás Whitfield
+30.11.2023;N90RM;C152;KHWD;KHWD;1.7;1.7;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
+30.11.2023;N37YS;C152;KHWD;KHWD;1.4;1.4;0.0;0.0;0.0;0.0;0.0;0.0;7;0;0;ILS and RNAV approaches
+07.12.2023;N3473Y;C152;KHWD;KHWD;1.5;1.5;0.0;0.0;0.0;0.0;0.0;0.0;7;0;0;
+11.12.2023;N3473Y;C152;KHWD;KSCK;2.9;0.0;2.9;0.0;2.9;0.0;0.0;1.1;2;0;2;Pattern work with CFI Theo Abernathy
+22.12.2023;N90RM;C152;KTRK;KHWD;1.7;0.0;1.7;0.0;1.7;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
 ;;;;;;;;;;;;;;;;
-16.01.2023;N25PD;C152;KFFZ;KFFZ;1.0;1.0;0.0;0.0;0.0;0.0;0.0;0.0;7;0;0;Flew with Zoë Halvorsen as safety pilot
-17.01.2023;N1851J;C152;KFFZ;KMRY;1.8;0.0;1.8;0.0;1.8;0.0;0.0;0.0;2;0;0;Practice area, smooth air
+31.12.2023;N90RM;C152;KHWD;KTRK;2.4;2.4;0.0;0.0;2.4;0.0;0.0;0.0;2;0;0;
+08.01.2024;N37YS;C152;KHIO;KHWD;2.6;2.6;0.0;0.0;2.6;0.0;0.0;0.0;1;0;0;
+09.01.2024;N90RM;C152;KHWD;KHWD;1.9;1.9;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;
+17.01.2024;N37YS;C152;KHWD;KSDL;1.3;1.3;0.0;0.0;1.3;0.0;0.0;0.0;1;0;0;Short and soft field landings
 ;;;;;;;;;;;;;;;;
-18.01.2023;N25PD;C152;KFFZ;KMYF;2.1;2.1;0.0;0.0;2.1;0.0;0.0;0.0;1;0;0;Ground reference maneuvers, Kofi Voss
-19.01.2023;N1851J;C152;KSLC;KFFZ;1.4;1.4;0.0;0.0;1.4;0.0;0.3;0.0;2;0;2;Checkout with Amara Castellano before rental
+19.01.2024;N37YS;C152;KHWD;KTOA;2.7;2.7;0.0;0.0;2.7;0.0;0.0;0.0;1;0;0;Steep turns, slow flight, stalls. Instructor: Bjorn Quintero
+26.01.2024;N90RM;C152;KHWD;KTOA;2.8;2.8;0.0;0.0;2.8;0.0;0.0;0.0;1;0;0;Pattern work with CFI Amara Brennan
+13.02.2024;N90RM;C152;KHWD;KHWD;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.4;1;0;1;Steep turns, slow flight, stalls. Instructor: Zoë Quintero
+14.02.2024;N3473Y;C152;KHWD;KHWD;1.1;1.1;0.0;0.0;0.0;0.0;0.0;0.0;1;0;0;Practice area, smooth air
+18.02.2024;N3473Y;C152;KHWD;KHWD;1.5;1.5;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;Practice area, smooth air
+18.02.2024;N37YS;C152;KHWD;KHIO;1.9;1.9;0.0;0.0;1.9;0.0;0.4;0.0;1;0;2;
 ;;;;;;;;;;;;;;;;
-02.02.2023;N1851J;C152;KFFZ;KFFZ;0.7;0.7;0.0;0.0;0.0;0.0;0.0;0.0;5;0;0;
-03.02.2023;N25PD;C152;KFFZ;KFFZ;1.7;1.7;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;Flew with Marcus Quintero as safety pilot
-06.02.2023;N1851J;C152;KFFZ;KFFZ;1.9;0.0;1.9;0.0;0.0;0.0;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Marcus Quintero
-06.02.2023;N9859;C152;KMYF;KFFZ;1.8;1.8;0.0;0.0;1.8;0.0;0.0;0.0;2;0;0;Pattern work with CFI Tomás Voss
-09.02.2023;N1851J;C152;KFFZ;KSTS;1.6;1.6;0.0;0.0;1.6;0.0;0.0;0.0;1;0;0;Pattern work with CFI Tomás Whitfield
-09.02.2023;N1851J;C152;KFFZ;KFFZ;1.7;1.7;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
-12.02.2023;N25PD;C152;KFFZ;KFFZ;1.4;1.4;0.0;0.0;0.0;0.0;0.0;0.0;7;0;0;ILS and RNAV approaches
-19.02.2023;N9859;C152;KFFZ;KFFZ;1.5;1.5;0.0;0.0;0.0;0.0;0.0;0.0;7;0;0;
-19.02.2023;N9859;C152;KFFZ;KSTS;2.9;0.0;2.9;0.0;2.9;0.0;0.0;1.1;2;0;2;Pattern work with CFI Theo Abernathy
-23.02.2023;N1851J;C152;KMYF;KFFZ;1.7;0.0;1.7;0.0;1.7;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
-24.02.2023;N1851J;C152;KFFZ;KMYF;2.4;2.4;0.0;0.0;2.4;0.0;0.0;0.0;2;0;0;
-24.02.2023;N25PD;C152;KDVT;KFFZ;2.6;2.6;0.0;0.0;2.6;0.0;0.0;0.0;1;0;0;
-25.02.2023;N1851J;C152;KFFZ;KFFZ;1.9;1.9;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;
-26.02.2023;N25PD;C152;KFFZ;KCCR;1.3;1.3;0.0;0.0;1.3;0.0;0.0;0.0;1;0;0;Short and soft field landings
-27.02.2023;N25PD;C152;KFFZ;KOXR;2.7;2.7;0.0;0.0;2.7;0.0;0.0;0.0;1;0;0;Steep turns, slow flight, stalls. Instructor: Bjorn Quintero
-01.03.2023;N1851J;C152;KFFZ;KOXR;2.8;2.8;0.0;0.0;2.8;0.0;0.0;0.0;1;0;0;Pattern work with CFI Amara Brennan
-03.03.2023;N1851J;C152;KFFZ;KFFZ;0.7;0.0;0.7;0.0;0.0;0.0;0.0;0.4;1;0;1;Steep turns, slow flight, stalls. Instructor: Zoë Quintero
-09.03.2023;N9859;C152;KFFZ;KFFZ;1.1;1.1;0.0;0.0;0.0;0.0;0.0;0.0;1;0;0;Practice area, smooth air
-10.03.2023;N9859;C152;KFFZ;KFFZ;1.5;1.5;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;Practice area, smooth air
-11.03.2023;N25PD;C152;KFFZ;KDVT;1.9;1.9;0.0;0.0;1.9;0.0;0.4;0.0;1;0;2;
-11.03.2023;N9859;C152;KFFZ;KMYF;3.0;3.0;0.0;0.0;3.0;0.0;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Theo Lindqvist
+27.02.2024;N3473Y;C152;KHWD;KTRK;3.0;3.0;0.0;0.0;3.0;0.0;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Theo Lindqvist
+29.02.2024;N90RM;C152;KHWD;KSCK;2.0;2.0;0.0;0.0;2.0;0.0;0.0;0.0;2;0;0;
+01.03.2024;N90RM;C152;KHWD;KHWD;1.6;1.6;0.0;0.0;0.0;0.0;0.0;0.0;6;0;0;Hood work, VOR tracking
+03.03.2024;N3473Y;C152;KHWD;KHWD;1.3;1.3;0.0;0.0;0.0;0.0;0.0;0.0;5;0;0;Gusty crosswind
+04.03.2024;N90RM;C152;KHWD;KHWD;1.9;1.9;0.0;0.0;0.0;0.0;0.0;0.0;8;0;0;Gusty crosswind
+05.03.2024;N3473Y;C152;KSDL;KHWD;2.3;0.0;2.3;0.0;2.3;0.0;0.0;0.7;2;0;3;
+10.03.2024;N90RM;C152;KHWD;KLAS;3.1;3.1;0.0;0.0;3.1;0.0;0.0;0.0;1;0;0;Stage check w/ Jules Voss
+11.03.2024;N3473Y;C152;KCRQ;KHWD;2.0;2.0;0.0;0.0;2.0;0.0;0.0;0.0;2;0;0;Short and soft field landings
+08.04.2024;N37YS;C152;KHWD;KHWD;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.0;5;0;0;Gusty crosswind
+10.04.2024;N90RM;C152;KTOA;KHWD;3.2;3.2;0.0;0.0;3.2;1.3;0.0;0.0;0;1;0;Hood work, VOR tracking
+10.04.2024;N37YS;C152;KHWD;KHWD;1.1;1.1;0.0;0.0;0.0;0.0;0.0;0.0;4;0;0;Checkout with Ingrid Delacroix before rental
 ;;;;;;;;;;;;;;;;
-12.03.2023;N1851J;C152;KFFZ;KSTS;2.0;2.0;0.0;0.0;2.0;0.0;0.0;0.0;2;0;0;
-15.03.2023;N1851J;C152;KFFZ;KFFZ;1.6;1.6;0.0;0.0;0.0;0.0;0.0;0.0;6;0;0;Hood work, VOR tracking
-30.03.2023;N9859;C152;KFFZ;KFFZ;1.3;1.3;0.0;0.0;0.0;0.0;0.0;0.0;5;0;0;Gusty crosswind
-30.03.2023;N1851J;C152;KFFZ;KFFZ;1.9;1.9;0.0;0.0;0.0;0.0;0.0;0.0;8;0;0;Gusty crosswind
-30.03.2023;N9859;C152;KCCR;KFFZ;2.3;0.0;2.3;0.0;2.3;0.0;0.0;0.7;2;0;3;
-14.04.2023;N1851J;C152;KFFZ;KSLC;3.1;3.1;0.0;0.0;3.1;0.0;0.0;0.0;1;0;0;Stage check w/ Jules Voss
-14.04.2023;N9859;C152;KMRY;KFFZ;2.0;2.0;0.0;0.0;2.0;0.0;0.0;0.0;2;0;0;Short and soft field landings
-16.04.2023;N25PD;C152;KFFZ;KFFZ;0.6;0.0;0.6;0.0;0.0;0.0;0.0;0.0;5;0;0;Gusty crosswind
-17.04.2023;N1851J;C152;KOXR;KFFZ;3.2;3.2;0.0;0.0;3.2;1.3;0.0;0.0;0;1;0;Hood work, VOR tracking
-20.04.2023;N25PD;C152;KFFZ;KFFZ;1.1;1.1;0.0;0.0;0.0;0.0;0.0;0.0;4;0;0;Checkout with Ingrid Delacroix before rental
-;;;;;;;;;;;;;;;;
-22.04.2023;N1851J;C152;KFFZ;KFFZ;1.5;1.5;0.0;0.0;0.0;0.4;0.0;0.0;3;2;0;Night currency
-22.04.2023;N9859;C152;KFFZ;KSLC;2.5;2.5;0.0;0.0;2.5;0.0;0.0;0.0;1;0;0;
-25.04.2023;N25PD;C152;KFFZ;KFFZ;1.0;1.0;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;
-;;;;;;;;;;;;;;;;
-26.04.2023;N1851J;C152;KFFZ;KFFZ;1.8;1.8;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;Ground reference maneuvers, Dana Whitfield
-02.05.2023;N25PD;C152;KFFZ;KCCR;2.1;0.0;2.1;0.0;2.1;0.0;0.0;0.0;2;0;0;Hood work, VOR tracking
-04.05.2023;N25PD;C152;KFFZ;KFFZ;1.0;0.0;1.0;0.0;0.0;0.0;0.0;0.3;2;0;2;Short and soft field landings
-07.05.2023;N9859;C152;KFFZ;KMRY;1.5;1.5;0.0;0.0;1.5;0.0;0.0;0.0;1;0;0;
-10.05.2023;N1851J;C152;KFFZ;KOXR;2.2;2.2;0.0;0.0;2.2;0.0;0.0;0.0;2;0;0;Engine out practice
-11.05.2023;N9859;C152;KFFZ;KFFZ;1.1;0.0;1.1;0.0;0.0;0.0;0.0;0.3;2;0;4;Flew with Lucía Okafor as safety pilot
-11.05.2023;N25PD;C152;KFFZ;KMYF;1.4;1.4;0.0;0.0;1.4;0.0;0.0;0.0;2;0;0;ILS and RNAV approaches
-16.05.2023;N9859;C152;KFFZ;KSTS;2.4;2.4;0.0;0.0;2.4;0.0;0.0;0.0;1;0;0;Practice area, smooth air
-16.05.2023;N1851J;C152;KFFZ;KDVT;3.6;3.6;0.0;0.0;3.6;0.0;0.0;0.0;2;0;0;Checkout with Jules Abernathy before rental
-18.05.2023;N9859;C152;KFFZ;KSCK;2.7;2.7;0.0;0.0;2.7;0.0;0.0;0.0;1;0;0;ILS and RNAV approaches
-20.05.2023;N1851J;C152;KFFZ;KFFZ;1.8;1.8;0.0;0.0;0.0;0.0;0.0;0.0;8;0;0;Pattern work with CFI Priya Whitfield
-23.05.2023;N1851J;C152;KFFZ;KFFZ;1.0;1.0;0.0;0.0;0.0;0.0;0.0;0.0;8;0;0;ILS and RNAV approaches
-23.05.2023;N25PD;C152;KFFZ;KFFZ;1.6;0.0;1.6;0.0;0.0;0.0;0.0;1.1;1;0;4;Short and soft field landings
-24.05.2023;N25PD;C152;KFFZ;KFFZ;0.9;0.9;0.0;0.0;0.0;0.0;0.0;0.0;4;0;0;Short and soft field landings
-25.05.2023;N25PD;C152;KFFZ;KFFZ;0.9;0.9;0.0;0.0;0.0;0.4;0.0;0.0;4;2;0;Steep turns, slow flight, stalls. Instructor: Lucía Whitfield
-26.05.2023;N9859;C152;KFFZ;KDVT;3.1;0.0;3.1;0.0;3.1;0.0;0.0;0.0;1;0;0;Gusty crosswind
-30.05.2023;N9859;C152;KFFZ;KFFZ;1.2;0.0;1.2;0.0;0.0;0.3;0.0;0.0;5;2;0;Gusty crosswind
-31.05.2023;N25PD;C152;KMRY;KFFZ;3.4;0.0;3.4;0.0;3.4;0.0;0.0;1.1;1;0;2;Ground reference maneuvers, Zoë Voss
-02.06.2023;N25PD;C152;KFFZ;KFFZ;1.3;0.0;1.3;0.0;0.0;0.0;0.0;0.0;8;0;0;Short and soft field landings
-02.06.2023;N25PD;C152;KFFZ;KFFZ;0.9;0.9;0.0;0.0;0.0;0.5;0.0;0.0;4;3;0;Engine out practice
-02.06.2023;N9859;C152;KFFZ;KOXR;3.8;0.0;3.8;0.0;3.8;1.0;0.0;0.0;1;1;0;Flew with Mei Nakashima as safety pilot
-04.06.2023;N25PD;C152;KFFZ;KDVT;3.8;3.8;0.0;0.0;3.8;0.0;0.0;0.0;1;0;0;Practice area, smooth air
-05.06.2023;N1851J;C152;KFFZ;KFFZ;1.2;0.0;1.2;0.0;0.0;0.0;0.0;0.0;1;0;0;Checkout with Hank Quintero before rental
-08.06.2023;N9859;C152;KFFZ;KFFZ;1.3;1.3;0.0;0.0;0.0;0.7;0.0;0.0;4;2;0;ILS and RNAV approaches
-08.06.2023;N1851J;C152;KFFZ;KFFZ;1.6;1.6;0.0;0.0;0.0;0.0;0.0;0.0;7;0;0;Hood work, VOR tracking
-09.06.2023;N25PD;C152;KFFZ;KCCR;2.6;0.0;2.6;0.0;2.6;0.0;0.0;0.0;1;0;0;ILS and RNAV approaches
-19.06.2023;N1851J;C152;KFFZ;KSCK;2.7;2.7;0.0;0.0;2.7;0.0;0.0;0.0;1;0;0;Checkout with Kofi Castellano before rental
-20.06.2023;N9859;C152;KSTS;KFFZ;3.0;3.0;0.0;0.0;3.0;0.0;0.0;0.0;2;0;0;Pattern work with CFI Marcus Okafor
-20.06.2023;N1851J;C152;KFFZ;KDVT;2.6;2.6;0.0;0.0;2.6;1.0;0.0;0.0;0;2;0;
-20.06.2023;N1851J;C152;KFFZ;KFFZ;1.4;1.4;0.0;0.0;0.0;1.3;0.0;0.0;6;1;0;Gusty crosswind
-21.06.2023;N9859;C152;KSCK;KFFZ;2.1;2.1;0.0;0.0;2.1;0.0;0.0;0.0;1;0;0;Gusty crosswind
-21.06.2023;N25PD;C152;KFFZ;KFFZ;0.9;0.0;0.9;0.0;0.0;0.0;0.0;0.0;7;0;0;Ground reference maneuvers, Marcus Quintero
-21.06.2023;N1851J;C152;KFFZ;KFFZ;1.2;1.2;0.0;0.0;0.0;0.0;0.0;0.0;6;0;0;Gusty crosswind
-24.06.2023;N9859;C152;KFFZ;KFFZ;1.2;1.2;0.0;0.0;0.0;0.0;0.0;0.0;6;0;0;ILS and RNAV approaches
-24.06.2023;N1851J;C152;KFFZ;KFFZ;1.2;1.2;0.0;0.0;0.0;0.4;0.0;0.0;0;2;0;
+10.04.2024;N90RM;C152;KHWD;KHWD;1.5;1.5;0.0;0.0;0.0;0.4;0.0;0.0;3;2;0;Night currency
+11.04.2024;N3473Y;C152;KHWD;KLAS;2.5;2.5;0.0;0.0;2.5;0.0;0.0;0.0;1;0;0;
+17.04.2024;N37YS;C152;KHWD;KHWD;1.0;1.0;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;
+17.04.2024;N90RM;C152;KHWD;KHWD;1.8;1.8;0.0;0.0;0.0;0.0;0.0;0.0;2;0;0;Ground reference maneuvers, Dana Whitfield

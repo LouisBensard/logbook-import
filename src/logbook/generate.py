@@ -202,6 +202,9 @@ def fmt_date(d: dt.date, fmt: str) -> str:
 def fmt_hours(h: float, style: str, blank_zero: bool, rng: random.Random) -> str:
     if h == 0 and blank_zero:
         return ""
+    if style == "hhmm_dot":  # every value written as h.mm, like "1.30": looks like decimal hours
+        hh, mm = divmod(round(h * 60), 60)
+        return f"{hh}.{mm:02d}"
     if style == "hhmm":
         minutes = round(h * 60)
         hh, mm = divmod(minutes, 60)
@@ -441,7 +444,10 @@ def export(
 ) -> ExportResult:
     detail: dict[str, object] = {}
     cols = list(style.columns)
-    hours_style = "hhmm" if "hhmm_hours" in traps else "decimal"
+    hours_style = "decimal"
+    if "hhmm_hours" in traps:
+        hours_style = rng.choice(["hhmm", "hhmm_dot"])
+        detail["hours_style"] = hours_style
     date_format = style.date_format
     if style.ext == "xlsx":
         date_format = "%Y-%m-%d"  # written as real Excel dates by write_file

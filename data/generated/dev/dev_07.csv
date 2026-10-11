@@ -1,0 +1,93 @@
+DATE,AIRCRAFT MAKE & MODEL,AIRCRAFT IDENT,FROM,TO,NR INST APP,"REMARKS, PROCEDURES, MANEUVERS",LDG D/N,CROSS COUNTRY [hours],NIGHT [hours],ACTUAL INSTRUMENT [hours],SIMULATED INSTRUMENT [hours],DUAL RECEIVED [hours],SOLO [hours],PILOT IN COMMAND,TOTAL DURATION OF FLIGHT [hours]
+7/16/12,BE-36,n466n,STS,KSTS,,Discovery flight with Zoë Brennan,7/0,,,,,1.5,,,1.5
+7/21/12,BE-36,N466N,STS,KSTS,,"Practice area, smooth air",7/0,,,,1.0,1.1,,,1.1
+7/28/12,BE36,N9345,STS,KSTS,,,1/0,,,,,0.6,,,0.6
+8/4/12,BE-36,N466N,STS,STS,,Stage check w/ Kofi Halvorsen,8/0,,,,1.1,1.4,,,1.4
+8/5/12,BE36,N9345,STS,STS,,Checkout with Rafael Lindqvist before rental,7/0,,,,,1.6,,,1.6
+8/5/12,BE-36,n466n,KSTS,KSTS,,Stage check w/ Theo Delacroix,4/0,,,,,1.6,,,1.6
+8/6/12,BE36,N2158V,KSTS,STS,,Night currency,2/0,,,,,0.6,,,0.6
+8/7/12,BE36,N9345,KSTS,KSTS,,,4/0,,,,,1.6,,,1.6
+8/7/12,BE-36,N466N,KSTS,APA,,"Hood work, VOR tracking",1/0,2.9,,,,2.9,,,2.9
+8/9/12,BE36,N466N,STS,CRQ,,"Steep turns, slow flight, stalls. Instructor: Amara Castellano",1/0,3.6,,,,3.6,,,3.6
+8/11/12,BE-36,n2158v,STS,KSTS,,,6/0,,,,0.8,1.3,,,1.3
+8/20/12,BE-36,N9345,STS,KCRQ,,"Ground reference maneuvers, Priya Castellano",1/0,2.6,,,1.2,2.6,,,2.6
+8/28/12,BE36,N466N,KSTS,STS,,"Steep turns, slow flight, stalls. Instructor: Ingrid Okafor",6/0,,,,1.1,1.4,,,1.4
+9/2/12,BE-36,N466N,KSTS,KSTS,,"Ground reference maneuvers, Hank Quintero",7/0,,,,,1.1,,,1.1
+9/5/12,BE-36,N466N,KSTS,KAPA,,Checkout with Amara Pruitt before rental,2/0,2.9,,,,2.9,,,2.9
+9/11/12,BE-36,n466n,KSTS,KSTS,,,8/0,,,,1.2,1.2,,,1.2
+9/24/12,BE36,N466N,STS,KSTS,,"Practice area, smooth air",7/0,,,,0.9,0.9,,,0.9
+10/1/12,BE-36,N466N,KSAC,KSTS,,Gusty crosswind,1/0,1.3,,,,1.3,,,1.3
+10/10/12,BE-36,N466N,STS,KSTS,,,7/0,,,,,1.8,,,1.8
+10/12/12,BE-36,n9345,STS,KSTS,,"Hood work, VOR tracking",3/0,,,,,1.0,,,1.0
+10/13/12,BE-36,N466N,KSTS,KSTS,,,6/0,,,,,0.9,,,0.9
+10/17/12,BE36,n466n,STS,KSTS,,Checkout with Bjorn Whitfield before rental,8/0,,,,,1.1,,,1.1
+10/18/12,BE36,N2158V,KSTS,STS,,Engine out practice,7/0,,,,0.6,1.3,,,1.3
+10/18/12,BE-36,n466n,KSTS,STS,,Gusty crosswind,3/0,,,,,1.3,,,1.3
+10/26/12,BE-36,N9345,STS,STS,,Flew with Marcus Brennan as safety pilot,8/0,,,,,0.9,,,0.9
+10/27/12,BE-36,N2158V,STS,STS,,"Hood work, VOR tracking",4/2,,0.6,,0.7,0.7,,,0.7
+10/27/12,BE36,n9345,KSTS,KSTS,,,8/0,,,,,1.1,,,1.1
+10/31/12,BE-36,N2158V,STS,KSTS,,Engine out practice,3/0,,,,,0.7,,,0.7
+11/4/12,BE36,N466N,STS,STS,,Night currency,5/0,,,,,1.1,,,1.1
+11/7/12,BE-36,n2158v,STS,KSTS,,ILS and RNAV approaches,7/1,,0.7,,,0.7,,,0.7
+11/14/12,BE36,N466N,STS,STS,,Flew with Priya Mensah as safety pilot,6/0,,,,,1.8,,,1.8
+12/8/12,BE36,N2158V,STS,KSTS,,"Hood work, VOR tracking",2/0,,,,,1.4,,,1.4
+12/9/12,BE36,N466N,PAO,KSTS,,ILS and RNAV approaches,1/0,1.2,,,,1.2,,,1.2
+12/16/12,BE36,N466N,STS,STS,,Night currency,2/1,,0.8,,,,1.8,1.8,1.8
+12/17/12,BE-36,N9345,KPAO,KSTS,,Short and soft field landings,1/0,2.9,,,,,2.9,2.9,2.9
+12/18/12,BE-36,N9345,KSTS,VNY,,Flew with Jules Quintero as safety pilot,2/0,1.3,,,,,1.3,1.3,1.3
+12/21/12,BE36,N9345,KSTS,STS,,"Hood work, VOR tracking",5/0,,,,,,0.8,0.8,0.8
+12/24/12,BE36,N9345,KSJC,KSTS,,Solo pattern work,1/0,3.4,,,,,3.4,3.4,3.4
+12/25/12,BE36,N9345,KPRB,STS,,,0/1,3.4,0.3,,,3.4,,,3.4
+12/30/12,BE36,N466N,STS,STS,,Engine out practice,2/0,,,,,0.7,,,0.7
+1/10/13,BE-36,N2158V,STS,KSTS,,Flew with Zoë Pruitt as safety pilot,7/0,,,,,1.5,,,1.5
+1/19/13,BE-36,N2158V,STS,KSTS,,"Steep turns, slow flight, stalls. Instructor: Lucía Raman",5/0,,,,,,1.4,1.4,1.4
+1/20/13,BE36,N2158V,KSTS,STS,,"Ground reference maneuvers, Priya Delacroix",4/0,,,,,0.9,,,0.9
+1/25/13,BE-36,N2158V,KSTS,STS,,,5/0,,,,,,0.9,0.9,0.9
+1/27/13,BE36,N9345,KSTS,KCRQ,,Stage check w/ Theo Mensah,1/0,1.9,,,,,1.9,1.9,1.9
+1/29/13,BE36,N2158V,KSTS,STS,,Pattern work with CFI Priya Mensah,8/0,,,,,,1.2,1.2,1.2
+1/29/13,BE-36,N9345,STS,KSTS,,ILS and RNAV approaches,4/2,,0.6,,,,1.5,1.5,1.5
+2/4/13,BE36,N9345,STS,STS,,"Steep turns, slow flight, stalls. Instructor: Jules Castellano",3/0,,,,,,1.6,1.6,1.6
+2/21/13,BE-36,N9345,STS,KSTS,,,8/0,,,,,,1.7,1.7,1.7
+3/5/13,BE36,N9345,STS,STS,,Solo pattern work,7/0,,,,,,1.7,1.7,1.7
+3/18/13,BE36,N466N,ABQ,STS,,,1/0,1.4,,,0.5,1.4,,,1.4
+3/22/13,BE-36,N9345,KSTS,KPAO,,,1/0,2.3,,,,,2.3,2.3,2.3
+3/24/13,BE-36,N2158V,STS,KSTS,,Solo pattern work,8/0,,,,,,1.4,1.4,1.4
+3/25/13,BE-36,N9345,VNY,KSTS,,Flew with Jules Quintero as safety pilot,2/0,2.8,,,,,2.8,2.8,2.8
+3/31/13,BE36,N2158V,KSTS,KSTS,,Flew with Hank Voss as safety pilot,3/1,,0.6,,,,1.2,1.2,1.2
+3/31/13,BE36,N466N,KSTS,KSTS,2,Night currency,2/0,,,,0.4,1.3,,,1.3
+4/8/13,BE-36,N2158V,STS,STS,,Short and soft field landings,7/0,,,,,1.8,,,1.8
+4/10/13,BE-36,N466N,KSTS,KSTS,,,2/0,,,,,1.8,,,1.8
+4/13/13,BE-36,N2158V,STS,KSTS,,Pattern work with CFI Olga Mensah,4/0,,,,,,,1.1,1.1
+4/15/13,BE36,N466N,STS,STS,,"Hood work, VOR tracking",6/0,,,,,1.6,,,1.6
+4/17/13,BE36,N466N,STS,KABQ,,,2/0,2.6,,,,,,2.6,2.6
+4/27/13,BE36,N9345,KSTS,VNY,,,1/0,1.4,,,,,,1.4,1.4
+5/2/13,BE-36,N2158V,KSTS,KSTS,4,Engine out practice,2/0,,,,0.7,0.7,,,0.7
+5/2/13,BE-36,N2158V,STS,PAO,,,1/0,2.2,,,,,,2.2,2.2
+5/10/13,BE-36,N2158V,STS,KSTS,,"Steep turns, slow flight, stalls. Instructor: Ingrid Pruitt",1/0,,,,,,,1.6,1.6
+5/22/13,BE-36,N2158V,STS,KSAC,,Flew with Priya Castellano as safety pilot,2/0,3.6,,,,,,3.6,3.6
+5/23/13,BE36,N9345,STS,KSTS,,Short and soft field landings,7/0,,,,,,,1.3,1.3
+6/6/13,BE36,n2158v,CRQ,KSTS,2,"Steep turns, slow flight, stalls. Instructor: Hank Quintero",1/1,1.8,1.3,,0.8,1.8,,,1.8
+6/7/13,BE-36,N2158V,STS,KSTS,,Pattern work with CFI Rafael Pruitt,7/0,,,,,,,0.8,0.8
+6/16/13,BE36,N2158V,KSTS,KSTS,1,Stage check w/ Jules Halvorsen,2/0,,,,0.7,0.7,,,0.7
+6/27/13,BE-36,N2158V,STS,CRQ,,"Practice area, smooth air",1/0,1.9,,,,1.9,,,1.9
+6/29/13,BE36,N9345,PAO,KSTS,,"Hood work, VOR tracking",2/0,1.3,,,,,,1.3,1.3
+6/29/13,BE36,n2158v,KSTS,KSTS,3,Checkout with Jules Pruitt before rental,1/0,,,,0.8,1.6,,,1.6
+7/1/13,BE-36,N2158V,STS,KSTS,,Pattern work with CFI Zoë Voss,5/0,,,,,,,1.7,1.7
+7/6/13,BE-36,N2158V,VNY,STS,,,1/0,3.1,,,,,,3.1,3.1
+7/6/13,BE-36,n466n,STS,STS,1,"Steep turns, slow flight, stalls. Instructor: Dana Lindqvist",1/0,,,0.2,,,,1.5,1.5
+7/13/13,BE36,N2158V,STS,STS,,"Hood work, VOR tracking",6/0,,,,,,,1.5,1.5
+7/14/13,BE-36,n466n,KSTS,APA,,"Ground reference maneuvers, Dana Pruitt",1/1,2.0,0.5,,,,,2.0,2.0
+7/27/13,BE36,N2158V,KPAO,STS,,Pattern work with CFI Theo Okafor,2/0,3.5,,,,,,3.5,3.5
+7/27/13,BE36,N466N,KSTS,VNY,,Engine out practice,2/0,1.3,,,,,,1.3,1.3
+7/31/13,BE36,N2158V,STS,STS,,"Practice area, smooth air",4/0,,,,,,,1.7,1.7
+8/12/13,BE36,N9345,KSTS,APA,,"Steep turns, slow flight, stalls. Instructor: Rafael Mensah",1/1,3.8,2.3,,,,,3.8,3.8
+8/12/13,BE36,N2158V,KSTS,STS,,Short and soft field landings,6/0,,,,,,,1.2,1.2
+8/20/13,BE36,N466N,STS,STS,,Short and soft field landings,5/0,,,,,,,1.4,1.4
+9/3/13,BE-36,N466N,STS,KCRQ,,,2/0,3.5,,,,3.5,,,3.5
+9/8/13,BE-36,n9345,KSTS,STS,,"Hood work, VOR tracking",3/0,,,,,,,1.3,1.3
+9/9/13,BE36,N9345,KSTS,STS,,Engine out practice,5/0,,,,,,,1.3,1.3
+9/10/13,BE-36,N466N,STS,KSTS,,Gusty crosswind,7/0,,,,,,,1.0,1.0
+9/12/13,BE36,n9345,STS,STS,,"Hood work, VOR tracking",3/0,,,,,1.9,,,1.9
+9/12/13,BE-36,N466N,STS,STS,,Checkout with Zoë Halvorsen before rental,7/0,,,,,,,1.8,1.8
+9/15/13,BE36,N466N,KSTS,KSTS,,"Practice area, smooth air",1/1,,0.4,,,,,0.8,0.8
+9/21/13,BE36,N9345,STS,KSTS,,"Hood work, VOR tracking",6/0,,,,,,,0.6,0.6

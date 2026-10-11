@@ -1,246 +1,68 @@
-5/17/2023,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,1.6,,0.0,0.0,0.0,0.0,1.6,Discovery flight with Olga Raman
-5/19/2023,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,1.8,,0.0,0.0,0.0,0.0,1.8,ILS and RNAV approaches
-5/30/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,8,1314.9,8,0,0.0,0.0,0.9,0.0,0.0,0.9,,0.0,0.0,0.0,0.0,0.9,"Practice area, smooth air"
-6/6/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.7,0.0,0.0,1.8,61.93,0.0,0.0,0.0,0.0,1.8,"Steep turns, slow flight, stalls. Instructor: Olga Delacroix"
-6/7/2023,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.5,,0.0,0.0,0.0,0.0,1.5,Gusty crosswind
-6/9/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.8,61.87(n),0.0,0.0,0.0,0.0,1.8,
-6/19/2023,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,1.5,61.93,0.0,0.0,0.0,0.0,1.5,Checkout with Olga Raman before rental
-7/1/2023,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.7,0.0,0.0,1.6,,0.0,0.0,0.0,0.0,1.6,Flew with Mei Whitfield as safety pilot
-7/4/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,1.1,0.0,0.0,1.1,,0.0,0.0,0.0,0.0,1.1,Pattern work with CFI Lucía Delacroix
-7/5/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,8,1314.9,8,0,0.0,0.0,0.7,0.0,0.0,1.1,,0.0,0.0,0.0,0.0,1.1,"Practice area, smooth air"
-7/5/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,1.2,,0.0,0.0,0.0,0.0,1.2,"Practice area, smooth air"
-7/6/2023,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,0.0,0.0,0.0,1.0,"Practice area, smooth air"
-7/23/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.4,0.0,0.0,1.3,,0.0,0.0,0.0,0.0,1.3,
-7/26/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.7,,0.0,0.0,0.0,0.0,0.7,Flew with Bjorn Raman as safety pilot
-8/30/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,1.1,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,Short and soft field landings
-9/1/2023,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.5,0.0,0.0,1.2,BFR,0.0,0.0,0.0,0.0,1.2,
-9/21/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,1.4,,0.0,0.0,0.0,0.0,1.4,"Hood work, VOR tracking"
-9/23/2023,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,1.2,61.87(n),0.0,0.0,0.0,0.0,1.2,Gusty crosswind
-9/27/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.6,61.93,0.0,0.0,0.0,0.0,1.6,Flew with Tomás Raman as safety pilot
-10/4/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.3,61.87(n),0.0,0.0,0.0,0.0,1.3,Engine out practice
-10/8/2023,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,Pattern work with CFI Olga Mensah
-10/14/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.8,0.0,0.0,1.6,61.87(n),0.0,0.0,0.0,0.0,1.6,Gusty crosswind
-10/25/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.6,61.93,0.0,0.0,0.0,0.0,1.6,Flew with Dana Castellano as safety pilot
-11/1/2023,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.2,61.93,0.0,0.0,0.0,0.0,1.2,"Steep turns, slow flight, stalls. Instructor: Lucía Mensah"
-11/14/2023,Hank Nakashima,N988XK,DA40,KSBP KBUR,0,,2,1314.9,2,0,2.1,0.0,0.0,0.0,0.0,2.1,61.87(n),0.0,0.0,0.0,0.0,2.1,"Ground reference maneuvers, Dana Delacroix"
-11/21/2023,Theo Pruitt,N988XK,DA40,KSBP KBOI,0,,1,1314.9,1,0,1.5,0.0,0.4,0.0,0.0,1.5,61.93,0.0,0.0,0.0,0.0,1.5,Flew with Olga Quintero as safety pilot
-11/22/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,5,1314.9,5,0,0.0,0.0,0.6,0.0,0.0,0.7,61.87(n),0.0,0.0,0.0,0.0,0.7,Pattern work with CFI Dana Voss
-11/24/2023,Hank Nakashima,N5245,DA40,KSBP KBJC,0,,1,1314.9,1,0,2.6,0.0,0.0,0.0,0.0,2.6,61.87(n),0.0,0.0,0.0,0.0,2.6,"Ground reference maneuvers, Jules Halvorsen"
-11/27/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,
-12/4/2023,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.6,,0.0,0.0,0.0,0.0,1.6,"Steep turns, slow flight, stalls. Instructor: Marcus Mensah"
-12/8/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.7,0.0,0.0,1.3,,0.0,0.0,0.0,0.0,1.3,Engine out practice
-12/11/2023,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,0.8,61.87(n),0.0,0.0,0.0,0.0,0.8,Stage check w/ Lucía Quintero
-12/21/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,1.0,0.0,0.0,1.9,61.93,0.0,0.0,0.0,0.0,1.9,Night currency
-12/25/2023,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.4,0.0,0.0,1.0,,0.0,0.0,0.0,0.0,1.0,Checkout with Theo Lindqvist before rental
-12/26/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.3,BFR,0.0,0.0,0.0,0.0,1.3,
-12/28/2023,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.7,,0.0,0.0,0.0,0.0,0.7,ILS and RNAV approaches
-12/30/2023,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,1.3,61.93,0.0,0.0,0.0,0.0,1.3,
-1/3/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.1,,0.0,0.0,0.0,0.0,1.1,"Hood work, VOR tracking"
-1/4/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,1.6,61.87(n),0.0,0.0,0.0,0.0,1.6,
-1/6/2024,Hank Nakashima,N988XK,DA40,KAPC KSBP,0,,1,1314.9,1,0,1.5,0.0,1.2,0.0,0.0,1.5,BFR,0.0,0.0,0.0,0.0,1.5,"Ground reference maneuvers, Mei Castellano"
-1/10/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.3,,0.0,0.0,0.0,0.0,1.3,Night currency
-1/11/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.8,BFR,0.0,0.0,0.0,0.0,1.8,"Hood work, VOR tracking"
-1/12/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,1.4,BFR,0.0,0.0,0.0,0.0,1.4,"Steep turns, slow flight, stalls. Instructor: Mei Okafor"
-1/25/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,1.6,,0.0,0.0,0.0,0.0,1.6,"Ground reference maneuvers, Dana Delacroix"
-1/29/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.5,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,"Practice area, smooth air"
-2/18/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.3,0.0,0.0,1.5,,0.0,0.0,0.0,0.0,1.5,
-2/21/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.5,0.0,0.0,1.3,,0.0,0.0,0.0,0.0,1.3,Stage check w/ Tomás Raman
-2/25/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.5,0.0,0.0,1.7,61.93,0.0,0.0,0.0,0.0,1.7,Pattern work with CFI Priya Brennan
-3/14/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,1.6,,0.0,0.0,0.0,0.0,1.6,Flew with Dana Nakashima as safety pilot
-3/16/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,1.6,BFR,0.0,0.0,0.0,0.0,1.6,Stage check w/ Priya Brennan
-3/21/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.4,0.0,0.0,0.7,,0.0,0.0,0.0,0.0,0.7,"Ground reference maneuvers, Mei Nakashima"
-3/27/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.8,,0.0,0.0,0.0,0.0,1.8,Engine out practice
-3/29/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.8,,0.0,0.0,0.0,0.0,1.8,
-3/30/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.7,,0.0,0.0,0.0,0.0,0.7,"Ground reference maneuvers, Bjorn Mensah"
-4/8/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.8,,0.0,0.0,0.0,0.0,1.8,Pattern work with CFI Theo Abernathy
-4/11/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.5,0.0,0.0,1.7,BFR,0.0,0.0,0.0,0.0,1.7,Pattern work with CFI Kofi Brennan
-4/18/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.9,0.0,0.0,1.5,,0.0,0.0,0.0,0.0,1.5,
-4/26/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,1.2,,0.0,0.0,0.0,0.0,1.2,Night currency
-4/29/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.9,,0.0,0.0,0.0,0.0,0.9,
-5/3/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.9,0.0,0.0,0.9,,0.0,0.0,0.0,0.0,0.9,Pattern work with CFI Zoë Halvorsen
-5/3/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.4,0.0,0.0,0.6,BFR,0.0,0.0,0.0,0.0,0.6,Checkout with Zoë Castellano before rental
-5/11/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,1.0,0.0,0.0,1.1,BFR,0.0,0.0,0.0,0.0,1.1,Gusty crosswind
-5/12/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,1.8,,0.0,0.0,0.0,0.0,1.8,Gusty crosswind
-5/14/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,3,1314.9,0,3,0.0,0.9,0.0,0.0,0.0,1.7,61.87(n),0.0,0.0,0.0,0.0,1.7,Night currency
-5/23/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,0.9,61.93,0.0,0.0,0.0,0.0,0.9,"Practice area, smooth air"
-5/24/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,Short and soft field landings
-5/25/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,1.5,,0.0,0.0,0.0,0.0,1.5,Stage check w/ Dana Mensah
-5/26/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,1.8,61.93,0.0,0.0,0.0,0.0,1.8,Night currency
-
-5/27/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.9,0.0,0.0,1.4,BFR,0.0,0.0,0.0,0.0,1.4,Gusty crosswind
-5/27/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.2,61.87(n),0.0,0.0,0.0,0.0,1.2,Checkout with Olga Nakashima before rental
-5/29/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.8,0.0,0.0,0.8,BFR,0.0,0.0,0.0,0.0,0.8,Stage check w/ Olga Raman
-5/29/2024,Hank Nakashima,N5245,DA40,KBJC KSBP,0,,1,1314.9,1,0,2.7,0.0,0.5,0.0,0.0,2.7,,0.0,0.0,0.0,0.0,2.7,Pattern work with CFI Marcus Okafor
-6/12/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,4,1314.9,2,2,0.0,0.5,0.0,0.0,0.0,1.2,BFR,0.0,0.0,0.0,0.0,1.2,"Practice area, smooth air"
-6/13/2024,Theo Pruitt,N988XK,DA40,KSBP KHWD,0,,1,1314.9,1,0,1.6,0.0,0.0,0.0,0.0,1.6,BFR,0.0,0.0,0.0,0.0,1.6,
-6/16/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.5,BFR,0.0,0.0,0.0,0.0,1.5,ILS and RNAV approaches
-6/17/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.4,0.0,0.0,1.5,61.93,0.0,0.0,0.0,0.0,1.5,Engine out practice
-6/29/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,0.6,,0.0,0.0,0.0,0.0,0.6,Gusty crosswind
-7/11/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.5,0.0,0.0,1.4,BFR,0.0,0.0,0.0,0.0,1.4,Checkout with Zoë Brennan before rental
-7/18/2024,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,0.7,61.87(n),0.0,0.0,0.0,0.0,0.7,
-7/19/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,5,1314.9,5,0,0.0,0.0,0.0,0.0,0.0,0.6,61.87(n),0.0,0.0,0.0,0.0,0.6,Checkout with Theo Abernathy before rental
-7/25/2024,Hank Nakashima,N5245,DA40,KSBP KHWD,0,,1,1314.9,1,0,1.7,0.0,0.0,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,"Ground reference maneuvers, Hank Abernathy"
-7/29/2024,Hank Nakashima,N5245,DA40,KSBP KAPC,0,,2,1314.9,0,2,2.5,2.3,0.3,0.0,0.0,2.5,,0.0,0.0,0.0,0.0,2.5,"Practice area, smooth air"
-7/29/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,8,1314.9,8,0,0.0,0.0,0.0,0.0,0.0,0.7,,0.0,0.0,0.0,0.0,0.7,
-8/13/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.8,61.87(n),0.0,0.0,0.0,0.0,0.8,Short and soft field landings
-8/16/2024,Hank Nakashima,N5245,DA40,KSBP KBUR,0,,1,1314.9,1,0,3.2,0.0,0.0,0.0,0.0,3.2,BFR,0.0,0.0,0.0,0.0,3.2,ILS and RNAV approaches
-9/1/2024,Hank Nakashima,N988XK,DA40,KHWD KSBP,0,,2,1314.9,2,0,2.2,0.0,0.0,0.0,0.0,2.2,61.87(n),0.0,0.0,0.0,0.0,2.2,"Hood work, VOR tracking"
-9/10/2024,,N988XK,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.0,1.0,1.0,
-9/11/2024,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,1.3,61.93,0.0,0.0,0.0,0.0,1.3,
-9/11/2024,Theo Pruitt,N988XK,DA40,KFFZ KSBP,0,,1,1314.9,0,1,3.1,1.0,0.0,0.0,0.0,3.1,61.87(n),0.0,0.0,0.0,0.0,3.1,Engine out practice
-9/14/2024,Theo Pruitt,N988XK,DA40,KSBP KHWD,0,,2,1314.9,2,0,3.0,0.0,0.4,0.0,0.0,3.0,,0.0,0.0,0.0,0.0,3.0,Flew with Amara Whitfield as safety pilot
-9/19/2024,,N988XK,DA40,KSBP KSBP,0,,7,1314.9,6,1,0.0,0.4,0.0,0.0,0.0,0.0,61.93,0.0,0.0,1.0,1.0,1.0,Engine out practice
-9/21/2024,Theo Pruitt,N5245,DA40,KBJC KSBP,0,,2,1314.9,2,0,1.6,0.0,0.0,0.0,0.0,1.6,61.93,0.0,0.0,0.0,0.0,1.6,"Hood work, VOR tracking"
-9/28/2024,,N988XK,DA40,KSBP KSBP,0,,4,1314.9,1,3,0.0,0.7,0.0,0.0,0.0,0.0,,0.0,0.0,1.1,1.1,1.1,Stage check w/ Dana Mensah
-10/17/2024,,N5245,DA40,KSBP KBOI,0,,1,1314.9,1,0,3.6,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,3.6,3.6,3.6,
-10/23/2024,,N5245,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.3,1.3,1.3,ILS and RNAV approaches
-10/24/2024,,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.3,1.3,1.3,"Practice area, smooth air"
-10/27/2024,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,0.0,0.0,0.0,1.0,"Steep turns, slow flight, stalls. Instructor: Bjorn Lindqvist"
-10/30/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,0.0,0.0,0.0,1.0,Engine out practice
-11/17/2024,,N5245,DA40,KBUR KSBP,0,,2,1314.9,2,0,1.7,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.7,1.7,1.7,Pattern work with CFI Tomás Raman
-11/19/2024,,N5245,DA40,KSBP KSBP,0,,8,1314.9,6,2,0.0,0.5,0.0,0.0,0.0,0.0,,0.0,0.0,0.9,0.9,0.9,"Practice area, smooth air"
-11/20/2024,,N5245,DA40,KSBP KFFZ,0,,1,1314.9,1,0,3.5,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,3.5,3.5,3.5,Flew with Jules Okafor as safety pilot
-11/20/2024,,N5245,DA40,KSBP KSBP,0,,8,1314.9,8,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.6,1.6,1.6,Engine out practice
-11/21/2024,Theo Pruitt,N988XK,DA40,KBOI KSBP,0,,2,1314.9,2,0,2.6,0.0,0.3,0.0,0.0,2.6,BFR,0.0,0.0,0.0,0.0,2.6,Night currency
-11/22/2024,Hank Nakashima,N5245,DA40,KSBP KBOI,0,,1,1314.9,1,0,2.0,0.0,0.0,0.0,0.0,2.0,61.87(n),0.0,0.0,0.0,0.0,2.0,Checkout with Tomás Pruitt before rental
-11/26/2024,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,4,1314.9,1,3,0.0,1.3,0.0,0.0,0.0,1.4,61.87(n),0.0,0.0,0.0,0.0,1.4,Gusty crosswind
-12/17/2024,,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.0,1.0,1.0,
-12/20/2024,Hank Nakashima,N5245,DA40,KSBP KVGT,0,,2,1314.9,2,0,1.8,0.0,0.3,0.0,0.0,1.8,,0.0,0.0,0.0,0.0,1.8,Checkout with Tomás Mensah before rental
-12/27/2024,,N988XK,DA40,KFFZ KSBP,0,,1,1314.9,1,0,2.5,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,2.5,2.5,2.5,ILS and RNAV approaches
-12/28/2024,Theo Pruitt,N988XK,DA40,KSBP KAPC,0,,1,1314.9,1,0,3.1,0.0,0.0,0.0,0.0,3.1,61.87(n),0.0,0.0,0.0,0.0,3.1,Engine out practice
-12/31/2024,,N5245,DA40,KVGT KSBP,0,,2,1314.9,2,0,2.7,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,2.7,2.7,2.7,Stage check w/ Bjorn Raman
-1/2/2025,,N988XK,DA40,KSBP KSBP,0,,5,1314.9,5,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.8,0.8,0.8,Pattern work with CFI Ingrid Nakashima
-1/4/2025,Hank Nakashima,N988XK,DA40,KSBP KBOI,0,,1,1314.9,1,0,3.4,0.0,0.3,0.0,0.0,3.4,61.93,0.0,0.0,0.0,0.0,3.4,
-1/5/2025,,N988XK,DA40,KSBP KTOA,0,,1,1314.9,1,0,3.3,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,3.3,3.3,3.3,
-1/14/2025,,N988XK,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,1.0,1.0,1.0,Solo pattern work
-1/16/2025,,N5245,DA40,KSBP KBJC,0,,1,1314.9,1,0,2.4,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,2.4,2.4,2.4,Flew with Hank Voss as safety pilot
-1/25/2025,Hank Nakashima,N5245,DA40,KSBP KVGT,0,,2,1314.9,2,0,2.9,0.0,0.0,0.0,0.0,2.9,,0.0,0.0,0.0,0.0,2.9,Night currency
-1/28/2025,,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.9,0.9,0.9,Pattern work with CFI Amara Nakashima
-2/5/2025,,N5245,DA40,KBOI KSBP,0,,2,1314.9,2,0,1.6,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.6,1.6,1.6,Stage check w/ Kofi Pruitt
-2/11/2025,,N988XK,DA40,KTOA KSBP,0,,2,1314.9,2,0,3.8,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,3.8,3.8,3.8,Gusty crosswind
-2/13/2025,,N5245,DA40,KSBP KBOI,0,,2,1314.9,1,1,3.1,2.3,0.0,0.0,0.0,0.0,,0.0,0.0,3.1,3.1,3.1,Gusty crosswind
-2/22/2025,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.6,0.0,0.0,1.5,,0.0,0.0,0.0,0.0,1.5,"Ground reference maneuvers, Olga Lindqvist"
-2/22/2025,,N988XK,DA40,KSBP KBUR,0,,1,1314.9,1,0,1.4,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.4,1.4,1.4,Checkout with Tomás Delacroix before rental
-2/23/2025,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,2,1314.9,1,1,0.0,1.2,0.2,0.0,0.0,1.6,,0.0,0.0,0.0,0.0,1.6,Pattern work with CFI Jules Whitfield
-2/28/2025,,N5245,DA40,KSBP KFFZ,0,,1,1314.9,1,0,2.3,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,2.3,2.3,2.3,"Ground reference maneuvers, Marcus Brennan"
-3/3/2025,,N988XK,DA40,KSBP KAPC,0,,2,1314.9,2,0,2.2,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,2.2,2.2,2.2,ILS and RNAV approaches
-3/9/2025,,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,1.3,1.3,1.3,"Practice area, smooth air"
-3/9/2025,Hank Nakashima,N988XK,DA40,KSBP KFFZ,0,,2,1314.9,0,2,2.2,0.6,0.0,0.0,0.0,2.2,BFR,0.0,0.0,0.0,0.0,2.2,
-3/14/2025,,N988XK,DA40,KSBP KBJC,0,,2,1314.9,2,0,2.2,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,2.2,2.2,2.2,ILS and RNAV approaches
-3/16/2025,,N5245,DA40,KHWD KSBP,0,,2,1314.9,2,0,3.4,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,3.4,3.4,3.4,Stage check w/ Priya Castellano
-3/17/2025,Theo Pruitt,N5245,DA40,KSBP KHWD,0,,1,1314.9,1,0,3.7,0.0,1.1,0.0,0.0,3.7,,0.0,0.0,0.0,0.0,3.7,
-3/22/2025,,N5245,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.9,0.9,0.9,
-3/26/2025,,N5245,DA40,KSBP KSBP,0,,4,1314.9,1,3,0.0,0.3,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,0.8,0.8,0.8,"Practice area, smooth air"
-4/6/2025,,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.7,0.7,0.7,Solo pattern work
-4/9/2025,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,1.0,0.0,0.0,1.0,,0.0,0.0,0.0,0.0,1.0,"Steep turns, slow flight, stalls. Instructor: Amara Nakashima"
-4/14/2025,,N5245,DA40,KSBP KSBP,0,,5,1314.9,3,2,0.0,1.4,0.0,0.0,0.0,0.0,61.93,0.0,0.0,1.5,1.5,1.5,Checkout with Dana Abernathy before rental
-4/18/2025,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,0.6,BFR,0.0,0.0,0.0,0.0,0.6,Flew with Jules Pruitt as safety pilot
-4/19/2025,,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,1.3,1.3,1.3,Short and soft field landings
-4/23/2025,,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,0.9,0.9,0.9,
-4/26/2025,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,1.4,,0.0,0.0,0.0,0.0,1.4,Checkout with Theo Okafor before rental
-5/1/2025,,N5245,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,0.9,0.9,0.9,
-5/11/2025,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,1.8,61.87(n),0.0,0.0,0.0,0.0,1.8,Pattern work with CFI Dana Halvorsen
-5/20/2025,,N988XK,DA40,KSBP KHWD,0,,1,1314.9,1,0,3.4,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,3.4,3.4,3.4,Pattern work with CFI Marcus Castellano
-5/22/2025,Theo Pruitt,N5245,DA40,KSBP KSBP,0,,5,1314.9,5,0,0.0,0.0,1.1,0.0,0.0,1.5,,0.0,0.0,0.0,0.0,1.5,ILS and RNAV approaches
-5/23/2025,,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.2,1.2,1.2,ILS and RNAV approaches
-5/30/2025,,N988XK,DA40,KSBP KFFZ,0,,2,1314.9,2,0,1.8,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.8,1.8,1.8,Night currency
-6/7/2025,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,1.1,,0.0,0.0,0.0,0.0,1.1,Engine out practice
-6/10/2025,,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,1.2,0.0,1.2,Gusty crosswind
-
-6/13/2025,,N5245,DA40,KSBP KSBP,0,,8,1314.9,8,0,0.0,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,1.1,0.0,1.1,Short and soft field landings
-6/20/2025,,N988XK,DA40,KSBP KBUR,0,,2,1314.9,2,0,2.1,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,2.1,0.0,2.1,"Hood work, VOR tracking"
-6/21/2025,,N988XK,DA40,KFFZ KSBP,0,,1,1314.9,1,0,2.1,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,2.1,0.0,2.1,Flew with Rafael Castellano as safety pilot
-6/21/2025,,N5245,DA40,KSBP KVGT,1,,1,1314.9,0,1,3.7,1.5,0.0,0.0,0.1,0.0,BFR,0.0,0.0,3.7,0.0,3.7,ILS and RNAV approaches
-6/24/2025,,N5245,DA40,KBUR KSBP,0,,2,1314.9,2,0,2.2,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,2.2,0.0,2.2,Checkout with Lucía Castellano before rental
-6/26/2025,,N988XK,DA40,KSBP KSBP,0,,5,1314.9,5,0,0.0,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,1.3,0.0,1.3,Gusty crosswind
-6/26/2025,,N5245,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,0.8,0.0,0.8,
-7/2/2025,Theo Pruitt,N988XK,DA40,KBJC KSBP,0,,1,1314.9,1,0,1.6,0.0,0.0,0.0,0.0,1.6,,0.0,0.0,0.0,0.0,1.6,Checkout with Jules Halvorsen before rental
-7/24/2025,,N5245,DA40,KSBP KBOI,0,,1,1314.9,0,1,2.8,0.6,0.0,0.0,0.0,0.0,,0.0,0.0,2.8,0.0,2.8,Pattern work with CFI Tomás Nakashima
-7/25/2025,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,1.3,,0.0,0.0,0.0,0.0,1.3,Checkout with Dana Voss before rental
-7/26/2025,,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.6,0.0,0.6,
-7/30/2025,,N5245,DA40,KSBP KTOA,0,,1,1314.9,1,0,2.6,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,2.6,0.0,2.6,"Steep turns, slow flight, stalls. Instructor: Kofi Lindqvist"
-7/30/2025,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,8,1314.9,8,0,0.0,0.0,0.0,0.0,0.0,1.4,,0.0,0.0,0.0,0.0,1.4,Checkout with Kofi Raman before rental
-8/1/2025,Hank Nakashima,N5245,DA40,KSBP KSBP,2,,1,1314.9,1,0,0.0,0.0,1.1,0.0,0.0,1.9,,0.0,0.0,0.0,0.0,1.9,"Practice area, smooth air"
-8/19/2025,,N988XK,DA40,KSBP KBOI,0,,2,1314.9,2,0,1.4,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.4,0.0,1.4,Engine out practice
-8/21/2025,,N5245,DA40,KSBP KFFZ,0,,2,1314.9,2,0,2.8,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,2.8,0.0,2.8,
-9/7/2025,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.8,BFR,0.0,0.0,0.0,0.0,0.8,Stage check w/ Mei Lindqvist
-9/8/2025,Theo Pruitt,N5245,DA40,KSBP KSBP,3,,2,1314.9,2,0,0.0,0.0,0.4,0.0,0.0,1.0,BFR,0.0,0.0,0.0,0.0,1.0,"Ground reference maneuvers, Bjorn Halvorsen"
-9/14/2025,,N988XK,DA40,KSBP KSBP,0,,2,1314.9,0,2,0.0,1.2,0.0,0.0,0.0,0.0,BFR,0.0,0.0,1.2,0.0,1.2,Gusty crosswind
-9/16/2025,,N988XK,DA40,KSBP KVGT,2,,1,1314.9,1,0,3.2,0.0,0.0,0.0,0.4,0.0,,0.0,0.0,3.2,0.0,3.2,Stage check w/ Dana Mensah
-9/16/2025,,N5245,DA40,KFFZ KSBP,0,,2,1314.9,1,1,1.7,0.6,0.0,0.0,0.0,0.0,,0.0,0.0,1.7,0.0,1.7,Short and soft field landings
-9/23/2025,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,Stage check w/ Kofi Halvorsen
-9/26/2025,,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.2,0.0,1.2,"Steep turns, slow flight, stalls. Instructor: Hank Halvorsen"
-9/29/2025,,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,1.7,0.0,1.7,Stage check w/ Amara Okafor
-10/10/2025,,N5245,DA40,KSBP KTOA,1,,2,1314.9,2,0,1.2,0.0,0.0,0.0,0.7,0.0,61.87(n),0.0,0.0,1.2,0.0,1.2,Gusty crosswind
-10/17/2025,,N988XK,DA40,KSBP KBJC,0,,1,1314.9,1,0,1.3,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,1.3,0.0,1.3,"Steep turns, slow flight, stalls. Instructor: Ingrid Castellano"
-10/19/2025,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.5,61.87(n),0.0,0.0,0.0,0.0,1.5,ILS and RNAV approaches
-10/20/2025,,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,0.8,0.0,0.8,"Hood work, VOR tracking"
-10/22/2025,,N988XK,DA40,KSBP KVGT,0,,2,1314.9,0,2,2.7,0.5,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,2.7,0.0,2.7,Flew with Tomás Okafor as safety pilot
-10/23/2025,,N5245,DA40,KBOI KSBP,0,,2,1314.9,2,0,3.5,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,3.5,0.0,3.5,Flew with Amara Pruitt as safety pilot
-10/25/2025,,N988XK,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.6,0.0,1.6,Engine out practice
-11/12/2025,,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,0.7,0.0,0.7,Gusty crosswind
-11/19/2025,,N988XK,DA40,KSBP KBOI,0,,1,1314.9,1,0,1.8,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,1.8,0.0,1.8,"Ground reference maneuvers, Theo Lindqvist"
-11/23/2025,,N988XK,DA40,KSBP KFFZ,0,,1,1314.9,1,0,1.4,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,1.4,0.0,1.4,"Hood work, VOR tracking"
-11/24/2025,,N5245,DA40,KBJC KSBP,2,,1,1314.9,1,0,2.8,0.0,0.0,0.0,0.7,0.0,,0.0,0.0,2.8,0.0,2.8,"Practice area, smooth air"
-11/28/2025,Theo Pruitt,N988XK,DA40,KSBP KTOA,2,,2,1314.9,2,0,3.1,0.0,0.7,0.0,0.0,3.1,BFR,0.0,0.0,0.0,0.0,3.1,Engine out practice
-11/29/2025,,N988XK,DA40,KSBP KAPC,0,,1,1314.9,1,0,2.6,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,2.6,0.0,2.6,"Practice area, smooth air"
-12/3/2025,,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.0,0.0,1.0,Engine out practice
-12/8/2025,,N5245,DA40,KSBP KSBP,0,,5,1314.9,5,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.8,0.0,1.8,Checkout with Zoë Abernathy before rental
-12/23/2025,,N988XK,DA40,KSBP KFFZ,0,,2,1314.9,2,0,3.3,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,3.3,0.0,3.3,"Steep turns, slow flight, stalls. Instructor: Priya Castellano"
-12/26/2025,,N5245,DA40,KHWD KSBP,0,,1,1314.9,1,0,2.2,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,2.2,0.0,2.2,
-12/28/2025,,N5245,DA40,KVGT KSBP,0,,2,1314.9,2,0,2.8,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,2.8,0.0,2.8,Stage check w/ Jules Lindqvist
-12/29/2025,,N988XK,DA40,KSBP KSBP,0,,8,1314.9,8,0,0.0,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,1.2,0.0,1.2,"Steep turns, slow flight, stalls. Instructor: Tomás Halvorsen"
-1/1/2026,,N5245,DA40,KSBP KSBP,2,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.4,0.0,,0.0,0.0,0.7,0.0,0.7,
-1/2/2026,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,1.5,BFR,0.0,0.0,0.0,0.0,1.5,"Ground reference maneuvers, Tomás Mensah"
-1/8/2026,Theo Pruitt,N5245,DA40,KSBP KSBP,3,,1,1314.9,1,0,0.0,0.0,0.7,0.0,0.0,1.8,BFR,0.0,0.0,0.0,0.0,1.8,
-1/8/2026,Hank Nakashima,N5245,DA40,KSBP KBOI,0,,2,1314.9,2,0,3.2,0.0,0.0,0.0,0.0,3.2,BFR,0.0,0.0,0.0,0.0,3.2,Pattern work with CFI Tomás Raman
-1/12/2026,,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.7,0.0,1.7,"Practice area, smooth air"
-1/12/2026,,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.8,0.0,1.8,Stage check w/ Jules Okafor
-1/16/2026,,N988XK,DA40,KSBP KSBP,0,,1,1314.9,0,1,0.0,1.2,0.0,0.0,0.0,0.0,,0.0,0.0,1.8,0.0,1.8,
-1/17/2026,,N988XK,DA40,KSBP KVGT,0,,2,1314.9,1,1,3.5,2.6,0.0,0.0,0.0,0.0,,0.0,0.0,3.5,0.0,3.5,Gusty crosswind
-2/2/2026,,N988XK,DA40,KSBP KSBP,2,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.4,0.0,61.93,0.0,0.0,1.0,0.0,1.0,Short and soft field landings
-2/16/2026,Theo Pruitt,N5245,DA40,KSBP KFFZ,3,,2,1314.9,1,1,2.2,1.1,0.9,0.0,0.0,2.2,,0.0,0.0,0.0,0.0,2.2,Stage check w/ Jules Raman
-2/20/2026,,N5245,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.1,0.0,1.1,
-2/28/2026,,N5245,DA40,KSBP KBUR,0,,1,1314.9,1,0,2.4,0.0,0.0,0.0,0.0,0.0,61.93,0.0,0.0,2.4,0.0,2.4,Gusty crosswind
-2/28/2026,,N988XK,DA40,KSBP KSBP,2,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.5,0.0,BFR,0.0,0.0,0.9,0.0,0.9,"Ground reference maneuvers, Ingrid Pruitt"
-3/9/2026,,N5245,DA40,KSBP KTOA,0,,2,1314.9,2,0,1.7,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,1.7,0.0,1.7,Pattern work with CFI Olga Abernathy
-
-3/10/2026,,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,1.4,0.0,1.4,ILS and RNAV approaches
-3/15/2026,,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,0.7,0.0,0.7,Stage check w/ Lucía Abernathy
-3/19/2026,,N5245,DA40,KSBP KFFZ,0,,2,1314.9,2,0,1.3,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.3,0.0,1.3,"Steep turns, slow flight, stalls. Instructor: Kofi Halvorsen"
-3/21/2026,Theo Pruitt,N988XK,DA40,KBOI KSBP,0,,1,1314.9,1,0,3.1,0.0,0.0,0.0,0.0,3.1,,0.0,0.0,0.0,0.0,3.1,Pattern work with CFI Olga Pruitt
-3/24/2026,,N988XK,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.7,0.0,1.7,ILS and RNAV approaches
-3/28/2026,Hank Nakashima,N988XK,DA40,KSBP KSBP,4,,1,1314.9,1,0,0.0,0.0,0.6,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,
-3/28/2026,,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.2,0.0,1.2,ILS and RNAV approaches
-4/7/2026,Hank Nakashima,N5245,DA40,KBOI KSBP,0,,2,1314.9,2,0,2.6,0.0,0.0,0.0,0.0,2.6,61.87(n),0.0,0.0,0.0,0.0,2.6,Stage check w/ Ingrid Pruitt
-4/8/2026,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,1.7,,0.0,0.0,0.0,0.0,1.7,
-4/10/2026,,N988XK,DA40,KBJC KSBP,0,,1,1314.9,1,0,2.5,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,2.5,0.0,2.5,"Practice area, smooth air"
-4/11/2026,,N5245,DA40,KSBP KBUR,0,,1,1314.9,1,0,3.5,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,3.5,0.0,3.5,ILS and RNAV approaches
-4/15/2026,Theo Pruitt,N5245,DA40,KSBP KBUR,2,,2,1314.9,2,0,2.7,0.0,0.7,0.0,0.0,2.7,61.87(n),0.0,0.0,0.0,0.0,2.7,
-4/20/2026,,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,1.8,0.0,1.8,Stage check w/ Mei Delacroix
-4/22/2026,,N988XK,DA40,KSBP KHWD,0,,1,1314.9,1,0,1.5,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,1.5,0.0,1.5,"Steep turns, slow flight, stalls. Instructor: Olga Brennan"
-4/26/2026,,N5245,DA40,KSBP KHWD,0,,1,1314.9,1,0,2.9,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,2.9,0.0,2.9,"Ground reference maneuvers, Theo Lindqvist"
-4/30/2026,,N988XK,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.3,0.0,1.3,
-5/1/2026,,N5245,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,1.6,0.0,1.6,Checkout with Marcus Nakashima before rental
-5/7/2026,,N5245,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,0.7,0.0,0.7,"Practice area, smooth air"
-5/14/2026,,N5245,DA40,KSBP KSBP,0,,6,1314.9,6,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.0,0.0,1.0,"Steep turns, slow flight, stalls. Instructor: Dana Abernathy"
-5/24/2026,,N5245,DA40,KVGT KSBP,0,,2,1314.9,2,0,1.8,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.8,0.0,1.8,Stage check w/ Olga Abernathy
-5/25/2026,,N5245,DA40,KSBP KSBP,0,,5,1314.9,5,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.9,0.0,1.9,Pattern work with CFI Mei Halvorsen
-5/26/2026,,N5245,DA40,KSBP KSBP,0,,1,1314.9,1,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.9,0.0,0.9,
-5/30/2026,,N988XK,DA40,KSBP KSBP,0,,7,1314.9,4,3,0.0,0.4,0.0,0.0,0.0,0.0,61.87(n),0.0,0.0,1.6,0.0,1.6,"Steep turns, slow flight, stalls. Instructor: Bjorn Abernathy"
-6/10/2026,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,8,1314.9,8,0,0.0,0.0,0.0,0.0,0.0,1.8,BFR,0.0,0.0,0.0,0.0,1.8,
-6/13/2026,Hank Nakashima,N5245,DA40,KBJC KSBP,1,,1,1314.9,1,0,3.3,0.0,0.2,0.0,0.0,3.3,61.93,0.0,0.0,0.0,0.0,3.3,Pattern work with CFI Marcus Okafor
-6/22/2026,Theo Pruitt,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,1.5,,0.0,0.0,0.0,0.0,1.5,Pattern work with CFI Amara Voss
-6/23/2026,,N5245,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.4,0.0,1.4,Night currency
-6/25/2026,,N5245,DA40,KSBP KSBP,1,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.5,0.0,,0.0,0.0,1.1,0.0,1.1,Checkout with Ingrid Brennan before rental
-6/29/2026,,N5245,DA40,KSBP KHWD,0,,1,1314.9,1,0,2.8,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,2.8,0.0,2.8,
-7/3/2026,,N988XK,DA40,KSBP KSBP,0,,4,1314.9,4,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.8,0.0,0.8,
-
-7/4/2026,Hank Nakashima,N5245,DA40,KSBP KSBP,0,,7,1314.9,7,0,0.0,0.0,0.0,0.0,0.0,1.2,BFR,0.0,0.0,0.0,0.0,1.2,Short and soft field landings
-8/19/2026,,N5245,DA40,KSBP KSBP,0,,5,1314.9,5,0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,1.3,0.0,1.3,
-8/23/2026,Hank Nakashima,N988XK,DA40,KSBP KSBP,0,,3,1314.9,3,0,0.0,0.0,0.0,0.0,0.0,0.7,61.93,0.0,0.0,0.0,0.0,0.7,Gusty crosswind
-9/6/2026,,N5245,DA40,KSBP KSBP,0,,8,1314.9,7,1,0.0,0.4,0.0,0.0,0.0,0.0,,0.0,0.0,1.0,0.0,1.0,Pattern work with CFI Rafael Brennan
-9/6/2026,,N988XK,DA40,KSBP KSBP,0,,2,1314.9,2,0,0.0,0.0,0.0,0.0,0.0,0.0,BFR,0.0,0.0,0.8,0.0,0.8,"Ground reference maneuvers, Kofi Halvorsen"
-9/11/2026,,N5245,DA40,KHWD KSBP,1,,2,1314.9,2,0,2.8,0.0,0.0,0.0,0.4,0.0,,0.0,0.0,2.8,0.0,2.8,Stage check w/ Jules Voss
-9/21/2026,,N5245,DA40,KSBP KAPC,1,,2,1314.9,2,0,3.5,0.0,0.0,0.0,0.3,0.0,,0.0,0.0,3.5,0.0,3.5,ILS and RNAV approaches
-9/29/2026,,N5245,DA40,KTOA KSBP,0,,1,1314.9,1,0,2.7,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,2.7,0.0,2.7,"Ground reference maneuvers, Olga Quintero"
+Date,Tail Number,Model,Route,Approaches,Hold,Landings,FS Day Landings,FS Night Landings,X-Country,Night,Simulated Instrument,Ground Simulator,IMC,Dual Received,CFI,SIC,PIC,Solo,Total Flight Time,Comments
+10/09/2024,N80WB,PA28,KMRY KPSP,0,,1,1,0,1.9,0.0,0.0,0.0,0.0,1.9,0.0,0.0,0.0,0.0,1.9,Discovery flight with Mei Halvorsen
+12/09/2024,N80WB,PA28,KMRY KMRY,0,,3,3,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,Short and soft field landings
+27/09/2024,N80WB,PA28,KMRY KMRY,0,,5,5,0,0.0,0.0,0.2,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,"Hood work, VOR tracking"
+28/09/2024,N80WB,PA28,KMRY KMRY,0,,7,7,0,0.0,0.0,0.0,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,Pattern work with CFI Amara Abernathy
+02/10/2024,N80WB,PA28,KMRY KMRY,0,,4,4,0,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,"Ground reference maneuvers, Ingrid Nakashima"
+07/10/2024,N80WB,PA28,KMRY KMRY,0,,8,8,0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,"Practice area, smooth air"
+07/10/2024,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,"Hood work, VOR tracking"
+15/10/2024,N80WB,PA28,KMRY KMRY,0,,3,3,0,0.0,0.0,0.0,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,
+18/10/2024,N80WB,PA28,KMRY KMRY,0,,5,5,0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,Flew with Rafael Halvorsen as safety pilot
+20/10/2024,N80WB,PA28,KMRY KMRY,0,,6,6,0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,Stage check w/ Tomás Nakashima
+22/10/2024,N80WB,PA28,KPR8 KMRY,0,,2,2,0,2.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0,Engine out practice
+23/10/2024,N80WB,PA28,KMRY KMRY,0,,5,5,0,0.0,0.0,0.0,0.0,0.0,0.7,0.0,0.0,0.0,0.0,0.7,
+25/10/2024,N80WB,PA28,KMRY KMRY,0,,7,7,0,0.0,0.0,0.0,0.0,0.0,0.7,0.0,0.0,0.0,0.0,0.7,"Ground reference maneuvers, Theo Brennan"
+26/10/2024,N80WB,PA28,KMRY KMRY,0,,5,5,0,0.0,0.0,0.9,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,"Practice area, smooth air"
+27/10/2024,N80WB,PA28,KMRY KMRY,0,,2,2,0,0.0,0.0,0.6,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,Engine out practice
+29/10/2024,N80WB,PA28,KPSP KMRY,0,,2,2,0,3.5,0.0,0.0,0.0,0.0,3.5,0.0,0.0,0.0,0.0,3.5,
+31/10/2024,N80WB,PA28,KMRY KMRY,0,,8,8,0,0.0,0.0,0.0,0.0,0.0,0.8,0.0,0.0,0.0,0.0,0.8,Pattern work with CFI Rafael Pruitt
+04/11/2024,N80WB,PA28,KMRY KMRY,0,,6,6,0,0.0,0.0,0.9,0.0,0.0,0.9,0.0,0.0,0.0,0.0,0.9,Pattern work with CFI Amara Quintero
+09/11/2024,N80WB,PA28,KSMF KMRY,0,,2,2,0,3.6,0.0,0.0,0.0,0.0,3.6,0.0,0.0,0.0,0.0,3.6,"Ground reference maneuvers, Hank Quintero"
+09/11/2024,N80WB,PA28,KMRY KMRY,0,,7,7,0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,0.0,0.0,0.0,1.4,Engine out practice
+10/11/2024,N80WB,PA28,KMRY KMRY,0,,4,4,0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,ILS and RNAV approaches
+12/11/2024,N80WB,PA28,KMRY KMRY,0,,8,8,0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,
+19/11/2024,N80WB,PA28,KMRY KMRY,0,,6,6,0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,0.0,0.0,0.0,1.6,Flew with Rafael Raman as safety pilot
+24/11/2024,N80WB,PA28,KPSP KMRY,0,,1,1,0,3.6,0.0,0.0,0.0,0.0,3.6,0.0,0.0,0.0,0.0,3.6,Engine out practice
+26/11/2024,N80WB,PA28,KMRY KMRY,0,,7,7,0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,0.0,0.0,0.0,1.5,"Hood work, VOR tracking"
+01/12/2024,N80WB,PA28,KMRY KMRY,0,,6,6,0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,0.0,0.0,0.0,1.2,ILS and RNAV approaches
+05/12/2024,N80WB,PA28,KHIO KMRY,0,,2,2,0,2.2,0.0,0.5,0.0,0.0,2.2,0.0,0.0,0.0,0.0,2.2,
+07/12/2024,N80WB,PA28,KMRY KMRY,0,,7,4,3,0.0,1.2,0.6,0.0,0.0,1.7,0.0,0.0,0.0,0.0,1.7,"Steep turns, slow flight, stalls. Instructor: Ingrid Castellano"
+10/12/2024,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,Flew with Hank Quintero as safety pilot
+13/12/2024,N80WB,PA28,KMRY KMRY,0,,3,3,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.1,1.1,1.1,Engine out practice
+14/12/2024,N80WB,PA28,KMRY KMRY,0,,6,3,3,0.0,0.7,0.2,0.0,0.0,1.8,0.0,0.0,0.0,0.0,1.8,Engine out practice
+15/12/2024,N80WB,PA28,KMRY KTUS,0,,2,2,0,2.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.9,2.9,2.9,"Practice area, smooth air"
+17/12/2024,N80WB,PA28,KMRY KMRY,0,,5,5,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2,1.2,1.2,"Steep turns, slow flight, stalls. Instructor: Theo Brennan"
+19/12/2024,N80WB,PA28,KPRB KMRY,0,,2,2,0,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,1.5,1.5,Flew with Kofi Voss as safety pilot
+19/12/2024,N80WB,PA28,KMRY KMRY,0,,2,2,0,0.0,0.0,0.3,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,"Ground reference maneuvers, Hank Whitfield"
+22/12/2024,N80WB,PA28,KMRY KPRB,0,,1,1,0,2.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.9,2.9,2.9,ILS and RNAV approaches
+25/12/2024,N80WB,PA28,KPRB KMRY,0,,2,2,0,1.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3,1.3,1.3,Stage check w/ Zoë Pruitt
+29/12/2024,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6,0.6,0.6,Solo pattern work
+29/12/2024,N80WB,PA28,KMRY KMRY,0,,6,6,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,1.5,1.5,"Ground reference maneuvers, Priya Halvorsen"
+29/12/2024,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6,0.6,0.6,Solo pattern work
+02/01/2025,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,1.6,
+02/01/2025,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.6,0.0,1.6,
+10/01/2025,N80WB,PA28,KMRY KSMO,0,,2,2,0,3.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.1,0.0,3.1,ILS and RNAV approaches
+15/01/2025,N80WB,PA28,KHIO KMRY,0,,1,1,0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,
+16/01/2025,N80WB,PA28,KMRY KMRY,0,,4,4,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9,0.0,0.9,"Hood work, VOR tracking"
+17/01/2025,N80WB,PA28,KTUS KMRY,0,,2,2,0,2.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0,
+20/01/2025,N80WB,PA28,KMRY KMRY,0,,2,2,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,1.2,Engine out practice
+21/01/2025,N80WB,PA28,KMRY KMRY,0,,4,4,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,1.9,Pattern work with CFI Lucía Brennan
+24/01/2025,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.7,0.0,1.7,Engine out practice
+30/01/2025,N80WB,PA28,KTUS KMRY,0,,1,1,0,2.9,0.0,0.0,0.0,0.0,2.9,0.0,0.0,0.0,0.0,2.9,Short and soft field landings
+01/02/2025,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2,0.0,1.2,Stage check w/ Tomás Abernathy
+08/02/2025,N80WB,PA28,KMRY KMRY,0,,5,3,2,0.0,0.5,0.0,0.0,0.0,0.7,0.0,0.0,0.0,0.0,0.7,"Practice area, smooth air"
+09/02/2025,N80WB,PA28,KMRY KHIO,2,,1,1,0,3.7,0.0,0.0,0.0,0.6,0.0,0.0,0.0,3.7,0.0,3.7,Stage check w/ Dana Nakashima
+12/02/2025,N80WB,PA28,KMRY KMRY,0,,3,3,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,1.5,Stage check w/ Bjorn Mensah
+13/02/2025,N80WB,PA28,KMRY KSMF,0,,2,0,2,3.4,3.4,0.0,0.0,0.0,0.0,0.0,0.0,3.4,0.0,3.4,"Ground reference maneuvers, Rafael Delacroix"
+25/02/2025,N80WB,PA28,KMRY KSNA,0,,1,1,0,2.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,2.0,Stage check w/ Mei Nakashima
+26/02/2025,N80WB,PA28,KMRY KSMF,0,,2,2,0,3.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.1,0.0,3.1,Stage check w/ Marcus Delacroix
+28/02/2025,N80WB,PA28,KMRY KMRY,0,,4,2,2,0.0,0.4,0.0,0.0,0.0,0.7,0.0,0.0,0.0,0.0,0.7,Flew with Hank Delacroix as safety pilot
+02/03/2025,N80WB,PA28,KHIO KMRY,2,,2,2,0,2.8,0.0,0.0,0.0,0.1,0.0,0.0,0.0,2.8,0.0,2.8,
+07/03/2025,N80WB,PA28,KVGT KMRY,0,,2,2,0,1.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.5,0.0,1.5,Gusty crosswind
+15/03/2025,N80WB,PA28,KMRY KMRY,0,,1,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,1.4,"Practice area, smooth air"
+16/03/2025,N80WB,PA28,KMRY KMRY,0,,4,4,0,0.0,0.0,0.0,0.0,0.0,1.1,0.0,0.0,0.0,0.0,1.1,Short and soft field landings
+16/03/2025,N80WB,PA28,KPSP KMRY,0,,1,1,0,3.2,0.0,0.0,0.0,0.0,3.2,0.0,0.0,0.0,0.0,3.2,
+16/03/2025,N80WB,PA28,KMRY KMRY,0,,7,6,1,0.0,1.7,0.0,0.0,0.0,0.0,0.0,0.0,1.9,0.0,1.9,Gusty crosswind
+17/03/2025,N80WB,PA28,KMRY KSMF,0,,2,2,0,2.9,0.0,0.0,0.0,0.0,2.9,0.0,0.0,0.0,0.0,2.9,Checkout with Rafael Castellano before rental
+19/03/2025,N80WB,PA28,KMRY KMRY,0,,4,4,0,0.0,0.0,0.0,0.0,0.0,1.3,0.0,0.0,0.0,0.0,1.3,Short and soft field landings
+20/03/2025,N80WB,PA28,KMRY KTUS,0,,2,0,2,2.0,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,2.0,

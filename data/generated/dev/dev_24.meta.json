@@ -8,13 +8,13 @@
   ],
   "trap_details": {
     "typo_rows": 1,
-    "appended_cut": 58,
-    "appended_overlap": 3,
+    "appended_cut": 7,
+    "appended_overlap": 1,
     "second_date_format": "%Y-%m-%d",
     "repeated_header": true
   },
-  "n_flights": 122,
-  "rows_written": 127,
+  "n_flights": 22,
+  "rows_written": 25,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%Y-%m-%d %H:%M",

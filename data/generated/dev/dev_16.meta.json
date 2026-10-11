@@ -7,10 +7,10 @@
     "duplicates"
   ],
   "trap_details": {
-    "duplicates_added": 3
+    "duplicates_added": 8
   },
-  "n_flights": 235,
-  "rows_written": 238,
+  "n_flights": 131,
+  "rows_written": 139,
   "encoding": "utf-16",
   "delimiter": "\t",
   "date_format": "%m/%d/%Y",

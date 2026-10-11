@@ -1,263 +1,220 @@
-Flight Date,Tail,Make/Model,Origin,Destination,Total (h),Pilot In Command,Dual Rcvd (h),Solo (h),XC (h),Night (h),Actual IMC,Simulated IMC (h),Landings D/N,Approach Count,Notes
-2014-11-01 00:00,N737M,BE36,KSCK,KFAT,3:48,0:00,3:48,0:00,3:48,0:00,0:00,0:00,1/0,0,Discovery flight with Hank Voss
-2014-11-06 00:00,N737M,BE36,KSCK,KSCK,0:48,0:00,0:48,0:00,0:00,0:00,0:00,0:48,7/0,0,
-2014-11-08 00:00,N737M,BE36,KSCK,KSCK,1:48,0:00,1:48,0:00,0:00,0:00,0:00,0:00,7/0,0,"Steep turns, slow flight, stalls. Instructor: Hank Voss"
-2014-11-12 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1:18,0:00,0:00,0:00,0:00,0:00,4/0,0,Checkout with Mei Delacroix before rental
-2014-11-13 00:00,N737M,BE36,KSCK,KSCK,0:42,0:00,0:42,0:00,0:00,0:00,0:00,0:00,2/0,0,"Practice area, smooth air"
-2014-11-15 00:00,N737M,BE36,KSCK,KSCK,1:12,0:00,1:12,0:00,0:00,0:00,0:00,0:00,2/0,0,
-2014-11-16 00:00,N737M,BE36,KSCK,KSCK,1:24,0:00,1:24,0:00,0:00,0:00,0:00,0:00,6/0,0,"Steep turns, slow flight, stalls. Instructor: Jules Delacroix"
-2014-11-19 00:00,N737M,BE36,KSCK,KSTS,2:18,0:00,2:18,0:00,2:18,0:00,0:00,0:00,1/0,0,
-2014-11-26 00:00,N737M,BE36,KSCK,KSCK,0:36,0:00,0:36,0:00,0:00,0:00,0:00,0:00,6/0,0,
-2014-11-30 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,1:06,3/0,0,Checkout with Olga Castellano before rental
-2014-12-02 00:00,N737M,BE36,KSCK,KSCK,1:00,0:00,1:00,0:00,0:00,0:00,0:00,0:48,8/0,0,"Hood work, VOR tracking"
-2014-12-05 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,0:36,1/0,0,ILS and RNAV approaches
-2014-12-20 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,0:00,5/0,0,
-2014-12-21 00:00,N737M,BE36,KSCK,KSCK,0:36,0:00,0:36,0:00,0:00,0:00,0:00,0:12,2/0,0,Stage check w/ Lucía Abernathy
-2014-12-23 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1.18,0:00,0:00,0:00,0:00,1:12,2/0,0,Pattern work with CFI Kofi Quintero
-2014-12-24 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0.48,6/0,0,Flew with Tomás Castellano as safety pilot
-2014-12-30 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1:18,0:00,0:00,0:00,0:00,0:54,8/0,0,Pattern work with CFI Rafael Nakashima
-2015-01-02 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,0:42,1/0,0,"Hood work, VOR tracking"
-2015-01-13 00:00,N737M,BE36,KSCK,KBOI,2:06,0:00,2:06,0:00,2.06,0:00,0:00,0.42,2/0,0,ILS and RNAV approaches
-2015-01-14 00:00,N737M,BE36,KSCK,KSCK,1:48,0:00,1:48,0:00,0:00,0:00,0:00,0:00,8/0,0,Flew with Ingrid Mensah as safety pilot
-2015-01-15 00:00,N737M,BE36,KLAX,KSCK,3:12,0:00,3:12,0:00,3:12,0:00,0:00,0:00,1/0,0,
-2015-01-15 00:00,N737M,BE36,KSCK,KSCK,1:48,0:00,1.48,0:00,0:00,0:00,0:00,0:00,7/0,0,"Hood work, VOR tracking"
-2015-01-15 00:00,N737M,BE36,KSCK,KSCK,1:00,0:00,1:00,0:00,0:00,0:00,0:00,0:00,1/0,0,Flew with Zoë Voss as safety pilot
-2015-01-16 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1:36,0:00,0:00,0:00,0:00,0:00,5/0,0,"Steep turns, slow flight, stalls. Instructor: Mei Nakashima"
-2015-01-17 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1:36,0:00,0:00,0:00,0:00,0:00,2/0,0,Pattern work with CFI Priya Whitfield
-2015-01-18 00:00,N737M,BE36,KSCK,KSCK,0:48,0:00,0:48,0:00,0:00,0:00,0:00,0:00,1/0,0,ILS and RNAV approaches
-2015-01-19 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0.54,0:00,0:00,0:00,0:00,0:36,7/0,0,
-2015-01-21 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0:00,1/0,0,"Hood work, VOR tracking"
-2015-01-25 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1:36,0:00,0:00,0:00,0:00,1:00,6/0,0,"Practice area, smooth air"
-2015-02-04 00:00,N737M,BE36,KSCK,KSCK,1:00,0:00,1:00,0:00,0:00,0:00,0:00,0:00,8/0,0,
-2015-02-06 00:00,N737M,BE36,KSCK,KFAT,2:30,0:00,2:30,0:00,2:30,0:00,0:00,0:00,2/0,0,Pattern work with CFI Lucía Delacroix
-2015-02-06 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,0:00,5/0,0,
-2015-02-08 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,1:06,3/0,0,Checkout with Marcus Voss before rental
-2015-02-08 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1:36,0:00,0:00,0:00,0:00,0:00,3/0,0,
-2015-02-08 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,0:42,1/0,0,"Practice area, smooth air"
-2015-02-11 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,4/0,0,Pattern work with CFI Ingrid Pruitt
-2015-02-15 00:00,N737M,BE36,KSCK,KSCK,1:12,0:00,1:12,0:00,0:00,0:00,0:00,0:24,3/0,0,Pattern work with CFI Jules Whitfield
-2015-02-15 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1:36,0:00,0:00,0:00,0:00,0:00,5/0,0,"Hood work, VOR tracking"
-2015-02-18 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,0:00,5/0,0,ILS and RNAV approaches
-2015-02-21 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0.54,0:00,0:00,0:00,0:00,0:00,7/0,0,"Practice area, smooth air"
-2015-02-22 00:00,N737M,BE36,KSCK,KSCK,1:24,0:00,1:24,0:00,0:00,0:00,0:00,0:00,4/0,0,Engine out practice
-2015-02-23 00:00,N737M,BE36,KVGT,KSCK,2:42,0:00,2:42,0:00,2.42,0:00,0:00,0:00,2/0,0,"Steep turns, slow flight, stalls. Instructor: Jules Voss"
-2015-02-24 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,3/0,0,
-2015-02-25 00:00,N737M,BE36,KSCK,KSCK,1:24,0:00,1:24,0:00,0:00,0:00,0:00,0:24,5/0,0,
-2015-02-26 00:00,N737M,BE36,KSCK,KSCK,0:36,0:00,0:36,0:00,0:00,0:00,0:00,0:30,5/0,0,Pattern work with CFI Mei Delacroix
-2015-02-27 00:00,N737M,BE36,KSCK,KSCK,1:48,0:00,1:48,0:00,0:00,0:00,0:00,0:54,7/0,0,
-2015-02-28 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,1:12,7/0,0,"Ground reference maneuvers, Hank Quintero"
-2015-03-02 00:00,N737M,BE36,KSCK,KSCK,1:06,0:00,1:06,0:00,0:00,0:00,0:00,0:00,8/0,0,"Ground reference maneuvers, Hank Whitfield"
-2015-03-02 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,6/0,0,Engine out practice
-2015-03-03 00:00,N737M,BE36,KSCK,KSCK,1:00,0:00,1:00,0:00,0:00,0:00,0:00,0:36,6/0,0,"Hood work, VOR tracking"
-2015-03-04 00:00,N737M,BE36,KSCK,KSCK,1:12,0:00,1:12,0:00,0:00,0:00,0:00,0:00,3/0,0,Short and soft field landings
-2015-03-04 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0:00,4/0,0,Short and soft field landings
-2015-03-05 00:00,N737M,BE36,KSCK,KSCK,1.24,0:00,1:24,0:00,0:00,0:00,0:00,0:00,5/0,0,Pattern work with CFI Theo Lindqvist
-2015-03-13 00:00,N737M,BE36,KSCK,KFAT,2.24,0:00,2:24,0:00,2:24,0:00,0:00,0:00,2/0,0,"Hood work, VOR tracking"
-2015-03-15 00:00,N737M,BE36,KSCK,KSAC,1:42,0:00,1:42,0:00,1:42,0:00,0:00,0:00,2/0,0,Engine out practice
-2015-03-17 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,0:00,7/0,0,Stage check w/ Marcus Raman
-2015-03-18 00:00,N737M,BE36,KSCK,KSCK,1.18,0:00,1:18,0:00,0:00,0:00,0:00,0:00,5/0,0,"Hood work, VOR tracking"
-2015-03-21 00:00,N737M,BE36,KSCK,KSCK,0.42,0:00,0:42,0:00,0:00,0:00,0:00,0:42,2/0,0,Flew with Priya Abernathy as safety pilot
-2015-03-22 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0:00,8/0,0,Engine out practice
-2015-03-22 00:00,N737M,BE36,KSCK,KSCK,1:42,0:00,1:42,0:00,0:00,0:00,0:00,0:18,5/0,0,Stage check w/ Ingrid Quintero
-2015-03-26 00:00,N737M,BE36,KSCK,KSCK,1:54,0:00,1:54,0:00,0:00,0:00,0:00,0:00,4/0,0,Engine out practice
-2015-03-28 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,7/0,0,
-2015-03-28 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1:18,0:00,0:00,0:00,0:00,0:00,1/0,0,"Practice area, smooth air"
-2015-03-28 00:00,N737M,BE36,KSCK,KSCK,1.06,0:00,1:06,0:00,0:00,0:00,0:00,0:00,6/0,0,Flew with Zoë Nakashima as safety pilot
-2015-04-03 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1:18,0:00,0:00,0:00,0:00,0:00,2/0,0,Short and soft field landings
-2015-04-15 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1.18,0:00,0:00,0:00,0:00,0:00,1/0,0,
-2015-04-19 00:00,N737M,BE36,KSCK,KSCK,1:12,0:00,1:12,0:00,0:00,0:48,0:00,0:24,2/1,0,Short and soft field landings
-2015-04-24 00:00,N737M,BE36,KVGT,KSCK,3:36,0:00,3:36,0:00,3:36,0:00,0:00,0:00,2/0,0,"Ground reference maneuvers, Lucía Abernathy"
-2015-04-25 00:00,N737M,BE36,KSCK,KSCK,0:48,0:00,0:48,0:00,0:00,0:00,0:00,0:48,8/0,0,
-2015-04-26 00:00,N737M,BE36,KSCK,KBOI,3:00,0:00,3:00,0:00,3:00,0:00,0:00,0:36,2/0,0,"Ground reference maneuvers, Rafael Nakashima"
-2015-04-26 00:00,N737M,BE36,KSCK,KCHD,3:12,0:00,3:12,0:00,3:12,0:00,0:00,0:00,2/0,0,
-2015-04-27 00:00,N737M,BE36,KSCK,KVNY,3:00,0:00,3:00,0:00,3.00,0:00,0:00,0:00,1/0,0,Engine out practice
-2015-04-29 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1:36,0:00,0:00,0:00,0:00,0:00,1/0,0,"Steep turns, slow flight, stalls. Instructor: Jules Whitfield"
-2015-04-29 00:00,N737M,BE36,KSCK,KSCK,1:06,0:00,1.06,0:00,0:00,0:00,0:00,0:00,7/0,0,Flew with Bjorn Halvorsen as safety pilot
-2015-05-03 00:00,N737M,BE36,KSCK,KSCK,0:36,0:00,0:36,0:00,0:00,0:00,0:00,0:00,8/0,0,"Hood work, VOR tracking"
-2015-05-06 00:00,N737M,BE36,KSCK,KSCK,1:54,0:00,1:54,0:00,0:00,0:00,0:00,0:00,8/0,0,"Hood work, VOR tracking"
-2015-05-07 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0:36,8/0,0,Short and soft field landings
-2015-05-09 00:00,N737M,BE36,KSCK,KSCK,1:24,0:00,1:24,0:00,0:00,0:36,0:00,0:54,3/2,0,"Hood work, VOR tracking"
-2015-05-18 00:00,N737M,BE36,KSCK,KSTS,2:48,0:00,2:48,0:00,2:48,0:00,0:00,1:06,2/0,0,Engine out practice
-2015-05-19 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1:18,0:00,0:00,0:00,0:00,0:00,6/0,0,Night currency
-2015-05-23 00:00,N737M,BE36,KSCK,KSCK,1:00,0:00,1:00,0:00,0:00,0:00,0:00,0:00,1/0,0,Short and soft field landings
-2015-05-26 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,8/0,0,Short and soft field landings
-2015-05-26 00:00,N737M,BE36,KSCK,KSCK,1:06,0:00,1:06,0:00,0:00,0:00,0:00,0:00,6/0,0,ILS and RNAV approaches
-2015-05-27 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0:24,6/0,0,Engine out practice
-2015-06-06 00:00,N737M,BE36,KSCK,KSCK,1:00,0:00,1:00,0:00,0:00,0:00,0:00,0:54,1/0,0,ILS and RNAV approaches
-2015-06-09 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1.36,0:00,0:00,0:00,0:00,1:12,4/0,0,"Practice area, smooth air"
-2015-06-09 00:00,N737M,BE36,KSCK,KSCK,1:06,0:00,1:06,0:00,0:00,0:00,0:00,0:00,4/0,0,Gusty crosswind
-2015-06-11 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,1/0,0,Night currency
-2015-06-12 00:00,N737M,BE36,KSCK,KFAT,3:18,0:00,3:18,0:00,3:18,0:00,0:00,0:00,2/0,0,Flew with Lucía Whitfield as safety pilot
-2015-06-15 00:00,N737M,BE36,KSCK,KSCK,1.54,0:00,1:54,0:00,0:00,0:00,0:00,0:12,4/0,0,Short and soft field landings
-2015-06-17 00:00,N737M,BE36,KSCK,KSCK,1.12,0:00,1:12,0:00,0:00,0:00,0:00,0:00,8/0,0,Pattern work with CFI Priya Raman
-2015-06-28 00:00,N737M,BE36,KSCK,KSCK,1:12,0:00,1.12,0:00,0:00,0:00,0:00,0:00,3/0,0,"Hood work, VOR tracking"
-2015-07-01 00:00,N737M,BE36,KSAC,KSCK,2:48,0:00,2:48,0:00,2:48,0:00,0:00,0:00,1/0,0,"Hood work, VOR tracking"
-2015-07-06 00:00,N737M,BE36,KSCK,KVNY,3.12,3:12,0:00,3:12,3:12,0:00,0:00,0:00,2/0,0,Engine out practice
-2015-07-07 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0:42,0:00,0:00,0:00,0:00,2/0,0,Short and soft field landings
-2015-07-09 00:00,N737M,BE36,KSCK,KBOI,2:48,2:48,0:00,2:48,2:48,0:00,0:00,0:00,1/0,0,"Practice area, smooth air"
-2015-07-09 00:00,N737M,BE36,KSCK,KSCK,0:54,0:54,0:00,0:54,0:00,0:00,0:00,0:00,5/0,0,
-2015-07-10 00:00,N737M,BE36,KSCK,KVGT,3:42,0:00,3:42,0:00,3:42,0:00,0:00,0:00,1/0,0,Gusty crosswind
-2015-07-11 00:00,N737M,BE36,KSCK,KFAT,3:12,3:12,0:00,3:12,3:12,0:00,0:00,0:00,2/0,0,"Ground reference maneuvers, Zoë Lindqvist"
-2015-07-18 00:00,N737M,BE36,KSCK,KSCK,1:12,1:12,0:00,1:12,0:00,0:00,0:00,0:00,4/0,0,
-2015-07-23 00:00,N737M,BE36,KSAC,KSCK,1:42,1:42,0:00,1:42,1:42,0:00,0:00,0:00,1/0,0,Flew with Tomás Castellano as safety pilot
-2015-07-23 00:00,N737M,BE36,KSCK,KSCK,1:48,0:00,1:48,0:00,0:00,1:06,0:00,0:00,1/1,0,Short and soft field landings
-2015-07-26 00:00,N737M,BE36,KSCK,KSCK,0:54,0:54,0:00,0:54,0:00,0:00,0:00,0:00,1/0,0,
-2015-07-31 00:00,N737M,BE36,KSCK,KVGT,3:18,3:18,0:00,3:18,3:18,0:00,0:00,0:00,2/0,0,Engine out practice
-2015-08-01 00:00,N737M,BE36,KSCK,KSCK,1:48,0:00,1:48,0:00,0:00,0:00,0:00,0:24,2/0,0,"Ground reference maneuvers, Tomás Voss"
-2015-08-01 00:00,N737M,BE36,KSCK,KSCK,0:48,0.48,0:00,0:48,0:00,0:00,0:00,0:00,8/0,0,Checkout with Marcus Mensah before rental
-2015-08-01 00:00,N737M,BE36,KFAT,KSCK,2:06,2:06,0:00,2:06,2.06,0:00,0:00,0:00,1/0,0,"Steep turns, slow flight, stalls. Instructor: Jules Halvorsen"
-2015-08-01 00:00,N737M,BE36,KSCK,KSCK,1:54,1:54,0:00,1:54,0:00,0:36,0:00,0:00,0/2,0,Night currency
-2015-08-01 00:00,N737M,BE36,KVGT,KSCK,2:24,0:00,2:24,0:00,2:24,0:00,0:00,0:18,1/0,0,ILS and RNAV approaches
-2015-08-03 00:00,N737M,BE36,KSCK,KSCK,1:18,1:18,0:00,1:18,0:00,0:00,0:00,0:00,3/0,0,Solo pattern work
-2015-08-04 00:00,N737M,BE36,KSCK,KSTS,1:24,0:00,1:24,0:00,1:24,0:00,0:00,0:24,1/0,0,"Steep turns, slow flight, stalls. Instructor: Theo Mensah"
-2015-08-05 00:00,N737M,BE36,KSCK,KSCK,1:00,1:00,0:00,1:00,0:00,0:00,0:00,0:00,3/0,0,Solo pattern work
-2015-08-05 00:00,N737M,BE36,KSCK,KVNY,1:24,1:24,0:00,1:24,1:24,0:00,0:00,0:00,2/0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Nakashima"
-2015-08-07 00:00,N737M,BE36,KSCK,KSCK,1:42,1:42,0:00,1:42,0:00,0:00,0:00,0:00,4/0,0,
-2015-08-21 00:00,N737M,BE36,KSCK,KSAC,1:42,1:42,0:00,1:42,1:42,0:00,0:00,0:00,1/0,0,Engine out practice
-2015-08-21 00:00,N737M,BE36,KSCK,KSCK,1:24,0:00,1:24,0:00,0:00,0:00,0:00,0:54,2/0,0,Night currency
-2015-08-21 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0:42,0:00,0:00,0:00,0:00,1/0,0,Stage check w/ Marcus Abernathy
-2015-08-23 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0:54,3/0,0,"Practice area, smooth air"
-2015-08-23 00:00,N737M,BE36,KSCK,KVGT,3:24,3:24,0:00,3:24,3:24,0:00,0:00,0:00,2/0,0,"Hood work, VOR tracking"
-2015-08-25 00:00,N737M,BE36,KSCK,KSCK,1:30,1:30,0:00,1:30,0:00,0:00,0:00,0:00,2/0,0,Stage check w/ Kofi Nakashima
-2015-09-01 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0.42,0:00,0:00,0:00,0:00,5/0,0,Solo pattern work
-2015-09-05 00:00,N737M,BE36,KSCK,KCHD,2:06,0:00,2:06,0:00,2:06,0:00,0:00,0:00,2/0,0,
-2015-09-06 00:00,N737M,BE36,KSCK,KSCK,1:12,1:12,0:00,1.12,0:00,0:00,0:00,0:00,4/0,0,Engine out practice
-2015-09-07 00:00,N737M,BE36,KSCK,KSCK,0:54,0:54,0:00,0:54,0:00,0:00,0:00,0:00,7/0,0,Flew with Bjorn Brennan as safety pilot
-2015-09-11 00:00,N737M,BE36,KSCK,KSCK,0:42,0:00,0:42,0:00,0:00,0:00,0:00,0:00,6/0,0,ILS and RNAV approaches
-2015-09-13 00:00,N737M,BE36,KSCK,KSCK,1:18,1:18,0:00,1:18,0:00,0:00,0:00,0:00,8/0,0,Night currency
-2015-09-13 00:00,N737M,BE36,KSCK,KLAX,2:30,0:00,2:30,0:00,2:30,1.36,0:00,0:00,0/1,0,
-2015-09-14 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0:00,3/0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Okafor"
-2015-09-17 00:00,N737M,BE36,KSCK,KSCK,0:54,0:00,0:54,0:00,0:00,0:00,0:00,0:54,1/0,0,
-2015-09-19 00:00,N737M,BE36,KSCK,KSCK,1:24,1:24,0:00,1:24,0:00,0:00,0:00,0:00,5/0,0,"Practice area, smooth air"
-2015-09-27 00:00,N737M,BE36,KSCK,KSCK,1:18,1:18,0:00,1:18,0:00,0:36,0:00,0:00,0/1,0,ILS and RNAV approaches
-2015-09-27 00:00,N737M,BE36,KSCK,KSCK,1:24,0:00,1:24,0:00,0:00,0:00,0:00,0:00,1/0,0,Engine out practice
-2015-09-27 00:00,N737M,BE36,KSAC,KSCK,2:30,0:00,2:30,0:00,2.30,0:00,0:00,0:00,1/0,0,Night currency
-2015-09-27 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,7/0,0,Engine out practice
-2015-09-29 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0:42,0:00,0:00,0:00,0:00,8/0,0,Solo pattern work
-2015-10-01 00:00,N737M,BE36,KSCK,KSCK,1.36,0:00,1:36,0:00,0:00,0:00,0:00,0:00,1/0,0,Checkout with Marcus Raman before rental
-2015-10-05 00:00,N737M,BE36,KSTS,KSCK,3:00,3:00,0:00,3:00,3.00,0:00,0:00,0:00,1/0,0,Engine out practice
-2015-10-05 00:00,N737M,BE36,KBOI,KSCK,2:54,0:00,2:54,0:00,2:54,0:00,0:00,0:00,1/0,0,Flew with Lucía Pruitt as safety pilot
-2015-10-05 00:00,N737M,BE36,KSCK,KSCK,0:36,0:36,0:00,0:36,0:00,0:00,0:00,0:00,4/0,0,Gusty crosswind
-2015-10-16 00:00,N737M,BE36,KSCK,KSCK,1:42,1:42,0:00,1:42,0:00,0:00,0:00,0:00,2/0,0,
-2015-10-22 00:00,N737M,BE36,KSCK,KLAX,2:18,0:00,2.18,0:00,2:18,0:00,0:00,1:06,2/0,0,ILS and RNAV approaches
-2015-10-24 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1:18,0:00,0:00,0:00,0:00,0:00,8/0,0,Stage check w/ Zoë Delacroix
-2015-11-04 00:00,N737M,BE36,KSCK,KSCK,0:48,0:00,0:48,0:00,0:00,0:42,0:00,0:00,6/1,0,Gusty crosswind
-2015-11-05 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0:42,0:00,0:00,0:00,0:00,2/0,0,"Practice area, smooth air"
-2015-11-10 00:00,N737M,BE36,KSCK,KSCK,1:12,1.12,0:00,1:12,0:00,1:06,0:00,0:00,0/1,0,"Hood work, VOR tracking"
-2015-11-13 00:00,N737M,BE36,KSCK,KBOI,1:48,1:48,0:00,1:48,1:48,0:00,0:00,0:00,2/0,0,
-2015-11-15 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0:42,0:00,0:00,0:00,0:00,3/0,0,Pattern work with CFI Priya Whitfield
-2015-11-15 00:00,N737M,BE36,KSCK,KSCK,1:36,1:36,0:00,1:36,0:00,0:00,0:00,0:00,1/0,0,Engine out practice
-2015-11-21 00:00,N737M,BE36,KSCK,KSCK,1:36,1:36,0:00,1:36,0:00,0:00,0:00,0:00,4/0,0,Stage check w/ Jules Halvorsen
-2015-11-21 00:00,N737M,BE36,KSCK,KVGT,2:30,2:30,0:00,2:30,2:30,0:00,0:00,0:00,2/0,0,Night currency
-2015-11-28 00:00,N737M,BE36,KSAC,KSCK,3:42,0:00,3.42,0:00,3:42,0:00,0:00,0:00,2/0,0,Short and soft field landings
-2015-11-29 00:00,N737M,BE36,KSCK,KSCK,1:06,0:00,1.06,0:00,0:00,0:00,0:00,0:00,7/0,0,Engine out practice
-2015-12-03 00:00,N737M,BE36,KSCK,KBOI,3:06,3:06,0:00,3:06,3:06,1:42,0:00,0:00,1/1,0,"Hood work, VOR tracking"
-2015-12-06 00:00,N737M,BE36,KVGT,KSCK,2:54,2.54,0:00,2:54,2:54,0:00,0:00,0:00,1/0,0,Solo pattern work
-2015-12-12 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0:42,0:00,0:36,0:00,0:00,1/2,0,Checkout with Amara Abernathy before rental
-2015-12-13 00:00,N737M,BE36,KSCK,KSCK,0.54,0:00,0.54,0:00,0:00,0:00,0:00,0:00,3/0,0,
-2015-12-14 00:00,N737M,BE36,KSCK,KSCK,0:48,0:00,0:48,0:00,0:00,0:24,0:00,0:48,0/1,0,"Practice area, smooth air"
-2015-12-16 00:00,N737M,BE36,KSCK,KVNY,2:12,2:12,0:00,0:00,2:12,0:00,0:00,0:00,1/0,0,Checkout with Ingrid Abernathy before rental
-2015-12-18 00:00,N737M,BE36,KSTS,KSCK,1:42,1:42,0:00,0:00,1:42,0:00,0:00,0:00,2/0,0,"Ground reference maneuvers, Kofi Voss"
-2015-12-23 00:00,N737M,BE36,KFAT,KSCK,2:06,2.06,0:00,0:00,2:06,0:00,0:00,0:00,2/0,0,
-2015-12-25 00:00,N737M,BE36,KSCK,KSCK,1:24,1:24,0:00,0:00,0:00,1.18,0:00,0:00,4/2,0,Flew with Hank Okafor as safety pilot
-2015-12-25 00:00,N737M,BE36,KSCK,KBOI,2:12,0:00,2:12,0:00,2:12,0:00,0:00,0:42,1/0,2,Gusty crosswind
-2015-12-26 00:00,N737M,BE36,KSCK,KLAX,1:36,1:36,0:00,0:00,1:36,0:00,0:00,0:00,1/0,0,"Practice area, smooth air"
-2015-12-28 00:00,N737M,BE36,KCHD,KSCK,1:42,1:42,0:00,0:00,1:42,0:00,0:00,0:00,2/0,0,"Ground reference maneuvers, Lucía Lindqvist"
-2015-12-28 00:00,N737M,BE36,KSCK,KSCK,1:12,0:00,1:12,0:00,0:00,0:00,0:00,0:42,2/0,1,Checkout with Ingrid Whitfield before rental
-2016-01-02 00:00,N737M,BE36,KSCK,KSCK,1:54,1:54,0:00,0:00,0:00,0:00,0:24,0:00,2/0,2,Checkout with Ingrid Mensah before rental
-2016-01-03 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0:00,0:00,0:00,0:00,0:00,8/0,0,
-2016-01-06 00:00,N737M,BE36,KSCK,KBOI,2:06,0:00,2:06,0:00,2:06,0:00,0:00,0:18,2/0,4,"Steep turns, slow flight, stalls. Instructor: Bjorn Abernathy"
-2016-01-11 00:00,N737M,BE36,KSCK,KCHD,1:24,1.24,0:00,0:00,1.24,0:00,0:00,0:00,1/0,0,
-2016-01-17 00:00,N737M,BE36,KSCK,KFAT,3:18,3:18,0:00,0:00,3:18,0:00,0:00,0:00,1/0,0,Checkout with Bjorn Okafor before rental
-2016-01-20 00:00,N737M,BE36,KSCK,KLAX,3:24,3:24,0:00,0:00,3:24,0:00,0:00,0:00,2/0,0,Flew with Jules Halvorsen as safety pilot
-2016-01-25 00:00,N737M,BE36,KSCK,KSTS,2:42,2:42,0:00,0:00,2.42,0:00,0:00,0:00,2/0,0,Short and soft field landings
-2016-01-26 00:00,N737M,BE36,KSCK,KVGT,2:00,2:00,0:00,0:00,2:00,0:00,0:00,0:00,2/0,0,Checkout with Mei Nakashima before rental
-2016-01-29 00:00,N737M,BE36,KBOI,KSCK,2:42,0:00,2:42,0:00,2:42,0:00,0:00,0:00,2/0,0,
-2016-01-30 00:00,N737M,BE36,KSCK,KSCK,1:12,1.12,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,Short and soft field landings
-2016-02-01 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,2/0,0,
-2016-02-01 00:00,N737M,BE36,KSCK,KSCK,1:12,1:12,0:00,0:00,0:00,0:00,0:00,0:00,4/0,0,
-2016-02-05 00:00,N737M,BE36,KSCK,KSCK,0:48,0:48,0:00,0:00,0:00,0:00,0.18,0:00,1/0,1,"Steep turns, slow flight, stalls. Instructor: Kofi Whitfield"
-2016-02-06 00:00,N737M,BE36,KSCK,KSCK,1:42,1:42,0:00,0:00,0:00,0:00,0:36,0:00,2/0,1,Checkout with Rafael Whitfield before rental
-2016-02-07 00:00,N737M,BE36,KSCK,KSAC,2:00,2:00,0:00,0:00,2:00,0:00,0:00,0:00,2/0,0,Night currency
-2016-02-08 00:00,N737M,BE36,KSCK,KSCK,1.30,0:00,1:30,0:00,0:00,1:06,0:00,0.18,0/1,2,Gusty crosswind
-2016-02-09 00:00,N737M,BE36,KSCK,KVGT,3:36,3:36,0:00,0:00,3:36,0:00,0:00,0:00,1/0,0,Short and soft field landings
-2016-02-11 00:00,N737M,BE36,KSCK,KSCK,1:54,0:00,1:54,0:00,0:00,0:00,0:00,0:18,1/0,1,"Steep turns, slow flight, stalls. Instructor: Mei Pruitt"
-2016-02-12 00:00,N737M,BE36,KCHD,KSCK,2:30,2:30,0:00,0:00,2:30,0:00,0:00,0:00,2/0,0,Stage check w/ Kofi Quintero
-2016-02-14 00:00,N737M,BE36,KSCK,KSCK,0:48,0:48,0:00,0:00,0:00,0:00,0:00,0:00,2/0,0,Stage check w/ Mei Okafor
-2016-02-15 00:00,N737M,BE36,KVGT,KSCK,3:30,3:30,0:00,0:00,3:30,0:00,0:00,0:00,1/0,0,Engine out practice
-2016-02-15 00:00,N737M,BE36,KSCK,KSAC,2:36,2:36,0:00,0:00,2:36,0:00,0:00,0:00,1/0,0,Engine out practice
-2016-02-15 00:00,N737M,BE36,KSCK,KSCK,1:30,1:30,0:00,0:00,0:00,0:00,0:00,0:00,8/0,0,Pattern work with CFI Theo Brennan
-2016-02-16 00:00,N737M,BE36,KSCK,KSAC,2:42,0:00,2:42,0:00,2:42,0:00,0:00,0:00,1/0,0,Gusty crosswind
-2016-02-19 00:00,N737M,BE36,KSCK,KSCK,1:06,0:00,1:06,0:00,0:00,0:00,0:00,0:00,5/0,0,"Hood work, VOR tracking"
-2016-02-19 00:00,N737M,BE36,KSCK,KSCK,1:24,1:24,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,Pattern work with CFI Mei Delacroix
-2016-02-21 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1:18,0:00,0:00,0:00,0:00,0:18,1/0,3,Flew with Bjorn Lindqvist as safety pilot
-2016-02-26 00:00,N737M,BE36,KCHD,KSCK,1:42,1:42,0:00,0:00,1:42,0:00,0:00,0:00,2/0,0,Night currency
-2016-03-05 00:00,N737M,BE36,KSCK,KSCK,1:18,1:18,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,Pattern work with CFI Lucía Halvorsen
-2016-03-05 00:00,N737M,BE36,KSCK,KSCK,1:36,1:36,0:00,0:00,0:00,0:00,0:24,0:00,2/0,1,Short and soft field landings
-2016-03-05 00:00,N737M,BE36,KSCK,KSCK,0:42,0:00,0:42,0:00,0:00,0:36,0:00,0:00,4/1,0,"Hood work, VOR tracking"
-2016-03-05 00:00,N737M,BE36,KSCK,KBOI,2:00,0:00,2:00,0:00,2:00,0:00,0:00,0:00,2/0,0,Night currency
-2016-03-16 00:00,N737M,BE36,KSCK,KSTS,3:42,3:42,0:00,0:00,3:42,0:00,0:00,0:00,2/0,0,Flew with Bjorn Nakashima as safety pilot
-2016-03-17 00:00,N737M,BE36,KSCK,KVGT,2.48,2:48,0:00,0:00,2:48,0:00,0:00,0:00,2/0,0,
-2016-03-22 00:00,N737M,BE36,KSCK,KSCK,0:48,0:48,0:00,0:00,0:00,0:00,0:00,0:00,3/0,0,Checkout with Theo Lindqvist before rental
-2016-03-24 00:00,N737M,BE36,KSAC,KSCK,2:00,2:00,0:00,0:00,2:00,0:00,0:00,0:00,1/0,0,"Ground reference maneuvers, Mei Abernathy"
-2016-03-26 00:00,N737M,BE36,KSCK,KSCK,1:48,0:00,1:48,0:00,0:00,0:00,0:00,0:00,1/0,0,Pattern work with CFI Dana Castellano
-2016-03-27 00:00,N737M,BE36,KSCK,KSCK,1:48,1:48,0:00,0:00,0:00,1:12,0:00,0:00,2/1,0,"Ground reference maneuvers, Priya Quintero"
-2016-03-30 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1:36,0:00,0:00,0:00,0:00,0:00,1/0,0,ILS and RNAV approaches
-2016-04-03 00:00,N737M,BE36,KSCK,KSTS,2:54,2:54,0:00,0:00,2:54,0:00,0:00,0:00,2/0,0,Pattern work with CFI Theo Abernathy
-2016-04-04 00:00,N737M,BE36,KSCK,KSCK,0:48,0:48,0:00,0:00,0:00,0:42,0:00,0:00,6/1,0,Engine out practice
-2016-04-20 00:00,N737M,BE36,KSCK,KSCK,1:06,1:06,0:00,0:00,0:00,0:00,0:00,0:00,8/0,0,"Hood work, VOR tracking"
-2016-04-21 00:00,N737M,BE36,KSCK,KSCK,1:30,1:30,0:00,0:00,0:00,0:30,0:00,0:00,2/1,0,
-2016-04-21 00:00,N737M,BE36,KSCK,KSCK,0.36,0:36,0:00,0:00,0:00,0:30,0:00,0:00,3/3,0,Checkout with Lucía Okafor before rental
-2016-04-21 00:00,N737M,BE36,KSCK,KSCK,0:54,0.54,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,"Ground reference maneuvers, Ingrid Abernathy"
-2016-04-30 00:00,N737M,BE36,KSTS,KSCK,1:30,1:30,0:00,0:00,1:30,0:00,0:00,0:00,1/0,0,
-2016-05-06 00:00,N737M,BE36,KSCK,KSCK,0:48,0:00,0:48,0:00,0:00,0:00,0:00,0:00,1/0,0,Short and soft field landings
-2016-05-06 00:00,N737M,BE36,KSCK,KSCK,1:18,0:00,1:18,0:00,0:00,0:00,0:00,0:00,6/0,0,Engine out practice
-2016-05-08 00:00,N737M,BE36,KSCK,KLAX,2:18,0:00,2:18,0:00,2:18,0:00,0:00,0:00,1/0,0,"Hood work, VOR tracking"
-2016-05-10 00:00,N737M,BE36,KSCK,KSCK,0:36,0:36,0:00,0:00,0:00,0:00,0:00,0:00,1/0,0,Stage check w/ Theo Whitfield
-2016-05-18 00:00,N737M,BE36,KSCK,KSCK,0.42,0:00,0:42,0:00,0:00,0:00,0:00,0:00,2/0,0,Gusty crosswind
-2016-05-21 00:00,N737M,BE36,KSCK,KSAC,1:54,1.54,0:00,0:00,1:54,0:00,0:00,0:00,2/0,0,ILS and RNAV approaches
-2016-05-23 00:00,N737M,BE36,KSCK,KSCK,0.54,0:54,0:00,0:00,0:00,0:00,0:00,0:00,8/0,0,Short and soft field landings
-2016-05-26 00:00,N737M,BE36,KSCK,KSCK,1:24,1:24,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,Short and soft field landings
-2016-05-27 00:00,N737M,BE36,KSCK,KSAC,1:48,1:48,0:00,0:00,1:48,0.42,0:00,0:00,0/1,0,"Hood work, VOR tracking"
-2016-05-27 00:00,N737M,BE36,KSCK,KSCK,1:24,1:24,0:00,0:00,0:00,0:00,0:00,0:00,1/0,0,Short and soft field landings
-2016-05-30 00:00,N737M,BE36,KSCK,KVNY,1:24,1:24,0:00,0:00,1:24,0:00,0:00,0:00,2/0,0,"Ground reference maneuvers, Ingrid Delacroix"
-2016-06-04 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1.30,0:00,0:00,0:00,0:00,0:18,2/0,3,Checkout with Amara Halvorsen before rental
-2016-06-15 00:00,N737M,BE36,KSCK,KSCK,1:36,0:00,1:36,0:00,0:00,0:00,0:00,0:00,5/0,0,Night currency
-2016-06-17 00:00,N737M,BE36,KSCK,KSCK,1:12,1:12,0:00,0:00,0:00,0:00,0:18,0:00,2/0,2,
-2016-06-27 00:00,N737M,BE36,KVNY,KSCK,2:12,2:12,0:00,0:00,2:12,0:00,0:00,0:00,2/0,0,
-2016-07-04 00:00,N737M,BE36,KVGT,KSCK,1.42,0:00,1:42,0:00,1:42,0:00,0:00,0:00,1/0,0,Pattern work with CFI Zoë Delacroix
-2016-07-04 00:00,N737M,BE36,KSCK,KFAT,1:36,1:36,0:00,0:00,1.36,0:54,0:00,0:00,0/1,0,"Practice area, smooth air"
-2016-07-05 00:00,N737M,BE36,KSCK,KSCK,1:30,1:30,0:00,0:00,0:00,0:00,0:00,0:00,5/0,0,"Steep turns, slow flight, stalls. Instructor: Olga Pruitt"
-2016-07-06 00:00,N737M,BE36,KSCK,KSCK,1:42,1:42,0:00,0:00,0:00,0:00,0:00,0:00,3/0,0,"Practice area, smooth air"
-2016-07-06 00:00,N737M,BE36,KSCK,KSCK,1:06,1:06,0:00,0:00,0:00,0:00,0:00,0:00,2/0,0,Checkout with Ingrid Mensah before rental
-2016-07-12 00:00,N737M,BE36,KSCK,KSCK,1:54,1:54,0:00,0:00,0:00,0:24,0:00,0:00,0/2,0,
-2016-07-14 00:00,N737M,BE36,KFAT,KSCK,2:42,0:00,2:42,0:00,2:42,1:54,0:00,0:00,1/1,0,"Hood work, VOR tracking"
-2016-07-15 00:00,N737M,BE36,KSCK,KSCK,1:18,1:18,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,Gusty crosswind
-2016-07-18 00:00,N737M,BE36,KVNY,KSCK,1:54,0:00,1:54,0:00,1:54,0:00,0:00,0:00,1/0,0,Short and soft field landings
-2016-07-20 00:00,N737M,BE36,KSCK,KFAT,3:36,3:36,0:00,0:00,3:36,0:00,0:00,0:00,1/0,0,Short and soft field landings
-2016-07-20 00:00,N737M,BE36,KSCK,KSCK,1:00,1:00,0:00,0:00,0:00,0:00,0:00,0:00,2/0,0,
-2016-07-25 00:00,N737M,BE36,KSCK,KSCK,1:30,1:30,0:00,0:00,0:00,0:00,0:00,0:00,2/0,0,"Practice area, smooth air"
-2016-07-28 00:00,N737M,BE36,KSCK,KSTS,2:36,2:36,0:00,0:00,2.36,0:00,0:00,0:00,2/0,0,"Hood work, VOR tracking"
-2016-08-01 00:00,N737M,BE36,KSCK,KSCK,1:06,0:00,1:06,0:00,0:00,0:00,0:00,0:00,3/0,0,"Steep turns, slow flight, stalls. Instructor: Olga Halvorsen"
-2016-08-04 00:00,N737M,BE36,KSCK,KSCK,1:48,1:48,0:00,0:00,0:00,1:18,0:00,0:00,3/3,0,Gusty crosswind
-2016-08-14 00:00,N737M,BE36,KSCK,KSCK,1:30,0:00,1:30,0:00,0:00,0:00,0:00,0:00,6/0,0,Checkout with Priya Castellano before rental
-2016-08-18 00:00,N737M,BE36,KSCK,KSCK,1:48,1:48,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,Pattern work with CFI Jules Raman
-2016-08-22 00:00,N737M,BE36,KVGT,KSCK,1:12,0:00,1:12,0:00,1:12,0:30,0:00,0:00,0/2,0,"Steep turns, slow flight, stalls. Instructor: Dana Nakashima"
-2016-08-23 00:00,N737M,BE36,KSCK,KSCK,0:54,0:54,0:00,0:00,0:00,0:00,0:00,0:00,5/0,0,"Hood work, VOR tracking"
-2016-08-24 00:00,N737M,BE36,KBOI,KSCK,1:54,0:00,1:54,0:00,1:54,0:00,0:00,0:00,2/0,0,Pattern work with CFI Tomás Whitfield
-2016-08-27 00:00,N737M,BE36,KSCK,KSCK,1:42,1.42,0:00,0:00,0:00,0:00,0:00,0:00,8/0,0,"Hood work, VOR tracking"
-2016-08-28 00:00,N737M,BE36,KSCK,KSCK,0:42,0:42,0:00,0:00,0:00,0:00,0:00,0:00,5/0,0,
-2016-08-29 00:00,N737M,BE36,KSCK,KBOI,1:54,1.54,0:00,0:00,1:54,0:00,0:00,0:00,1/0,0,
-2016-09-01 00:00,N737M,BE36,KSCK,KSCK,1:18,1:18,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,
-2016-09-03 00:00,N737M,BE36,KSCK,KSCK,1:54,1:54,0:00,0:00,0:00,0:00,0:18,0:00,2/0,2,"Hood work, VOR tracking"
-2016-09-07 00:00,N737M,BE36,KSCK,KFAT,2:06,2:06,0:00,0:00,2:06,0:00,0:00,0:00,2/0,0,Engine out practice
-2016-09-09 00:00,N737M,BE36,KSAC,KSCK,3:12,0:00,3:12,0:00,3:12,0:00,0:00,0:00,2/0,0,"Ground reference maneuvers, Rafael Raman"
-2016-09-10 00:00,N737M,BE36,KSCK,KSCK,1:06,1.06,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,Pattern work with CFI Theo Pruitt
-2016-09-12 00:00,N737M,BE36,KSCK,KSCK,1:12,0:00,1.12,0:00,0:00,0:00,0:00,0:00,5/0,0,Checkout with Bjorn Voss before rental
-2016-09-16 00:00,N737M,BE36,KVNY,KSCK,2:06,2:06,0:00,0:00,2:06,0:00,0:00,0:00,1/0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Castellano"
-2016-09-18 00:00,N737M,BE36,KSCK,KSCK,1:00,1:00,0:00,0:00,0:00,0:00,0:00,0:00,6/0,0,Short and soft field landings
-2016-09-27 00:00,N737M,BE36,KSCK,KSCK,1:30,1:30,0:00,0:00,0:00,0:00,0:00,0:00,7/0,0,
-2016-09-28 00:00,N737M,BE36,KSCK,KSCK,1:24,1:24,0:00,0:00,0:00,0:00,0:00,0:00,8/0,0,ILS and RNAV approaches
-2016-09-30 00:00,N737M,BE36,KSCK,KSCK,1:48,0:00,1.48,0:00,0:00,0:00,0:00,0:00,1/0,0,Pattern work with CFI Kofi Pruitt
-2016-10-06 00:00,N737M,BE36,KSCK,KFAT,3:12,3:12,0:00,0:00,3:12,0:00,0:00,0:00,2/0,0,Flew with Olga Pruitt as safety pilot
-2016-10-09 00:00,N737M,BE36,KSCK,KSCK,0:54,0.54,0:00,0:00,0:00,0:00,0:42,0:00,1/0,1,"Steep turns, slow flight, stalls. Instructor: Amara Lindqvist"
+ForeFlight Logbook Import,,,,,,,,,,,,,,,,,,,,,,,
+
+Aircraft Table,,,,,,,,,,,,,,,,,,,,,,,
+AircraftID,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,,,,,,,,,,,,,,,
+N948,C172,1993,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,
+
+Flights Table,,,,,,,,,,,,,,,,,,,,,,,
+Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime (h),PIC (h),SIC,Night (h),Solo (h),CrossCountry (h),ActualInstrument,SimulatedInstrument (h),DualGiven (h),DualReceived,DayTakeoffs,Ldg (day/night),NightTakeoffs,AllLandings,Approaches (#),InstructorName,PilotComments
+2015-05-30,N948,KRAL,KSDL,,,,2.4,,,,,2.4,,,,2.4,1,1/0,,1,,Amara Brennan,Discovery flight with Jules Castellano
+2015-06-04,N948,KRAL,KSDL,,,,3.4,,,,,3.4,,,,3.4,1,1/0,,1,,Amara Brennan,Gusty crosswind
+2015-06-04,N948,KRAL,KRAL,,,,1.7,,,,,,,,,1.7,4,4/0,,4,,Amara Brennan,Gusty crosswind
+2015-06-05,N948,KRAL,KRAL,,,,1.3,,,,,,,0.9,,1.3,3,3/0,,3,,Dana Mensah,
+2015-06-08,N948,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,3,3/0,,3,,Amara Brennan,Short and soft field landings
+2015-06-10,N948,KSMF,KRAL,,,,2.2,,,,,2.2,,1.0,,2.2,1,1/0,,1,,Amara Brennan,Flew with Tomás Quintero as safety pilot
+2015-06-11,N948,KRAL,KRAL,,,,0.6,,,,,,,,,0.6,5,5/0,,5,,Dana Mensah,Flew with Dana Delacroix as safety pilot
+2015-06-15,N948,KRAL,KRAL,,,,1.4,,,,,,,0.5,,1.4,2,2/0,,2,,Amara Brennan,"Ground reference maneuvers, Zoë Brennan"
+2015-06-24,N948,KRAL,KRAL,,,,1.6,,,,,,,1.2,,1.6,5,5/0,,5,,Amara Brennan,Pattern work with CFI Marcus Mensah
+2015-06-27,N948,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,4,4/0,,4,,Dana Mensah,Stage check w/ Olga Raman
+2015-06-29,N948,KRAL,KRAL,,,,1.8,,,,,,,0.2,,1.8,8,8/0,,8,,Amara Brennan,Checkout with Bjorn Mensah before rental
+2015-07-08,N948,KRAL,KRAL,,,,1.1,,,,,,,,,1.1,4,4/0,,4,,Amara Brennan,Pattern work with CFI Kofi Brennan
+2015-07-17,N948,KRAL,KAPA,,,,3.3,,,,,3.3,,,,3.3,1,1/0,,1,,Dana Mensah,Engine out practice
+2015-07-31,N948,KRAL,KRAL,,,,1.4,,,,,,,1.1,,1.4,8,8/0,,8,,Dana Mensah,Pattern work with CFI Mei Raman
+2015-08-01,N948,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,4,4/0,,4,,Amara Brennan,Gusty crosswind
+2015-08-03,N948,KRAL,KRAL,,,,1.3,,,,,,,0.9,,1.3,1,1/0,,1,,Amara Brennan,Flew with Lucía Mensah as safety pilot
+2015-08-04,N948,KRAL,KMCC,,,,2.2,,,,,2.2,,0.9,,2.2,2,2/0,,2,,Amara Brennan,Night currency
+2015-08-08,N948,KRAL,KRAL,,,,1.6,,,,,,,,,1.6,1,1/0,,1,,Dana Mensah,
+2015-08-16,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,2,2/0,,2,,Amara Brennan,
+2015-08-31,N948,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,8,8/0,,8,,Amara Brennan,"Hood work, VOR tracking"
+2015-08-31,N948,KRAL,KRAL,,,,0.9,,,,,,,0.5,,0.9,7,7/0,,7,,Amara Brennan,Pattern work with CFI Tomás Pruitt
+2015-09-01,N948,KRAL,KLAS,,,,1.9,,,,,1.9,,,,1.9,1,1/0,,1,,Dana Mensah,Night currency
+2015-09-07,N948,KRAL,KRAL,,,,0.8,,,,,,,,,0.8,1,1/0,,1,,Dana Mensah,
+2015-09-14,N948,KRAL,KSDL,,,,3.7,,,,,3.7,,,,3.7,1,1/0,,1,,Amara Brennan,
+2015-09-16,N948,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,5,5/0,,5,,Dana Mensah,Checkout with Marcus Halvorsen before rental
+2015-09-21,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,2,2/0,,2,,Amara Brennan,"Hood work, VOR tracking"
+2015-09-22,N948,KRAL,KRAL,,,,0.6,,,,,,,,,0.6,3,3/0,,3,,Amara Brennan,
+2015-09-30,N948,KRAL,KRAL,,,,0.7,,,,,,,,,0.7,8,8/0,,8,,Dana Mensah,Night currency
+2015-10-02,N948,KRAL,KRAL,,,,1.1,,,,,,,,,1.1,5,5/0,,5,,Dana Mensah,"Hood work, VOR tracking"
+2015-10-03,N948,KRAL,KRAL,,,,0.8,,,,,,,0.3,,0.8,5,5/0,,5,,Amara Brennan,
+2015-10-06,N948,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,6,6/0,,6,,Amara Brennan,
+2015-10-11,N948,KRAL,KRAL,,,,1.3,,,,,,,,,1.3,7,7/0,,7,,Dana Mensah,ILS and RNAV approaches
+2015-10-15,N948,KRAL,KRAL,,,,1.7,,,,,,,,,1.7,8,8/0,,8,,Amara Brennan,"Practice area, smooth air"
+2015-10-15,N948,KRAL,KRAL,,,,1.3,,,,,,,,,1.3,1,1/0,,1,,Dana Mensah,Engine out practice
+2015-10-18,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,1,1/0,,1,,Dana Mensah,Night currency
+2015-10-23,N948,KRAL,KRAL,,,,1.9,,,,,,,,,1.9,8,8/0,,8,,Amara Brennan,"Steep turns, slow flight, stalls. Instructor: Kofi Brennan"
+2015-10-27,N948,KMCC,KRAL,,,,1.4,,,,,1.4,,,,1.4,1,1/0,,1,,Amara Brennan,Pattern work with CFI Rafael Okafor
+2015-11-14,N948,KRAL,KRAL,,,,1.1,,,,,,,,,1.1,8,8/0,,8,,Amara Brennan,
+2015-11-22,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,8,8/0,,8,,Dana Mensah,
+2015-12-01,N948,KRAL,KLAS,,,,3.1,,,,,3.1,,,,3.1,2,2/0,,2,,Dana Mensah,Engine out practice
+2015-12-03,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,7,7/0,,7,,Amara Brennan,Stage check w/ Lucía Abernathy
+2015-12-07,N948,KRAL,KRAL,,,,0.8,,,,,,,0.8,,0.8,7,7/0,,7,,Dana Mensah,Stage check w/ Priya Halvorsen
+2015-12-11,N948,KRAL,KRAL,,,,1.3,,,,,,,,,1.3,5,5/0,,5,,Amara Brennan,Flew with Olga Abernathy as safety pilot
+2015-12-25,N948,KRAL,KRAL,,,,1.6,,,,,,,,,1.6,8,8/0,,8,,Amara Brennan,Pattern work with CFI Dana Lindqvist
+2015-12-25,N948,KRAL,KRAL,,,,0.8,,,,,,,0.8,,0.8,3,3/0,,3,,Amara Brennan,Gusty crosswind
+2016-01-04,N948,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,1,1/0,,1,,Amara Brennan,Night currency
+2016-01-05,N948,KRAL,KRAL,,,,1.8,,,,,,,,,1.8,7,7/0,,7,,Dana Mensah,"Practice area, smooth air"
+2016-01-11,N948,KRAL,KRAL,,,,1.0,,,,,,,0.7,,1.0,8,8/0,,8,,Dana Mensah,Short and soft field landings
+2016-01-22,N948,KLAS,KRAL,,,,3.7,,,,,3.7,,0.6,,3.7,2,2/0,,2,,Dana Mensah,"Practice area, smooth air"
+2016-01-11,N948,KRAL,KRAL,,,,1.0,,,,,,,0.7,,1.0,8,8/0,,8,,Amara Brennan,Short and soft field landings
+2016-02-03,N948,KRAL,KRAL,,,,1.7,,,,,,,,,1.7,2,2/0,,2,,Amara Brennan,
+2016-02-06,N948,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,8,8/0,,8,,Dana Mensah,Engine out practice
+2016-02-14,N948,KRAL,KRAL,,,,1.8,,,,,,,0.3,,1.8,1,1/0,,1,,Amara Brennan,Flew with Lucía Castellano as safety pilot
+2016-02-14,N948,KRAL,KRAL,,,,1.6,,,1.4,,,,1.1,,1.6,3,3/1,1,4,,Amara Brennan,ILS and RNAV approaches
+2016-02-15,N948,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,7,7/0,,7,,Dana Mensah,"Hood work, VOR tracking"
+2016-02-28,N948,KRAL,KRAL,,,,0.8,,,,,,,0.3,,0.8,4,4/0,,4,,Amara Brennan,"Practice area, smooth air"
+2016-02-28,N948,KRAL,KRAL,,,,1.7,,,,,,,0.4,,1.7,5,5/0,,5,,Dana Mensah,"Ground reference maneuvers, Dana Voss"
+2016-02-29,N948,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,7,7/0,,7,,Amara Brennan,Pattern work with CFI Priya Nakashima
+2016-03-16,N948,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,8,8/0,,8,,Amara Brennan,Flew with Bjorn Castellano as safety pilot
+2016-04-07,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,8,8/0,,8,,Amara Brennan,"Ground reference maneuvers, Dana Pruitt"
+2016-04-11,N948,KRAL,KRAL,,,,0.6,,,,,,,0.2,,0.6,7,7/0,,7,,Dana Mensah,Checkout with Theo Raman before rental
+2016-04-21,N948,KRAL,KRAL,,,,0.9,,,,,,,0.4,,0.9,3,3/0,,3,,Dana Mensah,Pattern work with CFI Lucía Castellano
+2016-05-05,N948,KRAL,KRAL,,,,1.3,,,,,,,,,1.3,6,6/0,,6,,Dana Mensah,Stage check w/ Zoë Lindqvist
+2016-05-23,N948,KRAL,KRAL,,,,1.5,,,,,,,,,1.5,7,7/0,,7,,Amara Brennan,Engine out practice
+2016-05-25,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,2,2/0,,2,,Amara Brennan,Engine out practice
+2016-05-25,N948,KRAL,KRAL,,,,1.9,,,,,,,,,1.9,8,8/0,,8,,Dana Mensah,"Practice area, smooth air"
+2016-06-07,N948,KRAL,KRAL,,,,0.6,,,,,,,,,0.6,3,3/0,,3,,Amara Brennan,ILS and RNAV approaches
+2016-06-11,N948,KAPA,KRAL,,,,2.1,,,,,2.1,,,,2.1,1,1/0,,1,,Amara Brennan,
+2016-06-13,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,5,5/0,,5,,Amara Brennan,
+2016-06-20,N948,KRAL,KRAL,,,,1.3,,,,,,,,,1.3,1,1/0,,1,,Amara Brennan,Short and soft field landings
+2016-06-22,N948,KRAL,KRAL,,,,1.8,,,,,,,,,1.8,2,2/0,,2,,Amara Brennan,"Practice area, smooth air"
+2016-06-26,N948,KRAL,KRAL,,,,0.6,,,,,,,,,0.6,6,6/0,,6,,Dana Mensah,Stage check w/ Rafael Voss
+2016-06-27,N948,KRAL,KRAL,,,,1.7,,,1.4,,,,0.7,,1.7,7,7/1,1,8,,Amara Brennan,
+2016-06-27,N948,KRAL,KRAL,,,,1.4,1.4,,,1.4,,,,,,8,8/0,,8,,,
+2016-06-28,N948,KRAL,KRAL,,,,1.6,1.6,,,1.6,,,,,,5,5/0,,5,,,Pattern work with CFI Dana Halvorsen
+2016-07-02,N948,KRAL,KRAL,,,,0.7,0.7,,,0.7,,,,,,8,8/0,,8,,,
+2016-07-08,N948,KRAL,KRAL,,,,1.6,1.6,,,1.6,,,,,,6,6/0,,6,,,"Hood work, VOR tracking"
+2016-07-17,N948,KPSP,KRAL,,,,2.3,,,0.7,,2.3,,0.6,,2.3,,0/1,1,1,,Amara Brennan,Night currency
+2016-07-20,N948,KSMF,KRAL,,,,1.6,1.6,,,1.6,1.6,,,,,2,2/0,,2,,,
+2016-07-22,N948,KRAL,KRAL,,,,1.7,,,,,,,0.6,,1.7,3,3/0,,3,,Amara Brennan,Pattern work with CFI Lucía Voss
+2016-07-29,N948,KWVI,KRAL,,,,3.5,3.5,,1.2,3.5,3.5,,,,,,0/2,2,2,,,"Steep turns, slow flight, stalls. Instructor: Tomás Raman"
+2016-08-02,N948,KRAL,KRAL,,,,0.8,0.8,,0.8,0.8,,,,,,,0/2,2,2,,,Solo pattern work
+2016-08-05,N948,KRAL,KMCC,,,,3.4,,,,,3.4,,,,3.4,1,1/0,,1,,Dana Mensah,Flew with Bjorn Whitfield as safety pilot
+2016-08-07,N948,KRAL,KRAL,,,,1.8,,,,,,,1.2,,1.8,3,3/0,,3,,Amara Brennan,Checkout with Tomás Quintero before rental
+2016-08-10,N948,KRAL,KRAL,,,,1.1,1.1,,0.6,1.1,,,,,,2,2/1,1,3,,,Engine out practice
+2016-08-13,N948,KRAL,KRAL,,,,1.3,1.3,,,1.3,,,,,,4,4/0,,4,,,Night currency
+2016-08-26,N948,KRAL,KRAL,,,,0.7,,,,,,,,,0.7,4,4/0,,4,,Amara Brennan,"Ground reference maneuvers, Kofi Pruitt"
+2016-08-29,N948,KRAL,KRAL,,,,1.4,1.4,,,1.4,,,,,,8,8/0,,8,,,Gusty crosswind
+2016-09-05,N948,KRAL,KRAL,,,,1.7,1.7,,,1.7,,,,,,6,6/0,,6,,,
+2016-09-08,N948,KRAL,KRAL,,,,1.4,,,,,,,,,1.4,7,7/0,,7,,Amara Brennan,"Practice area, smooth air"
+2016-09-18,N948,KRAL,KRAL,,,,1.4,1.4,,,1.4,,,,,,3,3/0,,3,,,Gusty crosswind
+2016-09-18,N948,KRAL,KRAL,,,,0.7,,,,,,,0.7,,0.7,6,6/0,,6,,Amara Brennan,
+2016-09-25,N948,KWVI,KRAL,,,,1.8,1.8,,,1.8,1.8,,,,,1,1/0,,1,,,Solo pattern work
+2016-09-25,N948,KRAL,KSDL,,,,3.6,,,2.5,,3.6,,,,3.6,,0/1,1,1,,Dana Mensah,"Ground reference maneuvers, Tomás Nakashima"
+2016-09-27,N948,KRAL,KRAL,,,,1.8,1.8,,,1.8,,,,,,7,7/0,,7,,,Night currency
+2016-09-28,N948,KRAL,KRAL,,,,1.8,1.8,,,1.8,,,,,,6,6/0,,6,,,"Practice area, smooth air"
+2016-10-02,N948,KRAL,KMCC,,,,1.3,,,,,1.3,,,,1.3,1,1/0,,1,,Amara Brennan,Engine out practice
+2016-10-08,N948,KRAL,KRAL,,,,1.5,,,,,,,,,1.5,4,4/0,,4,,Amara Brennan,Short and soft field landings
+2016-10-13,N948,KRAL,KRAL,,,,0.6,0.6,,,0.6,,,,,,7,7/0,,7,,,Night currency
+2016-10-15,N948,KRAL,KRAL,,,,1.1,,,,,,,,,1.1,5,5/0,,5,,Amara Brennan,Short and soft field landings
+2016-10-18,N948,KPSP,KRAL,,,,1.5,1.5,,,1.5,1.5,,,,,1,1/0,,1,,,"Hood work, VOR tracking"
+2016-10-22,N948,KRAL,KWVI,,,,1.3,,,,,1.3,,,,1.3,2,2/0,,2,,Amara Brennan,Pattern work with CFI Zoë Okafor
+2016-10-31,N948,KRAL,KRAL,,,,0.9,,,,,,,,,0.9,3,3/0,,3,,Dana Mensah,Night currency
+2016-11-05,N948,KRAL,KRAL,,,,1.0,1.0,,,1.0,,,,,,8,8/0,,8,,,ILS and RNAV approaches
+2016-11-20,N948,KRAL,KLAS,,,,2.7,,,,,2.7,,1.2,,2.7,2,2/0,,2,,Dana Mensah,
+2016-11-20,N948,KRAL,KRAL,,,,1.6,,,,,,,,,1.6,1,1/0,,1,,Amara Brennan,Pattern work with CFI Hank Okafor
+2016-11-22,N948,KRAL,KRAL,,,,1.0,1.0,,,1.0,,,,,,1,1/0,,1,,,Stage check w/ Olga Brennan
+2016-11-26,N948,KRAL,KRAL,,,,1.3,1.3,,,1.3,,,,,,4,4/0,,4,,,Solo pattern work
+2016-11-28,N948,KRAL,KPSP,,,,2.9,,,,,2.9,,0.6,,2.9,2,2/0,,2,,Dana Mensah,"Steep turns, slow flight, stalls. Instructor: Hank Voss"
+2016-12-04,N948,KSMF,KRAL,,,,2.9,,,,,2.9,,0.8,,2.9,1,1/0,,1,,Dana Mensah,Gusty crosswind
+2016-12-06,N948,KRAL,KWVI,,,,3.4,3.4,,,3.4,3.4,,,,,2,2/0,,2,,,
+2016-12-15,N948,KRAL,KRAL,,,,1.8,1.8,,,1.8,,,,,,3,3/0,,3,,,
+2016-12-16,N948,KRAL,KRAL,,,,1.5,1.5,,,1.5,,,,,,8,8/0,,8,,,"Hood work, VOR tracking"
+2016-12-20,N948,KRAL,KRAL,,,,0.6,0.6,,,0.6,,,,,,4,4/0,,4,,,"Ground reference maneuvers, Amara Nakashima"
+2016-12-22,N948,KRAL,KRAL,,,,1.8,1.8,,,1.8,,,,,,6,6/0,,6,,,Night currency
+2017-01-03,N948,KRAL,KRAL,,,,1.3,1.3,,,1.3,,,,,,4,4/0,,4,,,ILS and RNAV approaches
+2017-01-06,N948,KRAL,KRAL,,,,1.4,1.4,,,1.4,,,,,,1,1/0,,1,,,ILS and RNAV approaches
+2017-01-07,N948,KRAL,KSDL,,,,3.5,,,,,3.5,,,,3.5,1,1/0,,1,,Dana Mensah,Flew with Tomás Whitfield as safety pilot
+2017-01-07,N948,KRAL,KRAL,,,,1.5,,,,,,,1.0,,1.5,8,8/0,,8,,Dana Mensah,Engine out practice
+2017-01-22,N948,KRAL,KRAL,,,,1.1,,,,,,,,,1.1,1,1/0,,1,,Dana Mensah,ILS and RNAV approaches
+2017-01-30,N948,KMCC,KRAL,,,,1.8,1.8,,,1.8,1.8,,,,,1,1/0,,1,,,"Practice area, smooth air"
+2017-02-06,N948,KRAL,KRAL,,,,1.4,1.4,,,1.4,,,,,,6,6/0,,6,,,
+2017-02-08,N948,KRAL,KRAL,,,,1.2,1.2,,,1.2,,,,,,7,7/0,,7,,,"Hood work, VOR tracking"
+2017-02-25,N948,KRAL,KRAL,,,,1.5,,,,,,,,,1.5,8,8/0,,8,,Amara Brennan,Checkout with Tomás Abernathy before rental
+2017-03-06,N948,KRAL,KRAL,,,,0.9,0.9,,,,,,,,,3,3/0,,3,,,Pattern work with CFI Kofi Voss
+2017-03-06,N948,KRAL,KRAL,,,,0.9,0.9,,,,,,,,,3,3/0,,3,,,Pattern work with CFI Kofi Voss
+2017-02-25,N948,KRAL,KRAL,,,,1.5,,,,,,,,,1.5,8,8/0,,8,,Amara Brennan,Checkout with Tomás Abernathy before rental
+2017-03-09,N948,KSDL,KRAL,,,,2.9,2.9,,,,2.9,,,,,1,1/0,,1,,,Short and soft field landings
+2017-03-15,N948,KRAL,KRAL,,,,1.3,,,,,,,,,1.3,6,6/0,,6,,Amara Brennan,Night currency
+2017-03-15,N948,KRAL,KRAL,,,,1.8,1.8,,,,,,,,,6,6/0,,6,,,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor"
+2017-03-16,N948,KSMF,KRAL,,,,2.4,2.4,,,,2.4,,,,,1,1/0,,1,,,
+2017-03-20,N948,KRAL,KRAL,,,,1.2,,,,,,,1.1,,1.2,2,2/0,,2,2,Amara Brennan,Checkout with Rafael Castellano before rental
+2017-03-26,N948,KRAL,KRAL,,,,1.5,1.5,,,,,,,,,6,6/0,,6,,,
+2017-03-29,N948,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,5,5/0,,5,,Amara Brennan,Stage check w/ Jules Delacroix
+2017-03-31,N948,KSMO,KRAL,,,,1.4,1.4,,,,1.4,,,,,1,1/0,,1,,,Gusty crosswind
+2017-04-11,N948,KRAL,KRAL,,,,0.7,0.7,,,,,,,,,1,1/0,,1,,,"Steep turns, slow flight, stalls. Instructor: Theo Raman"
+2017-04-13,N948,KRAL,KRAL,,,,1.1,1.1,,,,,,,,,7,7/0,,7,,,Checkout with Marcus Brennan before rental
+2017-04-16,N948,KLAS,KRAL,,,,2.6,2.6,,,,2.6,,,,,2,2/0,,2,,,Checkout with Jules Okafor before rental
+2017-04-19,N948,KRAL,KRAL,,,,1.6,1.6,,,,,,,,,3,3/0,,3,,,Stage check w/ Tomás Voss
+2017-05-01,N948,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,5,5/0,,5,,Dana Mensah,Night currency
+2017-05-02,N948,KRAL,KSMF,,,,3.2,,,,,3.2,,0.7,,3.2,1,1/0,,1,2,Amara Brennan,"Practice area, smooth air"
+2017-05-03,N948,KRAL,KRAL,,,,0.7,0.7,,,,,,,,,5,5/0,,5,,,Gusty crosswind
+2017-05-30,N948,KRAL,KRAL,,,,1.6,,,,,,,0.8,,1.6,2,2/0,,2,2,Dana Mensah,
+2017-05-31,N948,KRAL,KWVI,,,,2.1,,,,,2.1,,0.5,,2.1,2,2/0,,2,3,Dana Mensah,"Hood work, VOR tracking"
+2017-06-07,N948,KSDL,KRAL,,,,2.3,2.3,,,,2.3,,,,,2,2/0,,2,,,"Practice area, smooth air"
+2017-06-08,N948,KRAL,KWVI,,,,2.2,,,,,2.2,,,,2.2,2,2/0,,2,,Dana Mensah,Flew with Priya Okafor as safety pilot
+2017-07-23,N948,KRAL,KRAL,,,,1.5,1.5,,,,,,,,,4,4/0,,4,,,
+2017-07-26,N948,KRAL,KRAL,,,,1.1,1.1,,,,,,,,,8,8/0,,8,,,
+2017-08-06,N948,KRAL,KAPA,,,,1.4,1.4,,1.0,,1.4,,,,,,0/2,2,2,,,Stage check w/ Rafael Okafor
+2017-08-20,N948,KRAL,KSMO,,,,3.7,,,,,3.7,,,,3.7,1,1/0,,1,,Dana Mensah,Short and soft field landings
+2017-08-23,N948,KRAL,KRAL,,,,0.7,0.7,,,,,,,,,7,7/0,,7,,,"Practice area, smooth air"
+2017-09-03,N948,KRAL,KRAL,,,,0.7,0.7,,,,,0.7,,,,1,1/0,,1,2,,"Practice area, smooth air"
+2017-09-04,N948,KRAL,KRAL,,,,1.8,1.8,,,,,,,,,1,1/0,,1,,,ILS and RNAV approaches
+2017-09-11,N948,KAPA,KRAL,,,,3.6,,,,,3.6,,,,3.6,2,2/0,,2,,Dana Mensah,Night currency
+2017-09-13,N948,KRAL,KRAL,,,,0.6,,,,,,,,,0.6,4,4/0,,4,,Dana Mensah,Night currency
+2017-09-27,N948,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,3,3/0,,3,,,
+2017-09-27,N948,KRAL,KRAL,,,,1.7,1.7,,,,,,,,,7,7/0,,7,,,
+2017-10-06,N948,KRAL,KRAL,,,,1.6,1.6,,,,,,,,,2,2/0,,2,,,
+2017-10-13,N948,KRAL,KMCC,,,,3.8,3.8,,,,3.8,,,,,2,2/0,,2,,,
+2017-10-16,N948,KRAL,KRAL,,,,1.9,,,,,,,0.7,,1.9,1,1/0,,1,4,Amara Brennan,"Practice area, smooth air"
+2017-10-20,N948,KLAS,KRAL,,,,3.4,3.4,,,,3.4,,,,,2,2/0,,2,,,"Hood work, VOR tracking"
+2017-11-09,N948,KPSP,KRAL,,,,2.6,,,,,2.6,,,,2.6,2,2/0,,2,,Amara Brennan,"Hood work, VOR tracking"
+2017-11-14,N948,KLAS,KRAL,,,,2.2,2.2,,,,2.2,,,,,1,1/0,,1,,,Short and soft field landings
+2017-11-19,N948,KSDL,KRAL,,,,2.6,,,,,2.6,,,,2.6,1,1/0,,1,,Dana Mensah,"Practice area, smooth air"
+2017-11-20,N948,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,4,4/0,,4,,,"Hood work, VOR tracking"
+2017-12-01,N948,KRAL,KRAL,,,,1.7,1.7,,,,,,,,,7,7/0,,7,,,
+2017-12-04,N948,KRAL,KRAL,,,,0.7,0.7,,,,,,,,,7,7/0,,7,,,
+2017-12-04,N948,KRAL,KRAL,,,,0.7,0.7,,,,,,,,,7,7/0,,7,,,
+2017-12-04,N948,KRAL,KSMO,,,,3.5,,,,,3.5,,,,3.5,1,1/0,,1,,Amara Brennan,Engine out practice
+2017-12-16,N948,KRAL,KRAL,,,,1.7,,,,,,,,,1.7,8,8/0,,8,,Amara Brennan,
+2017-12-19,N948,KRAL,KRAL,,,,1.3,1.3,,,,,,,,,8,8/0,,8,,,"Steep turns, slow flight, stalls. Instructor: Ingrid Delacroix"
+2017-12-20,N948,KRAL,KRAL,,,,1.5,1.5,,,,,,,,,4,4/0,,4,,,Gusty crosswind
+2017-12-22,N948,KRAL,KRAL,,,,1.0,1.0,,,,,0.2,,,,1,1/0,,1,1,,Engine out practice
+2017-12-30,N948,KRAL,KSMF,,,,3.4,3.4,,,,3.4,,,,,1,1/0,,1,,,
+2017-12-22,N948,KRAL,KRAL,,,,1.0,1.0,,,,,0.2,,,,1,1/0,,1,1,,Engine out practice
+2018-01-06,N948,KRAL,KRAL,,,,1.5,1.5,,,,,0.2,,,,1,1/0,,1,1,,Stage check w/ Olga Brennan
+2018-01-08,N948,KRAL,KRAL,,,,1.6,1.6,,,,,,,,,7,7/0,,7,,,Stage check w/ Ingrid Lindqvist
+2018-01-21,N948,KRAL,KRAL,,,,1.3,1.3,,,,,,,,,4,4/0,,4,,,Flew with Theo Quintero as safety pilot
+2018-02-05,N948,KRAL,KRAL,,,,1.3,1.3,,,,,,,,,8,8/0,,8,,,"Hood work, VOR tracking"
+2018-02-06,N948,KRAL,KRAL,,,,1.7,1.7,,,,,,,,,5,5/0,,5,,,ILS and RNAV approaches
+2018-02-06,N948,KRAL,KLAS,,,,2.3,2.3,,0.9,,2.3,,,,,1,1/1,1,2,,,"Ground reference maneuvers, Lucía Abernathy"
+2018-02-09,N948,KRAL,KRAL,,,,1.3,1.3,,,,,,,,,3,3/0,,3,,,Night currency
+2018-02-09,N948,KRAL,KAPA,,,,1.4,,,,,1.4,,0.5,,1.4,2,2/0,,2,1,Dana Mensah,Gusty crosswind
+2018-02-10,N948,KRAL,KRAL,,,,0.7,0.7,,,,,,,,,5,5/0,,5,,,
+2018-02-19,N948,KRAL,KWVI,,,,3.7,3.7,,,,3.7,,,,,1,1/0,,1,,,"Practice area, smooth air"
+2018-02-25,N948,KRAL,KRAL,,,,1.6,1.6,,,,,,,,,5,5/0,,5,,,
+2018-02-27,N948,KRAL,KRAL,,,,1.9,1.9,,,,,,,,,5,5/0,,5,,,Night currency
+2018-03-04,N948,KRAL,KRAL,,,,1.0,1.0,,,,,,,,,7,7/0,,7,,,"Steep turns, slow flight, stalls. Instructor: Dana Abernathy"
+2018-03-13,N948,KWVI,KRAL,,,,2.1,2.1,,,,2.1,,,,,1,1/0,,1,,,
+2018-03-14,N948,KRAL,KRAL,,,,1.0,,,,,,,,,1.0,4,4/0,,4,,Dana Mensah,Pattern work with CFI Priya Castellano
+2018-03-20,N948,KRAL,KRAL,,,,1.8,,,,,,,,,1.8,7,7/0,,7,,Dana Mensah,Night currency
+2018-03-20,N948,KRAL,KRAL,,,,1.0,1.0,,,,,,,,,7,7/0,,7,,,ILS and RNAV approaches
+2018-03-21,N948,KRAL,KRAL,,,,1.7,1.7,,1.3,,,,,,,2,2/3,3,5,,,"Ground reference maneuvers, Rafael Voss"
+2018-03-22,N948,KSMO,KRAL,,,,2.5,,,,,2.5,,,,2.5,2,2/0,,2,,Amara Brennan,"Steep turns, slow flight, stalls. Instructor: Rafael Castellano"
+2018-03-23,N948,KRAL,KRAL,,,,1.2,,,,,,,,,1.2,5,5/0,,5,,Dana Mensah,Stage check w/ Tomás Lindqvist
+2018-03-27,N948,KSMF,KRAL,,,,1.6,1.6,,,,1.6,,,,,1,1/0,,1,,,Short and soft field landings
+2018-04-10,N948,KRAL,KRAL,,,,1.4,1.4,,,,,,,,,2,2/0,,2,,,"Hood work, VOR tracking"
+2018-04-16,N948,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,7,7/0,,7,,,Gusty crosswind
+2018-04-18,N948,KRAL,KAPA,,,,3.8,,,,,3.8,,0.8,,3.8,2,2/0,,2,2,Amara Brennan,Checkout with Priya Lindqvist before rental
+2018-04-20,N948,KRAL,KRAL,,,,1.2,1.2,,,,,0.7,,,,1,1/0,,1,1,,"Hood work, VOR tracking"
+2018-04-20,N948,KRAL,KRAL,,,,1.2,1.2,,,,,0.7,,,,1,1/0,,1,1,,"Hood work, VOR tracking"
+2018-04-24,N948,KWVI,KRAL,,,,3.6,3.6,,,,3.6,,,,,1,1/0,,1,,,
+2018-04-24,N948,KRAL,KSMF,,,,1.8,1.8,,1.6,,1.8,,,,,,0/2,2,2,,,
+2018-04-26,N948,KRAL,KMCC,,,,2.5,2.5,,,,2.5,,,,,2,2/0,,2,,,Engine out practice
+2018-05-06,N948,KRAL,KRAL,,,,1.2,1.2,,,,,,,,,1,1/0,,1,,,Stage check w/ Ingrid Lindqvist
+2018-05-07,N948,KRAL,KAPA,,,,1.7,,,,,1.7,,,,1.7,1,1/0,,1,,Amara Brennan,"Hood work, VOR tracking"
+2018-05-08,N948,KRAL,KRAL,,,,1.2,1.2,,0.6,,,,,,,,0/2,2,2,,,"Steep turns, slow flight, stalls. Instructor: Zoë Quintero"
+2018-05-19,N948,KRAL,KPSP,,,,1.6,,,,,1.6,,,,1.6,2,2/0,,2,,Amara Brennan,Flew with Hank Quintero as safety pilot
+2018-05-28,N948,KRAL,KWVI,,,,1.5,1.5,,,,1.5,,,,,2,2/0,,2,,,"Hood work, VOR tracking"
+2018-06-03,N948,KMCC,KRAL,,,,3.8,3.8,,,,3.8,,,,,2,2/0,,2,,,Engine out practice
+2018-06-04,N948,KRAL,KRAL,,,,1.0,,,,,,,1.0,,1.0,2,2/0,,2,1,Amara Brennan,ILS and RNAV approaches
+2018-06-04,N948,KRAL,KRAL,,,,1.0,,,,,,,1.0,,1.0,2,2/0,,2,1,Amara Brennan,ILS and RNAV approaches

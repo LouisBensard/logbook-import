@@ -1,151 +1,227 @@
-date;tail;type;Fuel Added (gal);dep;arr;total;pic;dual_rcvd;solo;xc;night;Instructor;imc;hood;ldg_day;ldg_night;apps;notes
-18.05.2014;N904U;C152;;KPRB;KSLC;2.8;0.0;2.8;0.0;2.8;0.0;Zoë Quintero;0.0;0.5;1;0;0;Discovery flight with Olga Castellano
-28.05.2014;N904U;C152;12;KSLC;KSLC;1.9;0.0;1.9;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;4;0;0;Hood work, VOR tracking
-05.06.2014;N904U;C152;12;KSLC;KSLC;1.8;0.0;1.8;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;2;0;0;Flew with Jules Brennan as safety pilot
-07.06.2014;N904U;C152;;KSLC;KSLC;1.3;0.0;1.3;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;8;0;0;ILS and RNAV approaches
-07.06.2014;N904U;C152;18.5;KSLC;KSLC;0.9;0.0;0.9;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;3;0;0;
-09.06.2014;N904U;C152;12;KLGB;KSLC;3.1;0.0;3.1;0.0;3.1;0.0;Dana Abernathy;0.0;0.0;1;0;0;Flew with Bjorn Mensah as safety pilot
-11.06.2014;N904U;C152;18.5;KSLC;KSLC;1.5;0.0;1.5;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;8;0;0;Steep turns, slow flight, stalls. Instructor: Lucía Raman
-11.06.2014;N904U;C152;;KSLC;KPRB;2.4;0.0;2.4;0.0;2.4;0.0;Dana Abernathy;0.0;0.0;2;0;0;ILS and RNAV approaches
-11.06.2014;N904U;C152;18.5;KSLC;KSLC;1.5;0.0;1.5;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;8;0;0;Steep turns, slow flight, stalls. Instructor: Lucía Raman
-13.06.2014;N904U;C152;18.5;KSLC;KSLC;1.8;0.0;1.8;0.0;0.0;0.0;Dana Abernathy;0.0;0.3;2;0;0;
-11.06.2014;N904U;C152;;KSLC;KPRB;2.4;0.0;2.4;0.0;2.4;0.0;Dana Abernathy;0.0;0.0;2;0;0;ILS and RNAV approaches
-16.06.2014;N904U;C152;20;KSLC;KSLC;1.0;0.0;1.0;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;1;0;0;Steep turns, slow flight, stalls. Instructor: Jules Quintero
-23.06.2014;N904U;C152;;KSLC;KSLC;1.1;0.0;1.1;0.0;0.0;0.0;Zoë Quintero;0.0;0.6;1;0;0;Hood work, VOR tracking
-27.06.2014;N904U;C152;;KSLC;KSLC;1.8;0.0;1.8;0.0;0.0;0.0;Zoë Quintero;0.0;1.2;4;0;0;Steep turns, slow flight, stalls. Instructor: Olga Brennan
-27.06.2014;N904U;C152;;KSLC;KSLC;0.8;0.0;0.8;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;5;0;0;Hood work, VOR tracking
-28.06.2014;N904U;C152;20;KSLC;KSLC;0.9;0.0;0.9;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;7;0;0;Steep turns, slow flight, stalls. Instructor: Theo Brennan
-02.07.2014;N904U;C152;;KSLC;KSLC;1.6;0.0;1.6;0.0;0.0;0.0;Zoë Quintero;0.0;1.1;8;0;0;Practice area, smooth air
-03.07.2014;N904U;C152;20;KSLC;KLAX;2.7;0.0;2.7;0.0;2.7;0.0;Dana Abernathy;0.0;0.0;1;0;0;Stage check w/ Bjorn Quintero
-10.07.2014;N904U;C152;;KSLC;KSLC;1.2;0.0;1.2;0.0;0.0;0.0;Dana Abernathy;0.0;0.6;1;0;0;Short and soft field landings
-11.07.2014;N904U;C152;12;KTOA;KSLC;3.4;0.0;3.4;0.0;3.4;0.0;Dana Abernathy;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Hank Brennan
-11.07.2014;N904U;C152;20;KSLC;KSLC;1.4;0.0;1.4;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;6;0;0;Practice area, smooth air
-14.07.2014;N904U;C152;18.5;KSLC;KSLC;1.8;0.0;1.8;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;4;0;0;Flew with Mei Lindqvist as safety pilot
-14.07.2014;N904U;C152;;KSLC;KSLC;1.7;0.0;1.7;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;6;0;0;Stage check w/ Zoë Mensah
-15.07.2014;N904U;C152;20;KSLC;KPRB;3.2;0.0;3.2;0.0;3.2;0.0;Zoë Quintero;0.0;0.2;1;0;0;
-17.07.2014;N904U;C152;18.5;KSLC;KSLC;1.7;0.0;1.7;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;7;0;0;
-20.07.2014;N904U;C152;20;KSLC;KSLC;0.9;0.0;0.9;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;1;0;0;Short and soft field landings
-20.07.2014;N904U;C152;;KSLC;KSLC;1.0;0.0;1.0;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;2;0;0;Checkout with Priya Pruitt before rental
-21.07.2014;N904U;C152;;KSLC;KSLC;0.9;0.0;0.9;0.0;0.0;0.0;Zoë Quintero;0.0;0.7;2;0;0;Stage check w/ Bjorn Castellano
-21.07.2014;N904U;C152;;KSLC;KSLC;1.4;0.0;1.4;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;8;0;0;Checkout with Kofi Raman before rental
-21.07.2014;N904U;C152;18.5;KSLC;KSLC;0.7;0.0;0.7;0.0;0.0;0.0;Zoë Quintero;0.0;0.6;1;0;0;
-22.07.2014;N904U;C152;12;KSLC;KSLC;0.7;0.0;0.7;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;3;0;0;Hood work, VOR tracking
-24.07.2014;N904U;C152;20;KSLC;KSLC;1.4;0.0;1.4;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;2;0;0;Night currency
-24.07.2014;N904U;C152;;KSLC;KSLC;1.5;0.0;1.5;0.0;0.0;0.0;Dana Abernathy;0.0;1.0;4;0;0;Engine out practice
-01.08.2014;N904U;C152;;KSLC;KSLC;1.7;0.0;1.7;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;3;0;0;
-02.08.2014;N904U;C152;18.5;KSLC;KSLC;1.7;0.0;1.7;0.0;0.0;0.0;Dana Abernathy;0.0;0.3;2;0;0;Steep turns, slow flight, stalls. Instructor: Marcus Brennan
-03.08.2014;N904U;C152;18.5;KSLC;KLGB;2.3;0.0;2.3;0.0;2.3;0.0;Dana Abernathy;0.0;0.9;2;0;0;Flew with Zoë Abernathy as safety pilot
-03.08.2014;N904U;C152;18.5;KSLC;KSLC;0.7;0.0;0.7;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;2;0;0;Stage check w/ Hank Okafor
-05.08.2014;N904U;C152;;KSLC;KSLC;1.7;0.0;1.7;0.0;0.0;0.0;Zoë Quintero;0.0;0.9;6;0;0;Short and soft field landings
-03.08.2014;N904U;C152;;KSLC;KSLC;0.7;0.0;0.7;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;2;0;0;Stage check w/ Hank Okafor
-05.08.2014;N904U;C152;12;KSLC;KSLC;1.5;0.0;1.5;0.0;0.0;0.0;Zoë Quintero;0.0;1.0;5;0;0;Hood work, VOR tracking
-09.08.2014;N904U;C152;;KSLC;KSLC;1.0;0.0;1.0;0.0;0.0;0.0;Dana Abernathy;0.0;1.0;6;0;0;Flew with Amara Voss as safety pilot
-10.08.2014;N904U;C152;;KSLC;KSLC;0.8;0.0;0.8;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;8;0;0;Engine out practice
-10.08.2014;N904U;C152;18.5;KSLC;KSLC;0.7;0.0;0.7;0.0;0.0;0.5;Zoë Quintero;0.0;0.0;3;2;0;Night currency
-11.08.2014;N904U;C152;20;KSLC;KSLC;0.9;0.0;0.9;0.0;0.0;0.5;Zoë Quintero;0.0;0.0;0;1;0;Steep turns, slow flight, stalls. Instructor: Kofi Quintero
-13.08.2014;N904U;C152;12;KCRQ;KSLC;1.7;0.0;1.7;0.0;1.7;0.0;Dana Abernathy;0.0;0.0;1;0;0;Night currency
-14.08.2014;N904U;C152;20;KPRB;KSLC;3.4;0.0;3.4;0.0;3.4;0.0;Dana Abernathy;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Dana Abernathy
-16.08.2014;N904U;C152;;KSLC;KSLC;1.8;0.0;1.8;0.0;0.0;0.0;Zoë Quintero;0.0;0.3;1;0;0;
-18.08.2014;N904U;C152;20;KSLC;KSLC;1.9;0.0;1.9;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;5;0;0;Gusty crosswind
-18.08.2014;N904U;C152;20;KSLC;KSLC;0.7;0.0;0.7;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;4;0;0;ILS and RNAV approaches
-19.08.2014;N904U;C152;;KSLC;KSLC;1.9;0.0;1.9;0.0;0.0;0.0;Dana Abernathy;0.0;0.4;1;0;0;Engine out practice
-19.08.2014;N904U;C152;18.5;KSDL;KSLC;2.4;0.0;2.4;0.0;2.4;0.0;Dana Abernathy;0.0;1.1;2;0;0;Practice area, smooth air
-19.08.2014;N904U;C152;;KSLC;KSLC;1.7;0.0;1.7;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;3;0;0;Hood work, VOR tracking
-19.08.2014;N904U;C152;12;KSLC;KSLC;1.1;0.0;1.1;0.0;0.0;0.0;Zoë Quintero;0.0;0.9;6;0;0;Gusty crosswind
-23.08.2014;N904U;C152;20;KLGB;KSLC;2.2;2.2;0.0;2.2;2.2;0.0;;0.0;0.0;2;0;0;Stage check w/ Olga Abernathy
-25.08.2014;N904U;C152;20;KSLC;KSLC;1.3;0.0;1.3;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;2;0;0;Stage check w/ Bjorn Delacroix
-26.08.2014;N904U;C152;;KSLC;KPRB;3.2;3.2;0.0;3.2;3.2;0.0;;0.0;0.0;2;0;0;Ground reference maneuvers, Hank Brennan
-26.08.2014;N904U;C152;;KSLC;KPRB;3.2;3.2;0.0;3.2;3.2;0.0;;0.0;0.0;2;0;0;Ground reference maneuvers, Hank Brennan
-31.08.2014;N904U;C152;18.5;KSLC;KSLC;1.5;0.0;1.5;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;2;0;0;
-06.09.2014;N904U;C152;12;KSLC;KSLC;0.6;0.6;0.0;0.6;0.0;0.0;;0.0;0.0;2;0;0;Ground reference maneuvers, Tomás Whitfield
-10.09.2014;N904U;C152;12;KSLC;KSLC;1.3;1.3;0.0;1.3;0.0;0.0;;0.0;0.0;6;0;0;
-12.09.2014;N904U;C152;20;KSLC;KSLC;0.9;0.9;0.0;0.9;0.0;0.0;;0.0;0.0;1;0;0;
-22.09.2014;N904U;C152;20;KSLC;KLGB;2.3;2.3;0.0;2.3;2.3;0.0;;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Tomás Castellano
-22.09.2014;N904U;C152;20;KSLC;KDEN;1.7;0.0;1.7;0.0;1.7;1.7;Zoë Quintero;0.0;0.0;0;1;0;
-30.09.2014;N904U;C152;20;KSLC;KSDL;1.9;1.9;0.0;1.9;1.9;1.7;;0.0;0.0;1;1;0;
-30.09.2014;N904U;C152;;KSLC;KWVI;3.1;3.1;0.0;3.1;3.1;0.0;;0.0;0.0;1;0;0;Solo pattern work
-01.10.2014;N904U;C152;18.5;KDEN;KSLC;3.6;3.6;0.0;3.6;3.6;0.0;;0.0;0.0;2;0;0;Short and soft field landings
-30.09.2014;N904U;C152;18.5;KSLC;KWVI;3.1;3.1;0.0;3.1;3.1;0.0;;0.0;0.0;1;0;0;Solo pattern work
-01.10.2014;N904U;C152;12;KSLC;KPRB;1.4;0.0;1.4;0.0;1.4;0.0;Zoë Quintero;0.0;0.0;1;0;0;ILS and RNAV approaches
-02.10.2014;N904U;C152;;KCRQ;KSLC;2.8;0.0;2.8;0.0;2.8;0.0;Zoë Quintero;0.0;0.0;2;0;0;Checkout with Jules Raman before rental
-02.10.2014;N904U;C152;12;KSLC;KSLC;1.0;1.0;0.0;1.0;0.0;0.0;;0.0;0.0;8;0;0;Steep turns, slow flight, stalls. Instructor: Priya Lindqvist
-14.10.2014;N904U;C152;18.5;KSLC;KSDL;3.1;3.1;0.0;3.1;3.1;0.0;;0.0;0.0;2;0;0;Checkout with Ingrid Halvorsen before rental
-15.10.2014;N904U;C152;12;KSLC;KWVI;2.3;2.3;0.0;2.3;2.3;0.0;;0.0;0.0;2;0;0;Checkout with Zoë Whitfield before rental
-15.10.2014;N904U;C152;12;KSLC;KSLC;1.4;1.4;0.0;1.4;0.0;0.0;;0.0;0.0;8;0;0;Ground reference maneuvers, Olga Pruitt
-18.10.2014;N904U;C152;;KSLC;KSLC;0.6;0.6;0.0;0.6;0.0;0.0;;0.0;0.0;2;0;0;Engine out practice
-18.10.2014;N904U;C152;12;KSLC;KSLC;1.3;0.0;1.3;0.0;0.0;0.3;Zoë Quintero;0.0;0.0;0;3;0;ILS and RNAV approaches
-24.10.2014;N904U;C152;20;KWVI;KSLC;2.4;0.0;2.4;0.0;2.4;0.0;Zoë Quintero;0.0;0.6;1;0;0;Gusty crosswind
-26.10.2014;N904U;C152;18.5;KSLC;KSLC;1.4;1.4;0.0;1.4;0.0;0.0;;0.0;0.0;2;0;0;Practice area, smooth air
-27.10.2014;N904U;C152;12;KSLC;KWVI;2.1;2.1;0.0;2.1;2.1;0.0;;0.0;0.0;1;0;0;Flew with Marcus Halvorsen as safety pilot
-29.10.2014;N904U;C152;12;KSLC;KSLC;1.4;0.0;1.4;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;3;0;0;Engine out practice
-29.10.2014;N904U;C152;;KSLC;KSLC;1.5;1.5;0.0;1.5;0.0;0.0;;0.0;0.0;8;0;0;Short and soft field landings
-30.10.2014;N904U;C152;18.5;KSLC;KSLC;1.0;1.0;0.0;1.0;0.0;0.0;;0.0;0.0;7;0;0;Solo pattern work
-01.11.2014;N904U;C152;18.5;KSLC;KSLC;1.3;0.0;1.3;0.0;0.0;0.0;Dana Abernathy;0.0;0.0;2;0;0;Hood work, VOR tracking
-16.11.2014;N904U;C152;20;KSLC;KSLC;1.8;0.0;1.8;0.0;0.0;1.3;Dana Abernathy;0.0;0.0;7;1;0;Flew with Marcus Castellano as safety pilot
-16.11.2014;N904U;C152;20;KSLC;KSLC;0.7;0.0;0.7;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;1;0;0;Steep turns, slow flight, stalls. Instructor: Kofi Halvorsen
-17.11.2014;N904U;C152;12;KSLC;KLAX;1.9;1.9;0.0;1.9;1.9;0.0;;0.0;0.0;2;0;0;Stage check w/ Bjorn Okafor
-17.11.2014;N904U;C152;18.5;KCRQ;KSLC;1.8;1.8;0.0;1.8;1.8;0.0;;0.0;0.0;2;0;0;
-18.11.2014;N904U;C152;;KSLC;KTOA;2.9;2.9;0.0;2.9;2.9;0.0;;0.0;0.0;2;0;0;Engine out practice
-21.11.2014;N904U;C152;12;KSLC;KCRQ;1.9;0.0;1.9;0.0;1.9;0.0;Zoë Quintero;0.0;0.8;2;0;0;Ground reference maneuvers, Mei Castellano
-22.11.2014;N904U;C152;12;KSLC;KSLC;1.5;1.5;0.0;1.5;0.0;0.0;;0.0;0.0;6;0;0;Pattern work with CFI Hank Brennan
-26.11.2014;N904U;C152;;KSLC;KTOA;3.6;3.6;0.0;3.6;3.6;0.0;;0.0;0.0;1;0;0;Night currency
-30.11.2014;N904U;C152;20;KSLC;KSLC;1.4;1.4;0.0;1.4;0.0;0.0;;0.0;0.0;7;0;0;Engine out practice
-02.12.2014;N904U;C152;;KSLC;KSLC;0.9;0.0;0.9;0.0;0.0;0.0;Zoë Quintero;0.0;0.6;2;0;1;Stage check w/ Marcus Mensah
-03.12.2014;N904U;C152;;KSLC;KSLC;1.5;1.5;0.0;0.0;0.0;0.0;;0.0;0.0;5;0;0;Gusty crosswind
-04.12.2014;N904U;C152;18.5;KSLC;KLAX;2.1;2.1;0.0;0.0;2.1;1.0;;0.0;0.0;0;2;0;Night currency
-11.12.2014;N904U;C152;20;KCRQ;KSLC;1.7;1.7;0.0;0.0;1.7;0.5;;0.0;0.0;0;1;0;ILS and RNAV approaches
-12.12.2014;N904U;C152;20;KSLC;KPRB;2.8;2.8;0.0;0.0;2.8;0.0;;0.0;0.0;2;0;0;Night currency
-12.12.2014;N904U;C152;;KWVI;KSLC;3.5;0.0;3.5;0.0;3.5;0.0;Zoë Quintero;0.0;0.0;1;0;0;
-18.12.2014;N904U;C152;20;KSLC;KSLC;0.9;0.0;0.9;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;2;0;0;Checkout with Zoë Mensah before rental
-19.12.2014;N904U;C152;;KSLC;KWVI;2.3;2.3;0.0;0.0;2.3;0.0;;0.0;0.0;2;0;0;Practice area, smooth air
-19.12.2014;N904U;C152;12;KSLC;KWVI;2.3;2.3;0.0;0.0;2.3;0.0;;0.0;0.0;2;0;0;Practice area, smooth air
-22.12.2014;N904U;C152;20;KSLC;KSLC;0.9;0.9;0.0;0.0;0.0;0.0;;0.0;0.0;4;0;0;Practice area, smooth air
-23.12.2014;N904U;C152;12;KSLC;KSLC;1.0;1.0;0.0;0.0;0.0;0.5;;0.0;0.0;4;2;0;ILS and RNAV approaches
-25.12.2014;N904U;C152;12;KSLC;KPRB;1.2;1.2;0.0;0.0;1.2;0.0;;0.0;0.0;1;0;0;Hood work, VOR tracking
-31.12.2014;N904U;C152;;KSLC;KSLC;1.5;0.0;1.5;0.0;0.0;0.0;Dana Abernathy;0.0;0.9;1;0;2;ILS and RNAV approaches
-31.12.2014;N904U;C152;;KSLC;KSLC;0.8;0.8;0.0;0.0;0.0;0.0;;0.0;0.0;8;0;0;Flew with Jules Voss as safety pilot
-02.01.2015;N904U;C152;12;KSLC;KSLC;1.9;0.0;1.9;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;3;0;0;
-07.01.2015;N904U;C152;12;KSLC;KSLC;1.5;1.5;0.0;0.0;0.0;0.0;;0.0;0.0;3;0;0;Steep turns, slow flight, stalls. Instructor: Ingrid Halvorsen
-08.01.2015;N904U;C152;12;KSLC;KPRB;3.3;3.3;0.0;0.0;3.3;0.0;;0.0;0.0;2;0;0;
-14.01.2015;N904U;C152;;KSLC;KSLC;1.3;1.3;0.0;0.0;0.0;0.0;;0.0;0.0;5;0;0;
-18.01.2015;N904U;C152;18.5;KSLC;KSLC;1.6;1.6;0.0;0.0;0.0;0.0;;0.0;0.0;6;0;0;Ground reference maneuvers, Jules Raman
-24.01.2015;N904U;C152;;KCRQ;KSLC;3.2;3.2;0.0;0.0;3.2;0.0;;0.4;0.0;2;0;2;
-26.01.2015;N904U;C152;;KSDL;KSLC;3.5;3.5;0.0;0.0;3.5;0.0;;0.0;0.0;1;0;0;Gusty crosswind
-06.02.2015;N904U;C152;12;KTOA;KSLC;1.3;1.3;0.0;0.0;1.3;0.0;;0.0;0.0;2;0;0;Practice area, smooth air
-06.02.2015;N904U;C152;18.5;KSLC;KSLC;1.8;1.8;0.0;0.0;0.0;1.6;;0.0;0.0;2;2;0;Steep turns, slow flight, stalls. Instructor: Ingrid Okafor
-07.02.2015;N904U;C152;;KSLC;KSLC;0.6;0.6;0.0;0.0;0.0;0.0;;0.0;0.0;4;0;0;Engine out practice
-07.02.2015;N904U;C152;12;KSLC;KSDL;1.5;1.5;0.0;0.0;1.5;0.0;;0.0;0.0;2;0;0;Ground reference maneuvers, Lucía Voss
-07.02.2015;N904U;C152;20;KSLC;KLAX;3.2;3.2;0.0;0.0;3.2;3.2;;0.0;0.0;0;2;0;Gusty crosswind
-08.02.2015;N904U;C152;20;KSLC;KSLC;1.0;1.0;0.0;0.0;0.0;0.0;;0.0;0.0;4;0;0;Night currency
-09.02.2015;N904U;C152;;KSLC;KSLC;1.3;1.3;0.0;0.0;0.0;0.0;;0.0;0.0;6;0;0;Ground reference maneuvers, Ingrid Delacroix
-16.02.2015;N904U;C152;20;KSLC;KPRB;1.3;0.0;1.3;0.0;1.3;0.0;Zoë Quintero;0.0;0.0;2;0;0;Steep turns, slow flight, stalls. Instructor: Rafael Nakashima
-17.02.2015;N904U;C152;12;KPRB;KSLC;1.7;1.7;0.0;0.0;1.7;0.0;;0.0;0.0;2;0;0;Ground reference maneuvers, Lucía Pruitt
-20.02.2015;N904U;C152;20;KSLC;KSLC;1.7;1.7;0.0;0.0;0.0;0.0;;0.0;0.0;4;0;0;Pattern work with CFI Jules Voss
-20.02.2015;N904U;C152;12;KSLC;KLGB;3.4;3.4;0.0;0.0;3.4;0.0;;0.0;0.0;1;0;0;Stage check w/ Jules Lindqvist
-21.02.2015;N904U;C152;18.5;KSLC;KSLC;1.1;1.1;0.0;0.0;0.0;0.0;;0.3;0.0;1;0;2;Engine out practice
-23.02.2015;N904U;C152;20;KSLC;KLGB;2.0;2.0;0.0;0.0;2.0;1.8;;0.0;0.0;0;1;0;Pattern work with CFI Marcus Abernathy
-25.02.2015;N904U;C152;12;KSLC;KSLC;1.3;1.3;0.0;0.0;0.0;0.4;;0.0;0.0;2;2;0;Practice area, smooth air
-01.03.2015;N904U;C152;;KSLC;KSLC;0.8;0.8;0.0;0.0;0.0;0.0;;0.0;0.0;3;0;0;ILS and RNAV approaches
-04.03.2015;N904U;C152;12;KSLC;KSLC;1.0;1.0;0.0;0.0;0.0;0.0;;0.2;0.0;2;0;2;Gusty crosswind
-05.03.2015;N904U;C152;;KSLC;KPRB;3.6;3.6;0.0;0.0;3.6;0.0;;0.0;0.0;1;0;0;
-05.03.2015;N904U;C152;;KSLC;KSLC;1.8;1.8;0.0;0.0;0.0;0.0;;0.0;0.0;8;0;0;Pattern work with CFI Lucía Brennan
-05.03.2015;N904U;C152;;KSLC;KPRB;3.6;3.6;0.0;0.0;3.6;0.0;;0.0;0.0;1;0;0;
-06.03.2015;N904U;C152;18.5;KSLC;KSLC;1.3;1.3;0.0;0.0;0.0;0.9;;0.0;0.0;1;1;0;Gusty crosswind
-09.03.2015;N904U;C152;18.5;KSLC;KSLC;1.4;1.4;0.0;0.0;0.0;0.0;;0.0;0.0;8;0;0;Steep turns, slow flight, stalls. Instructor: Bjorn Abernathy
-10.03.2015;N904U;C152;18.5;KSLC;KLAX;1.3;0.0;1.3;0.0;1.3;1.0;Dana Abernathy;0.0;0.0;1;1;0;ILS and RNAV approaches
-14.03.2015;N904U;C152;;KSLC;KLGB;3.7;3.7;0.0;0.0;3.7;0.0;;0.0;0.0;1;0;0;Pattern work with CFI Dana Nakashima
-17.03.2015;N904U;C152;12;KSLC;KLAX;1.7;0.0;1.7;0.0;1.7;0.0;Dana Abernathy;0.0;0.9;1;0;2;Short and soft field landings
-18.03.2015;N904U;C152;;KSLC;KLGB;3.4;3.4;0.0;0.0;3.4;0.0;;0.0;0.0;2;0;0;Hood work, VOR tracking
-18.03.2015;N904U;C152;;KTOA;KSLC;3.6;0.0;3.6;0.0;3.6;0.0;Dana Abernathy;0.0;0.9;2;0;1;Steep turns, slow flight, stalls. Instructor: Rafael Voss
-25.03.2015;N904U;C152;20;KSLC;KSLC;1.9;1.9;0.0;0.0;0.0;0.0;;0.0;0.0;7;0;0;Gusty crosswind
-28.03.2015;N904U;C152;;KTOA;KSLC;3.3;3.3;0.0;0.0;3.3;0.0;;0.0;0.0;2;0;0;Short and soft field landings
-01.04.2015;N904U;C152;;KSLC;KSLC;1.2;1.2;0.0;0.0;0.0;0.0;;0.0;0.0;1;0;0;Short and soft field landings
-01.04.2015;N904U;C152;20;KWVI;KSLC;3.3;3.3;0.0;0.0;3.3;0.5;;0.0;0.0;1;1;0;Practice area, smooth air
-04.04.2015;N904U;C152;;KSLC;KPRB;3.3;3.3;0.0;0.0;3.3;0.0;;0.0;0.0;2;0;0;Practice area, smooth air
-07.04.2015;N904U;C152;;KSLC;KSLC;1.5;0.0;1.5;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;4;0;0;Engine out practice
-16.04.2015;N904U;C152;12;KSLC;KSLC;1.1;1.1;0.0;0.0;0.0;0.0;;0.0;0.0;3;0;0;Practice area, smooth air
-16.04.2015;N904U;C152;;KSLC;KSLC;1.7;1.7;0.0;0.0;0.0;0.0;;0.0;0.0;6;0;0;Steep turns, slow flight, stalls. Instructor: Rafael Brennan
-18.04.2015;N904U;C152;;KSLC;KSLC;1.5;1.5;0.0;0.0;0.0;0.0;;0.0;0.0;8;0;0;
-18.04.2015;N904U;C152;12;KSLC;KSLC;1.6;1.6;0.0;0.0;0.0;0.0;;0.0;0.0;6;0;0;Hood work, VOR tracking
-19.04.2015;N904U;C152;20;KSLC;KDEN;3.1;3.1;0.0;0.0;3.1;0.0;;0.0;0.0;2;0;0;Practice area, smooth air
-19.04.2015;N904U;C152;;KSLC;KSLC;1.1;0.0;1.1;0.0;0.0;0.0;Zoë Quintero;0.0;0.0;5;0;0;Gusty crosswind
+date;tail;type;dep;arr;total;pic (h);dual_rcvd;solo (h);xc;night;imc (h);hood (h);ldg_day;ldg_night;apps (#);notes
+04/15/2019;N1122W;PA28;KSDL;KSDL;1.18;0:00;1:18;0:00;0:00;0:00;0:00;0:00;6;0;0;Discovery flight with Jules Nakashima
+04/19/2019;N1122W;PA28;KSDL;KMOD;1:30;0:00;1:30;0:00;1:30;0:00;0:00;0:12;1;0;0;
+04/19/2019;N1122W;PA28;KSDL;KSDL;1:42;0:00;1:42;0:00;0:00;0:00;0:00;0:00;2;0;0;Engine out practice
+04/20/2019;N1122W;PA28;KSDL;KSDL;1:12;0:00;1:12;0:00;0:00;0:00;0:00;1:00;8;0;0;Checkout with Hank Okafor before rental
+04/23/2019;N1122W;PA28;KSDL;KSDL;1:54;0:00;1:54;0:00;0:00;0:00;0:00;0:00;2;0;0;Stage check w/ Amara Raman
+04/24/2019;N1122W;PA28;KSDL;KSDL;0:48;0:00;0:48;0:00;0:00;0:00;0:00;0:00;4;0;0;Gusty crosswind
+04/27/2019;N1122W;PA28;KSDL;KSDL;1:24;0:00;1:24;0:00;0:00;0:00;0:00;0:54;8;0;0;Flew with Hank Brennan as safety pilot
+04/30/2019;N1122W;PA28;KSDL;K5DL;1:12;0:00;1:12;0:00;0:00;0:00;0:00;0:00;4;0;0;Stage check w/ Olga Halvorsen
+05/01/2019;N1122W;PA28;KSDL;KSBP;3:42;0:00;3:42;0:00;3:42;0:00;0:00;0:00;2;0;0;
+05/01/2019;N1122W;PA28;KSDL;KSDL;1:24;0:00;1:24;0:00;0:00;0:00;0:00;0:00;5;0;0;ILS and RNAV approaches
+05/02/2019;N1122W;PA28;KSDL;K5DL;0:42;0:00;0:42;0:00;0:00;0:00;0:00;0:00;7;0;0;Checkout with Bjorn Abernathy before rental
+05/04/2019;N1122W;PA28;KSDL;KSDL;1:18;0:00;1:18;0:00;0:00;0:00;0:00;0:48;8;0;0;Short and soft field landings
+05/06/2019;N1122W;PA28;KSDL;KSDL;0:36;0:00;0:36;0:00;0:00;0:00;0:00;0:36;4;0;0;
+05/07/2019;N1122W;PA28;KSDL;KSDL;1:36;0:00;1:36;0:00;0:00;0:00;0:00;0:36;1;0;0;Practice area, smooth air
+05/10/2019;N1122W;PA28;KSDL;KSDL;1.48;0:00;1:48;0:00;0:00;0:00;0:00;0:42;3;0;0;
+05/11/2019;N1122W;PA28;KSDL;KSDL;1:42;0:00;1:42;0:00;0:00;0:00;0:00;0:00;5;0;0;Short and soft field landings
+05/15/2019;N1122W;PA28;KSDL;KSDL;1:24;0:00;1:24;0:00;0:00;0:00;0:00;0:00;1;0;0;Flew with Rafael Pruitt as safety pilot
+05/16/2019;N1122W;PA28;KSDL;KSDL;1:12;0:00;1:12;0:00;0:00;0:00;0:00;0:54;7;0;0;
+05/16/2019;N1122W;PA28;KSDL;KSDL;1:24;0:00;1.24;0:00;0:00;0:00;0:00;1:06;6;0;0;Ground reference maneuvers, Bjorn Whitfield
+05/16/2019;N1122W;PA28;KSDL;KSDL;0:54;0:00;0:54;0:00;0:00;0:00;0:00;0:00;6;0;0;Night currency
+05/19/2019;N1122W;PA28;KSDL;KVGT;1:18;0:00;1:18;0:00;1:18;0:00;0:00;0:00;2;0;0;
+05/22/2019;N1122W;PA28;KSDL;KSDL;1:06;0:00;1.06;0:00;0:00;0:00;0:00;0:54;8;0;0;Hood work, VOR tracking
+05/26/2019;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;0:00;2;0;0;Short and soft field landings
+06/04/2019;N1122W;PA28;KSDL;KSDL;1:24;0:00;1:24;0:00;0:00;0:00;0:00;1:00;1;0;0;Ground reference maneuvers, Marcus Halvorsen
+06/07/2019;N1122W;PA28;KSDL;KSDL;1:06;0:00;1:06;0:00;0:00;0:00;0:00;1:06;2;0;0;Engine out practice
+06/14/2019;N1122W;PA28;KSDL;KSDL;1:54;0:00;1:54;0:00;0:00;0:00;0:00;0:00;8;0;0;Practice area, smooth air
+06/15/2019;N1122W;PA28;KSDL;KCRQ;1:30;0:00;1:30;0:00;1:30;0:00;0:00;0:24;2;0;0;
+06/16/2019;N1122W;PA28;KSDL;KSDL;1:36;0:00;1:36;0:00;0:00;0:00;0:00;1:12;7;0;0;ILS and RNAV approaches
+06/27/2019;N1122W;PA28;KSDL;KCRQ;3:24;0:00;3:24;0:00;3:24;0:00;0:00;0:12;2;0;0;Ground reference maneuvers, Jules Pruitt
+07/01/2019;N1122W;PA28;KSDL;KSDL;1:42;0:00;1:42;0:00;0:00;0:00;0:00;0:30;5;0;0;
+07/06/2019;N1122W;PA28;KSDL;KSDL;1.36;0:00;1:36;0:00;0:00;0:00;0:00;0:00;5;0;0;Ground reference maneuvers, Jules Brennan
+07/11/2019;N1122W;PA28;KSDL;KSDL;1.42;0:00;1:42;0:00;0:00;0:00;0:00;0:42;4;0;0;ILS and RNAV approaches
+07/11/2019;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;0:00;6;0;0;Practice area, smooth air
+07/17/2019;N1122W;PA28;KSDL;KSDL;0:36;0:00;0:36;0:00;0:00;0:00;0:00;0:00;4;0;0;Checkout with Amara Pruitt before rental
+07/23/2019;N1122W;PA28;KSDL;KSDL;1:48;0:00;1:48;0:00;0:00;0:00;0:00;0:54;8;0;0;Gusty crosswind
+07/24/2019;N1122W;PA28;KSDL;KSDL;1:36;0:00;1:36;0:00;0:00;0:00;0:00;1:06;8;0;0;Engine out practice
+07/25/2019;N1122W;PA28;KSDL;KSAC;1:18;0:00;1:18;0:00;1:18;0:00;0:00;0:00;1;0;0;Stage check w/ Dana Okafor
+07/25/2019;N1122W;PA28;KSDL;KSDL;0.54;0:00;0:54;0:00;0:00;0:00;0:00;0:00;1;0;0;Pattern work with CFI Tomás Nakashima
+07/26/2019;N1122W;PA28;KSDL;KSDL;0:54;0:00;0:54;0:00;0:00;0:00;0:00;0:00;4;0;0;Checkout with Dana Voss before rental
+07/31/2019;N1122W;PA28;KSDL;KSDL;1:12;0:00;1:12;0:00;0:00;0:00;0:00;0:54;2;0;0;
+07/31/2019;N1122W;PA28;KSDL;KMOD;3:00;0:00;3:00;0:00;3.00;0:00;0:00;0:00;1;0;0;Steep turns, slow flight, stalls. Instructor: Kofi Lindqvist
+07/31/2019;N1122W;PA28;KSDL;KSDL;1:30;0:00;1:30;0:00;0:00;0:00;0:00;0:00;4;0;0;
+08/01/2019;N1122W;PA28;KSDL;KSDL;1:12;0:00;1:12;0:00;0:00;0:00;0:00;0:00;4;0;0;Pattern work with CFI Rafael Voss
+08/04/2019;N1122W;PA28;KSDL;KFFZ;3:36;0:00;3:36;0:00;3:36;0:00;0:00;0:24;1;0;0;Steep turns, slow flight, stalls. Instructor: Priya Voss
+08/04/2019;N1122W;PA28;KSDL;KSDL;1:06;0:00;1:06;0:00;0:00;0:00;0:00;0:00;3;0;0;Short and soft field landings
+08/13/2019;N1122W;PA28;KSDL;KSDL;1:06;0:00;1:06;0:00;0:00;0:00;0:00;1:06;4;0;0;
+08/13/2019;N1122W;PA28;KSDL;KSDL;1:12;0:00;1.12;0:00;0:00;0:00;0:00;0:00;3;0;0;Night currency
+08/15/2019;N1122W;PA28;KSDL;KSDL;1:48;0:00;1:48;0:00;0:00;0:00;0:00;0:00;5;0;0;Checkout with Rafael Abernathy before rental
+08/16/2019;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;0:00;6;0;0;Gusty crosswind
+08/25/2019;N1122W;PA28;KMOD;KSDL;1.30;0:00;1:30;0:00;1:30;0:00;0:00;0:00;2;0;0;Stage check w/ Marcus Halvorsen
+08/28/2019;N1122W;PA28;KSDL;KSDL;1:06;0:00;1:06;0:00;0:00;0:00;0:00;0:36;1;0;0;Steep turns, slow flight, stalls. Instructor: Ingrid Delacroix
+08/31/2019;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;1:00;8;0;0;
+08/31/2019;N1122W;PA28;KSDL;KSDL;0:42;0:00;0:42;0:00;0:00;0:00;0:00;0:00;6;0;0;Checkout with Hank Mensah before rental
+09/01/2019;N1122W;PA28;KSDL;KSDL;0:42;0:00;0.42;0:00;0:00;0:00;0:00;0:30;8;0;0;Short and soft field landings
+09/01/2019;N1122W;PA28;KM0D;KSDL;2:18;0:00;2:18;0:00;2:18;0:00;0:00;0:00;2;0;0;Flew with Priya Brennan as safety pilot
+09/04/2019;N1122W;PA28;KSDL;KSDL;1:30;0:00;1:30;0:00;0:00;0:00;0:00;1:00;8;0;0;
+09/07/2019;N1122W;PA28;KSDL;KSDL;0:54;0:00;0:54;0:00;0:00;0:00;0:00;0:00;4;0;0;Practice area, smooth air
+09/08/2019;N1122W;PA28;K5DL;KSBP;3:06;0:00;3:06;0:00;3:06;2:06;0:00;0:42;0;1;0;Pattern work with CFI Hank Mensah
+09/08/2019;N1122W;PA28;KSDL;KSDL;1:42;0:00;1:42;0:00;0:00;0:00;0:00;0:54;7;0;0;Stage check w/ Tomás Abernathy
+09/13/2019;N1122W;PA28;KSDL;KVGT;1:18;0:00;1:18;0:00;1:18;0:00;0:00;0:00;1;0;0;Steep turns, slow flight, stalls. Instructor: Ingrid Castellano
+09/17/2019;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;0.24;6;0;0;Steep turns, slow flight, stalls. Instructor: Lucía Lindqvist
+09/20/2019;N1122W;PA28;KSDL;KSDL;0:42;0:00;0.42;0:00;0:00;0:00;0:00;0:00;4;0;0;Hood work, VOR tracking
+09/22/2019;N1122W;PA28;KSDL;KCRQ;2.42;0:00;2:42;0:00;2.42;0:30;0:00;0:00;0;2;0;Flew with Tomás Okafor as safety pilot
+09/24/2019;N1122W;PA28;KSDL;KMOD;3:30;0:00;3:30;0:00;3:30;0:00;0:00;0:00;2;0;0;Flew with Amara Pruitt as safety pilot
+10/01/2019;N1122W;PA28;KSDL;KSDL;0:42;0:00;0:42;0:00;0:00;0:18;0:00;0:00;6;1;0;Engine out practice
+10/02/2019;N1122W;PA28;KSDL;KSDL;1:54;0:00;1:54;0:00;0:00;0:42;0:00;0:00;4;2;0;Stage check w/ Dana Delacroix
+10/02/2019;N1122W;PA28;KSDL;KSDL;0:48;0:00;0:48;0:00;0:00;0:24;0:00;0:00;1;3;0;Hood work, VOR tracking
+10/02/2019;N1122W;PA28;KSDL;KSDL;0:54;0:00;0:54;0:00;0:00;0.30;0:00;0:00;1;1;0;ILS and RNAV approaches
+10/05/2019;N1122W;PA28;KSDL;KSDL;1:06;0:00;1:06;0:00;0:00;0:00;0:00;0:00;6;0;0;Night currency
+10/08/2019;N1122W;PA28;KSDL;KSDL;0:42;0:00;0:42;0:00;0:00;0:00;0:00;0:00;7;0;0;Short and soft field landings
+10/08/2019;N1122W;PA28;KSDL;KSDL;1:36;0:00;1:36;0:00;0:00;0:00;0:00;0:42;4;0;0;Stage check w/ Priya Brennan
+10/12/2019;N1122W;PA28;KSDL;KSDL;1:42;0:00;1:42;0:00;0:00;0:00;0:00;0:00;4;0;0;Practice area, smooth air
+10/13/2019;N1122W;PA28;KSDL;KSDL;0:42;0:00;0:42;0:00;0:00;0:00;0:00;0:00;3;0;0;Engine out practice
+10/22/2019;N1122W;PA28;KSDL;KSDL;1:42;0:00;1.42;0:00;0:00;1:12;0:00;0:00;4;1;0;Hood work, VOR tracking
+10/25/2019;N1122W;PA28;KSDL;K5DL;1:30;0:00;1:30;0:00;0:00;0:00;0:00;0:00;4;0;0;Short and soft field landings
+10/29/2019;N1122W;PA28;KSDL;KSDL;0:48;0:00;0:48;0:00;0:00;0:30;0:00;0:00;1;1;0;Flew with Dana Voss as safety pilot
+10/29/2019;N1122W;PA28;K5DL;KSDL;0:42;0:00;0:42;0:00;0:00;0:00;0:00;0:00;7;0;0;
+10/30/2019;N1122W;PA28;KSDL;KSDL;0:54;0:00;0.54;0:00;0:00;0:54;0:00;0:00;0;1;0;Hood work, VOR tracking
+10/31/2019;N1122W;PA28;KSDL;KSDL;1.12;0:00;1:12;0:00;0:00;0:00;0:00;0:30;1;0;0;Checkout with Bjorn Okafor before rental
+11/01/2019;N1122W;PA28;KSDL;KVGT;2:36;2:36;0:00;2:36;2:36;1:30;0:00;0:00;0;1;0;Stage check w/ Hank Quintero
+11/05/2019;N1122W;PA28;KSDL;KVNY;3:18;3:18;0:00;3:18;3:18;2:54;0:00;0:00;0;1;0;Short and soft field landings
+11/08/2019;N1122W;PA28;KSDL;KSDL;1:06;1:06;0:00;1.06;0:00;0:00;0:00;0:00;8;0;0;
+11/12/2019;N1122W;PA28;KSDL;KSDL;1:18;0:00;1:18;0:00;0:00;0:54;0:00;0.36;2;1;0;Pattern work with CFI Hank Voss
+11/15/2019;N1122W;PA28;KSDL;KSDL;1:24;1:24;0:00;1:24;0:00;0:30;0:00;0:00;0;3;0;Pattern work with CFI Marcus Quintero
+11/20/2019;N1122W;PA28;KSDL;KLGB;1:54;1.54;0:00;1:54;1:54;0:00;0:00;0:00;2;0;0;Short and soft field landings
+11/20/2019;N1122W;PA28;KSDL;KMOD;3:00;3:00;0:00;3:00;3:00;0:00;0:00;0:00;2;0;0;Steep turns, slow flight, stalls. Instructor: Amara Castellano
+11/22/2019;N1122W;PA28;KSDL;KCRQ;3:30;3:30;0:00;3:30;3.30;2:36;0:00;0:00;0;2;0;Short and soft field landings
+11/24/2019;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;0:42;6;0;0;Engine out practice
+11/27/2019;N1122W;PA28;KSDL;KSDL;1:18;1.18;0:00;1:18;0:00;0:00;0:00;0:00;4;0;0;Solo pattern work
+11/28/2019;N1122W;PA28;KSAC;KSDL;3:00;3:00;0:00;3:00;3:00;0:00;0:00;0:00;1;0;0;ILS and RNAV approaches
+11/28/2019;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;1:00;0:00;0:00;0;2;0;Flew with Hank Whitfield as safety pilot
+12/05/2019;N1122W;PA28;KSDL;KSAC;2.54;2.54;0:00;2:54;2:54;0:00;0:00;0:00;1;0;0;Gusty crosswind
+12/08/2019;N1122W;PA28;KSDL;KMOD;3:42;3:42;0:00;3:42;3:42;0:00;0:00;0:00;2;0;0;Stage check w/ Tomás Raman
+12/08/2019;N1122W;PA28;KSDL;KSDL;1:30;1:30;0:00;1:30;0:00;0:00;0:00;0:00;7;0;0;ILS and RNAV approaches
+12/12/2019;N1122W;PA28;KSDL;KLGB;1:36;0:00;1:36;0:00;1:36;0:00;0:00;0:42;2;0;0;Gusty crosswind
+12/15/2019;N1122W;PA28;KSDL;K5DL;1:06;1:06;0:00;1.06;0:00;0:00;0:00;0:00;3;0;0;
+12/15/2019;N1122W;PA28;KSDL;KSDL;1:18;1:18;0:00;1:18;0:00;0:00;0:00;0:00;2;0;0;Solo pattern work
+12/16/2019;N1122W;PA28;KSDL;KLGB;3:24;3:24;0:00;3:24;3:24;0:00;0:00;0:00;1;0;0;Steep turns, slow flight, stalls. Instructor: Hank Okafor
+12/16/2019;N1122W;PA28;KSDL;KSDL;1:42;1:42;0:00;1:42;0:00;0:00;0:00;0:00;5;0;0;Short and soft field landings
+12/16/2019;N1122W;PA28;KSDL;KVGT;2:00;2:00;0:00;2.00;2.00;0:00;0:00;0:00;2;0;0;Steep turns, slow flight, stalls. Instructor: Kofi Mensah
+12/17/2019;N1122W;PA28;KSDL;K5DL;1:48;1:48;0:00;1:48;0:00;1:18;0:00;0:00;4;3;0;Steep turns, slow flight, stalls. Instructor: Lucía Raman
+12/20/2019;N1122W;PA28;KSDL;KSDL;1:06;0:00;1:06;0:00;0:00;0:00;0:00;0:00;8;0;0;
+12/24/2019;N1122W;PA28;KSDL;KSDL;1:18;1:18;0:00;1:18;0:00;0:00;0:00;0:00;3;0;0;
+12/24/2019;N1122W;PA28;KSDL;K5DL;1.42;0:00;1:42;0:00;0:00;0:48;0:00;0:00;0;3;0;
+12/30/2019;N1122W;PA28;KVGT;KSDL;2:30;2:30;0:00;2:30;2.30;0:00;0:00;0:00;1;0;0;Practice area, smooth air
+12/31/2019;N1122W;PA28;KSDL;KSDL;1:18;1:18;0:00;1:18;0:00;0:00;0:00;0:00;3;0;0;Checkout with Tomás Nakashima before rental
+01/07/2020;N1122W;PA28;KSDL;KVNY;1:36;1:36;0:00;1:36;1:36;0:00;0:00;0:00;2;0;0;Engine out practice
+01/08/2020;N1122W;PA28;KSDL;KSDL;1:48;1:48;0:00;1:48;0:00;0:00;0:00;0:00;6;0;0;Night currency
+01/08/2020;N1122W;PA28;KSDL;KSDL;1:54;1:54;0:00;1:54;0:00;0:00;0:00;0:00;2;0;0;Night currency
+01/09/2020;N1122W;PA28;KSDL;KVNY;3.12;3:12;0:00;3:12;3:12;0:00;0:00;0:00;1;0;0;Night currency
+01/15/2020;N1122W;PA28;KSDL;KSBP;2:30;2:30;0:00;2:30;2:30;0:00;0:00;0:00;2;0;0;Flew with Bjorn Castellano as safety pilot
+01/15/2020;N1122W;PA28;KSDL;KSDL;1:36;0:00;1:36;0:00;0:00;0:00;0:00;0:00;3;0;0;Checkout with Marcus Nakashima before rental
+01/17/2020;N1122W;PA28;K5DL;KLGB;2:54;2.54;0:00;2:54;2:54;0:00;0:00;0:00;1;0;0;Practice area, smooth air
+01/18/2020;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;0:00;6;0;0;Steep turns, slow flight, stalls. Instructor: Dana Abernathy
+01/20/2020;N1122W;PA28;KCRQ;KSDL;1:48;0:00;1:48;0:00;1:48;0:00;0:00;0:00;2;0;0;Stage check w/ Olga Abernathy
+02/02/2020;N1122W;PA28;KSDL;KSDL;1:54;1:54;0:00;1:54;0:00;0:00;0:00;0:00;4;0;0;Checkout with Dana Brennan before rental
+02/03/2020;N1122W;PA28;KSDL;KSDL;0:54;0:54;0:00;0:54;0:00;0:00;0:00;0:00;2;0;0;Hood work, VOR tracking
+02/06/2020;N1122W;PA28;KMOD;KSDL;3:12;0:00;3:12;0:00;3:12;0.30;0:00;0:00;1;1;0;
+02/06/2020;N1122W;PA28;KSBP;KSDL;2:24;2:24;0:00;2:24;2:24;0:00;0:00;0:00;2;0;0;Solo pattern work
+02/08/2020;N1122W;PA28;KSDL;KSDL;1:48;1.48;0:00;1:48;0:00;0.18;0:00;0:00;0;1;0;Pattern work with CFI Marcus Okafor
+02/14/2020;N1122W;PA28;KSDL;KSDL;1:30;1:30;0:00;1:30;0:00;0:00;0:00;0:00;2;0;0;Ground reference maneuvers, Dana Quintero
+02/16/2020;N1122W;PA28;K5DL;KSDL;1:24;0:00;1.24;0:00;0:00;0:00;0:00;0:00;3;0;0;Night currency
+02/17/2020;N1122W;PA28;KSDL;KSDL;1:06;0:00;1.06;0:00;0:00;0:00;0:00;0:48;1;0;0;
+02/17/2020;N1122W;PA28;KSDL;KFFZ;1:12;1:12;0:00;1:12;1:12;0:30;0:00;0:00;1;1;0;Pattern work with CFI Theo Voss
+02/18/2020;N1122W;PA28;KSDL;KSDL;1:00;1:00;0:00;1:00;0:00;0:00;0:00;0:00;6;0;0;
+02/20/2020;N1122W;PA28;KSDL;KSDL;0:42;0:42;0:00;0:42;0:00;0:00;0:00;0:00;8;0;0;Solo pattern work
+02/20/2020;N1122W;PA28;KSDL;KSAC;3:06;3:06;0:00;3:06;3.06;0:00;0:00;0:00;2;0;0;
+02/20/2020;N1122W;PA28;KSDL;KSDL;0:48;0:48;0:00;0:48;0:00;0:00;0:00;0:00;7;0;0;Engine out practice
+02/21/2020;N1122W;PA28;KSDL;KSDL;1:48;1:48;0:00;1:48;0:00;0:00;0:00;0:00;1;0;0;Stage check w/ Rafael Mensah
+02/27/2020;N1122W;PA28;KSDL;KSBP;2:30;0:00;2:30;0:00;2:30;0:00;0:00;0:30;1;0;0;Ground reference maneuvers, Kofi Halvorsen
+02/27/2020;N1122W;PA28;KSDL;KLGB;2:48;2:48;0:00;2:48;2:48;0:00;0:00;0:00;1;0;0;Solo pattern work
+02/28/2020;N1122W;PA28;KSDL;KSDL;1:36;1.36;0:00;1:36;0:00;0:00;0:00;0:00;5;0;0;Engine out practice
+02/28/2020;N1122W;PA28;KSDL;KCRQ;1:42;1:42;0:00;1:42;1:42;0:00;0:00;0:00;2;0;0;ILS and RNAV approaches
+02/29/2020;N1122W;PA28;K5DL;KSDL;0:36;0:00;0:36;0:00;0:00;0:00;0:00;0:36;3;0;0;Ground reference maneuvers, Olga Quintero
+03/02/2020;N1122W;PA28;KSDL;KSDL;1:24;1:24;0:00;1:24;0:00;0:00;0:00;0:00;4;0;0;Pattern work with CFI Hank Nakashima
+03/04/2020;N1122W;PA28;KSBP;KSDL;3:48;0:00;3:48;0:00;3.48;0:00;0:00;0:48;2;0;0;Night currency
+03/04/2020;N1122W;PA28;KSDL;KVNY;1:54;1:54;0:00;0:00;1:54;0:00;0:00;0:00;2;0;0;Pattern work with CFI Lucía Mensah
+03/06/2020;N1122W;PA28;KSDL;KFFZ;1:36;1:36;0:00;0:00;1:36;0:00;0:00;0:00;1;0;0;
+03/07/2020;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;0:00;7;0;0;
+03/07/2020;N1122W;PA28;KVGT;KSDL;2:12;0:00;2.12;0:00;2:12;0:00;0:00;0:00;1;0;0;Steep turns, slow flight, stalls. Instructor: Jules Okafor
+03/10/2020;N1122W;PA28;KSDL;KFFZ;2:42;2:42;0:00;0:00;2:42;0:00;0:00;0:00;2;0;0;Hood work, VOR tracking
+03/11/2020;N1122W;PA28;KVNY;KSDL;1:36;1:36;0:00;0:00;1.36;0:00;0:00;0:00;2;0;0;Stage check w/ Tomás Voss
+03/15/2020;N1122W;PA28;KSDL;KSDL;1:18;1:18;0:00;0:00;0:00;0:00;0:00;0:00;7;0;0;Pattern work with CFI Jules Whitfield
+03/15/2020;N1122W;PA28;KSDL;KFFZ;2:00;2:00;0:00;0:00;2:00;0:00;0:00;0:00;2;0;0;Stage check w/ Dana Brennan
+03/18/2020;N1122W;PA28;KSDL;KSDL;0.36;0:36;0:00;0:00;0:00;0:24;0:00;0:00;6;2;0;Ground reference maneuvers, Lucía Brennan
+03/20/2020;N1122W;PA28;KSDL;KCRQ;3:18;0:00;3:18;0:00;3.18;0:00;0:00;0:00;1;0;0;
+03/20/2020;N1122W;PA28;KSDL;KSDL;1:00;1:00;0:00;0:00;0:00;0:00;0:00;0:00;6;0;0;Engine out practice
+03/21/2020;N1122W;PA28;KSDL;KSDL;1:54;1:54;0:00;0:00;0:00;0:00;0:00;0:00;1;0;0;Stage check w/ Tomás Delacroix
+03/28/2020;N1122W;PA28;KLGB;K5DL;2:12;2:12;0:00;0:00;2:12;0:00;0:00;0:00;2;0;0;Practice area, smooth air
+03/31/2020;N1122W;PA28;KSDL;KFFZ;1.30;1:30;0:00;0:00;1:30;0:00;0:00;0:00;1;0;0;
+04/04/2020;N1122W;PA28;KSDL;KSAC;2:12;2.12;0:00;0:00;2:12;0:00;0:00;0:00;1;0;0;
+04/08/2020;N1122W;PA28;KSAC;KSDL;1:12;1:12;0:00;0:00;1:12;0:00;0:00;0:00;1;0;0;ILS and RNAV approaches
+04/10/2020;N1122W;PA28;KSDL;KVGT;3:18;3:18;0:00;0:00;3:18;0:00;0:00;0:00;2;0;0;Engine out practice
+04/10/2020;N1122W;PA28;K5DL;KSAC;3:24;0:00;3:24;0:00;3:24;3:12;0:00;0:00;0;1;0;Steep turns, slow flight, stalls. Instructor: Marcus Raman
+04/10/2020;N1122W;PA28;KSDL;KSDL;1:24;1:24;0:00;0:00;0:00;0:00;0:00;0:00;3;0;0;Hood work, VOR tracking
+04/10/2020;N1122W;PA28;KSDL;KSDL;1:30;1:30;0:00;0:00;0:00;0:00;0:00;0:00;3;0;0;Short and soft field landings
+04/15/2020;N1122W;PA28;KSDL;KSDL;1:06;0:00;1.06;0:00;0:00;0:42;0:00;0:00;3;2;0;Short and soft field landings
+04/18/2020;N1122W;PA28;KSDL;KSDL;0:54;0:00;0:54;0:00;0:00;0:00;0:00;0:00;3;0;0;Night currency
+04/25/2020;N1122W;PA28;KSDL;KVNY;3:06;3:06;0:00;0:00;3.06;0:00;0:18;0:00;1;0;1;Ground reference maneuvers, Kofi Castellano
+04/25/2020;N1122W;PA28;K5DL;KSDL;1:00;1:00;0:00;0:00;0:00;0:00;0:00;0:00;5;0;0;Gusty crosswind
+04/28/2020;N1122W;PA28;KSDL;KMOD;2:06;2:06;0:00;0:00;2:06;0:00;0:18;0:00;1;0;2;Flew with Mei Halvorsen as safety pilot
+04/29/2020;N1122W;PA28;KSDL;K5DL;1:48;1:48;0:00;0:00;0:00;0:00;0:00;0:00;2;0;0;Stage check w/ Jules Lindqvist
+04/30/2020;N1122W;PA28;KSDL;KSDL;1:42;0:00;1:42;0:00;0:00;0:00;0:00;0:00;5;0;0;
+05/01/2020;N1122W;PA28;KFFZ;KSDL;3:12;3:12;0:00;0:00;3:12;0:00;0:00;0:00;1;0;0;
+05/12/2020;N1122W;PA28;KSDL;KSDL;0:36;0:36;0:00;0:00;0:00;0:00;0:00;0:00;8;0;0;Hood work, VOR tracking
+05/15/2020;N1122W;PA28;KSDL;KVGT;2:12;2:12;0:00;0:00;2:12;0:24;0:00;0:00;0;2;0;Hood work, VOR tracking
+05/17/2020;N1122W;PA28;KSDL;KSDL;1:30;0:00;1:30;0:00;0:00;0:00;0:00;0:00;6;0;0;Night currency
+05/18/2020;N1122W;PA28;K5DL;KSDL;1:48;1.48;0:00;0:00;0:00;0:00;0:00;0:00;8;0;0;Engine out practice
+05/19/2020;N1122W;PA28;KSDL;KSDL;1:18;1:18;0:00;0:00;0:00;0:00;0:00;0:00;6;0;0;Ground reference maneuvers, Dana Quintero
+05/21/2020;N1122W;PA28;KSDL;KSDL;1:12;1:12;0:00;0:00;0:00;1.00;0:00;0:00;2;3;0;Pattern work with CFI Priya Raman
+05/22/2020;N1122W;PA28;KSDL;KSDL;1:30;1.30;0:00;0:00;0:00;0:00;0:36;0:00;2;0;1;
+05/23/2020;N1122W;PA28;KCRQ;KSDL;2:36;2:36;0:00;0:00;2:36;0:00;0:00;0:00;1;0;0;Night currency
+05/28/2020;N1122W;PA28;KSDL;KVNY;2:12;2:12;0:00;0:00;2:12;0:00;0:00;0:00;2;0;0;
+05/31/2020;N1122W;PA28;KSDL;KFFZ;3.36;3:36;0:00;0:00;3:36;0:00;0:00;0:00;1;0;0;
+05/31/2020;N1122W;PA28;KSBP;KSDL;1:42;1:42;0:00;0:00;1:42;0:00;0:00;0:00;1;0;0;Hood work, VOR tracking
+05/31/2020;N1122W;PA28;KSDL;KSDL;1:48;0:00;1:48;0:00;0:00;0:00;0:00;0:54;1;0;4;
+06/03/2020;N1122W;PA28;KSDL;KSDL;1:54;1:54;0:00;0:00;0:00;1:36;0:00;0:00;1;2;0;Flew with Zoë Lindqvist as safety pilot
+06/04/2020;N1122W;PA28;KSDL;KSDL;1:36;1:36;0:00;0:00;0:00;0:00;0:00;0:00;1;0;0;Hood work, VOR tracking
+06/10/2020;N1122W;PA28;KSDL;KSDL;1:12;1:12;0:00;0:00;0:00;0:00;0:00;0:00;4;0;0;
+06/12/2020;N1122W;PA28;KSDL;KSDL;0:48;0:48;0:00;0:00;0:00;0:00;0:00;0:00;3;0;0;
+06/13/2020;N1122W;PA28;K5DL;KSDL;1:30;0:00;1:30;0:00;0:00;0:00;0:00;0:00;7;0;0;Stage check w/ Marcus Mensah
+06/15/2020;N1122W;PA28;KVGT;KSDL;3:18;0:00;3:18;0:00;3.18;0:00;0:00;0:30;2;0;4;Steep turns, slow flight, stalls. Instructor: Tomás Mensah
+06/17/2020;N1122W;PA28;KSDL;KSDL;0:36;0:00;0:36;0:00;0:00;0:00;0:00;0:00;4;0;0;Flew with Zoë Nakashima as safety pilot
+06/18/2020;N1122W;PA28;KSDL;KSDL;0:42;0:42;0:00;0:00;0:00;0:00;0:00;0:00;7;0;0;Flew with Priya Lindqvist as safety pilot
+07/16/2020;N1122W;PA28;KLGB;KSDL;1:42;1:42;0:00;0:00;1.42;0:00;0:00;0:00;1;0;0;Practice area, smooth air
+07/24/2020;N1122W;PA28;KSDL;KSDL;1:00;1:00;0:00;0:00;0:00;0:00;0:00;0:00;7;0;0;Flew with Rafael Mensah as safety pilot
+08/02/2020;N1122W;PA28;KSDL;KSDL;1:12;0:00;1:12;0:00;0:00;0:00;0:00;0:36;2;0;2;Engine out practice
+08/05/2020;N1122W;PA28;KSDL;KMOD;1:12;1:12;0:00;0:00;1:12;0:42;0:00;0:00;0;2;0;Short and soft field landings
+08/07/2020;N1122W;PA28;KSDL;KSDL;0.54;0:54;0:00;0:00;0:00;0:00;0:30;0:00;1;0;2;Night currency
+08/08/2020;N1122W;PA28;KSDL;KSDL;1:42;1:42;0:00;0:00;0:00;0:00;0:00;0:00;8;0;0;Engine out practice
+08/13/2020;N1122W;PA28;KSDL;KSDL;1:42;1:42;0:00;0:00;0:00;0:00;0:00;0:00;4;0;0;Ground reference maneuvers, Theo Mensah
+08/14/2020;N1122W;PA28;KSDL;KVNY;2:54;0:00;2:54;0:00;2.54;1:18;0:00;0:00;1;1;0;
+08/17/2020;N1122W;PA28;KSDL;KSDL;0:42;0:42;0:00;0:00;0:00;0:00;0:00;0:00;4;0;0;Pattern work with CFI Marcus Abernathy
+08/25/2020;N1122W;PA28;KSDL;KSDL;1:06;1:06;0:00;0:00;0:00;0:00;0:00;0:00;7;0;0;
+08/31/2020;N1122W;PA28;KLGB;KSDL;3:36;0:00;3.36;0:00;3:36;0:00;0:00;0:00;1;0;0;Night currency
+09/01/2020;N1122W;PA28;KSDL;KFFZ;3:36;3:36;0:00;0:00;3:36;3:30;0:00;0:00;0;1;0;Engine out practice
+09/01/2020;N1122W;PA28;KSDL;KSDL;1:54;1:54;0:00;0:00;0:00;0:00;0:00;0:00;3;0;0;Steep turns, slow flight, stalls. Instructor: Rafael Halvorsen
+09/02/2020;N1122W;PA28;KSDL;KVNY;3.48;0:00;3:48;0:00;3:48;0:00;0:00;0:00;2;0;0;
+09/03/2020;N1122W;PA28;KSDL;KSDL;1:18;0:00;1:18;0:00;0:00;0:00;0:00;0:00;4;0;0;Pattern work with CFI Kofi Brennan
+09/04/2020;N1122W;PA28;KSDL;KSDL;0:42;0:00;0:42;0:00;0:00;0:00;0:00;0:00;8;0;0;Hood work, VOR tracking
+09/04/2020;N1122W;PA28;KSDL;KSDL;1:24;1:24;0:00;0:00;0:00;0:00;0:00;0:00;2;0;0;Engine out practice
+09/08/2020;N1122W;PA28;KVGT;KSDL;1:48;0:00;1:48;0:00;1:48;0:00;0:00;0:42;1;0;2;Practice area, smooth air
+09/08/2020;N1122W;PA28;KSDL;KMOD;3:24;3:24;0:00;0:00;3:24;0:00;0:00;0:00;1;0;0;Practice area, smooth air
+09/11/2020;N1122W;PA28;KSDL;KMOD;2:24;2:24;0:00;0:00;2:24;0:00;0:36;0:00;1;0;1;Practice area, smooth air
+09/12/2020;N1122W;PA28;KSDL;KSDL;1.48;1:48;0:00;0:00;0:00;0:00;0:00;0:00;6;0;0;Pattern work with CFI Dana Brennan
+09/14/2020;N1122W;PA28;KSDL;KSDL;0:42;0:42;0:00;0:00;0:00;0:00;0:00;0:00;7;0;0;Short and soft field landings
+09/16/2020;N1122W;PA28;KSDL;KSDL;1:06;0:00;1.06;0:00;0:00;0:00;0:00;0:00;5;0;0;Stage check w/ Jules Raman
+09/19/2020;N1122W;PA28;KSDL;KSDL;1:36;1:36;0:00;0:00;0:00;0:00;0:00;0:00;1;0;0;Short and soft field landings
+09/19/2020;N1122W;PA28;KSDL;KSBP;2:24;0:00;2:24;0:00;2:24;0:00;0:00;0:00;1;0;0;Night currency
+09/21/2020;N1122W;PA28;KSDL;KSDL;1:00;0:00;1:00;0:00;0:00;0:00;0:00;0:00;5;0;0;
+09/21/2020;N1122W;PA28;KSDL;KVNY;2:30;2:30;0:00;0:00;2:30;0:00;0:00;0:00;1;0;0;Flew with Ingrid Pruitt as safety pilot
+09/25/2020;N1122W;PA28;KMOD;KSDL;1:48;1:48;0:00;0:00;1:48;0:00;0:00;0:00;2;0;0;
+09/30/2020;N1122W;PA28;KSDL;K5DL;0:48;0:48;0:00;0:00;0:00;0:00;0:00;0:00;2;0;0;Practice area, smooth air
+10/02/2020;N1122W;PA28;KLGB;KSDL;3:30;0:00;3:30;0:00;3:30;0:00;0:00;0:00;1;0;0;Engine out practice
+10/02/2020;N1122W;PA28;KSDL;KSDL;1:24;1:24;0:00;0:00;0:00;0:00;0:00;0:00;8;0;0;Steep turns, slow flight, stalls. Instructor: Amara Okafor
+10/05/2020;N1122W;PA28;KSDL;KSDL;1:24;1:24;0:00;0:00;0:00;0:00;0:00;0:00;2;0;0;
+10/11/2020;N1122W;PA28;KSDL;KSDL;0:42;0:42;0:00;0:00;0:00;0:00;0:00;0:00;8;0;0;Engine out practice
+10/13/2020;N1122W;PA28;KVGT;KSDL;3:30;3:30;0:00;0:00;3:30;0:00;0:00;0:00;2;0;0;Engine out practice
+10/17/2020;N1122W;PA28;KVNY;K5DL;3:18;3:18;0:00;0:00;3:18;0:00;0:00;0:00;2;0;0;Ground reference maneuvers, Mei Voss
+10/18/2020;N1122W;PA28;KSDL;KLGB;3:24;0:00;3:24;0:00;3.24;1:42;0:00;0:00;0;1;0;Pattern work with CFI Marcus Voss
+10/22/2020;N1122W;PA28;KSDL;KFFZ;2:42;2:42;0:00;0:00;2.42;0:00;0:00;0:00;1;0;0;Flew with Hank Delacroix as safety pilot
+10/22/2020;N1122W;PA28;KSBP;KSDL;3:42;3:42;0:00;0:00;3:42;0:00;0:18;0:00;1;0;1;
+10/24/2020;N1122W;PA28;KSDL;KSDL;1:42;1:42;0:00;0:00;0:00;0:00;0:00;0:00;1;0;0;
+10/26/2020;N1122W;PA28;KSDL;KLGB;2.54;2:54;0:00;0:00;2:54;2:30;0:00;0:00;0;1;0;Flew with Kofi Okafor as safety pilot
+10/27/2020;N1122W;PA28;KSDL;KFFZ;1:30;1:30;0:00;0:00;1:30;1:30;0:00;0:00;0;1;0;Practice area, smooth air
+10/30/2020;N1122W;PA28;KSDL;KSDL;1:24;0:00;1:24;0:00;0:00;0:00;0:00;0:00;3;0;0;

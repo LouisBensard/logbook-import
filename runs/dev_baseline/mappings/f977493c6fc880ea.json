@@ -1,0 +1,393 @@
+{
+  "fingerprint": "f977493c6fc880ea",
+  "source": "handtyped",
+  "columns": [
+    "DATE",
+    "AIRCRAFT MAKE & MODEL",
+    "AIRCRAFT IDENT",
+    "FROM",
+    "TO",
+    "NR INST APP",
+    "REMARKS, PROCEDURES, MANEUVERS",
+    "LDG D/N",
+    "CROSS COUNTRY [hours]",
+    "NIGHT [hours]",
+    "ACTUAL INSTRUMENT [hours]",
+    "SIMULATED INSTRUMENT [hours]",
+    "DUAL RECEIVED [hours]",
+    "SOLO [hours]",
+    "PILOT IN COMMAND",
+    "TOTAL DURATION OF FLIGHT [hours]"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "DATE",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "AIRCRAFT MAKE & MODEL",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "tail_number",
+        "source_column": "AIRCRAFT IDENT",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "from_airport",
+        "source_column": "FROM",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "to_airport",
+        "source_column": "TO",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "total_time",
+        "source_column": "TOTAL DURATION OF FLIGHT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "pic",
+        "source_column": "PILOT IN COMMAND",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "dual_received",
+        "source_column": "DUAL RECEIVED [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "solo",
+        "source_column": "SOLO [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "cross_country",
+        "source_column": "CROSS COUNTRY [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "night",
+        "source_column": "NIGHT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "ACTUAL INSTRUMENT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "SIMULATED INSTRUMENT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "LDG D/N",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "day_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "night_landings",
+        "source_column": "LDG D/N",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "night_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "approaches",
+        "source_column": "NR INST APP",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "remarks",
+        "source_column": "REMARKS, PROCEDURES, MANEUVERS",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": []
+      }
+    ],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "auto",
+  "approved_at": "2026-10-11T14:22:50+00:00",
+  "files": [
+    "dev_07.csv"
+  ],
+  "answers": []
+}

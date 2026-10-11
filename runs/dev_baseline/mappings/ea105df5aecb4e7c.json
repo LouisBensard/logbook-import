@@ -1,0 +1,393 @@
+{
+  "fingerprint": "ea105df5aecb4e7c",
+  "source": "zululog",
+  "columns": [
+    "date",
+    "tail",
+    "type",
+    "dep",
+    "arr",
+    "total",
+    "pic",
+    "dual_rcvd",
+    "solo",
+    "xc",
+    "night",
+    "imc",
+    "hood",
+    "LDG D/N",
+    "apps",
+    "notes"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "type",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "tail_number",
+        "source_column": "tail",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "from_airport",
+        "source_column": "dep",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "to_airport",
+        "source_column": "arr",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "total_time",
+        "source_column": "total",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "pic",
+        "source_column": "pic",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "dual_received",
+        "source_column": "dual_rcvd",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "solo",
+        "source_column": "solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "cross_country",
+        "source_column": "xc",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "night",
+        "source_column": "night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "imc",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "hood",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "LDG D/N",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "day_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "night_landings",
+        "source_column": "LDG D/N",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "night_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "approaches",
+        "source_column": "apps",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      },
+      {
+        "field": "remarks",
+        "source_column": "notes",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": null,
+        "reason": "synonym match"
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": []
+      }
+    ],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "auto",
+  "approved_at": "2026-10-11T14:22:50+00:00",
+  "files": [
+    "dev_19.csv"
+  ],
+  "answers": []
+}

@@ -8,16 +8,17 @@
   ],
   "trap_details": {
     "extra_columns": [
-      "Fuel Added (gal)",
-      "Tach"
+      "Hobbs Out",
+      "Tach",
+      "Hobbs In"
     ],
-    "appended_cut": 45,
-    "appended_overlap": 2,
+    "appended_cut": 206,
+    "appended_overlap": 1,
     "second_date_format": "%Y-%m-%d",
-    "repeated_header": true
+    "repeated_header": false
   },
-  "n_flights": 105,
-  "rows_written": 109,
+  "n_flights": 369,
+  "rows_written": 371,
   "encoding": "utf-16",
   "delimiter": "\t",
   "date_format": "%m/%d/%Y",

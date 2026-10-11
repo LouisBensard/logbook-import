@@ -7,8 +7,8 @@
     "two_header_rows"
   ],
   "trap_details": {},
-  "n_flights": 378,
-  "rows_written": 389,
+  "n_flights": 83,
+  "rows_written": 93,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%Y-%m-%d",

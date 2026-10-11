@@ -1,19 +1,20 @@
 {
   "file": "test_09.csv",
   "split": "test",
-  "source": "garmin",
+  "source": "foreflight",
   "traps": [
-    "hhmm_hours",
     "landings_slash",
+    "duplicates",
     "units_in_header"
   ],
   "trap_details": {
-    "unit_suffix": " (h)"
+    "unit_suffix": " (h)",
+    "duplicates_added": 7
   },
-  "n_flights": 262,
-  "rows_written": 263,
+  "n_flights": 205,
+  "rows_written": 220,
   "encoding": "utf-8",
   "delimiter": ",",
-  "date_format": "%Y-%m-%d %H:%M",
+  "date_format": "%Y-%m-%d",
   "airport_style": "icao"
 }

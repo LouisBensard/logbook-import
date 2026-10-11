@@ -1,187 +1,131 @@
-Date,Tail Number,Model,Route,Approaches,Hold,Landings,FS Day Landings (#),FS Night Landings (#),X-Country,Night (hrs),Simulated Instrument,Ground Simulator,IMC (hrs),Dual Received (hrs),CFI (hrs),SIC (hrs),PIC (hrs),Solo (hrs),Total Flight Time (hrs),Comments
-4/3/2018,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:00,0:00,0:00,0:00,0:00,1:00,Discovery flight with Mei Delacroix
-4/9/2018,N82,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,1:36,0:00,0:00,0:00,0:00,1:36,Stage check w/ Jules Halvorsen
-4/11/2018,N64PR,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,0:00,0:00,0:00,1.36,0:00,0:00,0:00,0:00,1:36,
-4/17/2018,N82,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:12,0:00,0:00,0:00,0:00,1:12,"Practice area, smooth air"
-4/19/2018,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,1:00,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,Night currency
-4/28/2018,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,Stage check w/ Mei Delacroix
-4/29/2018,N64PR,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:00,0:00,0:00,1:48,0:00,0:00,0:00,0:00,1:48,"Hood work, VOR tracking"
-5/4/2018,N82,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,0:00,0:00,0:00,1.42,0:00,0:00,0:00,0:00,1:42,"Steep turns, slow flight, stalls. Instructor: Priya Nakashima"
-5/10/2018,N82,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:24,0:00,0:00,0:48,0:00,0:00,0:00,0:00,0:48,Checkout with Lucía Whitfield before rental
-5/17/2018,N64PR,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,1:18,0:00,0:00,0:00,0:00,1:18,Stage check w/ Kofi Castellano
-5/17/2018,N619,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:42,0:00,0:00,0:00,0:00,1:42,Engine out practice
-5/22/2018,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,
-5/22/2018,N619,BE36,KVNY KLVK,0,,2,2,0,1:30,0:00,0:00,0:00,0:00,1:30,0:00,0:00,0:00,0:00,1:30,Engine out practice
-5/29/2018,N64PR,BE36,KVNY KSAC,0,,1,1,0,1:30,0:00,1:12,0:00,0:00,1:30,0:00,0:00,0:00,0:00,1:30,Checkout with Mei Castellano before rental
-6/2/2018,N619,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,0:36,0:00,0:00,0:00,0:00,0:36,"Practice area, smooth air"
-6/3/2018,N64PR,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,0:42,0:00,0:00,1:48,0:00,0:00,0:00,0:00,1:48,Stage check w/ Priya Castellano
-6/6/2018,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,1:48,0:00,0:00,0:00,0:00,1:48,Checkout with Olga Whitfield before rental
-6/11/2018,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,1:12,0:00,0:00,0:00,0:00,1:12,"Ground reference maneuvers, Tomás Pruitt"
-6/12/2018,N82,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,1:30,0:00,0:00,0:00,0:00,1:30,Stage check w/ Tomás Whitfield
-6/12/2018,N619,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,1.24,0:00,0:00,0:00,0:00,1.24,
-6/13/2018,N82,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,0:00,0:00,0:00,0:54,0:00,0:00,0:00,0:00,0:54,"Ground reference maneuvers, Zoë Whitfield"
-6/20/2018,N619,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,1:06,0:00,0:00,0:00,0:00,1.06,"Practice area, smooth air"
-6/24/2018,N82,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:54,0:00,0:00,0:00,0:00,0:54,Pattern work with CFI Dana Pruitt
-6/27/2018,N64PR,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:54,0:00,0:00,0:00,0:00,0.54,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor"
-6/28/2018,N619,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,1:12,0:00,0:00,1:36,0:00,0:00,0:00,0:00,1:36,"Practice area, smooth air"
-6/29/2018,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,Night currency
-7/5/2018,N82,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:42,0:00,0:00,0:42,0:00,0:00,0:00,0:00,0:42,
-7/7/2018,N82,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1.24,0:00,0:00,0:00,0:00,1:24,"Ground reference maneuvers, Rafael Pruitt"
-7/11/2018,N82,BE36,KVNY KLVK,0,,1,1,0,3:00,0:00,0:12,0:00,0:00,3:00,0:00,0:00,0:00,0:00,3:00,"Steep turns, slow flight, stalls. Instructor: Rafael Quintero"
-7/12/2018,N82,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:12,0:00,0:00,0:00,0:00,1:12,
-7/14/2018,N619,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,Flew with Ingrid Halvorsen as safety pilot
-7/15/2018,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1.24,
-7/19/2018,N82,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,1:30,0:00,0:00,0:00,0:00,1:30,Checkout with Bjorn Delacroix before rental
-7/29/2018,N82,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,1:18,0:00,0:00,0:00,0:00,1:18,ILS and RNAV approaches
-8/3/2018,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,0:54,0:00,0:00,0:00,0:00,0:54,Engine out practice
-8/9/2018,N619,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:12,0:00,0:00,0:54,0:00,0:00,0:00,0:00,0:54,Stage check w/ Marcus Abernathy
-8/10/2018,N619,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:00,0:00,0:00,1:30,0:00,0:00,0:00,0:00,1:30,"Steep turns, slow flight, stalls. Instructor: Zoë Voss"
-8/11/2018,N64PR,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:00,0:00,0:00,1:36,0:00,0:00,0:00,0:00,1:36,Flew with Theo Mensah as safety pilot
-8/11/2018,N64PR,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:54,0:00,0:00,0:00,0:00,0.54,Stage check w/ Rafael Nakashima
-8/13/2018,N64PR,BE36,KVNY KCRQ,0,,1,1,0,1:48,0:00,0:00,0:00,0:00,1.48,0:00,0:00,0:00,0:00,1:48,Short and soft field landings
-8/14/2018,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,0:36,0:00,0:00,0:00,0:00,0:36,"Hood work, VOR tracking"
-8/16/2018,N82,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,ILS and RNAV approaches
-8/16/2018,N619,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:48,0:00,0:00,1:30,0:00,0:00,0:00,0:00,1:30,
-8/18/2018,N64PR,BE36,KFAT KVNY,0,,2,2,0,3:48,0:00,0:00,0:00,0:00,3:48,0:00,0:00,0:00,0:00,3:48,
-8/19/2018,N64PR,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,Night currency
-8/20/2018,N619,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,1:48,0:00,0:00,0:00,0:00,1:48,Checkout with Marcus Quintero before rental
-8/22/2018,N64PR,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,1:12,0:00,0:00,0:00,0:00,1:12,Checkout with Amara Abernathy before rental
-8/24/2018,N619,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,1:48,0:00,0:00,0:00,0:00,1:48,
-9/1/2018,N619,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:42,0:00,0:00,0:00,0:00,0:42,
-9/7/2018,N82,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:24,0:00,0:00,0:48,0:00,0:00,0:00,0:00,0:48,Engine out practice
-9/8/2018,N82,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,0:48,0:00,0:00,0:00,0:00,0:48,Stage check w/ Amara Halvorsen
-9/11/2018,N82,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:18,0:00,0:00,1:36,0:00,0:00,0:00,0:00,1:36,"Hood work, VOR tracking"
-9/19/2018,N64PR,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,1:36,0:00,0:00,0:00,0:00,1:36,"Practice area, smooth air"
-9/22/2018,N619,BE36,KVNY KLVK,0,,1,1,0,2:24,0:00,0:00,0:00,0:00,2.24,0:00,0:00,0:00,0:00,2:24,Stage check w/ Marcus Okafor
-9/22/2018,N82,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:06,0:00,0:00,0:00,0:00,1:06,"Ground reference maneuvers, Kofi Pruitt"
-9/25/2018,N64PR,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,1:00,0:00,0:00,1:06,0:00,0:00,0:00,0:00,1:06,Engine out practice
-9/26/2018,N619,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:48,0:00,0:00,1:12,0:00,0:00,0:00,0:00,1:12,Engine out practice
-9/28/2018,N64PR,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,1:48,0:00,0:00,0:00,0:00,1:48,Stage check w/ Amara Whitfield
-10/7/2018,N619,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,1:06,0:00,0:00,0:00,0:00,1:06,
-10/15/2018,N82,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:36,0:00,0:00,0:00,0:00,0:36,Night currency
-10/18/2018,N64PR,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:24,0:00,0:00,1:18,0:00,0:00,0:00,0:00,1:18,
-10/19/2018,N619,BE36,KCMA KVNY,0,,2,2,0,2:06,0:00,0:00,0:00,0:00,2:06,0:00,0:00,0:00,0:00,2:06,
-10/19/2018,N64PR,BE36,KVNY KVNY,0,,5,3,2,0:00,0:24,0:00,0:00,0:00,0:48,0:00,0:00,0:00,0:00,0:48,"Ground reference maneuvers, Lucía Okafor"
-10/20/2018,N619,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,1:00,0:00,0:00,0:00,0:00,1:00,Stage check w/ Dana Pruitt
-10/23/2018,N619,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:42,0:00,0:00,0:42,0:00,0:00,0:00,0:00,0:42,
-10/28/2018,N619,BE36,KCMA KVNY,0,,1,1,0,3:30,0:00,0:00,0:00,0:00,0:00,0:00,0:00,3.30,3:30,3:30,Flew with Olga Delacroix as safety pilot
-10/29/2018,N82,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:48,1:48,1:48,"Practice area, smooth air"
-11/1/2018,N82,BE36,KPAE KVNY,0,,1,1,0,2:18,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:18,2:18,2.18,"Ground reference maneuvers, Rafael Abernathy"
-11/3/2018,N64PR,BE36,KVNY KVNY,0,,3,2,1,0:00,0:24,0:42,0:00,0:00,0:42,0:00,0:00,0:00,0:00,0:42,"Steep turns, slow flight, stalls. Instructor: Olga Castellano"
-11/3/2018,N82,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:30,1:30,1:30,
-11/11/2018,N82,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:00,1:00,1:00,Checkout with Zoë Mensah before rental
-11/17/2018,N82,BE36,KSAC KVNY,0,,2,2,0,1:24,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1.24,1:24,1.24,Flew with Olga Pruitt as safety pilot
-11/20/2018,N619,BE36,KLVK KVNY,0,,1,0,1,2:30,1:48,0:00,0:00,0:00,0:00,0:00,0:00,2:30,2:30,2:30,"Steep turns, slow flight, stalls. Instructor: Lucía Nakashima"
-12/6/2018,N619,BE36,KVNY KCRQ,0,,2,2,0,2:06,0:00,0:00,0:00,0:00,2:06,0:00,0:00,0:00,0:00,2:06,
-12/7/2018,N619,BE36,KVNY KCMA,0,,1,1,0,2:54,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:54,2:54,2:54,"Steep turns, slow flight, stalls. Instructor: Olga Delacroix"
-12/9/2018,N64PR,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:24,1:24,1.24,Pattern work with CFI Rafael Whitfield
-12/9/2018,N64PR,BE36,KVNY KVNY,0,,2,0,2,0:00,1.18,0:00,0:00,0:00,0:00,0:00,0:00,1:30,1:30,1:30,"Practice area, smooth air"
-12/9/2018,N64PR,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:00,1:00,1:00,Solo pattern work
-12/10/2018,N64PR,BE36,KVNY KFAT,0,,2,2,0,1:42,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:42,1:42,1:42,
-12/11/2018,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:30,1:30,1:30,"Hood work, VOR tracking"
-12/13/2018,N619,BE36,KRAL KVNY,0,,1,1,0,3:42,0:00,0:00,0:00,0:00,3.42,0:00,0:00,0:00,0:00,3:42,
-12/15/2018,N64PR,BE36,KVNY KVNY,0,,5,2,3,0:00,0:24,0:42,0:00,0:00,1:06,0:00,0:00,0:00,0:00,1.06,
-12/15/2018,N619,BE36,KVNY KSAC,0,,2,2,0,2:48,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:48,2:48,2:48,Night currency
-12/19/2018,N64PR,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0.42,0:42,0:42,Solo pattern work
-12/22/2018,N619,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,1:30,0:00,0:00,0:00,0:00,1:30,"Steep turns, slow flight, stalls. Instructor: Hank Abernathy"
-12/23/2018,N82,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:48,1:48,1:48,
-12/25/2018,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:48,0:00,0:00,1:42,0:00,0:00,0:00,0:00,1:42,"Ground reference maneuvers, Lucía Halvorsen"
-12/27/2018,N82,BE36,KVNY KSAC,0,,1,1,0,3:06,0:00,0:00,0:00,0:00,0:00,0:00,0:00,3:06,3:06,3:06,Short and soft field landings
-12/30/2018,N82,BE36,KPAE KVNY,0,,1,1,0,1:24,0:00,0:24,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,Stage check w/ Priya Halvorsen
-1/2/2019,N64PR,BE36,KVNY KSBP,0,,1,1,0,2:06,0:00,0:24,0:00,0:00,2:06,0:00,0:00,0:00,0:00,2:06,Engine out practice
-1/2/2019,N82,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:18,1.18,1:18,Flew with Hank Abernathy as safety pilot
-1/3/2019,N619,BE36,KFAT KVNY,0,,1,1,0,3:30,0:00,0:00,0:00,0:00,0:00,0:00,0:00,3:30,3:30,3:30,Pattern work with CFI Olga Nakashima
-1/8/2019,N82,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:00,1:00,1.00,Solo pattern work
-1/10/2019,N619,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,0:00,0:00,0:00,1:30,0:00,0:00,0:00,0:00,1:30,Flew with Kofi Voss as safety pilot
-1/12/2019,N619,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:24,1:24,1:24,Engine out practice
-1/16/2019,N82,BE36,KVNY KRAL,0,,2,2,0,1:30,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:30,1.30,1:30,Pattern work with CFI Mei Halvorsen
-1/18/2019,N82,BE36,KVNY KCRQ,0,,2,2,0,3:30,0:00,0:00,0:00,0:00,0:00,0:00,0:00,3:30,3:30,3:30,Engine out practice
-1/26/2019,N82,BE36,KLVK KVNY,0,,2,2,0,2:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:00,2:00,2:00,"Hood work, VOR tracking"
-2/1/2019,N82,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1.06,1:06,1:06,"Steep turns, slow flight, stalls. Instructor: Amara Delacroix"
-2/5/2019,N64PR,BE36,KVNY KSAC,0,,2,2,0,2:18,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:18,2:18,2:18,
-2/5/2019,N82,BE36,KVNY KCMA,0,,2,2,0,2:36,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:36,2:36,2:36,ILS and RNAV approaches
-2/7/2019,N82,BE36,KVNY KSBP,0,,2,2,0,2:48,0:00,0:00,0:00,0:00,2.48,0:00,0:00,0:00,0:00,2:48,ILS and RNAV approaches
-2/13/2019,N64PR,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:12,1:12,1:12,Stage check w/ Priya Mensah
-2/25/2019,N619,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:48,0:48,0:48,ILS and RNAV approaches
-3/3/2019,N82,BE36,KVNY KRAL,0,,2,2,0,1:42,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:42,1:42,1.42,
-3/4/2019,N82,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,0:54,0:00,0:00,0:00,0:00,0:54,Stage check w/ Tomás Whitfield
-3/8/2019,N64PR,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:42,1:42,1:42,ILS and RNAV approaches
-3/10/2019,N82,BE36,KPAE KVNY,0,,1,0,1,2.00,1:48,0:00,0:00,0:00,0:00,0:00,0:00,2:00,2.00,2:00,Stage check w/ Lucía Voss
-3/10/2019,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:42,0:00,0:00,0:00,0:00,1:42,
-3/11/2019,N82,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0.42,0:00,0:00,0:00,0:00,0:42,Flew with Tomás Nakashima as safety pilot
-3/15/2019,N619,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:48,0:48,0:48,Pattern work with CFI Mei Halvorsen
-3/17/2019,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:12,0:00,1.12,"Ground reference maneuvers, Bjorn Nakashima"
-3/18/2019,N82,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:18,0:00,1:18,"Practice area, smooth air"
-3/18/2019,N619,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:12,0:00,1:12,"Practice area, smooth air"
-3/22/2019,N619,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:48,0:00,0:48,Engine out practice
-3/26/2019,N619,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0.36,0:00,0:36,
-3/27/2019,N64PR,BE36,KVNY KCMA,0,,2,2,0,2:42,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:42,0:00,2:42,Flew with Theo Lindqvist as safety pilot
-3/27/2019,N82,BE36,KVNY KVNY,4,,2,2,0,0:00,0:00,0:18,0:00,0:00,1:06,0:00,0:00,0:00,0:00,1:06,Gusty crosswind
-3/28/2019,N64PR,BE36,KVNY KCMA,1,,1,1,0,2:00,0:00,0:12,0:00,0:00,2:00,0:00,0:00,0:00,0:00,2.00,Stage check w/ Amara Pruitt
-3/29/2019,N82,BE36,KPAE KVNY,0,,1,1,0,2:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:00,0:00,2:00,Checkout with Dana Castellano before rental
-3/31/2019,N619,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:18,0:00,1:18,"Hood work, VOR tracking"
-4/1/2019,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:30,0:00,1:30,Stage check w/ Theo Voss
-4/3/2019,N82,BE36,KPAE KVNY,0,,2,2,0,2:36,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:36,0:00,2:36,
-4/12/2019,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:48,0:00,1:48,Pattern work with CFI Amara Nakashima
-4/12/2019,N82,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:06,0:00,1:06,"Practice area, smooth air"
-4/20/2019,N619,BE36,KCRQ KVNY,0,,1,1,0,1:12,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:12,0:00,1:12,"Ground reference maneuvers, Olga Raman"
-4/22/2019,N64PR,BE36,KVNY KSAC,1,,1,1,0,2:00,0:00,1:00,0:00,0:00,2:00,0:00,0:00,0:00,0:00,2:00,ILS and RNAV approaches
-4/23/2019,N82,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:48,0:00,1:48,"Hood work, VOR tracking"
-4/25/2019,N82,BE36,KVNY KVNY,0,,1,1,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:24,0:00,1:24,
-4/25/2019,N619,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:42,0:00,1:42,"Ground reference maneuvers, Amara Whitfield"
-5/4/2019,N619,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:24,0:00,1:24,"Hood work, VOR tracking"
-5/15/2019,N64PR,BE36,KVNY KFAT,3,,1,1,0,1:24,0:00,1:12,0:00,0:00,1:24,0:00,0:00,0:00,0:00,1:24,
-5/17/2019,N82,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:18,0:00,1:18,Engine out practice
-5/17/2019,N64PR,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0.48,0:00,0:00,0:00,0:00,0:48,"Steep turns, slow flight, stalls. Instructor: Kofi Mensah"
-5/18/2019,N619,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:42,0:00,1:42,Checkout with Marcus Castellano before rental
-5/18/2019,N64PR,BE36,KVNY KVNY,2,,1,1,0,0:00,0:00,0:00,0:00,0:24,0:00,0:00,0:00,1.30,0:00,1:30,
-5/19/2019,N619,BE36,KVNY KVNY,3,,2,2,0,0:00,0:00,0:24,0:00,0:00,1:00,0:00,0:00,0:00,0:00,1:00,ILS and RNAV approaches
-5/22/2019,N619,BE36,KSAC KVNY,0,,1,1,0,2:12,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:12,0:00,2:12,"Ground reference maneuvers, Marcus Quintero"
-5/25/2019,N64PR,BE36,KFAT KVNY,0,,1,1,0,1:42,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1.42,0:00,1:42,Flew with Dana Quintero as safety pilot
-6/3/2019,N64PR,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:30,0:00,1:30,
-6/6/2019,N82,BE36,KVNY KVNY,4,,2,1,1,0:00,0:48,0.36,0:00,0:00,1:06,0:00,0:00,0:00,0:00,1:06,Stage check w/ Ingrid Nakashima
-6/6/2019,N82,BE36,KCRQ KVNY,2,,2,0,2,3:36,3:00,0:18,0:00,0:00,3:36,0:00,0:00,0:00,0:00,3:36,Pattern work with CFI Kofi Mensah
-6/7/2019,N619,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:42,0:00,0:00,0:00,0:00,0:42,
-6/11/2019,N619,BE36,KVNY KVNY,0,,8,5,3,0:00,0.36,0:00,0:00,0:00,0:00,0:00,0:00,1.30,0:00,1.30,Night currency
-6/12/2019,N619,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:42,0:00,1:42,Checkout with Bjorn Voss before rental
-6/14/2019,N619,BE36,KVNY KVNY,1,,1,1,0,0:00,0:00,0:42,0:00,0:00,0:42,0:00,0:00,0:00,0:00,0:42,Short and soft field landings
-6/18/2019,N82,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:54,0:00,1:54,
-6/19/2019,N64PR,BE36,KVNY KVNY,0,,6,6,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:48,0:00,1.48,"Steep turns, slow flight, stalls. Instructor: Lucía Mensah"
-6/26/2019,N82,BE36,KRAL KVNY,0,,2,2,0,1:24,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:24,0:00,1:24,
-7/3/2019,N619,BE36,KCRQ KVNY,0,,2,2,0,2:18,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:18,0:00,2:18,"Ground reference maneuvers, Tomás Abernathy"
-7/6/2019,N82,BE36,KVNY KVNY,4,,1,1,0,0:00,0:00,1:00,0:00,0:00,1:42,0:00,0:00,0:00,0:00,1:42,"Ground reference maneuvers, Jules Raman"
-7/13/2019,N82,BE36,KVNY KCRQ,0,,2,2,0,3:18,0:00,0:00,0:00,0:00,3:18,0:00,0:00,0:00,0:00,3:18,Checkout with Mei Pruitt before rental
-7/16/2019,N619,BE36,KVNY KLVK,0,,2,2,0,3.30,0:00,0:00,0:00,0:00,0:00,0:00,0:00,3:30,0:00,3:30,
-7/16/2019,N82,BE36,KVNY KSAC,0,,2,0,2,3:48,0:30,0:00,0:00,0:00,0:00,0:00,0:00,3:48,0:00,3:48,
-7/17/2019,N619,BE36,KVNY KCRQ,0,,1,1,0,1:30,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:30,0:00,1.30,Flew with Theo Delacroix as safety pilot
-7/20/2019,N82,BE36,KVNY KPAE,0,,1,1,0,3:48,0:00,0:00,0:00,0:00,0:00,0:00,0:00,3:48,0:00,3:48,
-7/20/2019,N82,BE36,KSBP KVNY,1,,1,0,1,3:06,1:24,0:00,0:00,0:18,0:00,0:00,0:00,3.06,0:00,3:06,
-7/21/2019,N64PR,BE36,KVNY KSAC,1,,1,1,0,3:00,0:00,0:54,0:00,0:00,3:00,0:00,0:00,0:00,0:00,3.00,Checkout with Hank Raman before rental
-7/23/2019,N82,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:36,0:00,0:36,Night currency
-7/23/2019,N619,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:42,0:00,0:42,Short and soft field landings
-7/24/2019,N619,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:54,0:00,0.54,Flew with Mei Halvorsen as safety pilot
-7/25/2019,N619,BE36,KVNY KSBP,0,,1,0,1,3.30,2:24,0:00,0:00,0:00,0:00,0:00,0:00,3:30,0:00,3:30,"Practice area, smooth air"
-7/30/2019,N619,BE36,KVNY KCRQ,0,,1,1,0,1:48,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:48,0:00,1:48,"Practice area, smooth air"
-8/1/2019,N82,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:30,0:00,1:30,
-8/2/2019,N64PR,BE36,KVNY KVNY,0,,5,5,0,0:00,0:00,0:00,0:00,0:00,1:00,0:00,0:00,0:00,0:00,1:00,Short and soft field landings
-8/15/2019,N82,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:30,0:00,1:30,
-8/16/2019,N64PR,BE36,KVNY KVNY,0,,8,7,1,0:00,0:18,0:00,0:00,0:00,0:48,0:00,0:00,0:00,0:00,0:48,Flew with Priya Whitfield as safety pilot
-8/17/2019,N82,BE36,KVNY KFAT,0,,1,1,0,2.18,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:18,0:00,2.18,
-8/19/2019,N64PR,BE36,KRAL KVNY,0,,1,1,0,3:12,0:00,0:00,0:00,0:00,0:00,0:00,0:00,3:12,0:00,3.12,"Practice area, smooth air"
-8/19/2019,N82,BE36,KVNY KVNY,4,,2,2,0,0:00,0:00,0:30,0:00,0:00,1:18,0:00,0:00,0:00,0:00,1:18,Checkout with Zoë Okafor before rental
-8/20/2019,N82,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:12,0:00,1:12,
-8/21/2019,N82,BE36,KVNY KVNY,0,,3,3,0,0:00,0:00,0:00,0:00,0:00,1:54,0:00,0:00,0:00,0:00,1:54,Gusty crosswind
-8/28/2019,N64PR,BE36,KPAE KVNY,1,,1,1,0,2:54,0:00,0:00,0:00,0.18,0:00,0:00,0:00,2:54,0:00,2:54,Gusty crosswind
-8/28/2019,N64PR,BE36,KLVK KVNY,2,,2,2,0,1:36,0:00,0:00,0:00,0:42,0:00,0:00,0:00,1:36,0:00,1:36,
-9/2/2019,N82,BE36,KVNY KCRQ,0,,2,2,0,1:36,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:36,0:00,1:36,
-9/3/2019,N64PR,BE36,KVNY KSAC,0,,2,2,0,2:12,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:12,0:00,2:12,
-9/8/2019,N82,BE36,KVNY KVNY,0,,2,2,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:54,0:00,1:54,Short and soft field landings
-9/9/2019,N82,BE36,KVNY KRAL,0,,2,2,0,2:36,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:36,0:00,2:36,"Ground reference maneuvers, Tomás Delacroix"
-9/10/2019,N619,BE36,KVNY KSBP,0,,2,2,0,2:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,2:00,0:00,2:00,Engine out practice
-9/15/2019,N619,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:18,0:00,1:18,Gusty crosswind
-9/21/2019,N619,BE36,KVNY KVNY,0,,7,7,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:18,0:00,1:18,Pattern work with CFI Jules Okafor
-9/23/2019,N64PR,BE36,KVNY KVNY,0,,4,4,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:06,0:00,1:06,Flew with Ingrid Mensah as safety pilot
-9/26/2019,N619,BE36,KCRQ KVNY,0,,1,1,0,1:42,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1.42,0:00,1:42,Gusty crosswind
-10/1/2019,N619,BE36,KVNY KVNY,0,,8,8,0,0:00,0:00,0:00,0:00,0:00,0:00,0:00,0:00,1:06,0:00,1:06,"Hood work, VOR tracking"
-10/6/2019,N64PR,BE36,KVNY KVNY,0,,8,7,1,0:00,0:24,0:00,0:00,0:00,0:00,0:00,0:00,1:18,0:00,1:18,Pattern work with CFI Tomás Nakashima
-Totals,,,,,,,,,140.0,15.5,20.1,0.0,1.7,138.0,0.0,0.0,162.4,60.8,300.4,
+ForeFlight Logbook Import,,,,,,,,,,,,,,,,,,,,,,,
+
+Aircraft Table,,,,,,,,,,,,,,,,,,,,,,,
+AircraftID,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,,,,,,,,,,,,,,,
+N103,C152,1976,Cessna,152,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,
+N26,C152,1977,Cessna,152,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,
+
+Flights Table,,,,,,,,,,,,,,,,,,,,,,,
+Flight,,Route,,Times,,Time,,,,,,,,,,Landings,,,,,Instrument,People,Notes
+Date,AircraftID,Route,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,DualReceived,DayTakeoffs,DayLandingsFullStop,NightTakeoffs,NightLandingsFullStop,AllLandings,Approaches,InstructorName,PilotComments
+2018-06-15,N103,KPHX-KDVT,,,,2.2,,,,,2.2,,1.0,,2.2,1,1,,,1,,Amara Nakashima,Discovery flight with Ingrid Pruitt
+2018-06-15,N103,KDVT-KDVT,,,,1.8,,,,,,,,,1.8,5,5,,,5,,Amara Nakashima,Stage check w/ Hank Nakashima
+2018-06-17,N103,KDVT-KDVT,,,,1.7,,,,,,,0.7,,1.7,7,7,,,7,,Amara Nakashima,Checkout with Priya Quintero before rental
+2018-06-17,N26,KDVT-KDVT,,,,1.7,,,,,,,0.4,,1.7,8,8,,,8,,Amara Nakashima,Checkout with Kofi Nakashima before rental
+2018-06-21,N26,KDVT-KDVT,,,,1.6,,,,,,,,,1.6,8,8,,,8,,Amara Nakashima,"Ground reference maneuvers, Mei Quintero"
+2018-06-21,N103,KDVT-KDVT,,,,1.0,,,,,,,,,1.0,6,6,,,6,,Amara Nakashima,
+2018-06-25,N103,KDVT-KDVT,,,,1.3,,,,,,,0.3,,1.3,1,1,,,1,,Hank Raman,"Steep turns, slow flight, stalls. Instructor: Rafael Brennan"
+2018-06-27,N103,KDVT-KDVT,,,,1.8,,,,,,,,,1.8,6,6,,,6,,Hank Raman,Stage check w/ Jules Mensah
+2018-06-28,N26,KDVT-KDVT,,,,1.8,,,,,,,,,1.8,4,4,,,4,,Amara Nakashima,Short and soft field landings
+2018-06-30,N26,KTOA-KDVT,,,,3.1,,,,,3.1,,,,3.1,2,2,,,2,,Amara Nakashima,Engine out practice
+2018-07-04,N26,KDVT-KDVT,,,,0.6,,,,,,,,,0.6,2,2,,,2,,Amara Nakashima,
+2018-07-08,N103,KDVT-KDVT,,,,1.4,,,,,,,0.9,,1.4,7,7,,,7,,Hank Raman,Short and soft field landings
+2018-07-10,N26,KDVT-KDVT,,,,0.8,,,,,,,,,0.8,6,6,,,6,,Hank Raman,
+2018-07-11,N26,KDVT-KDVT,,,,0.8,,,,,,,,,0.8,4,4,,,4,,Amara Nakashima,Flew with Jules Voss as safety pilot
+2018-07-13,N103,KDVT-KDVT,,,,0.8,,,,,,,0.8,,0.8,5,5,,,5,,Hank Raman,
+2018-07-22,N103,KDVT-KDVT,,,,1.4,,,,,,,1.1,,1.4,5,5,,,5,,Hank Raman,Gusty crosswind
+2018-07-22,N103,KDVT-KDVT,,,,1.1,,,,,,,,,1.1,5,5,,,5,,Hank Raman,Checkout with Theo Abernathy before rental
+2018-08-04,N103,KDVT-KDVT,,,,1.5,,,,,,,0.8,,1.5,2,2,,,2,,Hank Raman,Engine out practice
+2018-08-04,N103,KDVT-KDVT,,,,1.2,,,,,,,,,1.2,1,1,,,1,,Hank Raman,
+2018-08-15,N103,KDVT-KDVT,,,,1.0,,,,,,,1.0,,1.0,4,4,,,4,,Hank Raman,Short and soft field landings
+2018-08-18,N26,KDVT-KDVT,,,,1.6,,,,,,,,,1.6,1,1,,,1,,Hank Raman,"Steep turns, slow flight, stalls. Instructor: Tomás Lindqvist"
+2018-08-24,N26,KDVT-KDVT,,,,1.4,,,,,,,,,1.4,6,6,,,6,,Hank Raman,"Practice area, smooth air"
+2018-09-05,N103,KDVT-KDVT,,,,1.9,,,,,,,0.3,,1.9,7,7,,,7,,Amara Nakashima,"Steep turns, slow flight, stalls. Instructor: Bjorn Quintero"
+2018-09-07,N103,KDVT-KDVT,,,,1.3,,,,,,,,,1.3,2,2,,,2,,Amara Nakashima,
+2018-09-15,N26,KDVT-KDVT,,,,1.5,,,,,,,,,1.5,7,7,,,7,,Amara Nakashima,
+2018-09-17,N26,KDVT-KDVT,,,,1.2,,,,,,,,,1.2,6,6,,,6,,Hank Raman,Checkout with Amara Delacroix before rental
+2018-10-01,N26,KDVT-KDVT,,,,1.7,,,,,,,,,1.7,6,6,,,6,,Hank Raman,Flew with Lucía Okafor as safety pilot
+2018-10-11,N103,KDVT-KDVT,,,,1.4,,,,,,,,,1.4,3,3,,,3,,Hank Raman,Checkout with Tomás Halvorsen before rental
+2018-10-20,N26,KDVT-KSMF,,,,2.4,,,,,2.4,,,,2.4,2,2,,,2,,Hank Raman,"Practice area, smooth air"
+2018-10-22,N26,KDVT-KDVT,,,,1.2,,,,,,,1.0,,1.2,2,2,,,2,,Hank Raman,Night currency
+2018-10-23,N26,KDVT-KDVT,,,,1.6,,,,,,,0.5,,1.6,8,8,,,8,,Amara Nakashima,Gusty crosswind
+2018-10-24,N103,KDVT-KDVT,,,,1.3,,,,,,,,,1.3,8,8,,,8,,Hank Raman,Checkout with Olga Abernathy before rental
+2018-10-25,N26,KDVT-KDVT,,,,1.7,,,0.6,,,,,,1.7,3,3,2,2,5,,Hank Raman,"Ground reference maneuvers, Ingrid Delacroix"
+2018-10-25,N103,KDVT-KDVT,,,,1.5,,,,,,,0.6,,1.5,3,3,,,3,,Hank Raman,Flew with Mei Quintero as safety pilot
+2018-10-27,N26,KDVT-KDVT,,,,1.5,,,0.6,,,,1.1,,1.5,5,5,1,1,6,,Hank Raman,"Steep turns, slow flight, stalls. Instructor: Amara Brennan"
+2018-10-30,N103,KDVT-KDVT,,,,1.1,,,0.5,,,,,,1.1,3,3,3,3,6,,Hank Raman,Checkout with Ingrid Abernathy before rental
+2018-11-09,N103,KDVT-KDVT,,,,1.0,,,,,,,,,1.0,3,3,,,3,,Amara Nakashima,
+2018-11-17,N103,KDVT-KDVT,,,,1.4,,,,,,,1.0,,1.4,7,7,,,7,,Hank Raman,Checkout with Ingrid Delacroix before rental
+2018-11-25,N26,KDVT-KDVT,,,,0.7,,,,,,,,,0.7,4,4,,,4,,Hank Raman,Short and soft field landings
+2018-11-26,N103,KDVT-KDVT,,,,0.7,,,,,,,,,0.7,3,3,,,3,,Amara Nakashima,Stage check w/ Tomás Pruitt
+2018-11-30,N103,KDVT-KHIO,,,,3.4,,,,,3.4,,,,3.4,1,1,,,1,,Hank Raman,Engine out practice
+2018-12-01,N103,KDVT-KDVT,,,,1.7,,,,,,,,,1.7,1,1,,,1,,Amara Nakashima,Engine out practice
+2018-12-03,N103,KDVT-KDVT,,,,1.0,1.0,,,1.0,,,,,,6,6,,,6,,,Engine out practice
+2018-12-03,N26,KDVT-KDVT,,,,1.3,,,,,,,1.1,,1.3,7,7,,,7,,Amara Nakashima,Stage check w/ Jules Castellano
+2018-12-04,N103,KDVT-KDVT,,,,1.8,1.8,,,1.8,,,,,,7,7,,,7,,,Flew with Dana Lindqvist as safety pilot
+2018-12-07,N26,KSBA-KDVT,,,,3.6,3.6,,,3.6,3.6,,,,,2,2,,,2,,,Night currency
+2018-12-08,N26,KDVT-KDVT,,,,1.3,1.3,,,1.3,,,,,,8,8,,,8,,,Stage check w/ Priya Voss
+2018-12-18,N26,KDVT-KBOI,,,,1.8,,,,,1.8,,0.3,,1.8,2,2,,,2,,Amara Nakashima,"Steep turns, slow flight, stalls. Instructor: Bjorn Abernathy"
+2018-12-19,N26,KSMF-KDVT,,,,3.5,3.5,,,3.5,3.5,,,,,1,1,,,1,,,"Practice area, smooth air"
+2018-12-21,N103,KDVT-KPHX,,,,2.7,,,0.5,,2.7,,,,2.7,,,1,1,1,,Amara Nakashima,
+2018-12-22,N103,KSMF-KDVT,,,,3.2,3.2,,,3.2,3.2,,,,,2,2,,,2,,,
+2018-12-25,N103,KDVT-KDVT,,,,1.1,1.1,,,1.1,,,,,,7,7,,,7,,,Pattern work with CFI Marcus Mensah
+2019-01-03,N26,KDVT-KTOA,,,,3.3,,,,,3.3,,,,3.3,1,1,,,1,,Amara Nakashima,
+2019-01-08,N26,KDVT-KDVT,,,,0.9,0.9,,,0.9,,,,,,3,3,,,3,,,Flew with Kofi Abernathy as safety pilot
+2019-01-15,N26,KDVT-KSMF,,,,1.8,1.8,,,1.8,1.8,,,,,2,2,,,2,,,"Ground reference maneuvers, Theo Pruitt"
+2019-01-16,N103,KDVT-KDVT,,,,0.9,0.9,,,0.9,,,,,,1,1,,,1,,,Pattern work with CFI Amara Delacroix
+2019-01-17,N26,KDVT-KDVT,,,,1.7,1.7,,,1.7,,,,,,8,8,,,8,,,Solo pattern work
+2019-01-22,N26,KDVT-KDVT,,,,1.2,1.2,,,1.2,,,,,,7,7,,,7,,,"Steep turns, slow flight, stalls. Instructor: Theo Quintero"
+2019-01-27,N103,KDVT-KLVK,,,,1.3,1.3,,,1.3,1.3,,,,,1,1,,,1,,,"Practice area, smooth air"
+2019-01-28,N26,KDVT-KDVT,,,,1.8,,,,,,,,,1.8,5,5,,,5,,Amara Nakashima,
+2019-02-02,N103,KSBA-KDVT,,,,2.8,2.8,,,2.8,2.8,,,,,2,2,,,2,,,"Ground reference maneuvers, Dana Nakashima"
+2019-02-04,N103,KDVT-KDVT,,,,0.8,,,,,,,0.8,,0.8,3,3,,,3,,Amara Nakashima,Engine out practice
+2019-02-05,N103,KLVK-KDVT,,,,2.4,2.4,,1.6,2.4,2.4,,,,,1,1,1,1,2,,,Solo pattern work
+2019-02-09,N26,KDVT-KDVT,,,,1.7,1.7,,,1.7,,,,,,7,7,,,7,,,
+2019-02-10,N26,KDVT-KPAE,,,,3.3,,,,,3.3,,,,3.3,1,1,,,1,,Hank Raman,Pattern work with CFI Marcus Castellano
+2019-02-11,N26,KDVT-KSBA,,,,2.1,,,,,2.1,,,,2.1,1,1,,,1,,Hank Raman,Gusty crosswind
+2019-02-15,N103,KDVT-KDVT,,,,1.3,1.3,,,1.3,,,,,,8,8,,,8,,,ILS and RNAV approaches
+2019-02-16,N103,KDVT-KDVT,,,,1.4,1.4,,,1.4,,,,,,1,1,,,1,,,Stage check w/ Jules Voss
+2019-02-17,N26,KDVT-KSMF,,,,2.2,,,,,2.2,,,,2.2,2,2,,,2,,Hank Raman,Checkout with Kofi Mensah before rental
+2019-02-19,N26,KBOI-KDVT,,,,3.8,3.8,,,3.8,3.8,,,,,2,2,,,2,,,Solo pattern work
+2019-02-20,N103,KDVT-KDVT,,,,1.2,,,,,,,,,1.2,7,7,,,7,,Hank Raman,ILS and RNAV approaches
+2019-03-11,N26,KSMF-KDVT,,,,3.2,,,,,3.2,,0.9,,3.2,2,2,,,2,,Hank Raman,Pattern work with CFI Mei Abernathy
+2019-03-13,N103,KDVT-KDVT,,,,0.9,0.9,,,,,,,,,2,2,,,2,,,Checkout with Hank Abernathy before rental
+2019-03-14,N103,KDVT-KDVT,,,,1.0,1.0,,,,,,,,,5,5,,,5,,,Night currency
+2019-03-22,N103,KDVT-KDVT,,,,1.4,1.4,,,,,,,,,7,7,,,7,,,Flew with Ingrid Nakashima as safety pilot
+2019-03-29,N103,KDVT-KLVK,,,,2.6,2.6,,,,2.6,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Marcus Abernathy"
+2019-04-06,N26,KDVT-KSMF,,,,1.7,1.7,,,,1.7,,,,,2,2,,,2,,,Pattern work with CFI Rafael Lindqvist
+2019-04-08,N103,KDVT-KDVT,,,,0.8,0.8,,,,,,,,,1,1,,,1,,,Engine out practice
+2019-04-09,N26,KDVT-KDVT,,,,1.7,1.7,,,,,,,,,4,4,,,4,,,
+2019-04-15,N26,KDVT-KDVT,,,,1.1,1.1,,,,,,,,,3,3,,,3,,,ILS and RNAV approaches
+2019-04-18,N103,KDVT-KHIO,,,,3.7,3.7,,,,3.7,,,,,1,1,,,1,,,
+2019-04-19,N26,KSMF-KDVT,,,,2.4,2.4,,,,2.4,,,,,1,1,,,1,,,"Ground reference maneuvers, Jules Brennan"
+2019-05-13,N103,KDVT-KDVT,,,,1.9,,,,,,,,,1.9,2,2,,,2,,Hank Raman,"Ground reference maneuvers, Rafael Lindqvist"
+2019-05-18,N26,KDVT-KPAE,,,,2.0,2.0,,,,2.0,0.8,,,,2,2,,,2,2,,
+2019-05-18,N26,KDVT-KDVT,,,,1.9,1.9,,0.6,,,,,,,2,2,2,2,4,,,Night currency
+2019-05-26,N103,KDVT-KDVT,,,,0.9,0.9,,,,,,,,,1,1,,,1,,,"Ground reference maneuvers, Bjorn Lindqvist"
+2019-06-07,N26,KDVT-KDVT,,,,1.7,1.7,,,,,0.7,,,,1,1,,,1,1,,
+2019-06-08,N26,KDVT-KDVT,,,,1.0,1.0,,0.8,,,,,,,,,2,2,2,,,Gusty crosswind
+2019-06-09,N103,KTOA-KDVT,,,,3.3,3.3,,,,3.3,,,,,2,2,,,2,,,Engine out practice
+2019-06-09,N103,KDVT-KDVT,,,,0.7,0.7,,,,,,,,,8,8,,,8,,,Flew with Dana Voss as safety pilot
+2019-06-11,N26,KDVT-KDVT,,,,0.6,,,,,,,,,0.6,3,3,,,3,,Amara Nakashima,Flew with Marcus Okafor as safety pilot
+2019-06-12,N26,KDVT-KPAE,,,,3.3,,,,,3.3,,0.8,,3.3,1,1,,,1,2,Hank Raman,Night currency
+2019-06-13,N26,KDVT-KDVT,,,,1.2,1.2,,,,,,,,,7,7,,,7,,,
+2019-06-14,N26,KDVT-KDVT,,,,1.8,,,,,,,1.0,,1.8,1,1,,,1,2,Amara Nakashima,"Ground reference maneuvers, Kofi Abernathy"
+2019-06-15,N26,KPHX-KDVT,,,,3.3,3.3,,3.2,,3.3,,,,,,,2,2,2,,,ILS and RNAV approaches
+2019-07-03,N26,KDVT-KPAE,,,,1.3,1.3,,,,1.3,,,,,2,2,,,2,,,Flew with Hank Okafor as safety pilot
+2019-07-07,N26,KDVT-KDVT,,,,0.8,0.8,,,,,,,,,5,5,,,5,,,Night currency
+2019-07-21,N103,KDVT-KDVT,,,,1.1,1.1,,,,,,,,,1,1,,,1,,,
+2019-07-30,N26,KDVT-KDVT,,,,1.2,1.2,,,,,,,,,7,7,,,7,,,"Steep turns, slow flight, stalls. Instructor: Lucía Raman"
+2019-08-10,N26,KDVT-KDVT,,,,1.8,1.8,,,,,,,,,4,4,,,4,,,Pattern work with CFI Ingrid Whitfield
+2019-08-10,N26,KDVT-KDVT,,,,0.6,0.6,,,,,,,,,5,5,,,5,,,Flew with Kofi Halvorsen as safety pilot
+2019-08-11,N103,KDVT-KHIO,,,,3.3,3.3,,,,3.3,,,,,1,1,,,1,,,Night currency
+2019-08-16,N26,KDVT-KDVT,,,,0.9,0.9,,,,,,,,,7,7,,,7,,,Engine out practice
+2019-08-17,N26,KDVT-KDVT,,,,1.1,1.1,,,,,0.1,,,,1,1,,,1,2,,Checkout with Kofi Quintero before rental
+2019-08-30,N26,KDVT-KDVT,,,,1.2,1.2,,,,,,,,,4,4,,,4,,,Checkout with Olga Castellano before rental
+2019-08-31,N103,KDVT-KPHX,,,,3.5,3.5,,,,3.5,,,,,2,2,,,2,,,"Ground reference maneuvers, Jules Quintero"
+2019-09-02,N26,KDVT-KDVT,,,,1.6,1.6,,,,,,,,,1,1,,,1,,,"Practice area, smooth air"
+2019-09-08,N103,KPHX-KDVT,,,,2.6,,,,,2.6,,,,2.6,2,2,,,2,,Hank Raman,"Steep turns, slow flight, stalls. Instructor: Amara Quintero"
+2019-09-09,N26,KBOI-KDVT,,,,3.5,,,,,3.5,,,,3.5,1,1,,,1,,Hank Raman,Pattern work with CFI Lucía Lindqvist
+2019-09-18,N103,KDVT-KDVT,,,,1.3,1.3,,,,,0.2,,,,2,2,,,2,2,,
+2019-09-18,N26,KSMF-KDVT,,,,2.2,2.2,,,,2.2,,,,,2,2,,,2,,,"Practice area, smooth air"
+2019-09-20,N26,KDVT-KDVT,,,,1.9,1.9,,,,,,,,,2,2,,,2,,,Flew with Jules Nakashima as safety pilot
+2019-10-02,N103,KDVT-KDVT,,,,1.1,,,,,,,,,1.1,2,2,,,2,,Amara Nakashima,Checkout with Ingrid Mensah before rental
+2019-10-06,N103,KDVT-KDVT,,,,0.8,,,0.3,,,,0.8,,0.8,,,1,1,1,4,Hank Raman,Pattern work with CFI Dana Okafor
+2019-10-18,N26,KDVT-KSMF,,,,1.5,1.5,,,,1.5,,,,,1,1,,,1,,,"Steep turns, slow flight, stalls. Instructor: Mei Quintero"
+2019-10-26,N103,KDVT-KDVT,,,,1.5,,,,,,,,,1.5,4,4,,,4,,Amara Nakashima,Pattern work with CFI Theo Okafor
+2019-10-27,N26,KDVT-KDVT,,,,1.4,,,,,,,0.8,,1.4,1,1,,,1,1,Hank Raman,"Hood work, VOR tracking"
+2019-10-29,N103,KDVT-KDVT,,,,1.6,1.6,,,,,,,,,8,8,,,8,,,Short and soft field landings
+2019-11-01,N26,KDVT-KSBA,,,,2.5,2.5,,,,2.5,,,,,1,1,,,1,,,
+2019-11-11,N103,KDVT-KBOI,,,,3.0,,,,,3.0,,,,3.0,1,1,,,1,,Amara Nakashima,"Steep turns, slow flight, stalls. Instructor: Zoë Halvorsen"
+2019-11-19,N26,KDVT-KPAE,,,,1.2,1.2,,,,1.2,,,,,2,2,,,2,,,ILS and RNAV approaches

@@ -1,106 +1,364 @@
 date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
-2017-02-21,SR22,N292,KTOA,KTOA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.4,1,0,0,Discovery flight with Tomás Lindqvist
-2017-02-24,SR22,N292,KTOA,KCCR,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.7,2,0,0,
-2017-02-25,SR22,N292,KTOA,KTOA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Ingrid Whitfield
-2017-02-25,SR22,N292,KTOA,KTOA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
-2017-02-26,SR22,N292,KPDX,KTOA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Pruitt"
-2017-03-07,SR22,N292,KTOA,KTOA,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Kofi Brennan as safety pilot
-2017-03-10,SR22,N292,KTOA,KTOA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.7,5,0,0,"Hood work, VOR tracking"
-2017-03-28,SR22,N292,KTOA,KTOA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
-2017-04-02,SR22,N292,KTOA,KTOA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
-2017-04-07,SR22,N292,KTOA,KTOA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Mensah"
-2017-04-18,SR22,N292,KTOA,KTOA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.4,6,0,0,
-2017-04-26,SR22,N292,KTOA,KTOA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2017-04-29,SR22,N292,KTOA,KTOA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,5,0,0,Engine out practice
-2017-05-01,SR22,N292,KTOA,KTOA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Amara Abernathy
-2017-05-01,SR22,N292,KTOA,KTOA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Priya Brennan as safety pilot
-2017-05-01,SR22,N292,KTOA,KTOA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Olga Castellano before rental
-2017-05-11,SR22,N292,KTOA,KPAE,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Okafor"
-2017-05-15,SR22,N292,KTOA,KTOA,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,7,0,0,
-2017-05-19,SR22,N292,KTOA,KTOA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.1,8,0,0,Stage check w/ Lucía Quintero
-2017-05-22,SR22,N292,KTOA,KTOA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Halvorsen"
-2017-05-25,SR22,N292,KTOA,KTOA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,2,0,0,"Ground reference maneuvers, Hank Halvorsen"
-2017-05-28,SR22,N292,KTOA,KTOA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.8,3,0,0,
-2017-05-28,SR22,N292,KTOA,KTOA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
-2017-06-13,SR22,N292,KTOA,KTOA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
-2017-06-17,SR22,N292,KTOA,KTOA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
-2017-06-19,SR22,N292,KTOA,KTOA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Nakashima"
-2017-06-23,SR22,N292,KTOA,KTOA,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.5,4,0,0,"Hood work, VOR tracking"
-2017-06-27,SR22,N292,KTOA,KTOA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Mensah"
-2017-06-28,SR22,N292,KTOA,KPDX,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.6,1,0,0,Stage check w/ Olga Quintero
-2017-07-04,SR22,N292,KTOA,KTOA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Marcus Abernathy before rental
-2017-07-05,SR22,N292,KTOA,KCMA,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,1,0,0,Night currency
-2017-07-08,SR22,N292,KTOA,KCMA,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2017-07-10,SR22,N292,KTOA,KTOA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.6,7,0,0,Short and soft field landings
-2017-07-10,SR22,N292,KTOA,KTOA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.6,7,0,0,Short and soft field landings
-2017-07-16,SR22,N292,KTOA,KTOA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
-2017-07-16,SR22,N292,KTOA,KTOA,1.8,0.0,1.8,0.0,0.0,1.3,0.0,0.0,5,1,0,Flew with Jules Nakashima as safety pilot
-2017-07-17,SR22,N292,KTOA,KTOA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
-2017-07-19,SR22,N292,KTOA,KTOA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,4,0,0,Short and soft field landings
-2017-07-20,SR22,N292,KTOA,KTOA,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
-2017-07-24,SR22,N292,KTOA,KTOA,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2017-07-26,SR22,N292,KTOA,KTOA,1.4,0.0,1.4,0.0,0.0,1.0,0.0,0.6,2,3,0,ILS and RNAV approaches
-2017-07-28,SR22,N292,KPAE,KTOA,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,1,0,0,Engine out practice
-2017-07-29,SR22,N292,KTOA,KCMA,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.9,2,0,0,Checkout with Hank Halvorsen before rental
-2017-08-06,SR22,N292,KTOA,KTOA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
-2017-08-16,SR22,N292,KTOA,KTOA,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,4,0,0,
-2017-08-17,SR22,N292,KTOA,KPDX,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2017-08-22,SR22,N292,KTOA,KTOA,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Halvorsen as safety pilot
-2017-08-27,SR22,N292,KCCR,KTOA,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,2,0,0,Checkout with Lucía Abernathy before rental
-2017-08-31,SR22,N292,KTOA,KTOA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
-2017-09-02,SR22,N292,KHWD,KTOA,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,2,0,0,Engine out practice
-2017-09-08,SR22,N292,KTOA,KCCR,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.9,1,0,0,"Hood work, VOR tracking"
-2017-09-11,SR22,N292,KTOA,KTOA,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
-2017-09-19,SR22,N292,KCCR,KTOA,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,1,0,0,Solo pattern work
-2017-09-20,SR22,N292,KTOA,KTOA,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
-2017-09-20,SR22,N292,KTOA,KTOA,1.4,0.0,1.4,0.0,0.0,0.9,0.0,1.0,7,1,0,"Ground reference maneuvers, Kofi Quintero"
-2017-09-25,SR22,N292,KTOA,KTOA,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,4,0,0,
-2017-09-29,SR22,N292,KTOA,KTOA,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Amara Abernathy
-2017-10-01,SR22,N292,KTOA,KTOA,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
-2017-10-02,SR22,N292,KOAK,KTOA,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2017-10-05,SR22,N292,KTOA,KTOA,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Night currency
-2017-10-05,SR22,N292,KTOA,KTOA,1.4,1.4,0.0,1.4,0.0,1.3,0.0,0.0,2,3,0,"Hood work, VOR tracking"
-2017-10-06,SR22,N292,KTOA,KSBP,2.1,0.0,2.1,0.0,2.1,0.5,0.0,0.0,0,1,0,Engine out practice
-2017-10-10,SR22,N292,KTOA,KCMA,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,1,0,0,Checkout with Theo Raman before rental
-2017-10-12,SR22,N292,KTOA,KPDX,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,
-2017-10-12,SR22,N292,KTOA,KTOA,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2017-10-18,SR22,N292,KTOA,KTOA,1.9,1.9,0.0,0.0,0.0,0.3,0.0,0.0,1,1,0,
-2017-10-19,SR22,N292,KTOA,KTOA,1.4,1.4,0.0,0.0,0.0,0.5,0.0,0.0,0,2,0,Checkout with Olga Quintero before rental
-2017-10-22,SR22,N292,KTOA,KTOA,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
-2017-10-23,SR22,N292,KTOA,KTOA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Lucía Quintero as safety pilot
-2017-10-25,SR22,N292,KTOA,KTOA,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2017-10-30,SR22,N292,KTOA,KTOA,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0,3,0,Engine out practice
-2017-11-12,SR22,N292,KTOA,KTOA,1.0,1.0,0.0,0.0,0.0,0.9,0.0,0.0,4,1,0,Checkout with Kofi Okafor before rental
-2017-11-15,SR22,N292,KTOA,KTOA,1.8,1.8,0.0,0.0,0.0,0.0,0.4,0.0,1,0,1,Flew with Theo Abernathy as safety pilot
-2017-11-16,SR22,N292,KHWD,KTOA,1.7,1.7,0.0,0.0,1.7,0.8,0.0,0.0,0,1,0,Checkout with Marcus Brennan before rental
-2017-11-17,SR22,N292,KTOA,KTOA,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Rafael Brennan
-2017-11-20,SR22,N292,KTOA,KCMA,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
-2017-11-21,SR22,N292,KTOA,KTOA,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
-2017-11-21,SR22,N292,KTOA,KTOA,0.7,0.7,0.0,0.0,0.0,0.7,0.4,0.0,0,2,1,
-2017-11-24,SR22,N292,KTOA,KTOA,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
-2017-11-24,SR22,N292,KTOA,KTOA,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
-2017-11-24,SR22,N292,KCMA,KTOA,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,1,0,0,Stage check w/ Theo Okafor
-2017-11-28,SR22,N292,KTOA,KTOA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Amara Voss"
-2017-11-28,SR22,N292,KTOA,KTOA,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
-2017-12-05,SR22,N292,KTOA,KPAO,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,Engine out practice
-2017-12-06,SR22,N292,KTOA,KTOA,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Amara Okafor before rental
-2017-12-20,SR22,N292,KCCR,KTOA,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2017-12-23,SR22,N292,KTOA,KTOA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Bjorn Abernathy before rental
-2017-12-23,SR22,N292,KTOA,KTOA,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Halvorsen"
-2017-12-31,SR22,N292,KTOA,KTOA,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
-2018-01-03,SR22,N292,KTOA,KTOA,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2018-01-07,SR22,N292,KTOA,KTOA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Priya Brennan
-2018-01-07,SR22,N292,KTOA,KTOA,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2018-01-10,SR22,N292,KTOA,KTOA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
-2018-01-12,SR22,N292,KTOA,KTOA,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
-2018-01-13,SR22,N292,KTOA,KPAE,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,
-2018-01-14,SR22,N292,KTOA,KTOA,1.6,1.6,0.0,0.0,0.0,0.0,0.5,0.0,1,0,2,Flew with Dana Pruitt as safety pilot
-2018-01-14,SR22,N292,KTOA,KTOA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Kofi Whitfield before rental
-2018-01-17,SR22,N292,KTOA,KHWD,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,Checkout with Theo Okafor before rental
-2018-01-19,SR22,N292,KTOA,KTOA,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Tomás Nakashima
-2018-01-26,SR22,N292,KTOA,KTOA,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
-2018-02-06,SR22,N292,KTOA,KTOA,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2018-02-08,SR22,N292,KCMA,KTOA,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,Engine out practice
-2018-02-11,SR22,N292,KTOA,KTOA,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
-2018-02-13,SR22,N292,KPAO,KTOA,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Jules Voss"
-2018-02-22,SR22,N292,KTOA,KPAE,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2023-02-01,C172,N17G,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.9,5,0,0,Discovery flight with Ingrid Voss
+2023-02-04,C172,N49KZ,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.5,6,0,0,Gusty crosswind
+2023-02-07,C172,N49KZ,KMYF,KMYF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2023-02-10,C172,N49KZ,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2023-02-11,C172,N17G,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2023-02-13,C172,N49KZ,KMYF,KSMO,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2023-02-17,C172,N10Y,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Dana Nakashima as safety pilot
+2023-02-18,C172,N17G,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2023-02-22,C172,N10Y,KMYF,KSEA,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,Checkout with Priya Raman before rental
+2023-03-11,C172,N17G,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Kofi Delacroix
+2023-03-13,C172,N17G,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.5,2,0,0,
+2023-03-16,C172,N49KZ,KMYF,KONT,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,
+2023-03-18,C172,N17G,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.1,5,0,0,
+2023-03-19,C172,N49KZ,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,8,0,0,"Practice area, smooth air"
+2023-03-20,C172,N17G,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Theo Pruitt as safety pilot
+2023-03-22,C172,N10Y,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.1,8,0,0,ILS and RNAV approaches
+2023-03-26,C172,N49KZ,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2023-03-29,C172,N49KZ,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2023-03-30,C172,N49KZ,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.9,4,0,0,
+2023-04-06,C172,N49KZ,KMYF,KSQL,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,2,0,0,
+2023-04-12,C172,N17G,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,8,0,0,Gusty crosswind
+2023-04-13,C172,N10Y,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,3,0,0,Flew with Lucía Pruitt as safety pilot
+2023-04-16,C172,N10Y,KMYF,KAPA,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2023-04-22,C172,N17G,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,3,0,0,Stage check w/ Dana Brennan
+2023-04-24,C172,N10Y,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.2,4,0,0,
+2023-04-27,C172,N49KZ,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2023-04-27,C172,N17G,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2023-04-28,C172,N17G,KMYF,KVGT,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.9,1,0,0,"Ground reference maneuvers, Kofi Abernathy"
+2023-05-02,C172,N17G,KMYF,KHIO,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2023-05-04,C172,N17G,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.6,6,0,0,Pattern work with CFI Amara Delacroix
+2023-05-14,C172,N10Y,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,1,0,0,Stage check w/ Zoë Castellano
+2023-05-14,C172,N10Y,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2023-05-17,C172,N10Y,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Kofi Brennan as safety pilot
+2023-05-19,C172,N49KZ,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Lucía Castellano
+2023-05-19,C172,N49KZ,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2023-05-20,C172,N17G,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Mensah"
+2023-05-22,C172,N10Y,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.2,8,0,0,Flew with Ingrid Lindqvist as safety pilot
+2023-05-25,C172,N10Y,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Dana Delacroix before rental
+2023-05-31,C172,N49KZ,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2023-06-01,C172,N10Y,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.7,4,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Delacroix"
+2023-06-03,C172,N17G,KMYF,KAPA,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.9,2,0,0,Engine out practice
+2023-06-05,C172,N10Y,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,4,0,0,"Practice area, smooth air"
+2023-06-09,C172,N10Y,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2023-06-10,C172,N10Y,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2023-06-10,C172,N10Y,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Olga Raman
+2023-06-10,C172,N49KZ,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.2,6,0,0,
+2023-06-10,C172,N10Y,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2023-06-11,C172,N10Y,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2023-06-15,C172,N49KZ,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2023-06-17,C172,N17G,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2023-06-23,C172,N10Y,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,3,0,0,Pattern work with CFI Tomás Quintero
+2023-06-26,C172,N17G,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2023-06-28,C172,N10Y,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Bjorn Quintero before rental
+2023-06-29,C172,N49KZ,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2023-07-02,C172,N17G,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,8,0,0,Pattern work with CFI Tomás Okafor
+2023-07-07,C172,N49KZ,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.6,3,0,0,ILS and RNAV approaches
+2023-07-13,C172,N17G,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2023-07-14,C172,N17G,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1.2,7,0,0,
+2023-07-15,C172,N49KZ,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Olga Whitfield
+2023-07-19,C172,N49KZ,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Quintero"
+2023-07-20,C172,N17G,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.4,1,0,0,Gusty crosswind
+2023-07-22,C172,N10Y,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,6,0,0,Flew with Hank Mensah as safety pilot
+2023-08-11,C172,N49KZ,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Dana Pruitt"
+2023-08-12,C172,N49KZ,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Mei Abernathy"
+2023-08-14,C172,N17G,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2023-08-17,C172,N49KZ,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.6,1,0,0,Flew with Lucía Delacroix as safety pilot
+2023-08-23,C172,N49KZ,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2023-08-23,C172,N49KZ,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,3,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Pruitt"
+2023-08-24,C172,N17G,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2023-08-26,C172,N10Y,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,2,0,0,"Ground reference maneuvers, Bjorn Abernathy"
+2023-08-30,C172,N17G,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2023-09-05,C172,N10Y,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Olga Voss
+2023-09-06,C172,N17G,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2023-09-12,C172,N49KZ,KMYF,KMYF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2023-09-12,C172,N10Y,KMYF,KAPA,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.6,2,0,0,Gusty crosswind
+2023-09-20,C172,N17G,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Jules Quintero as safety pilot
+2023-09-27,C172,N49KZ,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Amara Whitfield"
+2023-09-27,C172,N49KZ,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2023-10-04,C172,N10Y,KMYF,KVGT,2.8,0.0,2.8,0.0,2.8,0.0,0.0,1.2,1,0,0,"Practice area, smooth air"
+2023-10-10,C172,N17G,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2023-10-13,C172,N49KZ,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2023-10-13,C172,N49KZ,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.6,7,0,0,
+2023-10-15,C172,N10Y,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.9,4,0,0,Gusty crosswind
+2023-10-16,C172,N10Y,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2023-10-16,C172,N17G,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2023-10-17,C172,N49KZ,KSQL,KMYF,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2023-10-22,C172,N17G,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Halvorsen"
+2023-10-30,C172,N49KZ,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,4,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Delacroix"
+2023-11-05,C172,N10Y,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Lucía Voss
+2023-11-05,C172,N49KZ,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Tomás Okafor"
+2023-11-15,C172,N17G,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2023-11-19,C172,N49KZ,KMYF,KONT,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Olga Okafor"
+2023-11-20,C172,N49KZ,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2023-11-22,C172,N49KZ,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Kofi Voss"
+2023-11-25,C172,N49KZ,KMYF,KMYF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.2,4,0,0,Engine out practice
+2023-11-28,C172,N10Y,KMYF,KMYF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2023-12-15,C172,N17G,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2023-12-26,C172,N10Y,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Marcus Delacroix"
+2023-12-30,C172,N17G,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2024-01-05,C172,N49KZ,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2024-01-12,C172,N10Y,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.8,5,0,0,"Hood work, VOR tracking"
+2024-01-13,C172,N49KZ,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2024-01-19,C172,N49KZ,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Olga Brennan
+2024-01-19,C172,N17G,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2024-01-22,C172,N10Y,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2024-01-23,C172,N10Y,KMYF,KBUR,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,Flew with Amara Raman as safety pilot
+2024-01-28,C172,N10Y,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2024-01-29,C172,N17G,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,5,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Abernathy"
+2024-01-30,C172,N17G,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2024-02-09,C172,N10Y,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,2,0,0,Checkout with Bjorn Quintero before rental
+2024-02-12,C172,N10Y,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.6,0.0,0.8,0,2,0,
+2024-02-19,C172,N49KZ,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-02-19,C172,N17G,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2024-02-20,C172,N10Y,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2024-02-24,C172,N17G,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Olga Brennan"
+2024-02-24,C172,N17G,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.7,5,0,0,"Hood work, VOR tracking"
+2024-02-26,C172,N49KZ,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2024-02-28,C172,N10Y,KMYF,KBUR,2.1,0.0,2.1,0.0,2.1,1.9,0.0,0.6,0,1,0,
+2024-02-28,C172,N49KZ,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2024-03-01,C172,N10Y,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Lucía Brennan"
+2024-03-01,C172,N10Y,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Zoë Lindqvist"
+2024-03-03,C172,N17G,KMYF,KHIO,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.7,2,0,0,"Ground reference maneuvers, Bjorn Pruitt"
+2024-03-04,C172,N49KZ,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2024-03-04,C172,N17G,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,1,0,0,Flew with Bjorn Nakashima as safety pilot
+2024-03-06,C172,N49KZ,KMYF,KBUR,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.4,1,0,0,Night currency
+2024-03-08,C172,N17G,KMYF,KMYF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2024-03-10,C172,N49KZ,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2024-03-13,C172,N10Y,KMYF,KSMO,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.3,2,0,0,Checkout with Hank Delacroix before rental
+2024-03-15,C172,N10Y,KMYF,KMYF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Mei Mensah"
+2024-03-18,C172,N10Y,KMYF,KMYF,1.0,1.0,0.0,1.0,0.0,0.3,0.0,0.0,0,1,0,"Hood work, VOR tracking"
+2024-03-23,C172,N49KZ,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.3,1,0,0,Short and soft field landings
+2024-03-27,C172,N49KZ,KMYF,KMYF,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2024-03-31,C172,N17G,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,1.4,0.0,0.0,3,1,0,"Ground reference maneuvers, Priya Halvorsen"
+2024-03-31,C172,N49KZ,KMYF,KAPA,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2024-04-02,C172,N49KZ,KMYF,KMYF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Theo Castellano
+2024-04-08,C172,N49KZ,KMYF,KSMO,2.0,0.0,2.0,0.0,2.0,0.0,0.0,1.2,1,0,0,Gusty crosswind
+2024-04-19,C172,N49KZ,KMYF,KMYF,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2024-04-20,C172,N17G,KMYF,KVGT,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,Checkout with Hank Lindqvist before rental
+2024-04-21,C172,N49KZ,KMYF,KMYF,0.8,0.8,0.0,0.8,0.0,0.4,0.0,0.0,0,1,0,"Practice area, smooth air"
+2024-04-21,C172,N17G,KMYF,KMYF,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Jules Brennan
+2024-04-28,C172,N10Y,KBUR,KMYF,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,Flew with Marcus Brennan as safety pilot
+2024-05-01,C172,N10Y,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,2,0,0,Gusty crosswind
+2024-05-04,C172,N49KZ,KMYF,KMYF,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2024-05-08,C172,N10Y,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.7,8,0,0,Engine out practice
+2024-05-08,C172,N17G,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.5,3,0,0,Gusty crosswind
+2024-05-13,C172,N17G,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Tomás Castellano
+2024-05-13,C172,N10Y,KMYF,KVGT,1.5,0.0,1.5,0.0,1.5,0.0,0.0,1.1,1,0,0,Pattern work with CFI Tomás Halvorsen
+2024-05-19,C172,N49KZ,KMYF,KMYF,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2024-05-20,C172,N17G,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.2,5,0,0,"Ground reference maneuvers, Bjorn Raman"
+2024-05-22,C172,N17G,KMYF,KSMO,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Theo Raman"
+2024-05-26,C172,N17G,KHIO,KMYF,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Raman"
+2024-05-28,C172,N10Y,KMYF,KONT,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,2,0,0,Checkout with Jules Okafor before rental
+2024-05-30,C172,N10Y,KMYF,KSQL,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2024-05-31,C172,N49KZ,KMYF,KMYF,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2024-06-02,C172,N17G,KMYF,KSEA,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2024-06-08,C172,N10Y,KMYF,KMYF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Bjorn Halvorsen
+2024-06-11,C172,N49KZ,KMYF,KHIO,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2024-06-14,C172,N17G,KSMO,KMYF,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,Night currency
+2024-06-17,C172,N49KZ,KSMO,KMYF,2.2,0.0,2.2,0.0,2.2,2.1,0.0,0.0,0,1,0,
+2024-06-17,C172,N17G,KMYF,KVGT,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,1,0,0,Engine out practice
+2024-06-22,C172,N49KZ,KMYF,KMYF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Rafael Okafor
+2024-06-23,C172,N49KZ,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2024-06-28,C172,N49KZ,KMYF,KMYF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-07-02,C172,N49KZ,KMYF,KSQL,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.8,2,0,0,Engine out practice
+2024-07-05,C172,N10Y,KMYF,KMYF,1.0,1.0,0.0,1.0,0.0,0.6,0.0,0.0,5,1,0,Night currency
+2024-07-12,C172,N17G,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2024-07-17,C172,N49KZ,KSEA,KMYF,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,2,0,0,Pattern work with CFI Jules Quintero
+2024-07-17,C172,N10Y,KHIO,KMYF,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,1,0,0,Flew with Bjorn Abernathy as safety pilot
+2024-07-24,C172,N49KZ,KSEA,KMYF,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.4,2,0,0,Stage check w/ Priya Abernathy
+2024-07-30,C172,N17G,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.2,6,0,0,
+2024-08-09,C172,N10Y,KMYF,KMYF,1.8,1.8,0.0,1.8,0.0,1.4,0.0,0.0,6,1,0,"Hood work, VOR tracking"
+2024-08-11,C172,N10Y,KMYF,KMYF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2024-08-11,C172,N10Y,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Kofi Abernathy
+2024-08-16,C172,N10Y,KMYF,KMYF,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2024-08-18,C172,N10Y,KMYF,KMYF,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,3,0,0,
+2024-08-19,C172,N10Y,KMYF,KSEA,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Abernathy"
+2024-08-23,C172,N17G,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2024-08-24,C172,N10Y,KMYF,KSEA,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2024-08-31,C172,N17G,KAPA,KMYF,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,2,0,0,
+2024-09-14,C172,N10Y,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.7,0.0,0.0,4,2,0,
+2024-09-15,C172,N17G,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2024-09-21,C172,N10Y,KONT,KMYF,2.6,0.0,2.6,0.0,2.6,0.0,0.0,1.0,1,0,0,
+2024-09-22,C172,N10Y,KSEA,KMYF,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.9,2,0,0,Gusty crosswind
+2024-09-22,C172,N49KZ,KSMO,KMYF,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Ingrid Pruitt
+2024-09-23,C172,N17G,KMYF,KMYF,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2024-10-02,C172,N17G,KMYF,KMYF,1.9,1.9,0.0,1.9,0.0,0.6,0.0,0.0,2,2,0,Engine out practice
+2024-10-06,C172,N17G,KMYF,KMYF,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,1,0,0,Checkout with Rafael Halvorsen before rental
+2024-10-13,C172,N17G,KMYF,KMYF,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2024-10-15,C172,N10Y,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2024-10-21,C172,N49KZ,KMYF,KMYF,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Tomás Okafor
+2024-10-25,C172,N49KZ,KSQL,KMYF,2.8,2.8,0.0,2.8,2.8,0.0,0.0,0.0,1,0,0,Checkout with Bjorn Delacroix before rental
+2024-10-26,C172,N10Y,KMYF,KSEA,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,2,0,0,
+2024-10-27,C172,N17G,KBUR,KMYF,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,Solo pattern work
+2024-10-30,C172,N17G,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Kofi Nakashima as safety pilot
+2024-11-05,C172,N10Y,KMYF,KMYF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2024-11-07,C172,N10Y,KSMO,KMYF,2.3,2.3,0.0,2.3,2.3,1.9,0.0,0.0,0,1,0,"Practice area, smooth air"
+2024-11-09,C172,N17G,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,2,0,0,Gusty crosswind
+2024-11-17,C172,N49KZ,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,4,0,0,Checkout with Zoë Halvorsen before rental
+2024-11-19,C172,N17G,KMYF,KMYF,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2024-11-29,C172,N49KZ,KMYF,KMYF,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Ingrid Lindqvist"
+2024-11-30,C172,N17G,KAPA,KMYF,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.3,1,0,0,"Hood work, VOR tracking"
+2024-12-01,C172,N10Y,KMYF,KMYF,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2024-12-02,C172,N10Y,KMYF,KMYF,1.4,1.4,0.0,1.4,0.0,0.9,0.0,0.0,4,1,0,Solo pattern work
+2024-12-06,C172,N49KZ,KMYF,KAPA,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.9,1,0,0,"Practice area, smooth air"
+2024-12-06,C172,N17G,KMYF,KBUR,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-12-11,C172,N17G,KMYF,KMYF,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,2,0,0,Checkout with Kofi Quintero before rental
+2024-12-12,C172,N49KZ,KMYF,KMYF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,5,0,0,Flew with Tomás Nakashima as safety pilot
+2024-12-13,C172,N17G,KSQL,KMYF,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,2,0,0,
+2024-12-15,C172,N49KZ,KMYF,KSMO,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2024-12-16,C172,N10Y,KMYF,KVGT,2.0,2.0,0.0,2.0,2.0,0.9,0.0,0.0,0,2,0,Night currency
+2024-12-21,C172,N17G,KMYF,KSQL,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,2,0,0,Flew with Olga Delacroix as safety pilot
+2024-12-23,C172,N10Y,KMYF,KSQL,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,Solo pattern work
+2024-12-23,C172,N17G,KMYF,KMYF,1.3,1.3,0.0,1.3,0.0,0.8,0.0,0.0,1,2,0,"Steep turns, slow flight, stalls. Instructor: Marcus Mensah"
+2024-12-25,C172,N17G,KBUR,KMYF,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,2,0,0,Stage check w/ Olga Pruitt
+2024-12-27,C172,N10Y,KMYF,KMYF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2024-12-30,C172,N17G,KMYF,KONT,1.8,0.0,1.8,0.0,1.8,1.4,0.0,0.0,0,1,0,"Practice area, smooth air"
+2025-01-01,C172,N17G,KMYF,KONT,1.9,1.9,0.0,1.9,1.9,0.0,0.0,0.0,1,0,0,
+2025-01-17,C172,N17G,KMYF,KMYF,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Hank Nakashima"
+2025-01-24,C172,N10Y,KAPA,KMYF,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,Night currency
+2025-01-29,C172,N17G,KMYF,KMYF,0.7,0.7,0.0,0.0,0.0,0.4,0.0,0.0,2,2,0,"Ground reference maneuvers, Olga Delacroix"
+2025-01-29,C172,N49KZ,KMYF,KMYF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2025-02-01,C172,N10Y,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.5,2,0,2,"Ground reference maneuvers, Ingrid Pruitt"
+2025-02-03,C172,N17G,KSMO,KMYF,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-02-03,C172,N17G,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2025-02-06,C172,N17G,KMYF,KMYF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2025-02-09,C172,N49KZ,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.4,0.0,0.3,1,1,1,Stage check w/ Tomás Lindqvist
+2025-02-09,C172,N17G,KMYF,KBUR,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.8,1,0,3,"Ground reference maneuvers, Kofi Halvorsen"
+2025-02-18,C172,N49KZ,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.9,1,0,2,Flew with Lucía Raman as safety pilot
+2025-02-21,C172,N17G,KMYF,KMYF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Jules Pruitt
+2025-02-23,C172,N49KZ,KMYF,KMYF,0.9,0.9,0.0,0.0,0.0,0.8,0.0,0.0,4,1,0,Engine out practice
+2025-02-28,C172,N17G,KSEA,KMYF,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-03-03,C172,N17G,KMYF,KSEA,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2025-03-04,C172,N17G,KMYF,KONT,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Mei Brennan"
+2025-03-04,C172,N49KZ,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Amara Nakashima as safety pilot
+2025-03-04,C172,N10Y,KMYF,KHIO,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,2,0,0,Checkout with Tomás Whitfield before rental
+2025-03-07,C172,N10Y,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Theo Lindqvist before rental
+2025-03-10,C172,N17G,KMYF,KBUR,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,1,0,0,
+2025-03-10,C172,N17G,KMYF,KBUR,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,Stage check w/ Mei Raman
+2025-03-12,C172,N49KZ,KMYF,KMYF,1.8,1.8,0.0,0.0,0.0,0.0,0.8,0.0,2,0,1,
+2025-03-14,C172,N10Y,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2025-03-19,C172,N10Y,KMYF,KSEA,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Ingrid Halvorsen"
+2025-03-21,C172,N10Y,KMYF,KMYF,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2025-03-24,C172,N17G,KMYF,KMYF,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2025-04-01,C172,N49KZ,KSMO,KMYF,2.2,2.2,0.0,0.0,2.2,1.8,0.0,0.0,1,1,0,Stage check w/ Marcus Lindqvist
+2025-04-09,C172,N49KZ,KMYF,KBUR,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Halvorsen"
+2025-04-17,C172,N17G,KSMO,KMYF,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
+2025-04-18,C172,N17G,KSQL,KMYF,1.8,1.8,0.0,0.0,1.8,0.3,0.0,0.0,1,1,0,"Ground reference maneuvers, Rafael Castellano"
+2025-04-26,C172,N10Y,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Bjorn Raman"
+2025-04-28,C172,N49KZ,KAPA,KMYF,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,
+2025-04-29,C172,N49KZ,KMYF,KMYF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2025-05-10,C172,N10Y,KMYF,KONT,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Raman"
+2025-05-14,C172,N10Y,KHIO,KMYF,2.5,0.0,2.5,0.0,2.5,0.0,0.0,1.1,1,0,4,Engine out practice
+2025-05-18,C172,N49KZ,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2025-06-03,C172,N49KZ,KMYF,KSMO,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2025-06-06,C172,N49KZ,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.3,0.0,0.0,3,1,0,"Ground reference maneuvers, Theo Brennan"
+2025-06-08,C172,N10Y,KMYF,KMYF,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Kofi Abernathy"
+2025-06-10,C172,N10Y,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,2,0,4,Pattern work with CFI Kofi Mensah
+2025-06-13,C172,N17G,KAPA,KMYF,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2025-06-16,C172,N49KZ,KMYF,KSQL,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,2,0,0,
+2025-06-18,C172,N17G,KMYF,KSEA,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,1,0,0,Stage check w/ Lucía Castellano
+2025-06-20,C172,N49KZ,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Theo Delacroix"
+2025-06-22,C172,N17G,KBUR,KMYF,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,1,0,0,Engine out practice
+2025-06-25,C172,N49KZ,KMYF,KMYF,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Theo Lindqvist"
+2025-06-30,C172,N49KZ,KMYF,KAPA,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Pruitt"
+2025-06-30,C172,N17G,KMYF,KONT,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2025-07-01,C172,N17G,KMYF,KHIO,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,Pattern work with CFI Marcus Whitfield
+2025-07-01,C172,N17G,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,2,0,2,
+2025-07-04,C172,N10Y,KMYF,KMYF,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Delacroix"
+2025-07-08,C172,N17G,KVGT,KMYF,3.8,3.8,0.0,0.0,3.8,2.8,0.0,0.0,0,1,0,Short and soft field landings
+2025-07-14,C172,N10Y,KAPA,KMYF,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,Stage check w/ Priya Lindqvist
+2025-07-17,C172,N49KZ,KMYF,KMYF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2025-07-20,C172,N49KZ,KMYF,KMYF,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Castellano"
+2025-07-21,C172,N49KZ,KMYF,KSMO,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.8,2,0,1,Short and soft field landings
+2025-07-26,C172,N49KZ,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.7,0.0,0.5,1,1,4,"Steep turns, slow flight, stalls. Instructor: Mei Voss"
+2025-07-26,C172,N49KZ,KMYF,KMYF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,2,0,2,"Steep turns, slow flight, stalls. Instructor: Rafael Whitfield"
+2025-07-30,C172,N49KZ,KMYF,KMYF,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2025-08-04,C172,N49KZ,KMYF,KMYF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2025-08-08,C172,N49KZ,KMYF,KMYF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.2,1,0,4,Short and soft field landings
+2025-08-10,C172,N49KZ,KMYF,KBUR,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-08-13,C172,N49KZ,KMYF,KHIO,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,
+2025-08-14,C172,N17G,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.0,0.8,0.0,2,0,2,Stage check w/ Lucía Raman
+2025-08-14,C172,N10Y,KMYF,KAPA,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,Night currency
+2025-08-15,C172,N17G,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.0,0.6,0.0,2,0,1,"Practice area, smooth air"
+2025-08-19,C172,N10Y,KMYF,KMYF,1.1,1.1,0.0,0.0,0.0,0.7,0.0,0.0,3,1,0,Flew with Jules Voss as safety pilot
+2025-09-04,C172,N49KZ,KMYF,KBUR,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,
+2025-09-04,C172,N10Y,KMYF,KSMO,3.6,3.6,0.0,0.0,3.6,2.3,0.0,0.0,1,1,0,Gusty crosswind
+2025-09-06,C172,N49KZ,KSQL,KMYF,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Marcus Nakashima"
+2025-09-09,C172,N10Y,KMYF,KBUR,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,Night currency
+2025-09-09,C172,N49KZ,KMYF,KMYF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2025-09-11,C172,N49KZ,KMYF,KMYF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2025-09-11,C172,N49KZ,KMYF,KMYF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2025-09-15,C172,N10Y,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.5,0.0,0.0,5,3,0,"Ground reference maneuvers, Ingrid Voss"
+2025-09-17,C172,N17G,KMYF,KSQL,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2025-09-23,C172,N49KZ,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Abernathy"
+2025-09-24,C172,N10Y,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2025-09-28,C172,N49KZ,KMYF,KHIO,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2025-10-06,C172,N10Y,KMYF,KONT,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Castellano"
+2025-10-08,C172,N49KZ,KMYF,KMYF,1.4,1.4,0.0,0.0,0.0,0.6,0.0,0.0,3,2,0,
+2025-10-09,C172,N10Y,KMYF,KMYF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Zoë Halvorsen"
+2025-10-13,C172,N49KZ,KAPA,KMYF,1.2,1.2,0.0,0.0,1.2,0.0,0.2,0.0,2,0,2,Short and soft field landings
+2025-10-25,C172,N17G,KMYF,KMYF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Jules Quintero"
+2025-11-02,C172,N17G,KMYF,KMYF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Marcus Castellano as safety pilot
+2025-11-04,C172,N17G,KMYF,KVGT,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,Night currency
+2025-11-06,C172,N10Y,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2025-11-07,C172,N17G,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2025-11-08,C172,N10Y,KMYF,KMYF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2025-11-11,C172,N49KZ,KMYF,KMYF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.2,2,0,3,
+2025-11-14,C172,N49KZ,KMYF,KHIO,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,1,0,0,
+2025-11-17,C172,N10Y,KMYF,KAPA,3.5,3.5,0.0,0.0,3.5,0.0,0.6,0.0,2,0,2,
+2025-11-20,C172,N10Y,KBUR,KMYF,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,1,0,0,Checkout with Lucía Castellano before rental
+2025-12-01,C172,N17G,KMYF,KMYF,1.6,1.6,0.0,0.0,0.0,1.6,0.0,0.0,0,3,0,Pattern work with CFI Amara Okafor
+2025-12-03,C172,N49KZ,KMYF,KMYF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2025-12-04,C172,N49KZ,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2025-12-05,C172,N49KZ,KMYF,KMYF,0.6,0.6,0.0,0.0,0.0,0.6,0.0,0.0,0,2,0,Checkout with Rafael Whitfield before rental
+2025-12-05,C172,N17G,KONT,KMYF,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,Stage check w/ Priya Okafor
+2025-12-12,C172,N49KZ,KSMO,KMYF,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,2,0,0,Flew with Bjorn Halvorsen as safety pilot
+2025-12-13,C172,N49KZ,KMYF,KSQL,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,
+2025-12-13,C172,N10Y,KMYF,KMYF,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2025-12-22,C172,N49KZ,KMYF,KMYF,1.4,1.4,0.0,0.0,0.0,1.1,0.0,0.0,5,3,0,"Ground reference maneuvers, Rafael Mensah"
+2025-12-22,C172,N17G,KMYF,KSEA,2.7,2.7,0.0,0.0,2.7,1.3,0.0,0.0,0,1,0,
+2025-12-23,C172,N10Y,KMYF,KMYF,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2025-12-24,C172,N49KZ,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,1,0,1,
+2025-12-25,C172,N17G,KSMO,KMYF,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,2,0,0,
+2025-12-25,C172,N49KZ,KONT,KMYF,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-12-27,C172,N10Y,KMYF,KAPA,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,2,0,0,
+2026-01-03,C172,N10Y,KSEA,KMYF,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,1,0,0,Pattern work with CFI Rafael Abernathy
+2026-01-08,C172,N17G,KMYF,KMYF,1.3,1.3,0.0,0.0,0.0,0.0,0.4,0.0,1,0,1,ILS and RNAV approaches
+2026-01-11,C172,N49KZ,KMYF,KMYF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2026-01-22,C172,N49KZ,KMYF,KAPA,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,Flew with Mei Quintero as safety pilot
+2026-01-22,C172,N49KZ,KMYF,KAPA,3.8,0.0,3.8,0.0,3.8,3.1,0.0,0.4,1,1,1,"Steep turns, slow flight, stalls. Instructor: Ingrid Halvorsen"
+2026-01-23,C172,N10Y,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.8,2,0,4,
+2026-01-28,C172,N49KZ,KMYF,KMYF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2026-02-09,C172,N10Y,KMYF,KMYF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2026-02-19,C172,N10Y,KMYF,KMYF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2026-02-20,C172,N49KZ,KMYF,KAPA,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2026-02-28,C172,N10Y,KMYF,KMYF,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2026-03-03,C172,N17G,KMYF,KMYF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Whitfield"
+2026-03-08,C172,N49KZ,KMYF,KMYF,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Brennan"
+2026-03-09,C172,N49KZ,KBUR,KMYF,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,Flew with Olga Abernathy as safety pilot
+2026-03-18,C172,N17G,KMYF,KMYF,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Zoë Voss
+2026-03-18,C172,N49KZ,KMYF,KMYF,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2026-03-20,C172,N49KZ,KMYF,KSQL,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,Stage check w/ Tomás Okafor
+2026-03-30,C172,N17G,KMYF,KVGT,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,
+2026-03-31,C172,N17G,KMYF,KMYF,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Marcus Castellano before rental
+2026-04-01,C172,N49KZ,KMYF,KHIO,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,Engine out practice
+2026-04-07,C172,N49KZ,KMYF,KHIO,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Raman"
+2026-04-09,C172,N49KZ,KMYF,KMYF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2026-04-12,C172,N49KZ,KBUR,KMYF,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,
+2026-04-13,C172,N49KZ,KMYF,KVGT,2.0,2.0,0.0,0.0,2.0,0.9,0.0,0.0,0,1,0,
+2026-04-15,C172,N49KZ,KMYF,KSMO,2.4,2.4,0.0,0.0,2.4,0.0,0.7,0.0,2,0,2,Gusty crosswind
+2026-04-26,C172,N17G,KMYF,KMYF,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2026-04-27,C172,N10Y,KMYF,KMYF,1.1,1.1,0.0,0.0,0.0,0.7,0.0,0.0,1,3,0,Short and soft field landings
+2026-05-02,C172,N10Y,KMYF,KMYF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2026-05-07,C172,N17G,KMYF,KBUR,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,Night currency
+2026-05-07,C172,N49KZ,KMYF,KSQL,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2026-05-07,C172,N17G,KMYF,KSMO,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2026-05-08,C172,N10Y,KAPA,KMYF,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,Stage check w/ Hank Raman
+2026-05-09,C172,N10Y,KMYF,KSQL,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,Checkout with Amara Brennan before rental
+2026-05-11,C172,N10Y,KSMO,KMYF,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,Stage check w/ Jules Brennan
+2026-05-13,C172,N49KZ,KMYF,KMYF,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2026-05-14,C172,N10Y,KMYF,KMYF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2026-05-15,C172,N10Y,KMYF,KMYF,1.9,1.9,0.0,0.0,0.0,0.6,0.0,0.0,4,3,0,Stage check w/ Ingrid Whitfield
+2026-05-16,C172,N10Y,KSEA,KMYF,2.3,2.3,0.0,0.0,2.3,0.0,0.7,0.0,2,0,2,"Steep turns, slow flight, stalls. Instructor: Jules Lindqvist"

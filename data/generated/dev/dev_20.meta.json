@@ -8,10 +8,10 @@
   ],
   "trap_details": {
     "route_variant": "column",
-    "unit_suffix": " [hours]"
+    "unit_suffix": " (h)"
   },
-  "n_flights": 54,
-  "rows_written": 64,
+  "n_flights": 81,
+  "rows_written": 91,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%Y-%m-%d",

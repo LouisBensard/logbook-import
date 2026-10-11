@@ -3,14 +3,20 @@
   "split": "test",
   "source": "logten",
   "traps": [
-    "route_combined",
-    "two_header_rows"
+    "day_first_dates",
+    "totals_row",
+    "extra_columns"
   ],
   "trap_details": {
-    "route_variant": "column"
+    "day_first_format": "%d/%m/%Y",
+    "extra_columns": [
+      "Tach",
+      "Hobbs In",
+      "Fuel Added (gal)"
+    ]
   },
-  "n_flights": 192,
-  "rows_written": 194,
+  "n_flights": 244,
+  "rows_written": 246,
   "encoding": "utf-16",
   "delimiter": "\t",
   "date_format": "%m/%d/%Y",

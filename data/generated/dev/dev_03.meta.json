@@ -7,6 +7,7 @@
     "duplicates"
   ],
   "trap_details": {
+    "hours_style": "hhmm",
     "duplicates_added": 2
   },
   "n_flights": 24,

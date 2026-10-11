@@ -1,18 +1,22 @@
 {
-  "file": "test_01.txt",
+  "file": "test_01.csv",
   "split": "test",
-  "source": "logten",
+  "source": "foreflight",
   "traps": [
-    "route_combined",
-    "two_header_rows"
+    "appended_exports",
+    "duplicates"
   ],
   "trap_details": {
-    "route_variant": "remarks"
+    "duplicates_added": 5,
+    "appended_cut": 66,
+    "appended_overlap": 4,
+    "second_date_format": "%m/%d/%Y",
+    "repeated_header": false
   },
-  "n_flights": 174,
-  "rows_written": 176,
-  "encoding": "utf-16",
-  "delimiter": "\t",
-  "date_format": "%m/%d/%Y",
+  "n_flights": 213,
+  "rows_written": 231,
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "date_format": "%Y-%m-%d",
   "airport_style": "icao"
 }

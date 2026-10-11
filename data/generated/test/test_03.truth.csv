@@ -1,193 +1,245 @@
 date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
-2012-08-17,BE36,N1439T,KMYF,KFFZ,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.4,1,0,0,Discovery flight with Bjorn Voss
-2012-08-18,BE36,N243F,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2012-08-26,BE36,N243F,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Olga Nakashima as safety pilot
-2012-08-27,BE36,N243F,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.2,5,0,0,"Practice area, smooth air"
-2012-09-11,BE36,N1439T,KCRQ,KFFZ,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,1,0,0,
-2012-09-30,BE36,N1439T,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
-2012-10-02,BE36,N243F,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.6,4,0,0,
-2012-10-12,BE36,N243F,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,
-2012-10-21,BE36,N243F,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,6,0,0,Engine out practice
-2012-10-23,BE36,N243F,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
-2012-10-27,BE36,N243F,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.1,6,0,0,Engine out practice
-2012-10-28,BE36,N243F,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.6,5,0,0,Pattern work with CFI Theo Abernathy
-2012-11-03,BE36,N1439T,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,
-2012-11-08,BE36,N243F,KFFZ,KMYF,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.8,1,0,0,Short and soft field landings
-2012-11-09,BE36,N1439T,KFFZ,KTOA,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Quintero"
-2012-11-11,BE36,N243F,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2012-11-11,BE36,N1439T,KFFZ,KTOA,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.5,1,0,0,Short and soft field landings
-2012-11-13,BE36,N1439T,KFFZ,KCHD,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,
-2012-11-14,BE36,N243F,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
-2012-11-18,BE36,N1439T,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Zoë Castellano"
-2012-11-24,BE36,N243F,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
-2012-11-28,BE36,N1439T,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2012-12-05,BE36,N243F,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.3,3,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Halvorsen"
-2012-12-10,BE36,N1439T,KTOA,KFFZ,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2012-12-11,BE36,N243F,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.2,2,0,0,Engine out practice
-2012-12-12,BE36,N243F,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
-2012-12-16,BE36,N243F,KFFZ,KCRQ,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.6,2,0,0,
-2012-12-20,BE36,N243F,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Kofi Whitfield
-2012-12-29,BE36,N1439T,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,5,0,0,Night currency
-2013-01-11,BE36,N1439T,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,
-2013-01-27,BE36,N243F,KFFZ,KPAE,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,2,0,0,
-2013-02-04,BE36,N1439T,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Theo Whitfield"
-2013-02-10,BE36,N1439T,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
-2013-02-27,BE36,N1439T,KFFZ,KCRQ,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,1,0,0,
-2013-03-04,BE36,N243F,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.8,6,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Pruitt"
-2013-03-17,BE36,N243F,KMYF,KFFZ,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Castellano"
-2013-03-21,BE36,N1439T,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Castellano"
-2013-03-28,BE36,N1439T,KFFZ,KCRQ,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,1,0,0,Flew with Mei Delacroix as safety pilot
-2013-04-02,BE36,N243F,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,
-2013-04-07,BE36,N243F,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
-2013-04-14,BE36,N1439T,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,5,0,0,
-2013-04-15,BE36,N243F,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.7,8,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Okafor"
-2013-04-27,BE36,N243F,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
-2013-04-29,BE36,N1439T,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Olga Mensah"
-2013-05-04,BE36,N1439T,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,7,0,0,Flew with Priya Pruitt as safety pilot
-2013-05-08,BE36,N1439T,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,4,0,0,
-2013-05-20,BE36,N1439T,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2013-05-28,BE36,N243F,KCHD,KFFZ,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Kofi Nakashima"
-2013-05-30,BE36,N243F,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
-2013-06-03,BE36,N243F,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Raman"
-2013-06-09,BE36,N243F,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,
-2013-06-18,BE36,N1439T,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.5,7,0,0,"Ground reference maneuvers, Bjorn Castellano"
-2013-06-24,BE36,N243F,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.4,8,0,0,Night currency
-2013-06-26,BE36,N1439T,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Olga Okafor
-2013-06-28,BE36,N243F,KFFZ,KFFZ,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
-2013-06-29,BE36,N243F,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,6,0,0,ILS and RNAV approaches
-2013-07-02,BE36,N243F,KCRQ,KFFZ,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,2,0,0,Checkout with Kofi Pruitt before rental
-2013-07-08,BE36,N1439T,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
-2013-07-22,BE36,N243F,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
-2013-07-26,BE36,N243F,KCHD,KFFZ,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,Engine out practice
-2013-08-10,BE36,N243F,KFFZ,KFFZ,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
-2013-08-15,BE36,N243F,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2013-08-16,BE36,N1439T,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Marcus Raman"
-2013-08-22,BE36,N243F,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Whitfield"
-2013-08-31,BE36,N243F,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
-2013-09-02,BE36,N1439T,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,1.1,0.0,0.0,7,1,0,Engine out practice
-2013-09-03,BE36,N243F,KFFZ,KSFO,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,
-2013-09-05,BE36,N1439T,KFFZ,KFFZ,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1,0,0,
-2013-09-06,BE36,N1439T,KCRQ,KFFZ,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2013-09-07,BE36,N243F,KFFZ,KFFZ,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
-2013-09-09,BE36,N1439T,KFFZ,KSFO,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.8,2,0,0,"Practice area, smooth air"
-2013-09-13,BE36,N1439T,KFFZ,KFFZ,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2013-09-19,BE36,N243F,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Bjorn Whitfield before rental
-2013-09-21,BE36,N1439T,KFFZ,KFFZ,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1,0,0,
-2013-09-30,BE36,N243F,KFFZ,KCCR,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
-2013-10-03,BE36,N243F,KFFZ,KFFZ,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,3,0,0,Solo pattern work
-2013-10-03,BE36,N243F,KSFO,KFFZ,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,2,0,0,Night currency
-2013-10-18,BE36,N1439T,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Tomás Quintero
-2013-11-14,BE36,N243F,KFFZ,KTOA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,
-2013-11-29,BE36,N1439T,KFFZ,KFFZ,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Amara Raman
-2013-12-01,BE36,N1439T,KFFZ,KFFZ,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,6,0,0,
-2013-12-10,BE36,N1439T,KFFZ,KFFZ,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2013-12-17,BE36,N243F,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2013-12-23,BE36,N243F,KFFZ,KFFZ,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
-2013-12-25,BE36,N1439T,KFFZ,KFFZ,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Olga Lindqvist
-2013-12-28,BE36,N243F,KFFZ,KTOA,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.2,2,0,0,"Practice area, smooth air"
-2013-12-31,BE36,N243F,KFFZ,KFFZ,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,3,0,0,
-2014-01-23,BE36,N1439T,KFFZ,KFFZ,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,2,0,0,
-2014-01-28,BE36,N1439T,KFFZ,KCRQ,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2014-02-06,BE36,N1439T,KSFO,KFFZ,2.8,2.8,0.0,2.8,2.8,0.0,0.0,0.0,1,0,0,
-2014-02-11,BE36,N1439T,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2014-02-12,BE36,N1439T,KFFZ,KCRQ,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,1,0,0,
-2014-02-15,BE36,N1439T,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
-2014-02-21,BE36,N1439T,KFFZ,KFFZ,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1,0,0,Flew with Amara Lindqvist as safety pilot
-2014-02-25,BE36,N243F,KFFZ,KTOA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2014-03-03,BE36,N243F,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Mei Quintero
-2014-03-12,BE36,N243F,KFFZ,KFFZ,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
-2014-03-18,BE36,N243F,KFFZ,KFFZ,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Flew with Dana Mensah as safety pilot
-2014-03-24,BE36,N1439T,KFFZ,KTOA,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.0,2,0,0,Engine out practice
-2014-03-26,BE36,N243F,KFFZ,KFFZ,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
-2014-04-01,BE36,N243F,KFFZ,KPAE,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.9,2,0,0,
-2014-04-01,BE36,N1439T,KCRQ,KFFZ,1.9,1.9,0.0,1.9,1.9,1.2,0.0,0.0,1,1,0,Flew with Jules Whitfield as safety pilot
-2014-04-06,BE36,N1439T,KFFZ,KSFO,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,1,0,0,Checkout with Tomás Nakashima before rental
-2014-04-07,BE36,N243F,KFFZ,KFFZ,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
-2014-04-16,BE36,N243F,KFFZ,KFFZ,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Abernathy"
-2014-04-19,BE36,N1439T,KFFZ,KFFZ,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
-2014-04-30,BE36,N243F,KFFZ,KFFZ,1.5,1.5,0.0,1.5,0.0,0.9,0.0,0.0,0,2,0,"Steep turns, slow flight, stalls. Instructor: Amara Mensah"
-2014-05-09,BE36,N1439T,KPAE,KFFZ,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.9,2,0,0,ILS and RNAV approaches
-2014-05-09,BE36,N243F,KFFZ,KFFZ,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
-2014-05-21,BE36,N243F,KFFZ,KPAE,1.8,1.8,0.0,1.8,1.8,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Halvorsen"
-2014-05-28,BE36,N243F,KFFZ,KFFZ,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,6,0,0,Flew with Theo Okafor as safety pilot
-2014-05-31,BE36,N1439T,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2014-06-04,BE36,N1439T,KFFZ,KFFZ,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
-2014-06-17,BE36,N1439T,KTOA,KFFZ,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Abernathy"
-2014-06-28,BE36,N1439T,KPAE,KFFZ,2.9,2.9,0.0,2.9,2.9,1.2,0.0,0.0,0,1,0,Stage check w/ Olga Mensah
-2014-06-30,BE36,N1439T,KFFZ,KFFZ,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Marcus Lindqvist
-2014-06-30,BE36,N1439T,KFFZ,KFFZ,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Mei Nakashima
-2014-07-04,BE36,N1439T,KFFZ,KPAE,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,Gusty crosswind
-2014-07-05,BE36,N243F,KPAE,KFFZ,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.5,1,0,4,
-2014-07-14,BE36,N243F,KFFZ,KFFZ,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Kofi Voss as safety pilot
-2014-07-15,BE36,N1439T,KFFZ,KFFZ,1.6,1.6,0.0,0.0,0.0,0.4,0.0,0.0,3,2,0,"Hood work, VOR tracking"
-2014-07-19,BE36,N243F,KFFZ,KFFZ,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
-2014-08-14,BE36,N1439T,KFFZ,KCHD,3.3,0.0,3.3,0.0,3.3,2.6,0.0,0.5,0,1,2,Pattern work with CFI Bjorn Nakashima
-2014-08-17,BE36,N1439T,KCCR,KFFZ,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2014-08-20,BE36,N243F,KFFZ,KFFZ,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Olga Pruitt before rental
-2014-08-26,BE36,N1439T,KFFZ,KFFZ,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Marcus Mensah as safety pilot
-2014-08-26,BE36,N1439T,KFFZ,KFFZ,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
-2014-08-28,BE36,N243F,KFFZ,KSFO,1.3,1.3,0.0,0.0,1.3,0.0,0.3,0.0,2,0,1,
-2014-09-03,BE36,N1439T,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Priya Whitfield before rental
-2014-09-14,BE36,N243F,KTOA,KFFZ,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2014-09-19,BE36,N1439T,KFFZ,KFFZ,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
-2014-09-19,BE36,N243F,KCHD,KFFZ,3.3,3.3,0.0,0.0,3.3,0.0,0.7,0.0,1,0,1,Checkout with Mei Delacroix before rental
-2014-09-21,BE36,N1439T,KFFZ,KFFZ,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
-2014-09-26,BE36,N1439T,KFFZ,KSFO,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2014-10-01,BE36,N1439T,KFFZ,KFFZ,1.1,1.1,0.0,0.0,0.0,1.1,0.0,0.0,0,1,0,"Steep turns, slow flight, stalls. Instructor: Amara Nakashima"
-2014-10-06,BE36,N1439T,KFFZ,KTOA,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,2,0,0,
-2014-10-11,BE36,N243F,KCRQ,KFFZ,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,Stage check w/ Theo Pruitt
-2014-10-13,BE36,N243F,KFFZ,KCCR,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Stage check w/ Tomás Mensah
-2014-10-18,BE36,N243F,KFFZ,KFFZ,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
-2014-10-19,BE36,N1439T,KFFZ,KFFZ,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Dana Quintero
-2014-10-31,BE36,N243F,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.8,1,0,1,Night currency
-2014-11-01,BE36,N1439T,KFFZ,KCHD,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
-2014-11-05,BE36,N1439T,KPAE,KFFZ,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.3,2,0,1,"Practice area, smooth air"
-2014-11-17,BE36,N243F,KMYF,KFFZ,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
-2014-11-24,BE36,N243F,KFFZ,KCRQ,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,1,0,0,
-2014-11-27,BE36,N243F,KFFZ,KCRQ,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2014-12-13,BE36,N243F,KFFZ,KFFZ,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
-2014-12-17,BE36,N1439T,KFFZ,KFFZ,1.7,1.7,0.0,0.0,0.0,0.0,0.5,0.0,2,0,1,
-2014-12-22,BE36,N1439T,KFFZ,KPAE,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,Checkout with Mei Quintero before rental
-2014-12-25,BE36,N243F,KFFZ,KSFO,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,1,0,0,Engine out practice
-2014-12-28,BE36,N243F,KFFZ,KSDL,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,Night currency
-2014-12-30,BE36,N1439T,KFFZ,KFFZ,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.1,2,0,2,"Hood work, VOR tracking"
-2015-01-02,BE36,N1439T,KFFZ,KCCR,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Rafael Mensah"
-2015-01-03,BE36,N1439T,KFFZ,KCHD,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,Flew with Tomás Abernathy as safety pilot
-2015-01-07,BE36,N243F,KFFZ,KFFZ,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Zoë Abernathy as safety pilot
-2015-01-07,BE36,N243F,KFFZ,KFFZ,1.6,1.6,0.0,0.0,0.0,1.4,0.0,0.0,3,1,0,Stage check w/ Kofi Okafor
-2015-01-09,BE36,N1439T,KFFZ,KFFZ,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2015-01-09,BE36,N243F,KMYF,KFFZ,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2015-01-14,BE36,N1439T,KFFZ,KFFZ,0.8,0.8,0.0,0.0,0.0,0.0,0.1,0.0,2,0,2,
-2015-01-21,BE36,N1439T,KFFZ,KFFZ,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Castellano"
-2015-02-04,BE36,N1439T,KFFZ,KFFZ,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
-2015-02-13,BE36,N243F,KFFZ,KFFZ,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
-2015-02-13,BE36,N1439T,KFFZ,KCHD,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Stage check w/ Bjorn Raman
-2015-02-18,BE36,N243F,KFFZ,KFFZ,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
-2015-02-22,BE36,N1439T,KCRQ,KFFZ,2.1,0.0,2.1,0.0,2.1,0.3,0.0,0.2,0,1,3,ILS and RNAV approaches
-2015-02-23,BE36,N243F,KFFZ,KCHD,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.7,2,0,3,
-2015-02-26,BE36,N243F,KFFZ,KCCR,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2015-03-13,BE36,N243F,KFFZ,KFFZ,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.0,2,0,2,
-2015-03-22,BE36,N1439T,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,0.6,0.0,0.7,0,1,2,
-2015-04-01,BE36,N243F,KFFZ,KCRQ,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Stage check w/ Mei Halvorsen
-2015-04-05,BE36,N1439T,KFFZ,KFFZ,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Hank Castellano"
-2015-04-06,BE36,N243F,KFFZ,KFFZ,0.9,0.9,0.0,0.0,0.0,0.7,0.0,0.0,0,2,0,ILS and RNAV approaches
-2015-04-06,BE36,N1439T,KFFZ,KFFZ,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Ingrid Mensah as safety pilot
-2015-04-08,BE36,N243F,KFFZ,KFFZ,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
-2015-04-21,BE36,N1439T,KFFZ,KFFZ,1.2,1.2,0.0,0.0,0.0,0.0,0.2,0.0,1,0,1,"Ground reference maneuvers, Olga Voss"
-2015-04-26,BE36,N243F,KFFZ,KCRQ,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,2,0,0,
-2015-04-27,BE36,N1439T,KSFO,KFFZ,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,
-2015-04-27,BE36,N1439T,KFFZ,KFFZ,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Amara Brennan
-2015-05-07,BE36,N1439T,KFFZ,KFFZ,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
-2015-05-09,BE36,N243F,KFFZ,KFFZ,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
-2015-05-11,BE36,N243F,KFFZ,KFFZ,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2015-05-12,BE36,N1439T,KFFZ,KFFZ,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
-2015-05-13,BE36,N243F,KSDL,KFFZ,3.7,0.0,3.7,0.0,3.7,3.5,0.0,0.0,1,1,0,Night currency
-2015-05-16,BE36,N243F,KFFZ,KFFZ,0.8,0.8,0.0,0.0,0.0,0.4,0.0,0.0,2,3,0,
-2015-06-01,BE36,N1439T,KFFZ,KFFZ,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Olga Mensah before rental
-2015-06-19,BE36,N243F,KFFZ,KFFZ,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
-2015-06-26,BE36,N243F,KFFZ,KFFZ,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2015-06-30,BE36,N243F,KSDL,KFFZ,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Ingrid Brennan"
-2015-07-11,BE36,N1439T,KFFZ,KFFZ,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
-2015-07-24,BE36,N243F,KFFZ,KFFZ,1.7,0.0,1.7,0.0,0.0,1.3,0.0,0.0,4,2,0,Night currency
-2015-07-26,BE36,N1439T,KFFZ,KFFZ,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Marcus Raman before rental
-2015-08-05,BE36,N1439T,KPAE,KFFZ,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,1,0,0,Night currency
+2014-08-03,C172,N1773Z,KSJC,KDEN,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,1,0,0,Discovery flight with Mei Nakashima
+2014-08-11,SR22,N75WM,KSJC,KSJC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.3,3,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Brennan"
+2014-08-14,C172,N1773Z,KSJC,KSJC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Theo Nakashima as safety pilot
+2014-08-25,C172,N1773Z,KSJC,KVGT,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.7,1,0,0,Stage check w/ Kofi Lindqvist
+2014-08-30,C172,N1773Z,KSJC,KSJC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.0,1,0,0,Pattern work with CFI Theo Whitfield
+2014-08-30,SR22,N75WM,KSJC,KSJC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2014-08-31,SR22,N75WM,KSJC,KSJC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,8,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Castellano"
+2014-09-07,SR22,N75WM,KSJC,KSJC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2014-09-09,SR22,N75WM,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.0,3,0,0,
+2014-09-17,SR22,N367B,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Bjorn Abernathy
+2014-09-21,SR22,N367B,KSJC,KSJC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2014-09-30,C172,N1773Z,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,1,0,0,"Hood work, VOR tracking"
+2014-10-04,SR22,N75WM,KSJC,KSJC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2014-10-06,C172,N1773Z,KSJC,KSJC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.6,5,0,0,Checkout with Tomás Brennan before rental
+2014-10-10,SR22,N75WM,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2014-10-31,C172,N1773Z,KSJC,KSMF,2.8,0.0,2.8,0.0,2.8,0.0,0.0,1.1,1,0,0,
+2014-11-02,SR22,N367B,KSJC,KSJC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.9,1,0,0,Engine out practice
+2014-11-06,SR22,N367B,KSJC,KSJC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2014-11-16,SR22,N75WM,KSJC,KSJC,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.4,3,0,0,"Ground reference maneuvers, Ingrid Halvorsen"
+2014-11-18,SR22,N75WM,KPAE,KSJC,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.7,1,0,0,Engine out practice
+2014-11-20,SR22,N367B,KSJC,KSJC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.5,7,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Halvorsen"
+2014-12-06,SR22,N75WM,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.7,5,0,0,Engine out practice
+2014-12-09,SR22,N75WM,KSJC,KSJC,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2014-12-19,SR22,N75WM,KSJC,KSJC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,7,0,0,"Hood work, VOR tracking"
+2014-12-25,SR22,N367B,KSJC,KSJC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2014-12-31,C172,N1773Z,KSJC,KSJC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.6,3,0,0,
+2015-01-07,SR22,N367B,KSJC,KSJC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2015-01-19,SR22,N367B,KSJC,KSJC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Pruitt"
+2015-01-25,C172,N1773Z,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2015-02-03,SR22,N367B,KSJC,KAPA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.8,1,0,0,Pattern work with CFI Lucía Pruitt
+2015-02-11,SR22,N367B,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2015-02-13,SR22,N367B,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.0,4,0,0,Night currency
+2015-02-18,SR22,N75WM,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2015-02-22,SR22,N75WM,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Castellano"
+2015-02-23,SR22,N75WM,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2015-02-24,SR22,N75WM,KAPA,KSJC,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2015-02-25,SR22,N75WM,KSJC,KSJC,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Bjorn Okafor as safety pilot
+2015-02-27,C172,N1773Z,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Theo Voss
+2015-02-27,SR22,N75WM,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.6,6,0,0,Flew with Amara Pruitt as safety pilot
+2015-03-01,C172,N1773Z,KSJC,KSJC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2015-03-03,C172,N1773Z,KSJC,KSJC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2015-03-04,C172,N1773Z,KSJC,KSJC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2015-03-22,SR22,N367B,KSJC,KSJC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2015-03-24,SR22,N75WM,KSJC,KSJC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Olga Abernathy"
+2015-03-30,C172,N1773Z,KSJC,KSJC,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Halvorsen"
+2015-04-01,SR22,N367B,KSJC,KSJC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.0,4,0,0,
+2015-04-03,SR22,N367B,KSJC,KSJC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2015-05-03,SR22,N75WM,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2015-05-12,SR22,N367B,KSJC,KSJC,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2015-05-12,SR22,N75WM,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Raman"
+2015-05-14,SR22,N367B,KSJC,KSJC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2015-05-18,SR22,N367B,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2015-06-02,C172,N1773Z,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2015-06-04,C172,N1773Z,KSJC,KSJC,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Olga Lindqvist"
+2015-06-13,SR22,N75WM,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.5,8,0,0,Night currency
+2015-06-23,SR22,N367B,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Rafael Raman as safety pilot
+2015-06-26,SR22,N367B,KSJC,KSMF,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,
+2015-06-29,SR22,N367B,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1.0,3,0,0,Night currency
+2015-06-29,SR22,N367B,KSJC,KSJC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,4,0,0,Engine out practice
+2015-07-01,C172,N1773Z,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2015-07-03,SR22,N75WM,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2015-07-17,SR22,N75WM,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2015-07-22,SR22,N75WM,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Bjorn Abernathy"
+2015-07-25,C172,N1773Z,KSJC,KSJC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,8,0,0,
+2015-07-27,SR22,N367B,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Dana Whitfield
+2015-08-05,SR22,N367B,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2015-08-06,C172,N1773Z,KSJC,KSJC,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2015-08-12,C172,N1773Z,KSJC,KPAE,1.8,0.0,1.8,0.0,1.8,0.0,0.0,1.2,2,0,0,Checkout with Jules Lindqvist before rental
+2015-08-12,SR22,N75WM,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.7,3,0,0,
+2015-08-17,SR22,N75WM,KSJC,KSJC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Lucía Lindqvist
+2015-08-23,SR22,N367B,KSJC,KSJC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2015-09-06,C172,N1773Z,KSJC,KSEA,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,Flew with Zoë Whitfield as safety pilot
+2015-09-12,SR22,N75WM,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.3,2,0,0,Engine out practice
+2015-09-14,C172,N1773Z,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2015-09-14,SR22,N367B,KSNA,KSJC,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2015-09-23,C172,N1773Z,KVGT,KSJC,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.7,2,0,0,Pattern work with CFI Tomás Voss
+2015-09-27,SR22,N367B,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.6,0.0,0.8,1,1,0,"Ground reference maneuvers, Ingrid Lindqvist"
+2015-10-03,C172,N1773Z,KSJC,KSJC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2015-10-07,SR22,N367B,KSJC,KSJC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2015-10-08,SR22,N367B,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Rafael Abernathy"
+2015-10-21,SR22,N75WM,KSJC,KSNA,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,1,0,0,Checkout with Olga Okafor before rental
+2015-10-30,SR22,N75WM,KSJC,KSJC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2015-10-31,SR22,N75WM,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Jules Brennan before rental
+2015-11-09,SR22,N75WM,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,1.4,0.0,0.7,0,3,0,
+2015-11-10,SR22,N367B,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Raman"
+2015-11-15,C172,N1773Z,KSJC,KSJC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2015-11-23,C172,N1773Z,KSJC,KSJC,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
+2015-11-27,SR22,N75WM,KSJC,KSJC,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,
+2015-11-29,C172,N1773Z,KSJC,KSJC,0.8,0.8,0.0,0.8,0.0,0.5,0.0,0.0,0,2,0,"Hood work, VOR tracking"
+2015-12-10,C172,N1773Z,KSJC,KSJC,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,
+2015-12-22,SR22,N367B,KSJC,KSJC,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2016-01-01,SR22,N75WM,KSJC,KSEA,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2016-01-05,C172,N1773Z,KSJC,KSJC,1.3,1.3,0.0,1.3,0.0,0.9,0.0,0.0,2,1,0,Night currency
+2016-01-13,SR22,N75WM,KSJC,KCRQ,3.5,0.0,3.5,0.0,3.5,1.9,0.0,1.1,1,1,0,
+2016-01-17,SR22,N75WM,KSJC,KAPA,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,2,0,0,Night currency
+2016-01-17,SR22,N75WM,KSJC,KSJC,1.4,0.0,1.4,0.0,0.0,0.5,0.0,0.0,1,1,0,"Practice area, smooth air"
+2016-01-17,SR22,N367B,KSMF,KSJC,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-01-21,SR22,N75WM,KSJC,KSJC,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2016-01-27,C172,N1773Z,KSJC,KSJC,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,7,0,0,Solo pattern work
+2016-02-01,SR22,N75WM,KSJC,KSJC,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,5,0,0,Checkout with Theo Delacroix before rental
+2016-02-11,SR22,N367B,KSJC,KSJC,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,5,0,0,Flew with Lucía Lindqvist as safety pilot
+2016-02-22,SR22,N75WM,KSJC,KCRQ,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,1,0,0,Checkout with Jules Voss before rental
+2016-02-26,SR22,N75WM,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,1.2,2,0,0,Flew with Bjorn Mensah as safety pilot
+2016-03-01,SR22,N367B,KSJC,KSJC,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2016-03-01,SR22,N75WM,KSJC,KSJC,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,3,0,0,Solo pattern work
+2016-03-02,C172,N1773Z,KSNA,KSJC,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Brennan"
+2016-03-07,C172,N1773Z,KSJC,KSJC,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,6,0,0,Flew with Zoë Halvorsen as safety pilot
+2016-03-07,SR22,N75WM,KSJC,KPAE,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.5,1,0,0,Engine out practice
+2016-03-18,C172,N1773Z,KSJC,KSJC,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,8,0,0,Solo pattern work
+2016-03-25,SR22,N367B,KSJC,KSJC,0.6,0.6,0.0,0.6,0.0,0.6,0.0,0.0,0,2,0,Solo pattern work
+2016-03-30,SR22,N75WM,KSJC,KSJC,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2016-03-31,C172,N1773Z,KVGT,KSJC,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,1,0,0,Stage check w/ Ingrid Raman
+2016-04-04,SR22,N75WM,KSJC,KPAE,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,1,0,0,
+2016-04-09,C172,N1773Z,KSJC,KSJC,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2016-04-11,SR22,N367B,KAPA,KSJC,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,Checkout with Amara Whitfield before rental
+2016-04-17,C172,N1773Z,KSJC,KSJC,0.9,0.9,0.0,0.9,0.0,0.7,0.0,0.0,0,1,0,"Hood work, VOR tracking"
+2016-04-22,SR22,N367B,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2016-04-24,C172,N1773Z,KSJC,KPAE,2.4,2.4,0.0,2.4,2.4,0.5,0.0,0.0,0,2,0,Gusty crosswind
+2016-04-24,C172,N1773Z,KSJC,KSJC,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2016-04-27,C172,N1773Z,KSJC,KSJC,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2016-04-29,SR22,N367B,KDEN,KSJC,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2016-05-01,C172,N1773Z,KDEN,KSJC,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,2,0,0,
+2016-05-06,SR22,N75WM,KSJC,KSJC,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2016-05-06,SR22,N367B,KPAE,KSJC,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.7,1,0,0,
+2016-05-07,C172,N1773Z,KDEN,KSJC,3.3,0.0,3.3,0.0,3.3,1.2,0.0,0.0,0,2,0,Short and soft field landings
+2016-05-12,SR22,N367B,KSJC,KVGT,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,2,0,0,
+2016-05-18,SR22,N367B,KCRQ,KSJC,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,1,0,0,
+2016-05-25,C172,N1773Z,KPAE,KSJC,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Whitfield"
+2016-05-27,C172,N1773Z,KSJC,KSJC,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2016-06-04,C172,N1773Z,KSJC,KSMF,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,1,0,0,Pattern work with CFI Lucía Castellano
+2016-06-08,SR22,N367B,KSJC,KSEA,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.4,2,0,0,Engine out practice
+2016-06-12,SR22,N367B,KSJC,KSJC,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2016-06-20,SR22,N367B,KSJC,KSJC,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
+2016-06-24,SR22,N75WM,KSJC,KSJC,1.8,1.8,0.0,1.8,0.0,0.8,0.0,0.0,2,1,0,"Hood work, VOR tracking"
+2016-06-29,SR22,N367B,KSJC,KSJC,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
+2016-07-05,SR22,N75WM,KSJC,KSJC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2016-07-07,SR22,N75WM,KSJC,KSJC,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2016-07-12,C172,N1773Z,KSJC,KSMF,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,2,0,0,
+2016-07-14,SR22,N367B,KSJC,KAPA,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2016-07-17,SR22,N75WM,KSJC,KSEA,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,2,0,0,Engine out practice
+2016-07-17,C172,N1773Z,KSJC,KSJC,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2016-07-22,C172,N1773Z,KSJC,KAPA,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2016-07-24,SR22,N367B,KSJC,KPAE,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,
+2016-08-05,SR22,N367B,KSJC,KSJC,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,3,0,0,
+2016-08-16,SR22,N75WM,KSJC,KSJC,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2016-08-23,SR22,N75WM,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2016-08-26,SR22,N367B,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.3,0.0,0.0,4,2,0,Stage check w/ Tomás Abernathy
+2016-08-27,C172,N1773Z,KSJC,KSMF,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2016-08-31,SR22,N367B,KSJC,KSJC,1.4,1.4,0.0,0.0,0.0,0.4,0.0,0.0,0,3,0,
+2016-09-07,SR22,N367B,KSJC,KSJC,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2016-09-08,SR22,N367B,KDEN,KSJC,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,2,0,0,
+2016-09-13,C172,N1773Z,KSJC,KSNA,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,Checkout with Lucía Okafor before rental
+2016-09-18,SR22,N75WM,KSJC,KSJC,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2016-10-03,C172,N1773Z,KDEN,KSJC,3.6,0.0,3.6,0.0,3.6,0.0,0.0,1.2,1,0,3,Flew with Bjorn Abernathy as safety pilot
+2016-10-04,C172,N1773Z,KSJC,KSJC,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Voss"
+2016-10-06,C172,N1773Z,KSJC,KSJC,0.7,0.7,0.0,0.0,0.0,0.6,0.0,0.0,7,1,0,Stage check w/ Theo Halvorsen
+2016-10-12,SR22,N367B,KSJC,KVGT,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Ingrid Mensah"
+2016-10-22,C172,N1773Z,KSMF,KSJC,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.9,2,0,1,"Practice area, smooth air"
+2016-10-23,C172,N1773Z,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2016-10-25,C172,N1773Z,KSJC,KCRQ,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,2,0,0,Pattern work with CFI Lucía Voss
+2016-10-29,SR22,N367B,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2016-10-30,C172,N1773Z,KSJC,KSMF,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,
+2016-11-05,C172,N1773Z,KSJC,KPAE,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2016-11-08,SR22,N75WM,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.7,0.0,1,0,1,
+2016-11-11,C172,N1773Z,KDEN,KSJC,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,
+2016-11-12,SR22,N367B,KSJC,KSJC,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2016-11-14,C172,N1773Z,KPAE,KSJC,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,
+2016-12-07,C172,N1773Z,KSJC,KSMF,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,Flew with Theo Brennan as safety pilot
+2016-12-19,SR22,N75WM,KSJC,KSJC,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,1,0,2,"Steep turns, slow flight, stalls. Instructor: Rafael Whitfield"
+2016-12-21,SR22,N75WM,KSEA,KSJC,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2016-12-28,SR22,N367B,KSJC,KSJC,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2016-12-30,C172,N1773Z,KSJC,KSJC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Priya Nakashima before rental
+2017-01-02,SR22,N75WM,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,2,0,3,Flew with Olga Delacroix as safety pilot
+2017-01-03,SR22,N75WM,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2017-01-05,SR22,N75WM,KSNA,KSJC,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.7,1,0,1,"Ground reference maneuvers, Olga Lindqvist"
+2017-01-08,SR22,N75WM,KSJC,KSMF,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Priya Brennan"
+2017-01-20,SR22,N75WM,KSJC,KSJC,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2017-01-24,SR22,N367B,KSJC,KSJC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.8,2,0,1,ILS and RNAV approaches
+2017-01-24,SR22,N367B,KSJC,KSJC,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2017-01-25,SR22,N75WM,KSJC,KSJC,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2017-01-28,C172,N1773Z,KSJC,KSJC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2017-01-29,C172,N1773Z,KVGT,KSJC,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2017-02-02,SR22,N75WM,KSJC,KSJC,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2017-02-21,SR22,N75WM,KSJC,KSJC,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2017-02-22,SR22,N75WM,KSJC,KSJC,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2017-03-02,SR22,N367B,KSJC,KDEN,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2017-03-06,SR22,N367B,KSJC,KSJC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2017-03-07,C172,N1773Z,KSJC,KSJC,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Tomás Voss as safety pilot
+2017-03-11,SR22,N367B,KSJC,KVGT,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.5,1,0,1,Engine out practice
+2017-03-15,SR22,N75WM,KSJC,KSJC,0.6,0.6,0.0,0.0,0.0,0.5,0.0,0.0,4,1,0,Stage check w/ Tomás Whitfield
+2017-03-23,SR22,N367B,KSJC,KSJC,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2017-03-29,SR22,N75WM,KSJC,KSJC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.5,1,0,1,
+2017-04-01,SR22,N367B,KSJC,KSJC,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Zoë Mensah
+2017-04-06,C172,N1773Z,KSJC,KSJC,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2017-04-27,SR22,N75WM,KSJC,KSJC,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2017-05-02,SR22,N75WM,KSJC,KSEA,1.8,1.8,0.0,0.0,1.8,0.0,0.5,0.0,2,0,1,"Steep turns, slow flight, stalls. Instructor: Amara Raman"
+2017-05-02,C172,N1773Z,KSJC,KVGT,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,Night currency
+2017-05-09,SR22,N75WM,KSJC,KSJC,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-05-09,SR22,N75WM,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.9,0.0,0.0,3,2,0,"Practice area, smooth air"
+2017-05-10,SR22,N75WM,KSJC,KSJC,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2017-05-15,C172,N1773Z,KSJC,KSMF,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,Night currency
+2017-05-20,SR22,N75WM,KPAE,KSJC,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Jules Abernathy"
+2017-05-24,C172,N1773Z,KSJC,KSJC,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2017-05-27,SR22,N75WM,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Lucía Lindqvist
+2017-06-02,C172,N1773Z,KSJC,KSJC,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2017-06-07,C172,N1773Z,KSJC,KSJC,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2017-06-16,SR22,N75WM,KSJC,KSJC,0.9,0.9,0.0,0.0,0.0,0.5,0.0,0.0,1,1,0,Night currency
+2017-06-16,SR22,N75WM,KSJC,KSJC,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2017-06-21,SR22,N367B,KSJC,KSMF,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,
+2017-06-27,SR22,N75WM,KSJC,KSJC,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2017-06-28,SR22,N367B,KSJC,KSJC,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Olga Whitfield
+2017-07-06,SR22,N75WM,KSJC,KSJC,1.4,0.0,1.4,0.0,0.0,1.4,0.0,0.0,0,3,0,
+2017-07-07,C172,N1773Z,KSJC,KSJC,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Dana Abernathy
+2017-07-07,SR22,N75WM,KSJC,KSJC,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2017-07-09,C172,N1773Z,KDEN,KSJC,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Stage check w/ Olga Halvorsen
+2017-07-19,SR22,N367B,KSJC,KSJC,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2017-07-22,SR22,N367B,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2017-07-26,SR22,N367B,KSJC,KSJC,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2017-08-27,SR22,N367B,KSJC,KSJC,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-09-04,SR22,N367B,KSJC,KSJC,1.6,1.6,0.0,0.0,0.0,0.0,0.8,0.0,2,0,1,"Practice area, smooth air"
+2017-09-10,C172,N1773Z,KSJC,KSJC,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Mei Pruitt as safety pilot
+2017-09-13,SR22,N75WM,KSJC,KSEA,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.8,2,0,3,Stage check w/ Priya Whitfield
+2017-09-13,C172,N1773Z,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Priya Whitfield before rental
+2017-09-19,SR22,N75WM,KSJC,KSJC,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2017-09-22,C172,N1773Z,KSJC,KSJC,1.3,1.3,0.0,0.0,0.0,0.0,0.5,0.0,2,0,2,
+2017-09-23,C172,N1773Z,KSJC,KSJC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Rafael Raman
+2017-10-12,SR22,N75WM,KDEN,KSJC,1.4,0.0,1.4,0.0,1.4,1.4,0.0,0.2,0,1,1,Engine out practice
+2017-10-25,C172,N1773Z,KSJC,KSEA,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,Pattern work with CFI Marcus Lindqvist
+2017-10-25,SR22,N75WM,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Brennan"
+2017-10-25,SR22,N75WM,KSJC,KSJC,0.7,0.7,0.0,0.0,0.0,0.0,0.3,0.0,2,0,1,
+2017-10-29,SR22,N367B,KSJC,KSJC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.4,2,0,2,Checkout with Tomás Delacroix before rental
+2017-10-29,SR22,N367B,KSEA,KSJC,3.0,3.0,0.0,0.0,3.0,0.9,0.0,0.0,0,1,0,Short and soft field landings
+2017-11-01,SR22,N367B,KSJC,KSJC,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2017-11-04,SR22,N75WM,KSJC,KSJC,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2017-11-05,SR22,N367B,KSJC,KPAE,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Ingrid Voss"
+2017-11-06,C172,N1773Z,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2017-11-13,SR22,N367B,KSJC,KSJC,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Tomás Mensah
+2017-11-17,SR22,N75WM,KSJC,KSNA,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2017-11-19,SR22,N75WM,KSJC,KSJC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2017-11-25,C172,N1773Z,KSJC,KSJC,1.3,1.3,0.0,0.0,0.0,0.0,0.2,0.0,1,0,1,Pattern work with CFI Jules Delacroix
+2017-12-04,SR22,N75WM,KSJC,KSJC,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2017-12-05,SR22,N367B,KSJC,KSJC,1.6,1.6,0.0,0.0,0.0,0.0,0.2,0.0,1,0,2,"Practice area, smooth air"
+2017-12-07,SR22,N75WM,KAPA,KSJC,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2017-12-17,C172,N1773Z,KSJC,KSJC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Hank Quintero

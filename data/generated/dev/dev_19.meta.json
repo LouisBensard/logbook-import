@@ -7,10 +7,10 @@
     "blank_rows"
   ],
   "trap_details": {
-    "blank_rows_added": 8
+    "blank_rows_added": 2
   },
-  "n_flights": 281,
-  "rows_written": 290,
+  "n_flights": 89,
+  "rows_written": 92,
   "encoding": "utf-8",
   "delimiter": ";",
   "date_format": "%m/%d/%Y",

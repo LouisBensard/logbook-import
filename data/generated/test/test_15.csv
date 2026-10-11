@@ -1,381 +1,178 @@
-ForeFlight Logbook Import,,,,,,,,,,,,,,,,,,,,,,,
+DATE,AIRCRAFT MAKE & MODEL,AIRCRAFT IDENT,FROM,TO,NR INST APP,"REMARKS, PROCEDURES, MANEUVERS",NR DAY LDG,NR NIGHT LDG (#),CROSS COUNTRY,NIGHT [hours],ACTUAL INSTRUMENT [hours],SIMULATED INSTRUMENT [hours],DUAL RECEIVED [hours],SOLO [hours],PILOT IN COMMAND [hours],TOTAL DURATION OF FLIGHT [hours]
+2/6/22,PA-28,N30UC,KDVT,KDVT,,Discovery flight with Marcus Nakashima,1,,,,,,1.6,,,1.6
+2/8/22,PA-28,N30UC,KDVT,KDVT,,,3,,,,,,1.7,,,1.7
+2/15/22,PA-28,N30UC,KDVT,KDVT,,Engine out practice,1,,,,,,1.8,,,1.8
+2/15/22,PA28,N8843F,KDVT,KDVT,,Short and soft field landings,5,,,,,0.9,0.9,,,0.9
+2/22/22,PA28,N211,KDVT,KDVT,,ILS and RNAV approaches,5,,,,,,1.6,,,1.6
+2/23/22,PA28,n30uc,KDVT,KDVT,,"Practice area, smooth air",3,,,,,0.6,1.3,,,1.3
+3/6/22,PA-28,N211,KDVT,KDVT,,,8,,,,,1.0,1.8,,,1.8
+3/15/22,PA-28,N211,KDVT,KDVT,,Stage check w/ Marcus Halvorsen,7,,,,,,1.1,,,1.1
+3/29/22,PA28,N8843F,KDVT,KDVT,,,8,,,,,0.5,1.4,,,1.4
+4/7/22,PA-28,N211,KDVT,KDVT,,Short and soft field landings,3,,,,,,1.4,,,1.4
+4/8/22,PA28,N8843F,KDVT,KDVT,,Checkout with Olga Mensah before rental,3,,,,,,1.3,,,1.3
+4/8/22,PA28,N8843F,KDVT,KDVT,,Short and soft field landings,5,,,,,,1.7,,,1.7
+4/11/22,PA-28,n30uc,KDVT,KDVT,,ILS and RNAV approaches,7,,,,,,1.5,,,1.5
 
-Aircraft Table,,,,,,,,,,,,,,,,,,,,,,,
-AircraftID,TypeCode,Year,Make,Model,Category,Class,GearType,EngineType,,,,,,,,,,,,,,,
-N166,C172,1985,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,
-N5355,C172,1993,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,
-N820YB,C172,2002,Cessna,172S,airplane,airplane_single_engine_land,fixed_tricycle,Piston,,,,,,,,,,,,,,,
+4/16/22,PA28,N8843F,KDVT,KDVT,,Stage check w/ Priya Mensah,8,,,,,,0.6,,,0.6
+4/18/22,PA28,N30UC,KDVT,KDVT,,,3,,,,,,1.5,,,1.5
+4/20/22,PA28,N211,KDVT,KVGT,,"Practice area, smooth air",1,,2.3,,,,2.3,,,2.3
+4/22/22,PA28,N8843F,KDVT,KDVT,,Stage check w/ Ingrid Quintero,2,,,,,0.8,1.5,,,1.5
+4/25/22,PA-28,N30UC,KDVT,KSLC,,ILS and RNAV approaches,1,,3.3,,,1.1,3.3,,,3.3
+4/26/22,PA-28,N211,KDVT,KDVT,,Night currency,5,,,,,,1.2,,,1.2
+5/12/22,PA28,n8843f,KDVT,KDVT,,Engine out practice,1,,,,,,1.5,,,1.5
+5/21/22,PA-28,N211,KDVT,KDVT,,Short and soft field landings,8,,,,,,1.2,,,1.2
+6/11/22,PA28,N211,KDVT,KDVT,,Night currency,3,,,,,0.7,0.9,,,0.9
+6/12/22,PA28,N8843F,KDVT,KDVT,,,3,,,,,,1.3,,,1.3
+6/13/22,PA-28,N211,KDVT,KDVT,,,8,,,,,,1.4,,,1.4
+6/21/22,PA28,N211,KMOD,KDVT,,Gusty crosswind,1,,3.6,,,,3.6,,,3.6
+7/4/22,PA-28,N211,KDVT,KDVT,,Stage check w/ Rafael Abernathy,2,,,,,,0.9,,,0.9
+7/5/22,PA28,N211,KDVT,KDVT,,,5,,,,,,1.4,,,1.4
+7/11/22,PA-28,N30UC,KSLC,KDVT,,Night currency,2,,1.7,,,,1.7,,,1.7
+7/13/22,PA-28,N8843F,KPRB,KDVT,,ILS and RNAV approaches,2,,2.5,,,,2.5,,,2.5
+7/18/22,PA28,N8843F,KDVT,KDVT,,Flew with Theo Lindqvist as safety pilot,8,,,,,,0.9,,,0.9
+7/25/22,PA28,N211,KDVT,KDVT,,Short and soft field landings,5,,,,,,1.7,,,1.7
+7/27/22,PA-28,N30UC,KDVT,KDVT,,,1,,,,,1.1,1.1,,,1.1
+8/10/22,PA-28,n8843f,KDVT,KVGT,,Stage check w/ Dana Raman,1,,2.0,,,,2.0,,,2.0
+8/10/22,PA-28,N30UC,KVGT,KDVT,,Gusty crosswind,1,,2.2,,,1.1,2.2,,,2.2
+8/11/22,PA-28,N8843F,KDVT,KDVT,,Checkout with Dana Castellano before rental,3,,,,,,1.3,,,1.3
+8/26/22,PA-28,N30UC,KDVT,KDVT,,Stage check w/ Zo� Mensah,4,,,,,,1.9,,,1.9
+9/1/22,PA-28,N8843F,KDVT,KDVT,,Engine out practice,1,,,,,0.5,0.9,,,0.9
+9/19/22,PA-28,N211,KDVT,KDVT,,Night currency,4,,,,,1.1,1.2,,,1.2
+9/21/22,PA28,N30UC,KDVT,KDVT,,Pattern work with CFI Kofi Brennan,2,,,,,,1.4,,,1.4
+9/21/22,PA-28,N8843F,KDVT,KDVT,,Engine out practice,6,,,,,,0.6,,,0.6
+10/3/22,PA-28,N211,KDVT,KDVT,,ILS and RNAV approaches,3,,,,,0.6,1.4,,,1.4
+10/5/22,PA28,N211,KDVT,KDVT,,"Ground reference maneuvers, Olga Raman",2,,,,,,1.0,,,1.0
+10/12/22,PA-28,N8843F,KDVT,KDVT,,Flew with Hank Lindqvist as safety pilot,8,,,,,,0.7,,,0.7
+10/13/22,PA28,N8843F,KDVT,KDVT,,Gusty crosswind,4,,,,,0.6,1.7,,,1.7
+10/13/22,PA-28,N211,KDVT,KDVT,,"Hood work, VOR tracking",6,,,,,0.5,1.7,,,1.7
+10/16/22,PA28,N30UC,KMRY,KDVT,,Pattern work with CFI Bjorn Delacroix,2,,2.4,,,0.6,2.4,,,2.4
+10/17/22,PA-28,N211,KDVT,KHIO,,"Hood work, VOR tracking",2,,3.1,,,0.6,3.1,,,3.1
+10/17/22,PA-28,N8843F,KDVT,KDVT,,Short and soft field landings,2,,,,,,0.7,,,0.7
+10/18/22,PA28,N8843F,KDVT,KDVT,,Pattern work with CFI Luc�a Halvorsen,,1,,0.7,,,1.3,,,1.3
+10/30/22,PA-28,N8843F,KDVT,KDVT,,"Hood work, VOR tracking",7,,,,,0.6,0.9,,,0.9
+11/4/22,PA28,n211,KDVT,KDVT,,Short and soft field landings,7,,,,,,0.9,,,0.9
+11/5/22,PA-28,N211,KDVT,KDVT,,,5,,,,,,1.7,,,1.7
+11/7/22,PA28,N8843F,KDVT,KDVT,,,7,,,,,1.1,1.8,,,1.8
+11/25/22,PA28,N211,KDVT,KDVT,,Pattern work with CFI Dana Pruitt,6,1,,0.4,,0.9,0.9,,,0.9
+12/5/22,PA28,n30uc,KDVT,KDVT,,"Ground reference maneuvers, Marcus Quintero",2,,,,,0.5,1.2,,,1.2
+12/8/22,PA-28,N8843F,KDVT,KDVT,,Flew with Dana Quintero as safety pilot,4,,,,,0.6,1.2,,,1.2
+12/13/22,PA28,N8843F,KDVT,KDVT,,Short and soft field landings,4,,,,,,1.2,,,1.2
+12/17/22,PA-28,N8843F,KDVT,KDVT,,Checkout with Hank Halvorsen before rental,2,,,,,,1.4,,,1.4
+12/19/22,PA28,N211,KDVT,KDVT,,"Hood work, VOR tracking",8,,,,,,1.3,,,1.3
+12/24/22,PA-28,N8843F,KDVT,KDVT,,"Steep turns, slow flight, stalls. Instructor: Ingrid Lindqvist",7,,,,,,1.1,,,1.1
+12/31/22,PA28,N30UC,KDVT,KDVT,,ILS and RNAV approaches,3,,,,,,1.8,,,1.8
+1/2/23,PA-28,N30UC,KDVT,KDVT,,"Ground reference maneuvers, Hank Whitfield",,1,,0.6,,,1.0,,,1.0
+1/8/23,PA-28,N30UC,KDVT,KDVT,,Engine out practice,4,,,,,,1.2,,,1.2
+1/12/23,PA28,N211,KDVT,KDVT,,,5,,,,,,,1.2,1.2,1.2
+1/16/23,PA-28,n8843f,KDVT,KVGT,,Engine out practice,2,,3.0,,,1.1,3.0,,,3.0
+1/19/23,PA-28,N30UC,KDVT,KMOD,,Engine out practice,1,,1.7,,,,,1.7,1.7,1.7
+1/29/23,PA-28,N30UC,KDVT,KDVT,,Pattern work with CFI Mei Pruitt,8,,,,,,,0.7,0.7,0.7
+2/1/23,PA-28,N30UC,KDVT,KMOD,,,2,,1.9,,,,,1.9,1.9,1.9
+2/2/23,PA28,n8843f,KDVT,KDVT,,"Ground reference maneuvers, Bjorn Halvorsen",1,,,,,,1.3,,,1.3
+2/4/23,PA28,N30UC,KDVT,KDVT,,Gusty crosswind,8,,,,,,,1.3,1.3,1.3
+3/2/23,PA28,N211,KDVT,KDVT,,Short and soft field landings,6,,,,,,,0.7,0.7,0.7
+3/18/23,PA28,N8843F,KMRY,KDVT,,"Practice area, smooth air",2,,3.2,,,,3.2,,,3.2
+3/19/23,PA28,N211,KDVT,KDVT,,"Practice area, smooth air",6,,,,,,,1.3,1.3,1.3
+3/22/23,PA28,N211,KDVT,KDVT,,,8,,,,,0.6,1.3,,,1.3
+3/25/23,PA-28,N8843F,KDVT,KMOD,,Night currency,1,,2.0,,,,,2.0,2.0,2.0
+3/26/23,PA-28,N211,KDVT,KSLC,,ILS and RNAV approaches,1,,2.0,,,0.4,2.0,,,2.0
+4/8/23,PA28,N211,KDVT,KDVT,,"Practice area, smooth air",2,,,,,,1.3,,,1.3
+4/16/23,PA-28,N30UC,KDVT,KDVT,,Short and soft field landings,2,,,,,0.4,0.7,,,0.7
+4/19/23,PA28,N30UC,KDVT,KDVT,,"Hood work, VOR tracking",8,,,,,,,0.7,0.7,0.7
+4/26/23,PA-28,N30UC,KDVT,KDVT,,Pattern work with CFI Olga Whitfield,5,,,,,0.4,1.6,,,1.6
+4/27/23,PA-28,N30UC,KDVT,KDVT,,Stage check w/ Priya Delacroix,1,,,,,,,0.7,0.7,0.7
+4/30/23,PA-28,N30UC,KDVT,KDVT,,Stage check w/ Luc�a Lindqvist,5,,,,,,,1.4,1.4,1.4
+5/3/23,PA-28,N8843F,KDVT,KDVT,,Solo pattern work,5,,,,,,,1.8,1.8,1.8
+5/12/23,PA-28,N8843F,KVGT,KDVT,,"Practice area, smooth air",1,,3.3,,,0.2,3.3,,,3.3
+5/15/23,PA-28,n30uc,KPRB,KDVT,,,2,,2.7,,,,,2.7,2.7,2.7
+5/20/23,PA28,N211,KMRY,KDVT,,Night currency,2,,2.6,,,,,2.6,2.6,2.6
+6/6/23,PA28,N211,KDVT,KDVT,,Short and soft field landings,5,,,,,,,0.8,0.8,0.8
+6/16/23,PA-28,N30UC,KDVT,KDVT,,,7,,,,,,,0.9,0.9,0.9
+6/23/23,PA28,N8843F,KDVT,KDVT,,"Steep turns, slow flight, stalls. Instructor: Luc�a Quintero",2,,,,,0.5,0.8,,,0.8
+7/12/23,PA-28,N30UC,KDVT,KPRB,,,1,,2.3,,,,,2.3,2.3,2.3
+7/15/23,PA28,N8843F,KDVT,KDVT,,"Steep turns, slow flight, stalls. Instructor: Priya Brennan",6,,,,,,,1.7,1.7,1.7
+7/16/23,PA28,N30UC,KDVT,KDVT,,Night currency,8,,,,,,,0.9,0.9,0.9
+7/18/23,PA28,N211,KDVT,KDVT,,"Steep turns, slow flight, stalls. Instructor: Bjorn Pruitt",8,,,,,,,1.0,1.0,1.0
+7/25/23,PA-28,n8843f,KDVT,KDVT,,,7,,,,,,,1.8,1.8,1.8
 
-Flights Table,,,,,,,,,,,,,,,,,,,,,,,
-Date,AircraftID,From,To,Route,TimeOut,TimeIn,TotalTime,PIC,SIC,Night,Solo,CrossCountry,ActualInstrument,SimulatedInstrument,DualGiven,DualReceived,DayTakeoffs,Ldg (day/night),NightTakeoffs,AllLandings,Approaches,InstructorName,PilotComments
-2020-11-19,N820YB,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,7,7/0,,7,,Jules Nakashima,Discovery flight with Kofi Halvorsen
-2020-11-27,N820YB,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,2,2/0,,2,,Jules Nakashima,Pattern work with CFI Tomás Voss
-2020-11-30,N820YB,KAPA,KAPA,,,,1.1,,,,,,,,,1.1,5,5/0,,5,,Amara Lindqvist,"Practice area, smooth air"
-2020-12-02,N166,KAPA,KAPA,,,,1.8,,,,,,,,,1.8,8,8/0,,8,,Jules Nakashima,"Ground reference maneuvers, Amara Lindqvist"
-2020-12-03,N5355,KAPA,KAPA,,,,1.5,,,,,,,0.7,,1.5,3,3/0,,3,,Jules Nakashima,Short and soft field landings
-2020-12-06,N820YB,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,4,4/0,,4,,Amara Lindqvist,"Steep turns, slow flight, stalls. Instructor: Kofi Quintero"
-2020-12-11,N820YB,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,5,5/0,,5,,Jules Nakashima,
-2021-01-01,N820YB,KAPA,KAPA,,,,0.7,,,,,,,0.7,,0.7,7,7/0,,7,,Amara Lindqvist,Short and soft field landings
-2021-01-07,N166,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,1,1/0,,1,,Jules Nakashima,Flew with Bjorn Quintero as safety pilot
-2021-01-07,N166,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,6,6/0,,6,,Amara Lindqvist,Gusty crosswind
-2021-01-13,N820YB,KAPA,KAPA,,,,1.7,,,,,,,,,1.7,6,6/0,,6,,Amara Lindqvist,"Ground reference maneuvers, Amara Whitfield"
-2021-01-14,N5355,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,2,2/0,,2,,Amara Lindqvist,Engine out practice
-2021-01-17,N5355,KAPA,KAPA,,,,1.5,,,,,,,0.4,,1.5,2,2/0,,2,,Jules Nakashima,Night currency
-2021-01-17,N820YB,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,6,6/0,,6,,Amara Lindqvist,
-2021-02-11,N166,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,3,3/0,,3,,Jules Nakashima,"Practice area, smooth air"
-2021-02-20,N820YB,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,4,4/0,,4,,Jules Nakashima,Night currency
-2021-02-20,N166,KAPA,KAPA,,,,1.0,,,,,,,1.0,,1.0,3,3/0,,3,,Amara Lindqvist,
-2021-02-26,N166,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,2,2/0,,2,,Jules Nakashima,
-2021-03-02,N5355,KAPA,KAPA,,,,1.1,,,,,,,,,1.1,6,6/0,,6,,Jules Nakashima,
-2021-03-09,N5355,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,1,1/0,,1,,Jules Nakashima,Short and soft field landings
-2021-03-15,N5355,KDEN,KAPA,,,,3.0,,,,,3.0,,0.3,,3.0,1,1/0,,1,,Jules Nakashima,"Hood work, VOR tracking"
-2021-03-17,N820YB,KAPA,KAPA,,,,1.8,,,,,,,,,1.8,2,2/0,,2,,Jules Nakashima,"Ground reference maneuvers, Jules Pruitt"
-2021-03-25,N820YB,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,2,2/0,,2,,Amara Lindqvist,"Hood work, VOR tracking"
-2021-03-28,N166,KAPA,KAPA,,,,1.7,,,,,,,,,1.7,4,4/0,,4,,Amara Lindqvist,Checkout with Zoë Quintero before rental
-2021-03-29,N5355,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,1,1/0,,1,,Amara Lindqvist,"Steep turns, slow flight, stalls. Instructor: Amara Quintero"
-2021-04-11,N166,KAPA,KAPA,,,,1.6,,,,,,,,,1.6,7,7/0,,7,,Amara Lindqvist,Stage check w/ Olga Voss
-2021-04-12,N166,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,2,2/0,,2,,Jules Nakashima,Checkout with Priya Brennan before rental
-2021-04-15,N166,KAPA,KAPA,,,,1.4,,,,,,,1.1,,1.4,8,8/0,,8,,Jules Nakashima,ILS and RNAV approaches
-2021-04-16,N5355,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,3,3/0,,3,,Jules Nakashima,"Ground reference maneuvers, Dana Raman"
-2021-04-20,N820YB,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,2,2/0,,2,,Amara Lindqvist,"Steep turns, slow flight, stalls. Instructor: Olga Castellano"
-2021-04-29,N166,KAPA,KAPA,,,,1.7,,,,,,,0.6,,1.7,7,7/0,,7,,Amara Lindqvist,"Practice area, smooth air"
-2021-04-30,N5355,KHWD,KAPA,,,,1.4,,,,,1.4,,1.1,,1.4,2,2/0,,2,,Amara Lindqvist,Stage check w/ Theo Mensah
-2021-05-05,N820YB,KAPA,KAPA,,,,1.9,,,,,,,1.2,,1.9,4,4/0,,4,,Jules Nakashima,"Ground reference maneuvers, Tomás Castellano"
-2021-05-10,N166,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,4,4/0,,4,,Amara Lindqvist,Engine out practice
-2021-05-10,N166,KAPA,KSBA,,,,1.4,,,,,1.4,,0.4,,1.4,1,1/0,,1,,Amara Lindqvist,Short and soft field landings
-2021-05-10,N5355,KAPA,KAPA,,,,1.6,,,,,,,,,1.6,6,6/0,,6,,Jules Nakashima,Checkout with Kofi Pruitt before rental
-2021-05-11,N820YB,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,5,5/0,,5,,Jules Nakashima,Flew with Olga Pruitt as safety pilot
-2021-05-24,N5355,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,1,1/0,,1,,Amara Lindqvist,Checkout with Hank Abernathy before rental
-2021-06-04,N820YB,KAPA,KDEN,,,,1.3,,,,,1.3,,,,1.3,2,2/0,,2,,Amara Lindqvist,Engine out practice
-2021-06-07,N820YB,KAPA,KMRY,,,,3.3,,,,,3.3,,0.3,,3.3,1,1/0,,1,,Jules Nakashima,
-2021-06-15,N820YB,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,1,1/0,,1,,Amara Lindqvist,Engine out practice
-2021-06-25,N5355,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,5,5/0,,5,,Amara Lindqvist,
-2021-06-26,N166,KAPA,KAPA,,,,1.8,,,,,,,0.3,,1.8,3,3/0,,3,,Jules Nakashima,Gusty crosswind
-2021-06-30,N5355,KAPA,KAPA,,,,1.4,,,,,,,1.1,,1.4,1,1/0,,1,,Jules Nakashima,Night currency
-2021-06-30,N820YB,KAPA,KHWD,,,,3.4,,,,,3.4,,,,3.4,1,1/0,,1,,Jules Nakashima,Flew with Kofi Castellano as safety pilot
-2021-07-01,N820YB,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,3,3/0,,3,,Amara Lindqvist,Short and soft field landings
-2021-07-02,N5355,KAPA,KAPA,,,,1.1,,,,,,,,,1.1,1,1/0,,1,,Jules Nakashima,Short and soft field landings
-2021-07-10,N166,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,8,8/0,,8,,Jules Nakashima,"Practice area, smooth air"
-2021-07-16,N5355,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,5,5/0,,5,,Jules Nakashima,"Hood work, VOR tracking"
-2021-07-16,N5355,KAPA,KAPA,,,,1.6,,,,,,,0.3,,1.6,4,4/0,,4,,Jules Nakashima,"Practice area, smooth air"
-2021-07-19,N820YB,KAPA,KAPA,,,,0.6,,,,,,,,,0.6,8,8/0,,8,,Jules Nakashima,"Practice area, smooth air"
-2021-07-21,N5355,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,2,2/0,,2,,Jules Nakashima,
-2021-08-01,N820YB,KAPA,KAPA,,,,1.9,,,,,,,,,1.9,3,3/0,,3,,Amara Lindqvist,Pattern work with CFI Lucía Okafor
-2021-08-02,N5355,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,4,4/0,,4,,Amara Lindqvist,Engine out practice
-2021-08-08,N166,KAPA,KTRK,,,,3.2,,,,,3.2,,,,3.2,2,2/0,,2,,Amara Lindqvist,Checkout with Amara Lindqvist before rental
-2021-08-11,N166,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,5,5/0,,5,,Jules Nakashima,Short and soft field landings
-2021-08-12,N5355,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,5,5/0,,5,,Jules Nakashima,Pattern work with CFI Kofi Castellano
-2021-08-13,N5355,KAPA,KAPA,,,,1.7,,,,,,,,,1.7,1,1/0,,1,,Jules Nakashima,Short and soft field landings
-2021-08-13,N166,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,6,6/0,,6,,Jules Nakashima,Stage check w/ Bjorn Okafor
+8/2/23,PA-28,N8843F,KSBP,KDVT,,"Steep turns, slow flight, stalls. Instructor: Dana Mensah",1,,2.0,,,,,2.0,2.0,2.0
+8/3/23,PA28,N8843F,KDVT,KDVT,,"Practice area, smooth air",1,,,,,,,1.4,1.4,1.4
+8/10/23,PA28,N8843F,KDVT,KDVT,,,7,,,,,,0.9,,,0.9
+8/15/23,PA28,N211,KDVT,KMOD,,Solo pattern work,2,,1.6,,,,,1.6,1.6,1.6
+8/20/23,PA-28,N8843F,KMRY,KDVT,,,2,,2.2,,,,2.2,,,2.2
+8/23/23,PA28,N211,KDVT,KVGT,,Short and soft field landings,1,,1.7,,,,,1.7,1.7,1.7
+8/24/23,PA28,N211,KDVT,KDVT,,,4,,,,,,1.9,,,1.9
+DATE,AIRCRAFT MAKE & MODEL,AIRCRAFT IDENT,FROM,TO,NR INST APP,"REMARKS, PROCEDURES, MANEUVERS",NR DAY LDG,NR NIGHT LDG (#),CROSS COUNTRY,NIGHT [hours],ACTUAL INSTRUMENT [hours],SIMULATED INSTRUMENT [hours],DUAL RECEIVED [hours],SOLO [hours],PILOT IN COMMAND [hours],TOTAL DURATION OF FLIGHT [hours]
+2023-08-23,PA28,N211,KDVT,KVGT,,Short and soft field landings,1,,1.7,,,,,1.7,1.7,1.7
+2023-08-24,PA28,N211,KDVT,KDVT,,,4,,,,,,1.9,,,1.9
+2023-08-28,PA28,n30uc,KDVT,KDVT,,Stage check w/ Amara Voss,5,,,,,0.3,1.4,,,1.4
+2023-09-12,PA28,N30UC,KPRB,KDVT,,Gusty crosswind,,1,3.0,2.5,,,,,3.0,3.0
+2023-09-15,PA-28,N30UC,KDVT,KDVT,,Pattern work with CFI Jules Okafor,7,,,,,,,,1.3,1.3
+2023-09-22,PA-28,N8843F,KDVT,KDVT,,Flew with Ingrid Mensah as safety pilot,4,,,,,,,,1.1,1.1
+2023-09-22,PA28,N30UC,KMOD,KDVT,,Gusty crosswind,1,,1.7,,,,,,1.7,1.7
+2023-09-22,PA-28,N30UC,KDVT,KDVT,,"Hood work, VOR tracking",8,,,,,,,,1.1,1.1
+2023-10-04,PA28,N8843F,KDVT,KDVT,,Pattern work with CFI Tom�s Nakashima,7,1,,0.4,,,,,1.3,1.3
+2023-10-15,PA-28,n8843f,KDVT,KDVT,,Night currency,3,,,,,,,,1.7,1.7
+2023-10-21,PA28,N8843F,KDVT,KVGT,,Stage check w/ Olga Brennan,2,,2.1,,,,,,2.1,2.1
+2023-10-27,PA-28,N8843F,KPRB,KDVT,,Pattern work with CFI Ingrid Okafor,2,,2.8,,,,,,2.8,2.8
+2023-10-31,PA28,N8843F,KDVT,KDVT,2,Flew with Ingrid Abernathy as safety pilot,,2,,1.4,,1.1,1.6,,,1.6
+2023-11-04,PA28,n211,KSLC,KDVT,,,1,,1.9,,,,,,1.9,1.9
+2023-11-08,PA28,N8843F,KDVT,KDVT,,Pattern work with CFI Marcus Whitfield,4,,,,,,,,1.0,1.0
+2023-11-13,PA28,N30UC,KVGT,KDVT,2,Gusty crosswind,1,,3.4,,0.2,,,,3.4,3.4
+2023-11-15,PA-28,N8843F,KDVT,KDVT,2,Gusty crosswind,2,,,,0.5,,,,1.1,1.1
+2023-11-16,PA-28,N30UC,KSEE,KDVT,,"Practice area, smooth air",2,,3.5,,,,,,3.5,3.5
+2023-12-09,PA-28,N8843F,KDVT,KSEE,,"Hood work, VOR tracking",1,,3.1,,,,,,3.1,3.1
+2023-12-12,PA-28,N30UC,KDVT,KDVT,2,Night currency,2,,,,,0.9,0.9,,,0.9
+2024-01-06,PA28,N30UC,KDVT,KMOD,,Engine out practice,2,,3.8,,,,3.8,,,3.8
+2024-01-07,PA-28,n211,KDVT,KSBP,,,1,,2.4,,,,,,2.4,2.4
+2024-01-16,PA-28,n211,KDVT,KDVT,,Checkout with Jules Abernathy before rental,6,,,,,,,,1.6,1.6
+2024-01-18,PA-28,N30UC,KDVT,KDVT,,,2,,,,,,,,1.4,1.4
+2024-01-18,PA-28,N8843F,KDVT,KDVT,,,8,,,,,,,,0.9,0.9
+2024-01-20,PA-28,n8843f,KDVT,KDVT,,"Steep turns, slow flight, stalls. Instructor: Bjorn Nakashima",8,,,,,,,,1.7,1.7
+2024-02-06,PA-28,N8843F,KDVT,KDVT,3,Pattern work with CFI Kofi Whitfield,,1,,1.2,,1.2,1.8,,,1.8
+2024-02-08,PA28,N30UC,KSBP,KDVT,,ILS and RNAV approaches,2,,2.6,,,,2.6,,,2.6
 
-2021-08-22,N820YB,KAPA,KAPA,,,,1.7,,,,,,,0.5,,1.7,2,2/0,,2,,Amara Lindqvist,
-2021-08-29,N166,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,4,4/0,,4,,Amara Lindqvist,"Practice area, smooth air"
-2021-09-01,N820YB,KAPA,KAPA,,,,1.7,,,,,,,0.4,,1.7,4,4/0,,4,,Amara Lindqvist,ILS and RNAV approaches
-
-2021-09-02,N820YB,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,8,8/0,,8,,Amara Lindqvist,"Practice area, smooth air"
-2021-09-09,N820YB,KAPA,KAPA,,,,1.2,,,,,,,,,1.2,5,5/0,,5,,Jules Nakashima,
-2021-09-17,N820YB,KAPA,KAPA,,,,0.6,,,,,,,,,0.6,1,1/0,,1,,Jules Nakashima,Stage check w/ Jules Halvorsen
-2021-09-20,N820YB,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,1,1/0,,1,,Jules Nakashima,Checkout with Lucía Nakashima before rental
-2021-09-21,N166,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,3,3/0,,3,,Amara Lindqvist,"Practice area, smooth air"
-2021-09-23,N166,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,4,4/0,,4,,Jules Nakashima,Engine out practice
-2021-10-01,N166,KAPA,KAPA,,,,1.2,,,,,,,,,1.2,1,1/0,,1,,Amara Lindqvist,Gusty crosswind
-2021-10-14,N820YB,KAPA,KAPA,,,,1.5,,,,,,,0.4,,1.5,6,6/0,,6,,Jules Nakashima,"Hood work, VOR tracking"
-2021-10-18,N820YB,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,4,4/0,,4,,Jules Nakashima,"Ground reference maneuvers, Olga Okafor"
-2021-10-26,N166,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,7,7/0,,7,,Amara Lindqvist,"Hood work, VOR tracking"
-2021-10-31,N820YB,KAPA,KAPA,,,,1.2,,,,,,,0.8,,1.2,2,2/0,,2,,Amara Lindqvist,Pattern work with CFI Dana Brennan
-2021-11-03,N5355,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,3,3/0,,3,,Jules Nakashima,Gusty crosswind
-2021-11-14,N5355,KAPA,KAPA,,,,1.1,,,,,,,,,1.1,5,5/0,,5,,Amara Lindqvist,Short and soft field landings
-2021-11-14,N820YB,KAPA,KAPA,,,,1.6,,,,,,,,,1.6,4,4/0,,4,,Amara Lindqvist,
-2021-11-20,N820YB,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,8,8/0,,8,,Amara Lindqvist,Night currency
-2021-11-21,N820YB,KAPA,KAPA,,,,1.6,,,,,,,0.3,,1.6,1,1/0,,1,,Amara Lindqvist,"Practice area, smooth air"
-2021-11-22,N166,KAPA,KAPA,,,,0.6,,,,,,,,,0.6,2,2/0,,2,,Amara Lindqvist,"Steep turns, slow flight, stalls. Instructor: Tomás Okafor"
-2021-11-22,N820YB,KAPA,KAPA,,,,1.2,,,,,,,,,1.2,5,5/0,,5,,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Olga Brennan"
-2021-11-24,N166,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,2,2/0,,2,,Amara Lindqvist,ILS and RNAV approaches
-2021-12-13,N5355,KAPA,KAPA,,,,1.8,,,,,,,,,1.8,8,8/0,,8,,Jules Nakashima,
-2021-12-15,N166,KAPA,KAPA,,,,1.4,,,,,,,1.1,,1.4,7,7/0,,7,,Jules Nakashima,Short and soft field landings
-2021-12-16,N820YB,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,2,2/0,,2,,Amara Lindqvist,Stage check w/ Olga Voss
-2021-12-19,N820YB,KAPA,KAPA,,,,1.4,,,,,,,0.8,,1.4,4,4/0,,4,,Amara Lindqvist,Stage check w/ Tomás Lindqvist
-2021-12-21,N820YB,KHWD,KAPA,,,,2.4,,,,,2.4,,0.8,,2.4,2,2/0,,2,,Amara Lindqvist,Stage check w/ Theo Castellano
-2021-12-25,N5355,KAPA,KAPA,,,,1.7,,,,,,,,,1.7,5,5/0,,5,,Amara Lindqvist,Engine out practice
-2021-12-27,N820YB,KAPA,KMOD,,,,2.7,,,,,2.7,,,,2.7,1,1/0,,1,,Amara Lindqvist,"Ground reference maneuvers, Priya Castellano"
-2021-12-29,N166,KAPA,KTRK,,,,1.9,,,,,1.9,,,,1.9,2,2/0,,2,,Jules Nakashima,Short and soft field landings
-2022-01-05,N5355,KAPA,KAPA,,,,1.1,,,,,,,,,1.1,7,7/0,,7,,Amara Lindqvist,Short and soft field landings
-2022-01-06,N166,KAPA,KAPA,,,,0.8,,,,,,,0.5,,0.8,6,6/0,,6,,Amara Lindqvist,"Ground reference maneuvers, Zoë Brennan"
-2022-01-06,N820YB,KAPA,KAPA,,,,1.8,,,,,,,,,1.8,5,5/0,,5,,Amara Lindqvist,Checkout with Theo Brennan before rental
-2022-01-10,N166,KAPA,KAPA,,,,1.7,,,1.0,,,,,,1.7,3,3/1,1,4,,Amara Lindqvist,Engine out practice
-2022-01-12,N5355,KAPA,KAPA,,,,1.9,,,,,,,,,1.9,5,5/0,,5,,Jules Nakashima,
-2022-01-20,N166,KAPA,KAPA,,,,1.1,,,,,,,0.8,,1.1,6,6/0,,6,,Amara Lindqvist,Engine out practice
-2022-01-25,N166,KAPA,KLVK,,,,2.7,,,,,2.7,,1.0,,2.7,1,1/0,,1,,Amara Lindqvist,Checkout with Hank Mensah before rental
-2022-01-28,N5355,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,1,1/0,,1,,Jules Nakashima,Short and soft field landings
-2022-02-07,N5355,KAPA,KAPA,,,,0.7,,,,,,,0.7,,0.7,3,3/0,,3,,Jules Nakashima,"Hood work, VOR tracking"
-2022-02-10,N820YB,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,2,2/0,,2,,Amara Lindqvist,
-2022-03-07,N820YB,KAPA,KAPA,,,,1.8,,,,,,,,,1.8,2,2/0,,2,,Amara Lindqvist,"Practice area, smooth air"
-2022-03-10,N166,KAPA,KAPA,,,,1.8,,,,,,,,,1.8,5,5/0,,5,,Amara Lindqvist,Engine out practice
-2022-03-13,N820YB,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,5,5/0,,5,,Amara Lindqvist,Gusty crosswind
-2022-04-08,N5355,KDEN,KAPA,,,,2.1,,,,,2.1,,,,2.1,1,1/0,,1,,Jules Nakashima,Night currency
-2022-04-16,N820YB,KAPA,KAPA,,,,0.9,,,0.7,,,,0.8,,0.9,5,5/2,2,7,,Amara Lindqvist,"Ground reference maneuvers, Rafael Castellano"
-2022-04-22,N166,KAPA,KAPA,,,,1.1,,,,,,,0.9,,1.1,7,7/0,,7,,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Olga Delacroix"
-2022-05-08,N820YB,KAPA,KAPA,,,,0.8,,,0.4,,,,,,0.8,,0/1,1,1,,Jules Nakashima,Gusty crosswind
-2022-05-12,N5355,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,2,2/0,,2,,Amara Lindqvist,"Ground reference maneuvers, Rafael Castellano"
-2022-05-13,N166,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,1,1/0,,1,,Jules Nakashima,"Ground reference maneuvers, Marcus Pruitt"
-2022-06-01,N820YB,KAPA,KAPA,,,,1.3,,,1.1,,,,,,1.3,2,2/3,3,5,,Jules Nakashima,
-
-2022-06-06,N166,KAPA,KAPA,,,,1.6,,,,,,,,,1.6,6,6/0,,6,,Amara Lindqvist,"Hood work, VOR tracking"
-2022-07-05,N166,KAPA,KAPA,,,,1.1,,,,,,,,,1.1,1,1/0,,1,,Jules Nakashima,Engine out practice
-2022-07-11,N5355,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,8,8/0,,8,,Amara Lindqvist,"Practice area, smooth air"
-2022-07-13,N166,KAPA,KAPA,,,,0.7,,,0.6,,,,,,0.7,4,4/1,1,5,,Amara Lindqvist,Flew with Jules Delacroix as safety pilot
-2022-07-21,N166,KAPA,KAPA,,,,1.7,,,,,,,,,1.7,8,8/0,,8,,Jules Nakashima,Flew with Marcus Brennan as safety pilot
-2022-07-26,N820YB,KAPA,KAPA,,,,1.4,,,,,,,0.5,,1.4,1,1/0,,1,,Amara Lindqvist,Stage check w/ Zoë Nakashima
-2022-07-27,N5355,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,2,2/0,,2,,Jules Nakashima,Night currency
-2022-07-28,N820YB,KAPA,KAPA,,,,1.0,,,,,,,1.0,,1.0,8,8/0,,8,,Amara Lindqvist,ILS and RNAV approaches
-2022-07-30,N166,KAPA,KAPA,,,,1.2,,,,,,,,,1.2,7,7/0,,7,,Amara Lindqvist,Engine out practice
-2022-08-08,N166,KAPA,KAPA,,,,1.8,,,,,,,,,1.8,8,8/0,,8,,Jules Nakashima,Gusty crosswind
-2022-08-17,N820YB,KAPA,KAPA,,,,1.0,,,,,,,0.3,,1.0,2,2/0,,2,,Jules Nakashima,
-2022-08-22,N5355,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,4,4/0,,4,,Amara Lindqvist,Stage check w/ Dana Abernathy
-2022-08-30,N166,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,3,3/0,,3,,Amara Lindqvist,Flew with Tomás Raman as safety pilot
-2022-09-06,N166,KAPA,KAPA,,,,1.4,,,0.5,,,,,,1.4,1,1/1,1,2,,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Dana Nakashima"
-2022-09-06,N820YB,KAPA,KAPA,,,,0.8,,,,,,,0.3,,0.8,1,1/0,,1,,Amara Lindqvist,"Practice area, smooth air"
-2022-09-07,N820YB,KAPA,KAPA,,,,1.2,,,0.5,,,,,,1.2,,0/2,2,2,,Amara Lindqvist,Stage check w/ Zoë Voss
-2022-09-17,N820YB,KAPA,KAPA,,,,1.8,,,,,,,0.2,,1.8,5,5/0,,5,,Jules Nakashima,Gusty crosswind
-2022-09-17,N5355,KAPA,KAPA,,,,1.6,,,,,,,0.5,,1.6,7,7/0,,7,,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Rafael Okafor"
-2022-09-17,N820YB,KAPA,KAPA,,,,0.9,,,,,,,0.8,,0.9,1,1/0,,1,,Amara Lindqvist,"Steep turns, slow flight, stalls. Instructor: Rafael Brennan"
-2022-09-19,N5355,KAPA,KLVK,,,,1.9,,,,,1.9,,,,1.9,2,2/0,,2,,Jules Nakashima,Checkout with Hank Pruitt before rental
-2022-09-28,N166,KAPA,KAPA,,,,0.6,0.6,,,0.6,,,,,,6,6/0,,6,,,"Practice area, smooth air"
-2022-09-29,N5355,KAPA,KAPA,,,,1.7,1.7,,,1.7,,,,,,2,2/0,,2,,,"Hood work, VOR tracking"
-2022-10-04,N820YB,KAPA,KAPA,,,,1.4,1.4,,,1.4,,,,,,3,3/0,,3,,,Stage check w/ Kofi Castellano
-2022-10-06,N5355,KMRY,KAPA,,,,1.4,1.4,,1.0,1.4,1.4,,,,,1,1/1,1,2,,,Solo pattern work
-2022-10-19,N820YB,KAPA,KAPA,,,,1.2,1.2,,,1.2,,,,,,8,8/0,,8,,,"Ground reference maneuvers, Lucía Castellano"
-2022-11-01,N5355,KAPA,KDEN,,,,1.8,,,1.4,,1.8,,,,1.8,,0/1,1,1,,Amara Lindqvist,Pattern work with CFI Kofi Quintero
-2022-11-21,N5355,KAPA,KAPA,,,,1.1,1.1,,,1.1,,,,,,6,6/0,,6,,,
-2022-11-22,N166,KAPA,KMRY,,,,2.2,2.2,,,2.2,2.2,,,,,1,1/0,,1,,,Checkout with Tomás Nakashima before rental
-2022-11-26,N820YB,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,1,1/0,,1,,Jules Nakashima,Night currency
-2022-11-30,N820YB,KAPA,KAPA,,,,0.9,0.9,,,0.9,,,,,,6,6/0,,6,,,
-2022-12-09,N820YB,KAPA,KAPA,,,,0.9,0.9,,,0.9,,,,,,3,3/0,,3,,,
-2022-12-11,N166,KAPA,KAPA,,,,1.3,1.3,,1.1,1.3,,,,,,,0/1,1,1,,,Engine out practice
-2022-12-14,N166,KAPA,KAPA,,,,0.7,0.7,,,0.7,,,,,,7,7/0,,7,,,"Hood work, VOR tracking"
-2022-12-27,N166,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,6,6/0,,6,,Amara Lindqvist,"Ground reference maneuvers, Tomás Raman"
-2022-12-30,N5355,KAPA,KAPA,,,,0.9,0.9,,0.6,0.9,,,,,,4,4/1,1,5,,,Solo pattern work
-2023-01-02,N166,KAPA,KAPA,,,,0.7,0.7,,0.4,0.7,,,,,,5,5/3,3,8,,,Checkout with Olga Voss before rental
-2023-01-03,N820YB,KAPA,KAPA,,,,1.2,1.2,,,1.2,,,,,,2,2/0,,2,,,
-2023-01-03,N5355,KMOD,KAPA,,,,3.8,,,,,3.8,,,,3.8,2,2/0,,2,,Amara Lindqvist,"Steep turns, slow flight, stalls. Instructor: Ingrid Okafor"
-2023-01-15,N166,KAPA,KAPA,,,,1.4,,,,,,,,,1.4,6,6/0,,6,,Jules Nakashima,Pattern work with CFI Marcus Brennan
-2023-01-16,N820YB,KAPA,KAPA,,,,0.6,0.6,,,0.6,,,,,,4,4/0,,4,,,Flew with Amara Brennan as safety pilot
-2023-01-17,N820YB,KAPA,KTRK,,,,3.2,3.2,,,3.2,3.2,,,,,2,2/0,,2,,,"Steep turns, slow flight, stalls. Instructor: Tomás Castellano"
-2023-01-26,N166,KAPA,KAPA,,,,1.7,1.7,,,1.7,,,,,,8,8/0,,8,,,Solo pattern work
-2023-01-30,N5355,KAPA,KTRK,,,,1.7,1.7,,,1.7,1.7,,,,,2,2/0,,2,,,Gusty crosswind
-2023-01-30,N166,KAPA,KDEN,,,,1.5,1.5,,,1.5,1.5,,,,,2,2/0,,2,,,Pattern work with CFI Tomás Raman
-2023-02-02,N166,KAPA,KSBA,,,,3.8,,,,,3.8,,,,3.8,1,1/0,,1,,Amara Lindqvist,"Practice area, smooth air"
-2023-02-03,N166,KAPA,KAPA,,,,1.8,,,0.7,,,,,,1.8,2,2/1,1,3,,Jules Nakashima,
-2023-02-03,N166,KAPA,KLVK,,,,3.1,,,2.9,,3.1,,,,3.1,,0/1,1,1,,Amara Lindqvist,Checkout with Priya Okafor before rental
-2023-02-09,N820YB,KAPA,KAPA,,,,1.6,1.6,,,1.6,,,,,,7,7/0,,7,,,Pattern work with CFI Rafael Voss
-2023-02-18,N5355,KAPA,KSTS,,,,3.3,3.3,,,3.3,3.3,,,,,2,2/0,,2,,,"Steep turns, slow flight, stalls. Instructor: Kofi Abernathy"
-2023-02-26,N5355,KAPA,KLVK,,,,1.8,1.8,,,1.8,1.8,,,,,2,2/0,,2,,,Solo pattern work
-2023-03-06,N5355,KSBA,KAPA,,,,3.0,3.0,,1.1,3.0,3.0,,,,,,0/2,2,2,,,"Hood work, VOR tracking"
-2023-03-11,N166,KAPA,KSTS,,,,3.3,3.3,,,3.3,3.3,,,,,2,2/0,,2,,,Flew with Dana Lindqvist as safety pilot
-2023-03-14,N820YB,KAPA,KLVK,,,,3.4,3.4,,,3.4,3.4,,,,,1,1/0,,1,,,"Ground reference maneuvers, Dana Abernathy"
-2023-03-20,N166,KAPA,KAPA,,,,1.7,1.7,,,1.7,,,,,,4,4/0,,4,,,"Ground reference maneuvers, Ingrid Lindqvist"
-2023-03-22,N166,KAPA,KMRY,,,,1.8,1.8,,,1.8,1.8,,,,,2,2/0,,2,,,Solo pattern work
-2023-03-23,N820YB,KAPA,KAPA,,,,0.7,,,0.5,,,,0.7,,0.7,3,3/3,3,6,,Amara Lindqvist,
-2023-04-02,N820YB,KAPA,KHWD,,,,2.5,2.5,,,2.5,2.5,,,,,1,1/0,,1,,,Short and soft field landings
-2023-04-20,N5355,KAPA,KAPA,,,,1.0,,,,,,,0.5,,1.0,8,8/0,,8,,Amara Lindqvist,Short and soft field landings
-2023-05-01,N5355,KAPA,KAPA,,,,1.2,,,,,,,,,1.2,8,8/0,,8,,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Olga Lindqvist"
-2023-05-02,N820YB,KAPA,KAPA,,,,0.8,,,,,,,0.6,,0.8,4,4/0,,4,,Jules Nakashima,Night currency
-2023-05-15,N820YB,KAPA,KAPA,,,,0.6,0.6,,0.4,0.6,,,,,,3,3/2,2,5,,,"Ground reference maneuvers, Ingrid Whitfield"
-2023-05-21,N5355,KAPA,KSBA,,,,3.8,3.8,,,3.8,3.8,,,,,2,2/0,,2,,,"Hood work, VOR tracking"
-2023-05-25,N5355,KAPA,KSTS,,,,2.4,,,,,2.4,,,,2.4,2,2/0,,2,,Amara Lindqvist,"Ground reference maneuvers, Priya Delacroix"
-2023-05-28,N820YB,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,1,1/0,,1,,Amara Lindqvist,"Ground reference maneuvers, Rafael Halvorsen"
-2023-06-01,N820YB,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,8,8/0,,8,,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Priya Lindqvist"
-2023-06-05,N820YB,KHWD,KAPA,,,,2.4,2.4,,2.2,2.4,2.4,,,,,,0/1,1,1,,,Short and soft field landings
-2023-06-07,N166,KAPA,KDEN,,,,2.7,,,,,2.7,,,,2.7,1,1/0,,1,,Amara Lindqvist,Short and soft field landings
-2023-06-13,N820YB,KAPA,KLVK,,,,2.8,2.8,,,2.8,2.8,,,,,2,2/0,,2,,,"Practice area, smooth air"
-2023-06-13,N820YB,KAPA,KDEN,,,,2.6,,,,,2.6,,,,2.6,2,2/0,,2,,Amara Lindqvist,Engine out practice
-2023-06-15,N820YB,KAPA,KMRY,,,,3.3,3.3,,,3.3,3.3,,,,,2,2/0,,2,,,Short and soft field landings
-2023-06-23,N5355,KAPA,KAPA,,,,1.0,,,,,,,0.3,,1.0,3,3/0,,3,,Amara Lindqvist,Gusty crosswind
-2023-06-25,N820YB,KAPA,KAPA,,,,1.8,,,,,,,,,1.8,6,6/0,,6,,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Dana Halvorsen"
-2023-07-01,N5355,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,6,6/0,,6,,Amara Lindqvist,"Ground reference maneuvers, Theo Halvorsen"
-2023-07-05,N166,KAPA,KAPA,,,,1.6,1.6,,,1.6,,,,,,4,4/0,,4,,,Stage check w/ Kofi Quintero
-2023-07-13,N820YB,KAPA,KAPA,,,,0.7,0.7,,,0.7,,,,,,7,7/0,,7,,,Checkout with Ingrid Mensah before rental
-2023-07-18,N5355,KLVK,KAPA,,,,1.7,,,,,1.7,,,,1.7,2,2/0,,2,,Amara Lindqvist,
-2023-07-20,N5355,KSTS,KAPA,,,,3.5,3.5,,0.3,3.5,3.5,,,,,,0/1,1,1,,,
-2023-07-22,N820YB,KAPA,KMOD,,,,3.0,,,,,3.0,,,,3.0,2,2/0,,2,,Jules Nakashima,Flew with Amara Okafor as safety pilot
-2023-07-26,N5355,KAPA,KAPA,,,,1.3,,,,,,,,,1.3,7,7/0,,7,,Amara Lindqvist,
-2023-08-07,N5355,KAPA,KDEN,,,,3.5,3.5,,,3.5,3.5,,,,,1,1/0,,1,,,"Practice area, smooth air"
-2023-08-10,N166,KAPA,KAPA,,,,0.9,0.9,,,0.9,,,,,,3,3/0,,3,,,ILS and RNAV approaches
-2023-08-10,N820YB,KAPA,KAPA,,,,1.0,,,,,,,1.0,,1.0,7,7/0,,7,,Amara Lindqvist,Engine out practice
-2023-08-22,N820YB,KAPA,KMOD,,,,3.0,3.0,,,3.0,3.0,,,,,2,2/0,,2,,,
-2023-08-23,N5355,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,3,3/0,,3,,Jules Nakashima,
-2023-09-09,N820YB,KMOD,KAPA,,,,1.6,1.6,,,1.6,1.6,,,,,2,2/0,,2,,,Solo pattern work
-2023-09-19,N5355,KAPA,KAPA,,,,0.8,0.8,,,0.8,,,,,,3,3/0,,3,,,ILS and RNAV approaches
-2023-09-22,N166,KAPA,KAPA,,,,0.7,,,,,,,0.7,,0.7,7,7/0,,7,,Jules Nakashima,
-2023-10-03,N5355,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,8,8/0,,8,,Jules Nakashima,"Hood work, VOR tracking"
-2023-10-05,N820YB,KAPA,KAPA,,,,0.8,0.8,,,0.8,,,,,,4,4/0,,4,,,Pattern work with CFI Marcus Abernathy
-2023-10-05,N5355,KAPA,KAPA,,,,1.3,1.3,,1.1,1.3,,,,,,2,2/1,1,3,,,Engine out practice
-2023-10-14,N5355,KAPA,KSBA,,,,3.0,3.0,,,3.0,3.0,,,,,2,2/0,,2,,,Flew with Hank Quintero as safety pilot
-2023-10-15,N5355,KAPA,KAPA,,,,1.6,1.6,,,1.6,,,,,,8,8/0,,8,,,"Practice area, smooth air"
-2023-10-17,N5355,KAPA,KAPA,,,,0.7,0.7,,,0.7,,,,,,1,1/0,,1,,,Solo pattern work
-2023-10-23,N820YB,KAPA,KHWD,,,,2.9,2.9,,,2.9,2.9,,,,,2,2/0,,2,,,
-2023-10-26,N5355,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,7,7/0,,7,,Jules Nakashima,Engine out practice
-2023-10-27,N5355,KDEN,KAPA,,,,2.9,2.9,,,2.9,2.9,,,,,1,1/0,,1,,,Stage check w/ Dana Halvorsen
-2023-10-28,N166,KAPA,KMOD,,,,1.9,1.9,,,1.9,1.9,,,,,2,2/0,,2,,,Stage check w/ Lucía Brennan
-2023-11-02,N5355,KAPA,KLVK,,,,2.0,,,,,2.0,,,,2.0,2,2/0,,2,,Jules Nakashima,
-2023-11-12,N166,KAPA,KAPA,,,,1.3,1.3,,,1.3,,,,,,6,6/0,,6,,,"Steep turns, slow flight, stalls. Instructor: Amara Pruitt"
-2023-11-17,N820YB,KAPA,KSBA,,,,3.4,3.4,,,3.4,3.4,,,,,2,2/0,,2,,,ILS and RNAV approaches
-2023-12-01,N5355,KAPA,KAPA,,,,1.5,1.5,,,1.5,,,,,,2,2/0,,2,,,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor"
-2023-12-01,N166,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,2,2/0,,2,,Amara Lindqvist,Engine out practice
-2023-12-01,N166,KAPA,KAPA,,,,0.7,0.7,,,0.7,,,,,,5,5/0,,5,,,Short and soft field landings
-2023-12-03,N5355,KAPA,KAPA,,,,1.1,1.1,,,1.1,,,,,,3,3/0,,3,,,ILS and RNAV approaches
-2023-12-03,N5355,KAPA,KAPA,,,,0.9,,,0.5,,,,0.2,,0.9,1,1/1,1,2,,Jules Nakashima,Engine out practice
-2023-12-11,N166,KAPA,KAPA,,,,1.0,1.0,,,1.0,,,,,,7,7/0,,7,,,Gusty crosswind
-2023-12-28,N166,KAPA,KHWD,,,,2.5,2.5,,,2.5,2.5,,,,,1,1/0,,1,,,Solo pattern work
-2023-12-31,N820YB,KAPA,KAPA,,,,1.7,,,,,,,,,1.7,3,3/0,,3,,Amara Lindqvist,"Hood work, VOR tracking"
-2023-12-31,N5355,KAPA,KMRY,,,,2.0,2.0,,2.0,2.0,2.0,,,,,,0/1,1,1,,,
-2024-01-13,N5355,KAPA,KSTS,,,,1.4,1.4,,,1.4,1.4,,,,,1,1/0,,1,,,Short and soft field landings
-2024-01-19,N820YB,KAPA,KMOD,,,,2.5,,,,,2.5,,,,2.5,2,2/0,,2,,Jules Nakashima,
-2024-01-20,N820YB,KAPA,KAPA,,,,1.2,,,,,,,0.9,,1.2,1,1/0,,1,1,Jules Nakashima,Stage check w/ Kofi Pruitt
-2024-01-26,N166,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,3,3/0,,3,,Jules Nakashima,Night currency
-2024-02-02,N166,KAPA,KAPA,,,,1.2,1.2,,,,,,,,,3,3/0,,3,,,"Practice area, smooth air"
-2024-02-12,N5355,KAPA,KAPA,,,,1.2,1.2,,,,,,,,,4,4/0,,4,,,Pattern work with CFI Bjorn Pruitt
-2024-02-12,N166,KAPA,KMRY,,,,1.3,,,,,1.3,,0.5,,1.3,2,2/0,,2,3,Jules Nakashima,Checkout with Priya Abernathy before rental
-
-2024-02-12,N820YB,KAPA,KAPA,,,,0.7,,,,,,,0.6,,0.7,2,2/0,,2,1,Amara Lindqvist,Short and soft field landings
-2024-02-23,N820YB,KAPA,KAPA,,,,0.8,0.8,,,,,0.6,,,,1,1/0,,1,1,,"Hood work, VOR tracking"
-2024-03-08,N5355,KAPA,KAPA,,,,1.0,1.0,,,,,0.1,,,,2,2/0,,2,2,,"Ground reference maneuvers, Tomás Mensah"
-2024-03-13,N166,KAPA,KAPA,,,,1.1,,,,,,,0.8,,1.1,1,1/0,,1,3,Jules Nakashima,
-2024-03-13,N820YB,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,7,7/0,,7,,Jules Nakashima,
-2024-03-14,N820YB,KAPA,KTRK,,,,2.5,,,,,2.5,,0.9,,2.5,1,1/0,,1,2,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Marcus Mensah"
-2024-03-15,N820YB,KAPA,KSBA,,,,1.4,1.4,,,,1.4,,,,,2,2/0,,2,,,
-2024-03-16,N5355,KAPA,KAPA,,,,1.7,,,,,,,0.5,,1.7,2,2/0,,2,1,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Theo Brennan"
-2024-03-22,N820YB,KAPA,KTRK,,,,1.9,,,,,1.9,,,,1.9,1,1/0,,1,,Amara Lindqvist,
-2024-03-23,N820YB,KAPA,KAPA,,,,1.7,,,,,,,0.9,,1.7,1,1/0,,1,4,Amara Lindqvist,
-2024-03-28,N820YB,KAPA,KAPA,,,,1.9,1.9,,,,,,,,,1,1/0,,1,,,Short and soft field landings
-2024-03-31,N5355,KLVK,KAPA,,,,1.3,,,,,1.3,,1.1,,1.3,1,1/0,,1,2,Jules Nakashima,
-2024-04-03,N166,KMRY,KAPA,,,,3.1,3.1,,,,3.1,,,,,1,1/0,,1,,,"Steep turns, slow flight, stalls. Instructor: Priya Abernathy"
-2024-04-04,N166,KAPA,KAPA,,,,0.7,,,,,,,0.6,,0.7,2,2/0,,2,4,Amara Lindqvist,Stage check w/ Tomás Halvorsen
-2024-04-19,N820YB,KAPA,KAPA,,,,0.6,0.6,,,,,,,,,2,2/0,,2,,,Pattern work with CFI Hank Mensah
-2024-04-23,N5355,KAPA,KHWD,,,,3.8,3.8,,,,3.8,,,,,1,1/0,,1,,,
-2024-04-24,N820YB,KAPA,KAPA,,,,1.4,1.4,,,,,,,,,3,3/0,,3,,,Stage check w/ Hank Okafor
-2024-04-30,N166,KAPA,KMOD,,,,3.5,3.5,,,,3.5,,,,,1,1/0,,1,,,
-2024-05-02,N166,KAPA,KAPA,,,,1.0,1.0,,,,,,,,,6,6/0,,6,,,
-2024-05-10,N5355,KAPA,KAPA,,,,1.3,1.3,,,,,,,,,4,4/0,,4,,,"Ground reference maneuvers, Ingrid Nakashima"
-2024-05-12,N820YB,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,1,1/0,,1,,,"Hood work, VOR tracking"
-2024-05-14,N166,KAPA,KAPA,,,,1.8,1.8,,,,,,,,,7,7/0,,7,,,"Ground reference maneuvers, Bjorn Castellano"
-2024-05-16,N820YB,KTRK,KAPA,,,,3.0,3.0,,,,3.0,0.6,,,,2,2/0,,2,2,,Stage check w/ Olga Castellano
-2024-05-17,N166,KAPA,KMOD,,,,2.0,2.0,,,,2.0,,,,,2,2/0,,2,,,Pattern work with CFI Tomás Lindqvist
-2024-05-28,N166,KAPA,KMOD,,,,1.3,1.3,,,,1.3,,,,,2,2/0,,2,,,Stage check w/ Kofi Delacroix
-2024-06-01,N820YB,KAPA,KSTS,,,,3.4,3.4,,,,3.4,,,,,1,1/0,,1,,,"Practice area, smooth air"
-2024-06-04,N5355,KAPA,KAPA,,,,1.2,1.2,,,,,,,,,1,1/0,,1,,,Stage check w/ Olga Mensah
-2024-06-06,N166,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,2,2/0,,2,,,Night currency
-2024-06-15,N166,KAPA,KAPA,,,,1.2,1.2,,,,,,,,,3,3/0,,3,,,Pattern work with CFI Dana Nakashima
-2024-06-21,N5355,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,8,8/0,,8,,,Short and soft field landings
-2024-07-12,N820YB,KAPA,KAPA,,,,0.7,0.7,,,,,,,,,4,4/0,,4,,,"Practice area, smooth air"
-2024-07-19,N820YB,KAPA,KAPA,,,,1.0,,,,,,,0.3,,1.0,1,1/0,,1,4,Amara Lindqvist,Checkout with Amara Castellano before rental
-2024-07-21,N820YB,KAPA,KLVK,,,,1.6,1.6,,,,1.6,,,,,1,1/0,,1,,,
-2024-07-26,N5355,KAPA,KAPA,,,,1.9,1.9,,,,,,,,,6,6/0,,6,,,"Practice area, smooth air"
-2024-08-07,N820YB,KAPA,KMRY,,,,2.2,2.2,,,,2.2,,,,,1,1/0,,1,,,
-2024-08-12,N820YB,KAPA,KAPA,,,,1.2,1.2,,,,,,,,,5,5/0,,5,,,Stage check w/ Hank Raman
-2024-08-25,N166,KAPA,KAPA,,,,1.8,,,,,,,0.3,,1.8,2,2/0,,2,2,Amara Lindqvist,Short and soft field landings
-2024-08-27,N5355,KAPA,KAPA,,,,0.8,0.8,,,,,,,,,4,4/0,,4,,,Engine out practice
-2024-08-27,N820YB,KAPA,KSTS,,,,1.8,1.8,,,,1.8,,,,,1,1/0,,1,,,Gusty crosswind
-2024-08-28,N820YB,KAPA,KAPA,,,,1.5,1.5,,1.4,,,,,,,,0/2,2,2,,,"Hood work, VOR tracking"
-
-2024-09-07,N166,KAPA,KMRY,,,,1.4,1.4,,,,1.4,,,,,1,1/0,,1,,,
-2024-09-18,N166,KAPA,KAPA,,,,1.0,1.0,,,,,,,,,8,8/0,,8,,,
-2024-09-20,N820YB,KAPA,KSBA,,,,1.8,1.8,,1.2,,1.8,,,,,,0/1,1,1,,,"Steep turns, slow flight, stalls. Instructor: Mei Castellano"
-2024-09-21,N5355,KLVK,KAPA,,,,2.4,2.4,,,,2.4,,,,,2,2/0,,2,,,"Ground reference maneuvers, Dana Mensah"
-2024-09-27,N820YB,KSBA,KAPA,,,,2.8,2.8,,1.4,,2.8,,,,,,0/1,1,1,,,Flew with Priya Lindqvist as safety pilot
-2024-10-03,N5355,KAPA,KAPA,,,,1.1,1.1,,,,,,,,,4,4/0,,4,,,"Hood work, VOR tracking"
-2024-10-05,N820YB,KHWD,KAPA,,,,1.7,1.7,,,,1.7,,,,,1,1/0,,1,,,Short and soft field landings
-2024-10-09,N166,KSBA,KAPA,,,,2.6,2.6,,,,2.6,0.8,,,,1,1/0,,1,1,,Pattern work with CFI Dana Halvorsen
-2024-10-13,N5355,KAPA,KAPA,,,,0.9,0.9,,,,,,,,,3,3/0,,3,,,
-2024-10-19,N820YB,KAPA,KAPA,,,,1.6,1.6,,,,,0.8,,,,2,2/0,,2,1,,"Practice area, smooth air"
-2024-10-27,N5355,KAPA,KAPA,,,,1.1,1.1,,,,,,,,,4,4/0,,4,,,Pattern work with CFI Jules Abernathy
-2024-10-29,N5355,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,3,3/0,,3,,Jules Nakashima,
-2024-11-06,N166,KAPA,KSTS,,,,2.8,2.8,,,,2.8,,,,,2,2/0,,2,,,"Ground reference maneuvers, Dana Delacroix"
-2024-11-22,N820YB,KAPA,KAPA,,,,0.7,0.7,,,,,,,,,4,4/0,,4,,,ILS and RNAV approaches
-2024-12-02,N5355,KMOD,KAPA,,,,1.8,1.8,,,,1.8,,,,,1,1/0,,1,,,Gusty crosswind
-2024-12-17,N5355,KAPA,KAPA,,,,0.7,0.7,,,,,,,,,2,2/0,,2,,,Stage check w/ Lucía Quintero
-2024-12-26,N820YB,KAPA,KTRK,,,,3.3,3.3,,,,3.3,,,,,1,1/0,,1,,,"Steep turns, slow flight, stalls. Instructor: Olga Mensah"
-2024-12-28,N5355,KAPA,KSBA,,,,1.4,1.4,,1.0,,1.4,,,,,,0/2,2,2,,,Night currency
-2025-01-04,N820YB,KAPA,KAPA,,,,1.3,1.3,,,,,,,,,1,1/0,,1,,,Pattern work with CFI Hank Pruitt
-2025-01-08,N820YB,KMOD,KAPA,,,,2.4,2.4,,,,2.4,,,,,1,1/0,,1,,,"Hood work, VOR tracking"
-2025-01-19,N820YB,KAPA,KAPA,,,,0.9,0.9,,,,,0.5,,,,1,1/0,,1,1,,Pattern work with CFI Tomás Lindqvist
-2025-01-22,N166,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,7,7/0,,7,,,Pattern work with CFI Amara Lindqvist
-
-2025-01-23,N166,KAPA,KAPA,,,,0.8,0.8,,,,,,,,,2,2/0,,2,,,Checkout with Tomás Raman before rental
-2025-01-23,N5355,KAPA,KAPA,,,,1.7,1.7,,,,,,,,,6,6/0,,6,,,
-2025-01-25,N5355,KAPA,KTRK,,,,3.0,3.0,,,,3.0,,,,,1,1/0,,1,,,
-2025-01-26,N820YB,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,8,8/0,,8,,,Short and soft field landings
-2025-02-05,N5355,KAPA,KMRY,,,,1.9,1.9,,,,1.9,0.3,,,,1,1/0,,1,1,,Stage check w/ Theo Okafor
-2025-02-07,N820YB,KHWD,KAPA,,,,2.9,,,,,2.9,,,,2.9,1,1/0,,1,,Amara Lindqvist,Night currency
-2025-02-13,N820YB,KAPA,KAPA,,,,1.0,1.0,,0.4,,,,,,,4,4/1,1,5,,,"Practice area, smooth air"
-2025-02-22,N166,KAPA,KSTS,,,,3.1,3.1,,,,3.1,,,,,1,1/0,,1,,,Engine out practice
-2025-02-22,N820YB,KSTS,KAPA,,,,2.9,2.9,,,,2.9,,,,,2,2/0,,2,,,Engine out practice
-2025-02-23,N166,KAPA,KAPA,,,,1.7,1.7,,,,,,,,,1,1/0,,1,,,"Hood work, VOR tracking"
-2025-03-01,N820YB,KAPA,KDEN,,,,1.9,1.9,,,,1.9,,,,,2,2/0,,2,,,Pattern work with CFI Bjorn Quintero
-2025-03-02,N820YB,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,7,7/0,,7,,Jules Nakashima,Checkout with Hank Lindqvist before rental
-2025-03-03,N5355,KHWD,KAPA,,,,1.4,1.4,,,,1.4,,,,,2,2/0,,2,,,"Practice area, smooth air"
-2025-03-10,N166,KSTS,KAPA,,,,3.2,,,,,3.2,,0.8,,3.2,1,1/0,,1,4,Amara Lindqvist,Night currency
-2025-03-12,N5355,KAPA,KAPA,,,,1.5,1.5,,1.3,,,,,,,3,3/2,2,5,,,"Steep turns, slow flight, stalls. Instructor: Amara Brennan"
-2025-03-14,N5355,KAPA,KAPA,,,,0.9,0.9,,,,,,,,,5,5/0,,5,,,Engine out practice
-2025-03-17,N5355,KAPA,KAPA,,,,0.9,,,,,,,0.9,,0.9,2,2/0,,2,4,Amara Lindqvist,
-2025-03-20,N166,KAPA,KAPA,,,,1.2,1.2,,,,,,,,,2,2/0,,2,,,Night currency
-2025-03-21,N5355,KAPA,KHWD,,,,3.6,3.6,,,,3.6,0.2,,,,2,2/0,,2,1,,Checkout with Zoë Halvorsen before rental
-2025-03-26,N820YB,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,4,4/0,,4,,Amara Lindqvist,Stage check w/ Theo Lindqvist
-2025-03-31,N166,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,1,1/0,,1,,,Stage check w/ Rafael Nakashima
-2025-04-07,N166,KAPA,KAPA,,,,0.6,0.6,,,,,,,,,8,8/0,,8,,,Flew with Bjorn Mensah as safety pilot
-2025-04-14,N820YB,KAPA,KMOD,,,,3.2,3.2,,,,3.2,,,,,2,2/0,,2,,,"Hood work, VOR tracking"
-2025-04-17,N5355,KAPA,KAPA,,,,1.8,1.8,,,,,,,,,4,4/0,,4,,,Pattern work with CFI Priya Quintero
-2025-04-28,N5355,KAPA,KAPA,,,,0.7,,,,,,,,,0.7,4,4/0,,4,,Amara Lindqvist,Short and soft field landings
-2025-04-28,N820YB,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,1,1/0,,1,,,Short and soft field landings
-2025-05-02,N5355,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,1,1/0,,1,,Amara Lindqvist,Night currency
-2025-05-14,N820YB,KAPA,KAPA,,,,0.8,0.8,,,,,,,,,5,5/0,,5,,,Short and soft field landings
-2025-05-15,N5355,KAPA,KAPA,,,,1.9,,,,,,,,,1.9,5,5/0,,5,,Amara Lindqvist,
-2025-05-15,N166,KAPA,KAPA,,,,1.4,1.4,,,,,,,,,5,5/0,,5,,,Engine out practice
-2025-05-17,N820YB,KAPA,KAPA,,,,1.6,1.6,,,,,,,,,8,8/0,,8,,,Checkout with Kofi Whitfield before rental
-2025-05-25,N5355,KAPA,KMOD,,,,3.6,3.6,,,,3.6,,,,,1,1/0,,1,,,"Hood work, VOR tracking"
-2025-05-30,N5355,KAPA,KAPA,,,,0.9,0.9,,,,,,,,,7,7/0,,7,,,Gusty crosswind
-2025-05-31,N166,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,2,2/0,,2,,,Night currency
-2025-06-06,N5355,KAPA,KAPA,,,,1.7,1.7,,,,,,,,,3,3/0,,3,,,
-2025-06-06,N166,KAPA,KAPA,,,,1.4,1.4,,0.5,,,,,,,6,6/2,2,8,,,Night currency
-2025-06-13,N5355,KAPA,KAPA,,,,1.7,1.7,,1.4,,,,,,,2,2/3,3,5,,,"Practice area, smooth air"
-2025-07-02,N166,KAPA,KSTS,,,,2.6,2.6,,,,2.6,,,,,2,2/0,,2,,,ILS and RNAV approaches
-2025-07-15,N166,KAPA,KAPA,,,,0.7,0.7,,0.6,,,,,,,,0/3,3,3,,,
-2025-07-20,N820YB,KAPA,KAPA,,,,1.1,1.1,,,,,,,,,4,4/0,,4,,,Checkout with Jules Castellano before rental
-2025-07-21,N5355,KAPA,KMOD,,,,3.7,,,1.4,,3.7,,,,3.7,,0/1,1,1,,Amara Lindqvist,
-2025-07-22,N5355,KAPA,KAPA,,,,1.3,1.3,,,,,,,,,5,5/0,,5,,,"Hood work, VOR tracking"
-2025-07-30,N166,KAPA,KDEN,,,,2.1,2.1,,,,2.1,,,,,2,2/0,,2,,,ILS and RNAV approaches
-2025-08-22,N820YB,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,5,5/0,,5,,,Engine out practice
-2025-08-22,N166,KAPA,KAPA,,,,1.7,1.7,,,,,0.6,,,,1,1/0,,1,2,,Night currency
-2025-08-24,N166,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,2,2/0,,2,,,Stage check w/ Dana Brennan
-2025-09-02,N5355,KLVK,KAPA,,,,3.7,3.7,,,,3.7,,,,,2,2/0,,2,,,"Ground reference maneuvers, Olga Halvorsen"
-2025-09-04,N166,KAPA,KAPA,,,,1.4,,,,,,,0.9,,1.4,2,2/0,,2,2,Amara Lindqvist,"Steep turns, slow flight, stalls. Instructor: Kofi Okafor"
-2025-09-07,N820YB,KAPA,KAPA,,,,0.8,0.8,,,,,,,,,3,3/0,,3,,,Night currency
-2025-09-16,N820YB,KAPA,KAPA,,,,1.0,,,,,,,,,1.0,6,6/0,,6,,Amara Lindqvist,Gusty crosswind
-2025-09-21,N166,KAPA,KAPA,,,,0.8,0.8,,,,,,,,,3,3/0,,3,,,
-2025-09-23,N5355,KTRK,KAPA,,,,1.8,1.8,,1.6,,1.8,,,,,1,1/1,1,2,,,Gusty crosswind
-2025-09-24,N5355,KSBA,KAPA,,,,3.0,3.0,,,,3.0,,,,,1,1/0,,1,,,"Ground reference maneuvers, Priya Raman"
-2025-09-30,N166,KSBA,KAPA,,,,1.3,1.3,,,,1.3,,,,,2,2/0,,2,,,"Practice area, smooth air"
-2025-10-05,N820YB,KSTS,KAPA,,,,3.1,,,,,3.1,,,,3.1,2,2/0,,2,,Jules Nakashima,"Steep turns, slow flight, stalls. Instructor: Tomás Castellano"
-2025-10-07,N820YB,KAPA,KAPA,,,,0.9,0.9,,,,,,,,,5,5/0,,5,,,
-2025-10-08,N820YB,KAPA,KAPA,,,,1.1,1.1,,,,,,,,,4,4/0,,4,,,
-2025-10-12,N5355,KAPA,KAPA,,,,1.1,1.1,,,,,,,,,4,4/0,,4,,,Engine out practice
-2025-10-14,N5355,KAPA,KAPA,,,,1.5,1.5,,,,,,,,,1,1/0,,1,,,Pattern work with CFI Priya Abernathy
-2025-10-15,N166,KAPA,KLVK,,,,2.6,2.6,,,,2.6,0.3,,,,2,2/0,,2,1,,Flew with Mei Voss as safety pilot
-2025-10-21,N820YB,KAPA,KLVK,,,,2.8,,,0.5,,2.8,,,,2.8,,0/1,1,1,,Jules Nakashima,Stage check w/ Marcus Lindqvist
-2025-10-21,N820YB,KAPA,KAPA,,,,1.1,1.1,,,,,,,,,4,4/0,,4,,,Stage check w/ Bjorn Quintero
-2025-10-24,N820YB,KAPA,KLVK,,,,3.7,3.7,,,,3.7,,,,,1,1/0,,1,,,Short and soft field landings
-2025-11-01,N166,KAPA,KAPA,,,,1.7,1.7,,,,,,,,,5,5/0,,5,,,"Practice area, smooth air"
-2025-11-02,N820YB,KAPA,KAPA,,,,0.8,0.8,,,,,,,,,7,7/0,,7,,,Stage check w/ Theo Quintero
-2025-11-11,N5355,KHWD,KAPA,,,,2.2,2.2,,,,2.2,,,,,2,2/0,,2,,,Short and soft field landings
-2025-11-11,N166,KAPA,KAPA,,,,1.9,1.9,,,,,,,,,5,5/0,,5,,,"Practice area, smooth air"
-2025-11-16,N820YB,KAPA,KAPA,,,,1.1,1.1,,,,,0.4,,,,2,2/0,,2,1,,"Ground reference maneuvers, Ingrid Delacroix"
-2025-11-19,N166,KAPA,KTRK,,,,2.6,2.6,,,,2.6,,,,,1,1/0,,1,,,
-2025-11-21,N166,KAPA,KAPA,,,,0.8,,,,,,,,,0.8,6,6/0,,6,,Jules Nakashima,"Practice area, smooth air"
-2025-11-30,N5355,KAPA,KAPA,,,,0.9,,,,,,,,,0.9,1,1/0,,1,,Amara Lindqvist,Short and soft field landings
-2025-12-02,N820YB,KAPA,KAPA,,,,1.8,1.8,,,,,,,,,5,5/0,,5,,,Pattern work with CFI Theo Pruitt
-2025-12-03,N166,KAPA,KAPA,,,,1.5,,,,,,,,,1.5,4,4/0,,4,,Amara Lindqvist,
-2025-12-04,N166,KAPA,KAPA,,,,1.0,1.0,,,,,,,,,7,7/0,,7,,,
-2025-12-08,N820YB,KAPA,KAPA,,,,1.0,1.0,,,,,,,,,5,5/0,,5,,,Short and soft field landings
-2025-12-13,N166,KAPA,KAPA,,,,1.6,1.6,,,,,,,,,6,6/0,,6,,,Pattern work with CFI Marcus Raman
-2025-12-17,N820YB,KAPA,KAPA,,,,1.6,1.6,,,,,,,,,5,5/0,,5,,,"Ground reference maneuvers, Bjorn Halvorsen"
-2025-12-17,N5355,KAPA,KAPA,,,,0.9,0.9,,,,,,,,,8,8/0,,8,,,ILS and RNAV approaches
+2024-02-14,PA28,N211,KDVT,KDVT,1,,1,,,,0.3,,,,1.1,1.1
+2024-02-16,PA28,N211,KDVT,KHIO,1,"Steep turns, slow flight, stalls. Instructor: Kofi Halvorsen",2,,2.8,,0.4,,,,2.8,2.8
+2024-02-24,PA28,N8843F,KDVT,KDVT,,,5,1,,1.1,,,1.3,,,1.3
+2024-03-07,PA-28,N211,KDVT,KDVT,,Stage check w/ Marcus Abernathy,6,,,,,,0.6,,,0.6
+2024-03-10,PA28,N211,KDVT,KDVT,,"Steep turns, slow flight, stalls. Instructor: Marcus Mensah",7,,,,,,,,1.7,1.7
+2024-04-01,PA28,N211,KDVT,KMOD,,ILS and RNAV approaches,2,,2.9,,,,,,2.9,2.9
+2024-04-02,PA28,n211,KDVT,KPRB,,Stage check w/ Rafael Nakashima,1,,2.9,,,,,,2.9,2.9
+2024-04-07,PA-28,N30UC,KDVT,KSBP,,"Steep turns, slow flight, stalls. Instructor: Olga Nakashima",2,,2.3,,,,,,2.3,2.3
+2024-04-12,PA-28,N211,KMRY,KDVT,,"Ground reference maneuvers, Hank Whitfield",1,,3.1,,,,,,3.1,3.1
+2024-04-14,PA28,N211,KVGT,KDVT,,Short and soft field landings,2,,1.3,,,,1.3,,,1.3
+2024-04-16,PA-28,N30UC,KDVT,KDVT,,"Practice area, smooth air",2,,,,,,,,0.9,0.9
+2024-04-28,PA-28,N211,KDVT,KSBP,,Pattern work with CFI Bjorn Lindqvist,2,,2.9,,,,,,2.9,2.9
+2024-04-29,PA28,N211,KDVT,KPRB,,"Ground reference maneuvers, Luc�a Delacroix",2,,1.6,,,,,,1.6,1.6
+2024-05-07,PA28,N211,KDVT,KSBP,1,"Ground reference maneuvers, Kofi Okafor",2,,3.6,,,0.3,3.6,,,3.6
+2024-05-16,PA28,N30UC,KMRY,KDVT,2,"Practice area, smooth air",2,,2.6,,0.4,,,,2.6,2.6
+2024-05-22,PA28,N30UC,KDVT,KDVT,,Night currency,7,,,,,,,,0.7,0.7
+2024-05-26,PA28,N30UC,KVGT,KDVT,2,Stage check w/ Tom�s Lindqvist,2,,1.5,,0.8,,,,1.5,1.5
+2024-06-01,PA28,N8843F,KDVT,KPRB,,ILS and RNAV approaches,2,,2.5,,,,2.5,,,2.5
+2024-06-03,PA-28,N211,KDVT,KMRY,,Stage check w/ Amara Quintero,2,,2.6,,,,,,2.6,2.6
+2024-06-10,PA28,N8843F,KDVT,KDVT,,"Hood work, VOR tracking",4,,,,,,,,0.9,0.9
+2024-06-12,PA-28,N8843F,KDVT,KDVT,,Checkout with Olga Delacroix before rental,1,,,,,,1.9,,,1.9
+2024-06-17,PA28,N211,KDVT,KDVT,,"Ground reference maneuvers, Zo� Okafor",8,,,,,,,,1.0,1.0
+2024-06-19,PA28,N211,KDVT,KDVT,,Engine out practice,3,,,,,,,,1.1,1.1
+2024-06-20,PA28,N30UC,KSLC,KDVT,,Checkout with Tom�s Lindqvist before rental,2,,1.9,,,,,,1.9,1.9
+2024-07-03,PA-28,N8843F,KDVT,KVGT,,Flew with Jules Quintero as safety pilot,1,,3.0,,,,3.0,,,3.0
+2024-07-05,PA28,N30UC,KDVT,KMRY,,Flew with Priya Castellano as safety pilot,2,,3.5,,,,,,3.5,3.5
+2024-07-12,PA28,N211,KDVT,KDVT,,"Practice area, smooth air",5,,,,,,,,1.2,1.2
+2024-07-29,PA-28,N211,KDVT,KSLC,,"Practice area, smooth air",2,,2.5,,,,2.5,,,2.5
+2024-07-31,PA-28,N30UC,KDVT,KDVT,,"Ground reference maneuvers, Hank Quintero",5,,,,,,,,0.8,0.8
+2024-08-02,PA28,N30UC,KHIO,KDVT,,Night currency,2,,2.5,,,,,,2.5,2.5
+2024-08-02,PA-28,N211,KDVT,KSBP,1,,1,,1.9,,,1.0,1.9,,,1.9
+2024-08-03,PA-28,N30UC,KMOD,KDVT,,"Ground reference maneuvers, Olga Whitfield",2,,1.9,,,,1.9,,,1.9
+2024-08-06,PA-28,N30UC,KDVT,KDVT,,"Hood work, VOR tracking",8,,,,,,,,1.1,1.1
+2024-08-10,PA28,n30uc,KDVT,KSEE,,ILS and RNAV approaches,1,,3.6,,,,3.6,,,3.6
+2024-08-13,PA28,N211,KDVT,KDVT,,,6,,,,,,,,0.6,0.6
+2024-09-01,PA-28,N211,KDVT,KDVT,,ILS and RNAV approaches,2,,,,,,,,1.7,1.7
+2024-09-01,PA-28,N30UC,KSLC,KDVT,,Engine out practice,1,,2.2,,,,2.2,,,2.2
+2024-09-16,PA-28,n8843f,KDVT,KDVT,,Engine out practice,4,,,,,,,,0.9,0.9
+2024-09-22,PA28,N211,KSBP,KDVT,,,2,,1.4,,,,1.4,,,1.4
+2024-09-27,PA-28,N30UC,KDVT,KDVT,,Flew with Rafael Halvorsen as safety pilot,5,,,,,,1.5,,,1.5
+2024-09-28,PA-28,N8843F,KDVT,KDVT,,ILS and RNAV approaches,5,,,,,,,,0.7,0.7
+2024-09-30,PA-28,N8843F,KDVT,KDVT,,Gusty crosswind,8,,,,,,,,1.4,1.4
+2024-10-06,PA-28,N211,KMRY,KDVT,,"Hood work, VOR tracking",1,,1.5,,,,,,1.5,1.5
+2024-10-22,PA-28,N211,KDVT,KDVT,3,Gusty crosswind,1,,,,,1.0,1.5,,,1.5

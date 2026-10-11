@@ -1,5 +1,5 @@
 {
-  "file": "dev_11.xlsx",
+  "file": "dev_11.csv",
   "split": "dev",
   "source": "handtyped",
   "traps": [
@@ -7,12 +7,13 @@
     "duplicates"
   ],
   "trap_details": {
-    "duplicates_added": 2
+    "hours_style": "hhmm_dot",
+    "duplicates_added": 3
   },
-  "n_flights": 149,
-  "rows_written": 152,
-  "encoding": "xlsx",
-  "delimiter": null,
+  "n_flights": 130,
+  "rows_written": 134,
+  "encoding": "cp1252",
+  "delimiter": ",",
   "date_format": "%-m/%-d/%y",
-  "airport_style": "mixed"
+  "airport_style": "faa3"
 }

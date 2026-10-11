@@ -1,106 +1,370 @@
 date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
-2019-05-01,BE36,N511U,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.5,7,0,0,Discovery flight with Dana Raman
-2019-05-05,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.2,1,0,0,ILS and RNAV approaches
-2019-05-14,BE36,N511U,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Hank Mensah
-2019-05-14,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
-2019-05-20,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.6,3,0,0,"Hood work, VOR tracking"
-2019-06-09,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Theo Raman
-2019-06-14,BE36,N511U,KSMF,KSMF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,5,0,0,"Practice area, smooth air"
-2019-06-15,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.7,7,0,0,"Ground reference maneuvers, Dana Halvorsen"
-2019-06-15,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,8,0,0,Stage check w/ Olga Lindqvist
-2019-06-18,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
-2019-06-21,BE36,N511U,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Ingrid Abernathy as safety pilot
-2019-07-02,BE36,N511U,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.6,7,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Mensah"
-2019-07-07,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Kofi Voss before rental
-2019-07-09,BE36,N511U,KSMF,KSMF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Delacroix as safety pilot
-2019-07-10,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
-2019-07-22,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,2,0,0,
-2019-07-30,BE36,N511U,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,3,0,0,Short and soft field landings
-2019-08-11,BE36,N511U,KSMF,KSMF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Kofi Quintero as safety pilot
-2019-08-19,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.8,1,0,0,
-2019-08-24,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2019-09-07,BE36,N511U,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2019-09-09,BE36,N511U,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.2,4,0,0,Night currency
-2019-09-09,BE36,N511U,KSMF,KMYF,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,Checkout with Lucía Abernathy before rental
-2019-09-13,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.2,8,0,0,ILS and RNAV approaches
-2019-09-13,BE36,N511U,KSMF,KRHV,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.7,1,0,0,ILS and RNAV approaches
-2019-09-15,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Dana Whitfield"
-2019-09-18,BE36,N511U,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
-2019-09-25,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,3,0,0,
-2019-09-27,BE36,N511U,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
-2019-10-01,BE36,N511U,KSMF,KSMF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,6,0,0,Night currency
-2019-10-06,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.3,2,0,0,"Ground reference maneuvers, Mei Brennan"
-2019-10-11,BE36,N511U,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1.0,1,0,0,Checkout with Jules Quintero before rental
-2019-10-14,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2019-10-18,BE36,N511U,KSMF,KSMF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Kofi Okafor as safety pilot
-2019-11-01,BE36,N511U,KSMF,KSMF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2019-11-07,BE36,N511U,KSMF,KSMF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.6,8,0,0,
-2019-11-13,BE36,N511U,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2019-11-16,BE36,N511U,KSMF,KLVK,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,1,0,0,Flew with Tomás Castellano as safety pilot
-2019-11-17,BE36,N511U,KVGT,KSMF,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,Pattern work with CFI Kofi Halvorsen
-2019-11-19,BE36,N511U,KSMF,KSJC,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,Gusty crosswind
-2019-11-21,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Flew with Tomás Pruitt as safety pilot
-2019-11-23,BE36,N511U,KSMF,KSMF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
-2019-11-24,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
-2019-11-25,BE36,N511U,KSMF,KMYF,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt"
-2019-12-07,BE36,N511U,KSMF,KSAC,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,Flew with Tomás Quintero as safety pilot
-2019-12-07,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2019-12-15,BE36,N511U,KSMF,KSMF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
-2019-12-23,BE36,N511U,KSMF,KSMF,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,7,0,0,
-2019-12-24,BE36,N511U,KSMF,KSMF,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,5,0,0,Flew with Zoë Delacroix as safety pilot
-2019-12-29,BE36,N511U,KRHV,KSMF,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Jules Halvorsen"
-2019-12-29,BE36,N511U,KSMF,KSMF,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Tomás Whitfield
-2020-01-01,BE36,N511U,KSMF,KRHV,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Delacroix"
-2020-01-16,BE36,N511U,KSMF,KSMF,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
-2020-01-17,BE36,N511U,KSMF,KSMF,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Abernathy"
-2020-01-24,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
-2020-02-07,BE36,N511U,KSAC,KSMF,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2020-02-09,BE36,N511U,KSMF,KSMF,1.8,1.8,0.0,1.8,0.0,1.7,0.0,0.0,0,1,0,
-2020-02-11,BE36,N511U,KSMF,KSAC,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,2,0,0,Stage check w/ Jules Delacroix
-2020-02-17,BE36,N511U,KSMF,KPDX,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Jules Pruitt"
-2020-02-19,BE36,N511U,KSMF,KSMF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
-2020-02-20,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,1.2,0.0,1.1,0.0,0.0,2,2,0,Stage check w/ Tomás Raman
-2020-02-28,BE36,N511U,KSJC,KSMF,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2020-03-01,BE36,N511U,KSMF,KSMF,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Priya Whitfield
-2020-03-01,BE36,N511U,KSMF,KSMF,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
-2020-03-06,BE36,N511U,KSMF,KSMF,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Jules Halvorsen
-2020-03-09,BE36,N511U,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.8,0.0,0.0,4,3,0,Pattern work with CFI Theo Raman
-2020-03-20,BE36,N511U,KSMF,KSMF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Jules Whitfield before rental
-2020-03-25,BE36,N511U,KSMF,KVGT,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
-2020-04-07,BE36,N511U,KMYF,KSMF,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,
-2020-04-09,BE36,N511U,KPDX,KSMF,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Rafael Nakashima"
-2020-04-12,BE36,N511U,KSMF,KMYF,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,2,0,0,
-2020-04-14,BE36,N511U,KSMF,KSMF,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
-2020-04-15,BE36,N511U,KSMF,KSAC,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2020-04-17,BE36,N511U,KSMF,KSMF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
-2020-05-02,BE36,N511U,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
-2020-05-08,BE36,N511U,KSMF,KSJC,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2020-05-09,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
-2020-05-10,BE36,N511U,KSMF,KLVK,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,Flew with Tomás Abernathy as safety pilot
-2020-05-17,BE36,N511U,KSMF,KSMF,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
-2020-05-17,BE36,N511U,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2020-05-25,BE36,N511U,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
-2020-05-28,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Hank Whitfield
-2020-05-29,BE36,N511U,KSMF,KRHV,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Pattern work with CFI Rafael Okafor
-2020-05-31,BE36,N511U,KSMF,KSMF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.6,1,0,2,"Practice area, smooth air"
-2020-05-31,BE36,N511U,KSMF,KSMF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.2,1,0,4,"Ground reference maneuvers, Kofi Pruitt"
-2020-06-04,BE36,N511U,KDEN,KSMF,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2020-06-16,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
-2020-06-19,BE36,N511U,KSMF,KSMF,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
-2020-06-20,BE36,N511U,KSMF,KSMF,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
-2020-06-29,BE36,N511U,KSMF,KLVK,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,
-2020-07-06,BE36,N511U,KSMF,KLVK,3.2,0.0,3.2,0.0,3.2,0.0,0.0,1.1,1,0,1,
-2020-07-07,BE36,N511U,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
-2020-07-12,BE36,N511U,KSMF,KSMF,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
-2020-07-12,BE36,N511U,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,1,0,1,
-2020-07-15,BE36,N511U,KSJC,KSMF,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,1,0,0,Engine out practice
-2020-07-17,BE36,N511U,KSMF,KSMF,1.1,1.1,0.0,0.0,0.0,0.0,0.6,0.0,2,0,1,ILS and RNAV approaches
-2020-07-18,BE36,N511U,KSMF,KSMF,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
-2020-07-18,BE36,N511U,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.7,0.0,0.0,2,3,0,
-2020-07-23,BE36,N511U,KSMF,KSMF,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
-2020-07-27,BE36,N511U,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.5,1,0,3,"Practice area, smooth air"
-2020-08-04,BE36,N511U,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,1.6,0.0,0.0,5,1,0,"Practice area, smooth air"
-2020-08-06,BE36,N511U,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.4,2,0,2,Short and soft field landings
-2020-08-08,BE36,N511U,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.7,2,0,3,"Practice area, smooth air"
-2020-08-10,BE36,N511U,KSMF,KDEN,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
-2020-08-18,BE36,N511U,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2015-05-04,BE36,N985T,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,Discovery flight with Dana Brennan
+2015-05-07,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Theo Mensah
+2015-05-08,BE36,N985T,KSAN,KSAN,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2015-05-08,BE36,N1998D,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.7,6,0,0,"Ground reference maneuvers, Theo Abernathy"
+2015-05-14,BE36,N985T,KSAN,KSAC,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2015-05-16,BE36,N1998D,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2015-05-17,BE36,N1998D,KMRY,KSAN,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2015-05-18,BE36,N985T,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Mei Nakashima"
+2015-05-18,BE36,N985T,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2015-05-24,BE36,N1998D,KAPA,KSAN,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,
+2015-05-25,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2015-05-27,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.1,7,0,0,Night currency
+2015-06-04,BE36,N1998D,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.6,5,0,0,Flew with Zoë Delacroix as safety pilot
+2015-06-07,BE36,N985T,KSAN,KSAN,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,3,0,0,Flew with Tomás Quintero as safety pilot
+2015-06-08,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Bjorn Quintero before rental
+2015-06-09,BE36,N985T,KSAN,KSAN,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,4,0,0,"Practice area, smooth air"
+2015-06-09,BE36,N1998D,KSAN,KBJC,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,
+2015-06-12,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Castellano"
+2015-06-20,BE36,N1998D,KSAN,KSAN,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.8,1,0,0,"Practice area, smooth air"
+2015-06-24,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2015-06-27,BE36,N1998D,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.4,2,0,0,Gusty crosswind
+2015-06-27,BE36,N1998D,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Olga Pruitt
+2015-06-30,BE36,N985T,KSAC,KSAN,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,2,0,0,
+2015-07-05,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2015-07-10,BE36,N1998D,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,4,0,0,
+2015-07-14,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Castellano"
+2015-07-14,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.1,6,0,0,
+2015-07-15,BE36,N1998D,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2015-07-17,BE36,N985T,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.9,2,0,0,"Hood work, VOR tracking"
+2015-07-18,BE36,N985T,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Okafor"
+2015-07-18,BE36,N985T,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,5,0,0,
+2015-07-31,BE36,N1998D,KSAN,KSAN,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Marcus Abernathy
+2015-07-31,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.9,2,0,0,Checkout with Lucía Castellano before rental
+2015-08-01,BE36,N1998D,KSAN,KSAN,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.4,7,0,0,Checkout with Ingrid Lindqvist before rental
+2015-08-05,BE36,N1998D,KSAN,KSAN,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Marcus Whitfield"
+2015-08-05,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.9,6,0,0,"Hood work, VOR tracking"
+2015-08-06,BE36,N985T,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Kofi Brennan"
+2015-08-07,BE36,N985T,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Rafael Brennan
+2015-08-08,BE36,N985T,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2015-08-09,BE36,N985T,KMRY,KSAN,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2015-08-10,BE36,N1998D,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,7,0,0,"Practice area, smooth air"
+2015-08-16,BE36,N1998D,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2015-08-17,BE36,N985T,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.7,5,0,0,Stage check w/ Priya Whitfield
+2015-08-22,BE36,N985T,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Halvorsen"
+2015-08-23,BE36,N1998D,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2015-08-25,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2015-08-25,BE36,N985T,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2015-08-27,BE36,N985T,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.4,4,0,0,ILS and RNAV approaches
+2015-09-05,BE36,N1998D,KSAN,KSAN,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2015-09-06,BE36,N985T,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2015-09-09,BE36,N1998D,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Ingrid Pruitt
+2015-09-10,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.4,3,0,0,ILS and RNAV approaches
+2015-09-21,BE36,N985T,KSAN,KSAN,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,8,0,0,"Hood work, VOR tracking"
+2015-09-29,BE36,N1998D,KSAN,KTRM,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Lindqvist"
+2015-10-11,BE36,N985T,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Priya Delacroix before rental
+2015-10-26,BE36,N1998D,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2015-10-28,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.9,8,0,0,Stage check w/ Hank Castellano
+2015-10-28,BE36,N1998D,KSAN,KAPC,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,1,0,0,
+2015-10-28,BE36,N985T,KSAC,KSAN,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,
+2015-10-30,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2015-10-31,BE36,N985T,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Bjorn Lindqvist before rental
+2015-11-05,BE36,N985T,KSAC,KSAN,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.2,1,0,0,Flew with Bjorn Mensah as safety pilot
+2015-11-09,BE36,N985T,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.1,7,0,0,ILS and RNAV approaches
+2015-11-10,BE36,N1998D,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2015-11-14,BE36,N1998D,KSAN,KSAN,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,3,0,0,"Ground reference maneuvers, Hank Pruitt"
+2015-11-16,BE36,N985T,KSAN,KONT,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,1,0,0,Engine out practice
+2015-11-19,BE36,N985T,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Priya Lindqvist
+2015-11-20,BE36,N985T,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Marcus Quintero before rental
+2015-11-21,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,5,0,0,"Hood work, VOR tracking"
+2015-11-21,BE36,N985T,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2015-11-22,BE36,N1998D,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Priya Halvorsen
+2015-11-24,BE36,N1998D,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2015-11-25,BE36,N985T,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.4,2,0,0,Stage check w/ Rafael Mensah
+2015-11-27,BE36,N985T,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2015-11-29,BE36,N1998D,KSAN,KSAN,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2015-12-01,BE36,N985T,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2015-12-02,BE36,N1998D,KSAN,KSAN,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Priya Castellano before rental
+2015-12-06,BE36,N1998D,KSCK,KSAN,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.8,1,0,0,"Hood work, VOR tracking"
+2015-12-06,BE36,N985T,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.4,4,0,0,ILS and RNAV approaches
+2015-12-11,BE36,N985T,KSAN,KSCK,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,
+2015-12-16,BE36,N1998D,KSAN,KSAN,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2015-12-16,BE36,N1998D,KSAN,KSAN,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.7,7,0,0,
+2015-12-18,BE36,N1998D,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.2,8,0,0,Flew with Dana Whitfield as safety pilot
+2015-12-18,BE36,N985T,KSAN,KSAN,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2015-12-22,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2015-12-22,BE36,N1998D,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2015-12-26,BE36,N1998D,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2015-12-26,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2015-12-30,BE36,N985T,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.0,8,0,0,"Ground reference maneuvers, Lucía Abernathy"
+2016-01-06,BE36,N1998D,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2016-01-07,BE36,N985T,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Jules Mensah before rental
+2016-01-07,BE36,N1998D,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.8,8,0,0,Short and soft field landings
+2016-01-16,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Kofi Mensah
+2016-01-18,BE36,N985T,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2016-01-19,BE36,N1998D,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.1,3,0,0,Night currency
+2016-01-21,BE36,N985T,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,1.0,0.0,0.0,0,1,0,Gusty crosswind
+2016-01-22,BE36,N1998D,KSAN,KSAN,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2016-01-24,BE36,N985T,KSAC,KSAN,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,2,0,0,
+2016-01-25,BE36,N1998D,KTRM,KSAN,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Checkout with Jules Pruitt before rental
+2016-01-28,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.5,1,0,0,Short and soft field landings
+2016-01-29,BE36,N1998D,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Bjorn Quintero
+2016-01-31,BE36,N1998D,KSAN,KSAN,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.1,7,0,0,Gusty crosswind
+2016-02-03,BE36,N1998D,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.7,0.0,0.0,3,2,0,"Practice area, smooth air"
+2016-02-04,BE36,N985T,KSAN,KSAN,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2016-02-06,BE36,N985T,KSAN,KSAN,1.9,0.0,1.9,0.0,0.0,1.9,0.0,0.3,0,3,0,Stage check w/ Ingrid Whitfield
+2016-02-09,BE36,N1998D,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2016-02-16,BE36,N985T,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,1.5,0.0,0.7,2,2,0,Gusty crosswind
+2016-02-17,BE36,N985T,KSAN,KSAN,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2016-02-28,BE36,N985T,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,1,0,0,"Ground reference maneuvers, Mei Pruitt"
+2016-03-01,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.3,7,0,0,Flew with Dana Raman as safety pilot
+2016-03-02,BE36,N1998D,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2016-03-07,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1.2,1,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Brennan"
+2016-03-18,BE36,N985T,KSAN,KSAN,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.2,6,0,0,
+2016-03-19,BE36,N1998D,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Theo Delacroix before rental
+2016-03-20,BE36,N985T,KSAN,KSAN,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Ingrid Pruitt
+2016-03-22,BE36,N1998D,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2016-03-27,BE36,N1998D,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2016-03-28,BE36,N985T,KSAN,KSAN,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.7,2,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Raman"
+2016-03-31,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.8,0.0,0.0,5,3,0,"Practice area, smooth air"
+2016-04-04,BE36,N985T,KSAN,KSAN,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,2,0,0,
+2016-04-05,BE36,N1998D,KSAN,KSAN,1.6,0.0,1.6,0.0,0.0,1.1,0.0,0.0,0,2,0,Stage check w/ Zoë Halvorsen
+2016-04-08,BE36,N985T,KSAN,KAPC,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.8,1,0,0,
+2016-04-09,BE36,N1998D,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.0,7,0,0,Flew with Kofi Halvorsen as safety pilot
+2016-04-11,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2016-04-12,BE36,N1998D,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2016-04-15,BE36,N1998D,KSAN,KBJC,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Pattern work with CFI Rafael Delacroix
+2016-04-17,BE36,N985T,KSAN,KSAN,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2016-04-18,BE36,N1998D,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2016-04-20,BE36,N1998D,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.5,0.0,0.0,5,3,0,"Ground reference maneuvers, Rafael Whitfield"
+2016-04-25,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2016-04-26,BE36,N985T,KSAN,KSAN,1.4,1.4,0.0,1.4,0.0,1.2,0.0,0.0,6,1,0,Checkout with Marcus Mensah before rental
+2016-05-02,BE36,N985T,KSAN,KSAN,0.9,0.9,0.0,0.9,0.0,0.7,0.0,0.0,5,2,0,Stage check w/ Hank Castellano
+2016-05-03,BE36,N1998D,KSAN,KSAC,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2016-05-04,BE36,N985T,KSAN,KMRY,1.8,1.8,0.0,1.8,1.8,0.0,0.0,0.0,2,0,0,Flew with Priya Okafor as safety pilot
+2016-05-07,BE36,N1998D,KSAN,KSAC,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,2,0,0,Solo pattern work
+2016-05-07,BE36,N985T,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,4,0,0,Short and soft field landings
+2016-05-17,BE36,N1998D,KSAN,KSAN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2016-05-18,BE36,N1998D,KSAN,KSAN,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2016-05-18,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,1.0,0.0,0.6,2,3,0,ILS and RNAV approaches
+2016-05-21,BE36,N1998D,KAPA,KSAN,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,1,0,0,Engine out practice
+2016-05-23,BE36,N985T,KSAN,KONT,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.9,2,0,0,Checkout with Hank Halvorsen before rental
+2016-05-27,BE36,N1998D,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2016-05-31,BE36,N1998D,KSAN,KSAN,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,4,0,0,
+2016-06-08,BE36,N1998D,KSAN,KMRY,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2016-06-09,BE36,N985T,KSAN,KSAN,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Halvorsen as safety pilot
+2016-06-10,BE36,N985T,KSAC,KSAN,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,2,0,0,Checkout with Lucía Abernathy before rental
+2016-06-11,BE36,N1998D,KSAN,KSAN,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2016-06-12,BE36,N985T,KTRM,KSAN,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,2,0,0,Engine out practice
+2016-06-13,BE36,N985T,KSAN,KSAC,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.9,1,0,0,"Hood work, VOR tracking"
+2016-06-15,BE36,N1998D,KSAN,KSAN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
+2016-06-22,BE36,N1998D,KSAC,KSAN,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-06-25,BE36,N1998D,KSAN,KSAN,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2016-06-27,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.9,0.0,1.0,7,1,0,"Ground reference maneuvers, Kofi Quintero"
+2016-06-30,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,4,0,0,
+2016-07-04,BE36,N985T,KSAN,KSAN,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Amara Abernathy
+2016-07-04,BE36,N985T,KSAN,KSAN,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2016-07-10,BE36,N985T,KSCK,KSAN,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2016-07-18,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2016-07-25,BE36,N1998D,KSAN,KSAN,1.4,1.4,0.0,1.4,0.0,1.3,0.0,0.0,2,3,0,"Hood work, VOR tracking"
+2016-07-27,BE36,N1998D,KSAN,KBJC,2.1,0.0,2.1,0.0,2.1,0.5,0.0,0.0,0,1,0,Engine out practice
+2016-07-27,BE36,N1998D,KSAN,KONT,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,1,0,0,Checkout with Theo Raman before rental
+2016-07-29,BE36,N985T,KSAN,KSAN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2016-07-30,BE36,N985T,KSAN,KSAN,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,5,0,0,
+2016-07-30,BE36,N1998D,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2016-07-31,BE36,N985T,KAPA,KSAN,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,2,0,0,
+2016-08-02,BE36,N1998D,KSAN,KSAN,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2016-08-04,BE36,N1998D,KSAN,KAPC,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.4,2,0,0,Flew with Theo Pruitt as safety pilot
+2016-08-07,BE36,N985T,KSAN,KSCK,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,Solo pattern work
+2016-08-08,BE36,N1998D,KSAN,KSAN,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Jules Okafor as safety pilot
+2016-08-14,BE36,N1998D,KSAN,KTRM,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,Flew with Marcus Lindqvist as safety pilot
+2016-08-21,BE36,N1998D,KSAN,KSAN,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Kofi Okafor before rental
+2016-08-27,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.7,3,0,0,"Hood work, VOR tracking"
+2016-09-02,BE36,N1998D,KTRM,KSAN,1.7,1.7,0.0,1.7,1.7,0.8,0.0,0.0,0,1,0,Checkout with Marcus Brennan before rental
+2016-09-05,BE36,N985T,KSAN,KSAN,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Rafael Brennan
+2016-09-19,BE36,N1998D,KSAN,KONT,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.4,1,0,0,Pattern work with CFI Tomás Delacroix
+2016-09-20,BE36,N1998D,KSAN,KBJC,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,2,0,0,Flew with Lucía Whitfield as safety pilot
+2016-09-26,BE36,N1998D,KSAN,KAPA,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2016-09-26,BE36,N985T,KSAN,KSAN,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Lucía Lindqvist"
+2016-09-27,BE36,N1998D,KSAN,KBJC,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,2,0,0,Solo pattern work
+2016-10-03,BE36,N1998D,KSAN,KTRM,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2016-10-04,BE36,N985T,KSAN,KSAN,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
+2016-10-09,BE36,N985T,KSAN,KSAN,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2016-10-09,BE36,N1998D,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Amara Okafor before rental
+2016-10-11,BE36,N985T,KSAN,KSAN,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Delacroix"
+2016-10-13,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2016-10-14,BE36,N1998D,KSAN,KSAN,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,7,0,0,Solo pattern work
+2016-10-15,BE36,N1998D,KSAN,KSAN,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2016-10-18,BE36,N1998D,KAPC,KSAN,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2016-10-20,BE36,N985T,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2016-10-20,BE36,N985T,KSCK,KSAN,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,Stage check w/ Ingrid Brennan
+2016-10-29,BE36,N1998D,KSAN,KSAN,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,7,0,0,
+2016-10-30,BE36,N1998D,KSAN,KMRY,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Nakashima"
+2016-10-31,BE36,N1998D,KSAN,KSAN,1.9,0.0,1.9,0.0,0.0,1.5,0.0,0.0,3,2,0,Stage check w/ Priya Delacroix
+2016-10-31,BE36,N1998D,KSAN,KSAN,1.8,1.8,0.0,1.8,0.0,1.3,0.0,0.0,2,3,0,"Steep turns, slow flight, stalls. Instructor: Olga Halvorsen"
+2016-11-01,BE36,N1998D,KSAN,KSAN,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2016-11-05,BE36,N1998D,KSAN,KSAN,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Quintero"
+2016-11-09,BE36,N985T,KSAN,KSAN,0.8,0.8,0.0,0.8,0.0,0.7,0.0,0.0,4,1,0,"Practice area, smooth air"
+2016-11-10,BE36,N985T,KSAN,KTRM,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2016-11-12,BE36,N985T,KSAN,KSAN,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,3,0,0,
+2016-11-13,BE36,N1998D,KSAN,KSAN,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Quintero"
+2016-11-15,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2016-11-16,BE36,N1998D,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Marcus Okafor as safety pilot
+2016-11-23,BE36,N1998D,KSAN,KSAN,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2016-11-27,BE36,N1998D,KSAN,KSAN,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,4,0,0,Flew with Kofi Mensah as safety pilot
+2016-11-27,BE36,N985T,KSAN,KAPA,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2016-12-02,BE36,N985T,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Priya Voss"
+2016-12-04,BE36,N985T,KSAN,KSAN,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Kofi Lindqvist"
+2016-12-14,BE36,N985T,KSAN,KSAN,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
+2016-12-14,BE36,N985T,KBJC,KSAN,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,2,0,0,Stage check w/ Theo Delacroix
+2016-12-20,BE36,N985T,KSAN,KSAN,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Lucía Abernathy"
+2016-12-21,BE36,N985T,KSCK,KSAN,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Lindqvist"
+2016-12-23,BE36,N985T,KSAN,KSAC,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,2,0,0,
+2016-12-24,BE36,N985T,KSAN,KSCK,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,Solo pattern work
+2016-12-25,BE36,N985T,KSAN,KSAN,1.8,1.8,0.0,1.8,0.0,1.0,0.0,0.0,2,3,0,Solo pattern work
+2016-12-29,BE36,N1998D,KAPA,KSAN,2.8,2.8,0.0,2.8,2.8,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-12-30,BE36,N985T,KSAN,KSAN,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,5,0,0,Solo pattern work
+2016-12-30,BE36,N985T,KSAN,KSAN,0.7,0.7,0.0,0.7,0.0,0.6,0.0,0.0,5,3,0,Solo pattern work
+2016-12-30,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2017-01-02,BE36,N985T,KSAN,KSAN,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Tomás Pruitt"
+2017-01-03,BE36,N985T,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Tomás Brennan as safety pilot
+2017-01-04,BE36,N985T,KSAN,KSAN,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Okafor as safety pilot
+2017-01-06,BE36,N1998D,KSAN,KSAN,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2017-01-08,BE36,N1998D,KSAN,KSAC,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,
+2017-01-13,BE36,N985T,KSAN,KSCK,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,Engine out practice
+2017-01-14,BE36,N985T,KSAN,KMRY,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,2,0,0,Night currency
+2017-01-16,BE36,N985T,KSAN,KTRM,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2017-01-24,BE36,N1998D,KSAN,KSCK,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,Engine out practice
+2017-01-25,BE36,N985T,KSAN,KSAN,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Hank Quintero as safety pilot
+2017-01-27,BE36,N985T,KSAN,KAPC,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,
+2017-01-28,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
+2017-01-29,BE36,N1998D,KSAN,KBJC,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,Flew with Hank Lindqvist as safety pilot
+2017-01-31,BE36,N985T,KSAN,KSAN,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2017-02-04,BE36,N1998D,KSAN,KMRY,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Pattern work with CFI Bjorn Whitfield
+2017-02-11,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2017-02-14,BE36,N985T,KSAN,KSAN,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Dana Pruitt
+2017-02-16,BE36,N1998D,KSAN,KSAN,1.7,1.7,0.0,0.0,0.0,0.0,0.4,0.0,2,0,1,Engine out practice
+2017-02-22,BE36,N1998D,KSAN,KSAN,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Bjorn Quintero before rental
+2017-03-02,BE36,N1998D,KSAN,KSAN,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2017-03-06,BE36,N1998D,KSAN,KSAN,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2017-03-07,BE36,N985T,KSAN,KSAN,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2017-03-07,BE36,N1998D,KSAN,KONT,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,2,0,0,Checkout with Lucía Nakashima before rental
+2017-03-10,BE36,N1998D,KAPA,KSAN,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Kofi Lindqvist"
+2017-03-16,BE36,N985T,KSAN,KSAN,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-03-17,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.1,2,0,2,
+2017-03-20,BE36,N1998D,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2017-03-20,BE36,N1998D,KSAN,KSAN,1.9,1.9,0.0,0.0,0.0,0.0,0.3,0.0,1,0,2,Engine out practice
+2017-03-21,BE36,N985T,KSAN,KONT,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Mensah"
+2017-03-30,BE36,N985T,KSAN,KSAN,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2017-03-30,BE36,N985T,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Theo Lindqvist before rental
+2017-03-30,BE36,N985T,KSAN,KSCK,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,Pattern work with CFI Amara Nakashima
+2017-03-31,BE36,N985T,KSAN,KMRY,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2017-04-02,BE36,N1998D,KSAN,KSAN,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2017-04-03,BE36,N1998D,KSAN,KONT,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2017-04-03,BE36,N1998D,KAPC,KSAN,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2017-04-12,BE36,N1998D,KAPC,KSAN,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,Engine out practice
+2017-04-14,BE36,N985T,KSAN,KSCK,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,
+2017-04-25,BE36,N985T,KSAN,KSCK,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,
+2017-04-30,BE36,N985T,KSAN,KSAN,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2017-05-01,BE36,N1998D,KSAC,KSAN,3.4,3.4,0.0,0.0,3.4,0.0,0.3,0.0,2,0,1,Engine out practice
+2017-05-02,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.7,0.0,0.0,1,1,0,Engine out practice
+2017-05-02,BE36,N985T,KSAN,KSAN,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Jules Voss"
+2017-05-03,BE36,N985T,KSAN,KSCK,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2017-05-05,BE36,N985T,KSAN,KSAN,1.8,1.8,0.0,0.0,0.0,0.5,0.3,0.0,0,1,2,Flew with Kofi Abernathy as safety pilot
+2017-05-06,BE36,N1998D,KSAN,KSAN,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Ingrid Delacroix before rental
+2017-05-18,BE36,N985T,KSAN,KSAN,1.6,1.6,0.0,0.0,0.0,0.3,0.0,0.0,6,1,0,"Hood work, VOR tracking"
+2017-05-22,BE36,N985T,KSAN,KAPA,2.0,0.0,2.0,0.0,2.0,0.5,0.0,0.8,0,1,2,Pattern work with CFI Priya Raman
+2017-05-29,BE36,N1998D,KMRY,KSAN,2.5,2.5,0.0,0.0,2.5,2.1,0.0,0.0,0,1,0,Checkout with Kofi Quintero before rental
+2017-05-30,BE36,N985T,KSAN,KSAN,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2017-05-30,BE36,N1998D,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Lucía Okafor"
+2017-05-31,BE36,N985T,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.5,2,0,1,Checkout with Lucía Nakashima before rental
+2017-06-01,BE36,N1998D,KSAN,KAPC,1.7,0.0,1.7,0.0,1.7,1.5,0.0,0.0,1,1,0,Pattern work with CFI Theo Brennan
+2017-06-02,BE36,N985T,KSAN,KSAN,1.5,0.0,1.5,0.0,0.0,0.5,0.0,0.0,1,1,0,Stage check w/ Jules Delacroix
+2017-06-03,BE36,N1998D,KSAN,KSAN,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2017-06-05,BE36,N1998D,KSAN,KSAN,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2017-06-08,BE36,N985T,KSAN,KSAN,0.9,0.9,0.0,0.0,0.0,0.0,0.6,0.0,2,0,1,Pattern work with CFI Kofi Castellano
+2017-06-14,BE36,N1998D,KAPA,KSAN,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2017-06-15,BE36,N1998D,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Okafor"
+2017-06-18,BE36,N1998D,KSAN,KSCK,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,2,0,0,Engine out practice
+2017-06-21,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,0.0,0.0,0.9,0.0,0.0,6,2,0,Engine out practice
+2017-06-22,BE36,N1998D,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Marcus Whitfield as safety pilot
+2017-06-22,BE36,N985T,KSAN,KSAN,1.1,1.1,0.0,0.0,0.0,0.0,0.7,0.0,2,0,2,"Ground reference maneuvers, Bjorn Mensah"
+2017-06-26,BE36,N1998D,KMRY,KSAN,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.9,1,0,3,Flew with Kofi Whitfield as safety pilot
+2017-06-28,BE36,N1998D,KSAN,KSAN,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Theo Nakashima
+2017-07-02,BE36,N985T,KSAN,KAPA,3.3,3.3,0.0,0.0,3.3,2.3,0.0,0.0,1,1,0,Checkout with Jules Castellano before rental
+2017-07-17,BE36,N985T,KSAN,KSAN,1.9,0.0,1.9,0.0,0.0,1.7,0.0,0.5,1,1,3,Stage check w/ Tomás Nakashima
+2017-07-19,BE36,N1998D,KSCK,KSAN,2.3,2.3,0.0,0.0,2.3,0.0,0.7,0.0,2,0,2,Flew with Zoë Castellano as safety pilot
+2017-07-20,BE36,N1998D,KSAN,KSAN,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2017-07-26,BE36,N1998D,KSAN,KSAN,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Mensah"
+2017-07-27,BE36,N1998D,KBJC,KSAN,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2017-07-29,BE36,N1998D,KAPC,KSAN,1.8,1.8,0.0,0.0,1.8,0.0,0.7,0.0,2,0,2,
+2017-08-01,BE36,N985T,KSAN,KBJC,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,1,0,0,
+2017-08-02,BE36,N985T,KSAN,KSAN,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Amara Voss
+2017-08-02,BE36,N985T,KAPA,KSAN,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,
+2017-08-02,BE36,N985T,KSAN,KAPC,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2017-08-03,BE36,N985T,KSAN,KSAN,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Olga Halvorsen"
+2017-08-04,BE36,N1998D,KSAN,KSAN,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2017-08-09,BE36,N1998D,KSAN,KSAN,1.8,1.8,0.0,0.0,0.0,1.4,0.0,0.0,0,1,0,"Practice area, smooth air"
+2017-08-14,BE36,N1998D,KSAN,KSAN,0.9,0.9,0.0,0.0,0.0,0.0,0.8,0.0,2,0,2,Stage check w/ Hank Lindqvist
+2017-08-14,BE36,N985T,KSAN,KSAN,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Voss"
+2017-08-15,BE36,N985T,KSAN,KSAN,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2017-08-17,BE36,N985T,KSAN,KSAN,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Brennan"
+2017-08-18,BE36,N1998D,KSAN,KBJC,2.0,2.0,0.0,0.0,2.0,0.6,0.0,0.0,0,1,0,Flew with Lucía Pruitt as safety pilot
+2017-08-22,BE36,N985T,KSAN,KONT,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2017-08-28,BE36,N985T,KSAN,KSAN,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2017-08-29,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2017-08-29,BE36,N1998D,KSAN,KSAN,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1.1,2,0,3,
+2017-09-02,BE36,N1998D,KSAN,KSAN,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2017-09-02,BE36,N985T,KSAN,KSCK,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,2,0,0,Stage check w/ Dana Pruitt
+2017-09-06,BE36,N985T,KSAN,KSAN,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2017-09-06,BE36,N985T,KSAN,KONT,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,Pattern work with CFI Mei Halvorsen
+2017-09-08,BE36,N1998D,KSAN,KSAN,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2017-09-12,BE36,N1998D,KSAN,KSAN,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2017-09-17,BE36,N985T,KSAN,KSAN,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Mei Nakashima before rental
+2017-09-23,BE36,N1998D,KSAN,KSAN,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2017-09-24,BE36,N985T,KSAN,KBJC,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Mensah"
+2017-10-01,BE36,N1998D,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.3,1,0,3,Engine out practice
+2017-10-03,BE36,N985T,KSAN,KSAN,1.3,1.3,0.0,0.0,0.0,0.0,0.6,0.0,2,0,1,Pattern work with CFI Rafael Brennan
+2017-10-03,BE36,N985T,KAPA,KSAN,3.4,0.0,3.4,0.0,3.4,0.0,0.0,1.0,2,0,4,"Practice area, smooth air"
+2017-10-11,BE36,N985T,KTRM,KSAN,1.7,0.0,1.7,0.0,1.7,1.2,0.0,0.3,1,1,1,Gusty crosswind
+2017-10-12,BE36,N985T,KTRM,KSAN,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Rafael Pruitt"
+2017-10-17,BE36,N1998D,KSAN,KSAN,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2017-10-19,BE36,N1998D,KAPA,KSAN,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,2,0,0,
+2017-10-22,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Lucía Castellano before rental
+2017-10-24,BE36,N985T,KBJC,KSAN,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.2,1,0,1,"Ground reference maneuvers, Bjorn Castellano"
+2017-10-28,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.3,1,0,1,
+2017-11-09,BE36,N985T,KSAN,KBJC,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2017-11-17,BE36,N985T,KBJC,KSAN,3.5,3.5,0.0,0.0,3.5,2.0,0.2,0.0,0,2,1,Gusty crosswind
+2017-11-18,BE36,N1998D,KSAN,KSAN,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,1,0,2,"Hood work, VOR tracking"
+2017-11-18,BE36,N985T,KSAN,KSAN,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2017-11-19,BE36,N1998D,KSCK,KSAN,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2017-11-21,BE36,N1998D,KSAN,KAPC,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Theo Castellano"
+2017-11-24,BE36,N1998D,KSAN,KSAC,2.3,0.0,2.3,0.0,2.3,0.0,0.0,1.1,2,0,4,"Ground reference maneuvers, Theo Nakashima"
+2017-12-03,BE36,N1998D,KSAN,KSAN,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.5,1,0,2,Flew with Lucía Raman as safety pilot
+2017-12-04,BE36,N1998D,KSAN,KSAN,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2017-12-04,BE36,N985T,KSAN,KSCK,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,Night currency
+2017-12-09,BE36,N985T,KSAN,KTRM,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,Flew with Bjorn Okafor as safety pilot
+2017-12-17,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2017-12-18,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Tomás Voss"
+2017-12-21,BE36,N985T,KSAN,KMRY,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,2,0,0,
+2017-12-22,BE36,N1998D,KSAN,KSAN,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2017-12-24,BE36,N1998D,KSAN,KAPC,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,Night currency
+2017-12-25,BE36,N1998D,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Lucía Raman
+2017-12-25,BE36,N985T,KSAN,KTRM,2.3,2.3,0.0,0.0,2.3,0.0,0.7,0.0,1,0,1,Checkout with Bjorn Castellano before rental
+2017-12-27,BE36,N1998D,KSAN,KSAN,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2017-12-28,BE36,N985T,KSAN,KSAN,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Priya Whitfield before rental
+2017-12-31,BE36,N1998D,KSAN,KSAN,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2018-01-02,BE36,N1998D,KSAN,KSAN,0.8,0.8,0.0,0.0,0.0,0.7,0.0,0.0,2,2,0,
+2018-01-07,BE36,N985T,KSAN,KAPA,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Pattern work with CFI Lucía Mensah
+2018-01-09,BE36,N985T,KSAN,KTRM,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2018-01-11,BE36,N985T,KSAN,KSAN,1.7,1.7,0.0,0.0,0.0,0.4,0.0,0.0,7,1,0,
+2018-01-12,BE36,N1998D,KSAN,KSAN,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2018-01-15,BE36,N985T,KSAN,KSAN,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2018-01-17,BE36,N985T,KSAN,KSAN,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Tomás Mensah"
+2018-01-21,BE36,N1998D,KSAN,KSAN,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2018-01-22,BE36,N985T,KSAN,KSAN,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2018-01-24,BE36,N1998D,KSAN,KSAC,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2018-01-25,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Bjorn Castellano
+2018-01-26,BE36,N985T,KSAN,KSCK,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,1,0,0,Checkout with Tomás Brennan before rental
+2018-01-29,BE36,N985T,KSAN,KSAN,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2018-02-03,BE36,N985T,KSAN,KSCK,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,
+2018-02-08,BE36,N1998D,KSAN,KSAN,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Kofi Lindqvist"
+2018-02-10,BE36,N985T,KSAN,KBJC,3.7,3.7,0.0,0.0,3.7,0.0,0.8,0.0,1,0,1,"Steep turns, slow flight, stalls. Instructor: Rafael Castellano"
+2018-02-11,BE36,N985T,KBJC,KSAN,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,Night currency
+2018-02-16,BE36,N1998D,KSAN,KAPC,1.4,1.4,0.0,0.0,1.4,1.0,0.0,0.0,0,1,0,"Ground reference maneuvers, Hank Quintero"
+2018-02-22,BE36,N985T,KSAN,KSAN,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2018-02-25,BE36,N985T,KSAN,KSAN,1.3,0.0,1.3,0.0,0.0,1.1,0.0,0.0,2,3,0,Engine out practice
+2018-02-26,BE36,N1998D,KSAN,KSAN,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Marcus Raman before rental
+2018-03-01,BE36,N985T,KTRM,KSAN,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,Flew with Olga Brennan as safety pilot
+2018-03-02,BE36,N1998D,KONT,KSAN,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,1,0,0,Short and soft field landings

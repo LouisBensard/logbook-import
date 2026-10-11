@@ -8,11 +8,12 @@
     "units_in_header"
   ],
   "trap_details": {
-    "unit_suffix": " (hrs)",
+    "hours_style": "hhmm",
+    "unit_suffix": " (h)",
     "route_variant": "column"
   },
-  "n_flights": 208,
-  "rows_written": 209,
+  "n_flights": 25,
+  "rows_written": 26,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%-m/%-d/%Y",

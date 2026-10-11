@@ -1,18 +1,22 @@
 {
   "file": "test_06.csv",
   "split": "test",
-  "source": "zululog",
+  "source": "myflightbook",
   "traps": [
-    "no_header",
-    "blank_rows"
+    "hhmm_hours",
+    "route_combined",
+    "landings_slash",
+    "airport_typos"
   ],
   "trap_details": {
-    "blank_rows_added": 6
+    "hours_style": "hhmm_dot",
+    "typo_rows": 4,
+    "route_variant": "column"
   },
-  "n_flights": 250,
-  "rows_written": 256,
+  "n_flights": 53,
+  "rows_written": 54,
   "encoding": "utf-8",
-  "delimiter": ";",
-  "date_format": "%m/%d/%Y",
+  "delimiter": ",",
+  "date_format": "%-m/%-d/%Y",
   "airport_style": "icao"
 }

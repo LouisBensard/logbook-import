@@ -1,351 +1,308 @@
 date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
-2019-07-24,C172,N8085C,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.2,7,0,0,Discovery flight with Rafael Raman
-2019-07-25,C172,N5478K,KSEA,KPSP,2.3,0.0,2.3,0.0,2.3,0.0,0.0,1.0,1,0,0,Stage check w/ Kofi Whitfield
-2019-07-25,C172,N8085C,KPSP,KCMA,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,
-2019-07-26,PA28,N60T,KSEA,KPSP,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Amara Pruitt"
-2019-07-26,C172,N5478K,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Lucía Whitfield
-2019-07-29,PA28,N60T,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,
-2019-07-30,C172,N8085C,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.4,3,0,0,Engine out practice
-2019-07-31,C172,N8085C,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.9,1,0,0,
-2019-07-31,PA28,N60T,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Hank Delacroix"
-2019-07-31,C172,N8085C,KPSP,KCMA,3.7,0.0,3.7,0.0,3.7,0.0,0.0,1.0,1,0,0,Short and soft field landings
-2019-08-01,C172,N5478K,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.6,5,0,0,"Hood work, VOR tracking"
-2019-08-03,PA28,N60T,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Bjorn Raman before rental
-2019-08-05,C172,N5478K,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
-2019-08-09,C172,N8085C,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Hank Abernathy before rental
-2019-08-09,C172,N8085C,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.7,8,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Raman"
-2019-08-10,C172,N5478K,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.5,6,0,0,
-2019-08-12,C172,N5478K,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,
-2019-08-12,PA28,N60T,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Ingrid Abernathy"
-2019-08-13,PA28,N60T,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1.0,2,0,0,Short and soft field landings
-2019-08-21,C172,N5478K,KPSP,KCCR,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.5,1,0,0,Pattern work with CFI Mei Brennan
-2019-08-24,C172,N8085C,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
-2019-08-25,C172,N8085C,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
-2019-08-28,C172,N5478K,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.4,6,0,0,"Ground reference maneuvers, Amara Castellano"
-2019-08-29,PA28,N60T,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Tomás Delacroix before rental
-2019-09-03,C172,N8085C,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Theo Pruitt"
-2019-09-05,C172,N8085C,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.7,8,0,0,"Practice area, smooth air"
-2019-09-08,PA28,N60T,KPSP,KSEA,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Castellano"
-2019-09-14,PA28,N60T,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
-2019-09-18,C172,N5478K,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.0,6,0,0,Pattern work with CFI Rafael Voss
-2019-09-18,PA28,N60T,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
-2019-09-20,PA28,N60T,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
-2019-09-22,C172,N5478K,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.8,1,0,0,Flew with Marcus Lindqvist as safety pilot
-2019-09-24,C172,N8085C,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Mei Delacroix
-2019-09-25,C172,N8085C,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2019-09-27,PA28,N60T,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,4,0,0,Stage check w/ Rafael Whitfield
-2019-09-27,C172,N5478K,KSAN,KPSP,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.2,1,0,0,"Hood work, VOR tracking"
-2019-09-30,C172,N5478K,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
-2019-09-30,PA28,N60T,KPSP,KSEA,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
-2019-10-07,C172,N5478K,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Rafael Mensah"
-2019-10-08,C172,N5478K,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,4,0,0,Gusty crosswind
-2019-10-10,C172,N8085C,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
-2019-10-11,C172,N8085C,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
-2019-10-13,C172,N8085C,KTRM,KPSP,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.9,1,0,0,Gusty crosswind
-2019-10-14,C172,N8085C,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Dana Okafor before rental
-2019-10-17,C172,N8085C,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
-2019-10-19,PA28,N60T,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Olga Raman"
-2019-10-20,C172,N5478K,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,5,0,0,"Ground reference maneuvers, Dana Abernathy"
-2019-10-22,C172,N5478K,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,1,0,0,Flew with Mei Castellano as safety pilot
-2019-10-26,C172,N8085C,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Lucía Castellano before rental
-2019-10-28,C172,N5478K,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,7,0,0,"Hood work, VOR tracking"
-2019-10-31,PA28,N60T,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
-2019-11-04,C172,N5478K,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2019-11-11,C172,N5478K,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Mei Nakashima as safety pilot
-2019-11-11,PA28,N60T,KPSP,KCMA,1.8,0.0,1.8,0.0,1.8,0.0,0.0,1.0,1,0,0,"Practice area, smooth air"
-2019-11-13,C172,N5478K,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,1,0,0,Checkout with Bjorn Voss before rental
-2019-11-16,C172,N8085C,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
-2019-11-17,C172,N5478K,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
-2019-11-19,C172,N5478K,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Amara Lindqvist
-2019-11-20,C172,N5478K,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
-2019-11-22,C172,N5478K,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
-2019-11-22,PA28,N60T,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
-2019-11-24,C172,N5478K,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Ingrid Delacroix as safety pilot
-2019-11-25,C172,N5478K,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1.2,2,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Quintero"
-2019-11-29,PA28,N60T,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
-2019-12-03,C172,N5478K,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.3,7,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Castellano"
-2019-12-04,PA28,N60T,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.6,3,0,0,ILS and RNAV approaches
-2019-12-07,C172,N8085C,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2019-12-07,C172,N8085C,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.6,7,0,0,Night currency
-2019-12-12,C172,N8085C,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2019-12-12,C172,N8085C,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.2,2,0,0,Night currency
-2019-12-12,PA28,N60T,KPSP,KDEN,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Marcus Mensah"
-2019-12-13,PA28,N60T,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,
-2019-12-16,C172,N8085C,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
-2019-12-16,PA28,N60T,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.5,6,0,0,"Ground reference maneuvers, Dana Castellano"
-2019-12-21,PA28,N60T,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
-2019-12-23,PA28,N60T,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.0,2,0,0,Engine out practice
-2019-12-24,C172,N8085C,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.5,8,0,0,Flew with Amara Whitfield as safety pilot
-2019-12-25,C172,N8085C,KPSP,KPSP,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,2,0,0,"Ground reference maneuvers, Kofi Brennan"
-2019-12-25,C172,N8085C,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
-2019-12-27,PA28,N60T,KPSP,KPSP,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Lucía Voss"
-2019-12-29,PA28,N60T,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
-2019-12-31,C172,N8085C,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Brennan"
-2020-01-01,C172,N5478K,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
-2020-01-01,C172,N8085C,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Mei Delacroix as safety pilot
-2020-01-02,C172,N5478K,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Priya Abernathy before rental
-2020-01-04,C172,N5478K,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.4,2,0,0,"Ground reference maneuvers, Amara Nakashima"
-2020-01-07,C172,N8085C,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
-2020-01-09,C172,N5478K,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
-2020-01-09,C172,N8085C,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,7,0,0,Pattern work with CFI Olga Delacroix
-2020-01-10,C172,N5478K,KTRM,KPSP,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,Stage check w/ Hank Castellano
-2020-01-11,C172,N5478K,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Bjorn Castellano as safety pilot
-2020-01-12,C172,N8085C,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,5,0,0,"Hood work, VOR tracking"
-2020-01-14,PA28,N60T,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Amara Lindqvist before rental
-2020-01-15,C172,N8085C,KDEN,KPSP,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
-2020-01-17,C172,N5478K,KCMA,KPSP,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,1,0,0,
-2020-01-18,C172,N5478K,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.4,2,0,0,ILS and RNAV approaches
-2020-01-23,PA28,N60T,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Bjorn Lindqvist
-2020-01-23,C172,N5478K,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.6,0.0,0.0,4,3,0,Pattern work with CFI Tomás Abernathy
-2020-01-29,PA28,N60T,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,
-2020-01-31,C172,N8085C,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Amara Halvorsen
-2020-02-01,C172,N8085C,KPSP,KSAN,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.6,2,0,0,
-2020-02-01,C172,N5478K,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
-2020-02-01,C172,N8085C,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Mei Okafor"
-2020-02-03,PA28,N60T,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Ingrid Castellano"
-2020-02-04,C172,N8085C,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,
-2020-02-05,PA28,N60T,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2020-02-05,PA28,N60T,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.7,0.0,0.0,7,1,0,
-2020-02-05,PA28,N60T,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,1.3,0.0,0.0,2,3,0,
-2020-02-09,C172,N8085C,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
-2020-02-10,PA28,N60T,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.4,6,0,0,
-2020-02-11,C172,N5478K,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,1.3,0.0,0.8,4,1,0,Engine out practice
-2020-02-12,C172,N8085C,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Lucía Voss as safety pilot
-2020-02-15,C172,N8085C,KPSP,KCCR,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,Checkout with Marcus Nakashima before rental
-2020-02-19,C172,N5478K,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Ingrid Castellano as safety pilot
-2020-02-19,C172,N5478K,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.8,0.0,0.0,0,1,0,Flew with Amara Raman as safety pilot
-2020-02-20,C172,N8085C,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.9,0.0,0.0,0,3,0,Gusty crosswind
-2020-02-21,PA28,N60T,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.2,7,0,0,"Ground reference maneuvers, Kofi Okafor"
-2020-02-22,PA28,N60T,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,2,0,0,
-2020-02-23,C172,N5478K,KPSP,KSEA,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2020-02-27,PA28,N60T,KPSP,KTRM,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,
-2020-02-27,C172,N5478K,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2020-02-28,C172,N5478K,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.3,4,0,0,Engine out practice
-2020-03-04,C172,N5478K,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Raman"
-2020-03-05,C172,N8085C,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,3,0,0,Gusty crosswind
-2020-03-09,C172,N5478K,KPSP,KPSP,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
-2020-03-12,C172,N5478K,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.8,4,0,0,Stage check w/ Olga Lindqvist
-2020-03-18,PA28,N60T,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2020-03-18,C172,N8085C,KPSP,KPSP,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,8,0,0,Flew with Tomás Lindqvist as safety pilot
-2020-03-20,PA28,N60T,KCCR,KPSP,2.5,2.5,0.0,2.5,2.5,1.8,0.0,0.0,0,1,0,
-2020-03-21,PA28,N60T,KPSP,KBOI,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.6,1,0,0,
-2020-03-21,C172,N8085C,KCMA,KPSP,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,
-2020-03-25,PA28,N60T,KFAT,KPSP,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
-2020-03-28,C172,N5478K,KPSP,KPSP,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,5,0,0,
-2020-04-02,C172,N8085C,KPSP,KBOI,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.5,1,0,0,Pattern work with CFI Priya Voss
-2020-04-05,C172,N8085C,KPSP,KCCR,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2020-04-05,C172,N5478K,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Tomás Abernathy as safety pilot
-2020-04-06,C172,N5478K,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Lindqvist"
-2020-04-07,C172,N8085C,KCMA,KPSP,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2020-04-08,C172,N8085C,KPSP,KTRM,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Priya Raman"
-2020-04-09,C172,N8085C,KPSP,KSAN,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2020-04-10,C172,N8085C,KPSP,KBOI,2.4,2.4,0.0,2.4,2.4,1.2,0.0,0.0,0,1,0,"Steep turns, slow flight, stalls. Instructor: Priya Delacroix"
-2020-04-12,PA28,N60T,KPSP,KCMA,2.7,2.7,0.0,2.7,2.7,0.5,0.0,0.0,0,1,0,Checkout with Jules Quintero before rental
-2020-04-20,C172,N8085C,KTRM,KPSP,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,2,0,0,
-2020-04-26,C172,N8085C,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2020-04-27,PA28,N60T,KPSP,KPSP,1.8,1.8,0.0,1.8,0.0,0.4,0.0,0.0,1,1,0,"Ground reference maneuvers, Bjorn Abernathy"
-2020-04-30,C172,N8085C,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Okafor"
-2020-04-30,PA28,N60T,KCCR,KPSP,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2020-05-02,C172,N5478K,KPSP,KPSP,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Tomás Castellano
-2020-05-03,C172,N8085C,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,2,0,0,Checkout with Priya Abernathy before rental
-2020-05-03,PA28,N60T,KPSP,KPSP,1.3,1.3,0.0,1.3,0.0,0.7,0.0,0.0,6,1,0,Short and soft field landings
-2020-05-04,C172,N8085C,KPSP,KPSP,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,6,0,0,Solo pattern work
-2020-05-04,C172,N5478K,KPSP,KPSP,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,6,0,0,
-2020-05-08,PA28,N60T,KPSP,KSEA,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
-2020-05-11,PA28,N60T,KFAT,KPSP,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,Engine out practice
-2020-05-11,C172,N5478K,KPSP,KSAN,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,1,0,0,
-2020-05-16,PA28,N60T,KFAT,KPSP,2.5,0.0,2.5,0.0,2.5,0.0,0.0,1.0,2,0,0,Stage check w/ Hank Mensah
-2020-05-20,PA28,N60T,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.8,5,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Halvorsen"
-2020-05-21,PA28,N60T,KPSP,KPSP,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,8,0,0,Flew with Priya Brennan as safety pilot
-2020-05-21,C172,N8085C,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.4,7,0,0,Gusty crosswind
-2020-05-24,C172,N8085C,KPSP,KPSP,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
-2020-05-25,C172,N5478K,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
-2020-05-29,C172,N5478K,KPSP,KPSP,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Abernathy"
-2020-05-29,C172,N5478K,KPSP,KPSP,1.2,1.2,0.0,1.2,0.0,0.7,0.0,0.0,2,1,0,
-2020-05-31,C172,N5478K,KPSP,KCMA,3.0,3.0,0.0,3.0,3.0,2.3,0.0,0.0,1,1,0,Short and soft field landings
-2020-06-04,C172,N5478K,KPSP,KTRM,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,1,0,0,
-2020-06-04,C172,N5478K,KPSP,KCCR,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,Pattern work with CFI Olga Quintero
-2020-06-05,PA28,N60T,KPSP,KPSP,1.8,1.8,0.0,1.8,0.0,1.2,0.0,0.0,5,3,0,Solo pattern work
-2020-06-09,C172,N8085C,KCCR,KPSP,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,2,0,0,Solo pattern work
-2020-06-09,PA28,N60T,KPSP,KPSP,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
-2020-06-11,C172,N5478K,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,6,0,0,
-2020-06-18,C172,N8085C,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2020-06-19,PA28,N60T,KPSP,KPSP,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,6,0,0,Night currency
-2020-06-21,PA28,N60T,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
-2020-06-21,C172,N5478K,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,1.4,0.0,0.3,5,2,0,Pattern work with CFI Marcus Voss
-2020-06-23,C172,N8085C,KPSP,KPSP,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,2,0,0,Checkout with Lucía Castellano before rental
-2020-06-23,PA28,N60T,KPSP,KCMA,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2020-06-24,C172,N8085C,KPSP,KPSP,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Nakashima"
-2020-06-25,C172,N5478K,KBOI,KPSP,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,Flew with Hank Abernathy as safety pilot
-2020-06-25,C172,N8085C,KPSP,KPSP,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,5,0,0,Night currency
-2020-06-26,PA28,N60T,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,1.4,0.0,0.0,0,2,0,Checkout with Kofi Raman before rental
-2020-07-03,PA28,N60T,KPSP,KPSP,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,4,0,0,
-2020-07-04,C172,N5478K,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,5,0,0,
-2020-07-06,PA28,N60T,KPSP,KSEA,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,Checkout with Dana Halvorsen before rental
-2020-07-06,C172,N5478K,KPSP,KPSP,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Tomás Mensah
-2020-07-12,C172,N8085C,KPSP,KSAN,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2020-07-17,C172,N5478K,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Theo Voss"
-2020-07-22,PA28,N60T,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.7,0.0,0.9,3,3,0,Gusty crosswind
-2020-07-24,PA28,N60T,KPSP,KSAN,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,Flew with Priya Pruitt as safety pilot
-2020-07-24,C172,N5478K,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Rafael Abernathy
-2020-07-24,C172,N5478K,KPSP,KCMA,3.5,0.0,3.5,0.0,3.5,0.0,0.0,1.1,1,0,0,"Hood work, VOR tracking"
-2020-08-04,C172,N8085C,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.5,4,0,0,Short and soft field landings
-2020-08-06,C172,N8085C,KPSP,KTRM,3.7,0.0,3.7,0.0,3.7,0.0,0.0,1.1,1,0,0,
-2020-08-16,PA28,N60T,KPSP,KPSP,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Hank Brennan"
-2020-08-18,PA28,N60T,KCMA,KPSP,2.7,2.7,0.0,2.7,2.7,0.0,0.0,0.0,2,0,0,
-2020-08-21,C172,N5478K,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Marcus Halvorsen
-2020-08-21,C172,N8085C,KPSP,KDEN,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
-2020-08-22,C172,N8085C,KPSP,KDEN,3.2,3.2,0.0,3.2,3.2,1.1,0.0,0.0,0,2,0,"Practice area, smooth air"
-2020-08-27,C172,N8085C,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.3,8,0,0,Night currency
-2020-08-28,PA28,N60T,KPSP,KPSP,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,Flew with Ingrid Lindqvist as safety pilot
-2020-08-29,C172,N8085C,KPSP,KTRM,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,2,0,0,Pattern work with CFI Marcus Quintero
-2020-08-30,PA28,N60T,KPSP,KPSP,0.9,0.9,0.0,0.9,0.0,0.6,0.0,0.0,6,2,0,Stage check w/ Rafael Voss
-2020-08-31,C172,N8085C,KPSP,KSEA,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2020-08-31,C172,N8085C,KPSP,KPSP,1.8,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0,2,0,Checkout with Amara Lindqvist before rental
-2020-09-01,PA28,N60T,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,2,0,0,
-2020-09-01,C172,N5478K,KPSP,KPSP,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,2,0,0,Solo pattern work
-2020-09-01,C172,N8085C,KCCR,KPSP,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Priya Raman"
-2020-09-02,C172,N8085C,KPSP,KPSP,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Amara Raman
-2020-09-03,PA28,N60T,KPSP,KPSP,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2020-09-07,C172,N8085C,KPSP,KPSP,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
-2020-09-09,PA28,N60T,KPSP,KDEN,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.7,1,0,0,Short and soft field landings
-2020-09-11,PA28,N60T,KTRM,KPSP,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,Checkout with Amara Voss before rental
-2020-09-12,PA28,N60T,KBOI,KPSP,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,1,0,0,Stage check w/ Marcus Quintero
-2020-09-13,PA28,N60T,KPSP,KCCR,1.5,1.5,0.0,0.0,1.5,0.6,0.0,0.0,0,1,0,"Steep turns, slow flight, stalls. Instructor: Kofi Quintero"
-2020-09-21,PA28,N60T,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
-2020-09-26,PA28,N60T,KPSP,KSAN,2.5,2.5,0.0,0.0,2.5,1.1,0.0,0.0,1,1,0,Night currency
-2020-10-01,C172,N8085C,KPSP,KSAN,2.0,2.0,0.0,0.0,2.0,1.9,0.0,0.0,0,1,0,Engine out practice
-2020-10-02,PA28,N60T,KPSP,KDEN,3.0,3.0,0.0,0.0,3.0,0.0,0.3,0.0,2,0,1,"Hood work, VOR tracking"
-2020-10-07,PA28,N60T,KPSP,KPSP,0.7,0.7,0.0,0.0,0.0,0.4,0.0,0.0,1,1,0,ILS and RNAV approaches
-2020-10-08,C172,N5478K,KPSP,KDEN,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,1,0,0,
-2020-10-09,C172,N8085C,KPSP,KPSP,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
-2020-10-09,C172,N8085C,KPSP,KPSP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
-2020-10-11,C172,N8085C,KCMA,KPSP,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,
-2020-10-16,C172,N5478K,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Ingrid Raman"
-2020-10-19,C172,N5478K,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
-2020-10-22,PA28,N60T,KDEN,KPSP,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Nakashima"
-2020-10-23,PA28,N60T,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.6,2,0,2,Pattern work with CFI Dana Voss
-2020-10-23,C172,N5478K,KPSP,KFAT,1.7,0.0,1.7,0.0,1.7,1.1,0.0,0.0,0,1,0,Engine out practice
-2020-11-04,C172,N5478K,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
-2020-11-05,PA28,N60T,KPSP,KPSP,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Amara Castellano before rental
-2020-11-08,PA28,N60T,KPSP,KPSP,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Mensah"
-2020-11-08,C172,N8085C,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.2,0.0,1,0,2,Night currency
-2020-11-08,C172,N8085C,KPSP,KPSP,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Mensah"
-2020-11-10,PA28,N60T,KPSP,KPSP,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Priya Raman before rental
-2020-11-10,PA28,N60T,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
-2020-11-11,PA28,N60T,KPSP,KPSP,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
-2020-11-15,C172,N5478K,KPSP,KDEN,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2020-11-17,PA28,N60T,KPSP,KPSP,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Priya Voss
-2020-11-19,PA28,N60T,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.8,2,0,3,Stage check w/ Jules Pruitt
-2020-11-20,C172,N5478K,KPSP,KPSP,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
-2020-11-21,C172,N5478K,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2020-11-25,C172,N8085C,KPSP,KPSP,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Delacroix"
-2020-11-26,PA28,N60T,KPSP,KDEN,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,Pattern work with CFI Jules Whitfield
-2020-11-26,PA28,N60T,KPSP,KPSP,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2020-11-29,PA28,N60T,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
-2020-11-29,C172,N5478K,KPSP,KPSP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Marcus Voss as safety pilot
-2020-11-29,PA28,N60T,KPSP,KPSP,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
-2020-12-09,PA28,N60T,KPSP,KCCR,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,Night currency
-2020-12-11,C172,N5478K,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
-2020-12-12,C172,N5478K,KPSP,KPSP,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Pruitt"
-2020-12-13,C172,N8085C,KTRM,KPSP,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Nakashima"
-2020-12-13,PA28,N60T,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Kofi Raman"
-2020-12-16,PA28,N60T,KPSP,KDEN,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,2,0,0,Pattern work with CFI Jules Quintero
-2020-12-17,C172,N5478K,KFAT,KPSP,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Halvorsen"
-2020-12-18,PA28,N60T,KPSP,KPSP,1.7,1.7,0.0,0.0,0.0,0.3,0.0,0.0,0,1,0,Engine out practice
-2020-12-18,C172,N8085C,KSAN,KPSP,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
-2020-12-18,PA28,N60T,KCCR,KPSP,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,
-2020-12-19,C172,N5478K,KPSP,KPSP,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
-2020-12-20,C172,N8085C,KPSP,KPSP,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
-2020-12-22,PA28,N60T,KPSP,KBOI,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
-2020-12-23,C172,N5478K,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,1.0,0.0,0.0,6,1,0,Checkout with Priya Pruitt before rental
-2020-12-24,C172,N8085C,KCMA,KPSP,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,Night currency
-2020-12-30,C172,N8085C,KDEN,KPSP,2.3,0.0,2.3,0.0,2.3,1.2,0.0,0.5,0,1,3,Checkout with Amara Halvorsen before rental
-2020-12-31,PA28,N60T,KFAT,KPSP,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Flew with Hank Whitfield as safety pilot
-2021-01-03,C172,N8085C,KPSP,KPSP,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
-2021-01-04,C172,N5478K,KPSP,KPSP,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2021-01-15,C172,N8085C,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
-2021-01-20,C172,N8085C,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Voss"
-2021-01-20,PA28,N60T,KPSP,KCMA,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2021-01-21,C172,N8085C,KPSP,KFAT,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.7,2,0,4,
-2021-01-21,C172,N5478K,KPSP,KPSP,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
-2021-01-23,C172,N8085C,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
-2021-01-28,PA28,N60T,KPSP,KPSP,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Bjorn Halvorsen as safety pilot
-2021-02-02,PA28,N60T,KPSP,KPSP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
-2021-02-03,C172,N5478K,KSAN,KPSP,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.8,1,0,2,Short and soft field landings
-2021-02-04,C172,N8085C,KPSP,KPSP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
-2021-02-05,PA28,N60T,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Castellano"
-2021-02-06,PA28,N60T,KPSP,KPSP,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,2,0,1,"Practice area, smooth air"
-2021-02-08,PA28,N60T,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.9,0.0,0.0,5,2,0,Night currency
-2021-02-09,C172,N5478K,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
-2021-02-15,C172,N8085C,KPSP,KCCR,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,
-2021-02-16,C172,N8085C,KPSP,KCMA,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,Pattern work with CFI Olga Voss
-2021-02-16,PA28,N60T,KPSP,KCMA,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,
-2021-02-22,PA28,N60T,KSEA,KPSP,3.6,3.6,0.0,0.0,3.6,2.9,0.0,0.0,1,1,0,"Hood work, VOR tracking"
-2021-02-22,C172,N8085C,KPSP,KTRM,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2021-02-24,C172,N8085C,KCMA,KPSP,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,Night currency
-2021-02-25,C172,N5478K,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Olga Raman
-2021-02-25,C172,N8085C,KPSP,KPSP,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
-2021-02-25,C172,N5478K,KPSP,KBOI,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2021-03-01,PA28,N60T,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
-2021-03-03,PA28,N60T,KPSP,KBOI,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,Flew with Jules Brennan as safety pilot
-2021-03-08,C172,N5478K,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Jules Whitfield as safety pilot
-2021-03-11,C172,N8085C,KPSP,KPSP,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
-2021-03-12,PA28,N60T,KPSP,KPSP,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
-2021-03-15,C172,N8085C,KPSP,KPSP,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,1,0,2,Pattern work with CFI Olga Whitfield
-2021-03-19,C172,N5478K,KPSP,KDEN,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2021-03-21,PA28,N60T,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
-2021-03-23,PA28,N60T,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,ILS and RNAV approaches
-2021-03-24,C172,N8085C,KPSP,KPSP,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
-2021-03-26,C172,N5478K,KPSP,KPSP,0.9,0.9,0.0,0.0,0.0,0.4,0.0,0.0,4,1,0,Checkout with Hank Abernathy before rental
-2021-04-05,C172,N5478K,KPSP,KPSP,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Marcus Whitfield
-2021-04-05,C172,N8085C,KPSP,KPSP,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
-2021-04-06,C172,N5478K,KDEN,KPSP,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Amara Lindqvist"
-2021-04-07,C172,N5478K,KPSP,KPSP,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Priya Nakashima
-2021-04-10,PA28,N60T,KPSP,KPSP,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
-2021-04-12,PA28,N60T,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
-2021-04-13,PA28,N60T,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Checkout with Lucía Castellano before rental
-2021-04-14,C172,N8085C,KPSP,KPSP,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.4,2,0,3,"Steep turns, slow flight, stalls. Instructor: Hank Abernathy"
-2021-04-26,C172,N5478K,KPSP,KCMA,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Flew with Marcus Abernathy as safety pilot
-2021-04-26,C172,N8085C,KPSP,KPSP,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
-2021-04-28,C172,N5478K,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
-2021-04-28,C172,N8085C,KSAN,KPSP,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
-2021-04-28,C172,N5478K,KPSP,KSEA,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,Night currency
-2021-04-30,PA28,N60T,KPSP,KCCR,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,
-2021-05-01,PA28,N60T,KCMA,KPSP,2.0,2.0,0.0,0.0,2.0,0.4,0.0,0.0,1,1,0,
-2021-05-06,C172,N8085C,KCMA,KPSP,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2021-05-09,PA28,N60T,KPSP,KPSP,0.9,0.0,0.9,0.0,0.0,0.4,0.0,0.0,1,1,0,Flew with Lucía Okafor as safety pilot
-2021-05-19,C172,N8085C,KBOI,KPSP,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,Checkout with Rafael Pruitt before rental
-2021-05-20,C172,N8085C,KPSP,KPSP,1.7,0.0,1.7,0.0,0.0,1.0,0.0,1.0,0,2,4,Pattern work with CFI Ingrid Voss
-2021-05-23,PA28,N60T,KPSP,KSEA,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,2,0,0,
-2021-05-30,C172,N5478K,KSAN,KPSP,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,1,0,0,Engine out practice
-2021-05-30,C172,N5478K,KCCR,KPSP,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,
-2021-06-13,C172,N8085C,KPSP,KPSP,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Zoë Quintero"
-2021-06-13,PA28,N60T,KSAN,KPSP,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,2,0,0,
-2021-06-14,PA28,N60T,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,1.2,0.0,0.0,0,2,0,
-2021-06-16,C172,N8085C,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Zoë Quintero as safety pilot
-2021-06-17,C172,N8085C,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
-2021-06-18,C172,N5478K,KPSP,KCCR,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Whitfield"
-2021-06-18,PA28,N60T,KPSP,KPSP,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Lucía Delacroix before rental
-2021-06-19,PA28,N60T,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.8,0.0,0.0,1,3,0,ILS and RNAV approaches
-2021-06-19,PA28,N60T,KCMA,KPSP,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Lindqvist"
-2021-06-27,C172,N8085C,KCCR,KPSP,3.8,3.8,0.0,0.0,3.8,0.9,0.0,0.0,0,1,0,
-2021-06-29,C172,N8085C,KPSP,KCMA,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,Engine out practice
-2021-07-03,PA28,N60T,KBOI,KPSP,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,Engine out practice
-2021-07-04,C172,N5478K,KPSP,KPSP,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
-2021-07-05,C172,N5478K,KPSP,KFAT,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Quintero"
-2021-07-07,C172,N5478K,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Hank Brennan"
-2021-07-10,PA28,N60T,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
-2021-07-10,C172,N5478K,KPSP,KPSP,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
-2021-07-10,C172,N8085C,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
-2021-07-11,C172,N5478K,KPSP,KPSP,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Bjorn Nakashima before rental
-2021-07-12,C172,N8085C,KPSP,KPSP,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
-2021-07-12,C172,N8085C,KPSP,KPSP,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Bjorn Abernathy
-2021-07-13,C172,N8085C,KCCR,KPSP,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2021-07-17,C172,N8085C,KPSP,KPSP,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
-2021-07-18,C172,N5478K,KPSP,KFAT,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.4,2,0,1,Night currency
-2021-07-23,C172,N5478K,KPSP,KCCR,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,2,0,0,Checkout with Ingrid Nakashima before rental
-2021-07-25,PA28,N60T,KPSP,KPSP,1.6,1.6,0.0,0.0,0.0,0.6,0.0,0.0,3,1,0,Stage check w/ Ingrid Quintero
-2021-07-27,PA28,N60T,KPSP,KSAN,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,Flew with Bjorn Castellano as safety pilot
-2021-07-30,C172,N5478K,KPSP,KCMA,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2021-07-30,C172,N5478K,KTRM,KPSP,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,Night currency
+2013-11-03,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,Discovery flight with Zoë Delacroix
+2013-11-06,C172,N461MW,KSNA,KSNA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2013-11-20,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2013-11-20,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2013-11-29,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Marcus Voss
+2013-12-26,C172,N461MW,KSNA,KSNA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2013-12-28,C172,N461MW,KSAC,KSNA,2.9,0.0,2.9,0.0,2.9,0.0,0.0,1.1,1,0,0,Flew with Lucía Pruitt as safety pilot
+2013-12-29,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2013-12-31,C172,N461MW,KSNA,KSNA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2014-01-13,C172,N461MW,KSAC,KSNA,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.7,1,0,0,Flew with Hank Mensah as safety pilot
+2014-01-17,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2014-01-21,C172,N461MW,KSNA,KSNA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,7,0,0,Checkout with Mei Pruitt before rental
+2014-01-28,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.3,2,0,0,Gusty crosswind
+2014-02-11,C172,N461MW,KSNA,KSNA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2014-02-13,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2014-02-15,C172,N461MW,KSNA,KPAO,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.4,1,0,0,Pattern work with CFI Lucía Brennan
+2014-02-18,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2014-02-20,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Jules Halvorsen
+2014-02-27,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.2,7,0,0,
+2014-02-28,C172,N461MW,KSNA,KSNA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2014-03-07,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Stage check w/ Jules Halvorsen
+2014-03-09,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2014-03-10,C172,N461MW,KSNA,KSNA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Hank Delacroix before rental
+2014-03-14,C172,N461MW,KSNA,KSNA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Mei Raman"
+2014-03-14,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Bjorn Abernathy
+2014-03-17,C172,N461MW,KSNA,KSNA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2014-03-17,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2014-03-23,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.7,2,0,0,Engine out practice
+2014-03-23,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,1,0,0,Night currency
+2014-03-24,C172,N461MW,KOXR,KSNA,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2014-04-05,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Short and soft field landings
+2014-04-09,C172,N461MW,KSNA,KOXR,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.7,1,0,0,
+2014-04-24,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.6,4,0,0,ILS and RNAV approaches
+2014-04-28,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Delacroix"
+2014-05-05,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2014-05-09,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2014-05-19,C172,N461MW,KSNA,KSNA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.7,7,0,0,Checkout with Jules Mensah before rental
+2014-05-22,C172,N461MW,KSNA,KSNA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.4,6,0,0,"Practice area, smooth air"
+2014-06-04,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.7,8,0,0,ILS and RNAV approaches
+2014-06-05,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.8,7,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Voss"
+2014-06-13,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,2,0,0,
+2014-06-14,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,"Hood work, VOR tracking"
+2014-06-16,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,5,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Halvorsen"
+2014-07-01,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.7,2,0,0,
+2014-07-01,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2014-07-06,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2014-07-20,C172,N461MW,KSNA,KSNA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,8,0,0,
+2014-07-24,C172,N461MW,KSNA,KSNA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.7,8,0,0,Flew with Zoë Okafor as safety pilot
+2014-07-29,C172,N461MW,KSAC,KSNA,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.9,2,0,0,ILS and RNAV approaches
+2014-08-03,C172,N461MW,KOXR,KSNA,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.6,2,0,0,
+2014-08-04,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2014-08-04,C172,N461MW,KSNA,KSNA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.6,2,0,0,"Ground reference maneuvers, Theo Quintero"
+2014-08-14,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Jules Pruitt
+2014-08-14,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2014-08-17,C172,N461MW,KSNA,KSNA,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2014-08-20,C172,N461MW,KSNA,KSNA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.4,5,0,0,
+2014-08-21,C172,N461MW,KSNA,KSNA,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2014-08-24,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2014-08-26,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.4,2,0,0,
+2014-09-02,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2014-09-03,C172,N461MW,KSNA,KSNA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Kofi Delacroix
+2014-09-04,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.2,2,0,0,"Practice area, smooth air"
+2014-09-06,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.5,5,0,0,Pattern work with CFI Dana Nakashima
+2014-09-13,C172,N461MW,KSNA,KSNA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,5,0,0,Short and soft field landings
+2014-09-23,C172,N461MW,KSNA,KSNA,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Marcus Halvorsen as safety pilot
+2014-09-23,C172,N461MW,KSNA,KSNA,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.7,3,0,0,Checkout with Amara Delacroix before rental
+2014-09-27,C172,N461MW,KSNA,KSNA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.4,7,0,0,Pattern work with CFI Tomás Voss
+2014-10-06,C172,N461MW,KSNA,KSNA,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Priya Nakashima"
+2014-10-09,C172,N461MW,KSNA,KSNA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Marcus Mensah before rental
+2014-10-14,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2014-10-19,C172,N461MW,KSNA,KSNA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.7,6,0,0,"Ground reference maneuvers, Priya Lindqvist"
+2014-10-30,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.2,6,0,0,
+2014-10-31,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.6,8,0,0,"Practice area, smooth air"
+2014-11-01,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2014-11-14,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2014-11-26,C172,N461MW,KSNA,KSNA,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.1,2,0,0,
+2014-11-30,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2014-12-03,C172,N461MW,KSNA,KSNA,0.8,0.0,0.8,0.0,0.0,0.4,0.0,0.8,4,3,0,Pattern work with CFI Mei Delacroix
+2014-12-03,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,6,0,0,Night currency
+2014-12-04,C172,N461MW,KSNA,KBFI,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,1,0,0,
+2014-12-04,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Amara Whitfield as safety pilot
+2014-12-06,C172,N461MW,KSNA,KSNA,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2014-12-06,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2014-12-08,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Rafael Whitfield
+2014-12-11,C172,N461MW,KSNA,KSNA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Nakashima"
+2014-12-18,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.4,4,0,0,Stage check w/ Priya Lindqvist
+2014-12-20,C172,N461MW,KSNA,KSJC,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,
+2015-01-08,C172,N461MW,KSNA,KSJC,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,2,0,0,
+2015-01-13,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2015-01-18,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.1,3,0,0,Flew with Olga Brennan as safety pilot
+2015-01-20,C172,N461MW,KTRK,KSNA,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Quintero"
+2015-01-21,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Ingrid Whitfield
+2015-01-30,C172,N461MW,KSNA,KBFI,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.7,1,0,0,ILS and RNAV approaches
+2015-02-05,C172,N461MW,KSNA,KSNA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2015-02-09,C172,N461MW,KSNA,KSNA,1.7,0.0,1.7,0.0,0.0,0.7,0.0,0.3,4,2,0,Stage check w/ Kofi Okafor
+2015-02-13,C172,N461MW,KSNA,KSNA,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.9,8,0,0,"Hood work, VOR tracking"
+2015-02-27,C172,N461MW,KSNA,KSNA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2015-03-07,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,8,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Nakashima"
+2015-03-10,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,4,0,0,"Practice area, smooth air"
+2015-03-13,C172,N461MW,KSNA,KBFI,3.3,0.0,3.3,0.0,3.3,0.0,0.0,1.2,1,0,0,"Hood work, VOR tracking"
+2015-03-25,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.2,2,0,0,
+2015-03-30,C172,N461MW,KSNA,KSNA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.6,6,0,0,
+2015-03-30,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.4,0.0,0.0,0,2,0,
+2015-04-02,C172,N461MW,KSNA,KSAC,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,Checkout with Marcus Quintero before rental
+2015-04-03,C172,N461MW,KSNA,KTRK,2.4,0.0,2.4,0.0,2.4,0.0,0.0,1.1,1,0,0,Gusty crosswind
+2015-04-04,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.4,8,0,0,Checkout with Jules Castellano before rental
+2015-04-06,C172,N461MW,KSNA,KSNA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2015-04-07,C172,N461MW,KSNA,KSNA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.8,8,0,0,
+2015-04-16,C172,N461MW,KSNA,KSNA,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,3,0,0,Solo pattern work
+2015-05-01,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,2,0,0,
+2015-05-05,C172,N461MW,KSNA,KSNA,1.5,1.5,0.0,1.5,0.0,1.0,0.0,0.0,2,3,0,Engine out practice
+2015-05-06,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2015-05-10,C172,N461MW,KSNA,KMOD,1.7,1.7,0.0,1.7,1.7,1.5,0.0,0.0,0,2,0,Checkout with Amara Halvorsen before rental
+2015-05-19,C172,N461MW,KSAC,KSNA,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2015-05-26,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.4,5,0,0,
+2015-06-02,C172,N461MW,KMOD,KSNA,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.8,2,0,0,Checkout with Amara Pruitt before rental
+2015-06-10,C172,N461MW,KSNA,KSNA,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2015-06-16,C172,N461MW,KBFI,KSNA,1.6,1.6,0.0,1.6,1.6,0.9,0.0,0.0,1,1,0,Stage check w/ Mei Raman
+2015-06-19,C172,N461MW,KSNA,KSNA,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2015-06-22,C172,N461MW,KMOD,KSNA,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.4,2,0,0,Flew with Lucía Okafor as safety pilot
+2015-06-25,C172,N461MW,KSNA,KSNA,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,2,0,0,Solo pattern work
+2015-07-01,C172,N461MW,KSNA,KSNA,0.7,0.0,0.7,0.0,0.0,0.4,0.0,0.0,3,2,0,"Ground reference maneuvers, Priya Halvorsen"
+2015-07-11,C172,N461MW,KBFI,KSNA,2.7,2.7,0.0,2.7,2.7,1.9,0.0,0.0,1,1,0,"Hood work, VOR tracking"
+2015-07-15,C172,N461MW,KSNA,KSNA,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2015-07-16,C172,N461MW,KMOD,KSNA,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2015-07-16,C172,N461MW,KSNA,KSNA,0.6,0.6,0.0,0.6,0.0,0.4,0.0,0.0,3,3,0,Short and soft field landings
+2015-07-20,C172,N461MW,KSNA,KSNA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2015-07-31,C172,N461MW,KSNA,KSNA,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2015-08-02,C172,N461MW,KSNA,KPAO,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2015-08-05,C172,N461MW,KSNA,KSNA,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2015-08-09,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Rafael Lindqvist
+2015-08-29,C172,N461MW,KSNA,KSNA,1.2,1.2,0.0,1.2,0.0,0.7,0.0,0.0,0,3,0,ILS and RNAV approaches
+2015-08-31,C172,N461MW,KSNA,KSNA,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Mei Lindqvist
+2015-09-08,C172,N461MW,KSNA,KSAC,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,Pattern work with CFI Zoë Whitfield
+2015-09-15,C172,N461MW,KSNA,KSNA,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Priya Mensah
+2015-09-17,C172,N461MW,KTRK,KSNA,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,1,0,0,Pattern work with CFI Theo Lindqvist
+2015-09-18,C172,N461MW,KSNA,KSNA,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Marcus Voss"
+2015-09-19,C172,N461MW,KPAO,KSNA,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2015-09-21,C172,N461MW,KSNA,KSNA,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Bjorn Voss before rental
+2015-09-21,C172,N461MW,KSNA,KSAC,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,1,0,0,
+2015-10-12,C172,N461MW,KSNA,KSNA,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,6,0,0,
+2015-10-20,C172,N461MW,KSNA,KSJC,3.7,3.7,0.0,3.7,3.7,1.3,0.0,0.0,0,2,0,"Hood work, VOR tracking"
+2015-10-21,C172,N461MW,KMOD,KSNA,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,2,0,0,
+2015-10-27,C172,N461MW,KSNA,KSNA,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2015-10-27,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Theo Pruitt
+2015-10-29,C172,N461MW,KSNA,KSNA,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,5,0,0,Checkout with Bjorn Voss before rental
+2015-10-29,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2015-11-05,C172,N461MW,KSNA,KBFI,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Pruitt"
+2015-11-17,C172,N461MW,KSNA,KSNA,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,2,0,0,Flew with Bjorn Brennan as safety pilot
+2015-11-18,C172,N461MW,KSNA,KSNA,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,3,0,0,Flew with Lucía Nakashima as safety pilot
+2015-11-21,C172,N461MW,KSNA,KSNA,0.7,0.7,0.0,0.7,0.0,0.6,0.0,0.0,0,1,0,
+2015-11-22,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Olga Halvorsen as safety pilot
+2015-12-07,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,3,0,0,Solo pattern work
+2015-12-08,C172,N461MW,KSNA,KSNA,1.8,0.0,1.8,0.0,0.0,0.7,0.0,0.0,4,3,0,
+2015-12-13,C172,N461MW,KSNA,KSNA,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Whitfield"
+2015-12-23,C172,N461MW,KSNA,KSNA,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Tomás Abernathy"
+2015-12-27,C172,N461MW,KSNA,KSNA,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2015-12-28,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2016-01-11,C172,N461MW,KSNA,KSNA,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-02-20,C172,N461MW,KSAC,KSNA,3.3,0.0,3.3,0.0,3.3,0.0,0.0,1.1,2,0,0,
+2016-02-29,C172,N461MW,KSNA,KSNA,1.9,0.0,1.9,0.0,0.0,1.4,0.0,0.0,1,1,0,Pattern work with CFI Lucía Delacroix
+2016-03-02,C172,N461MW,KSNA,KSNA,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Ingrid Pruitt"
+2016-03-29,C172,N461MW,KMOD,KSNA,2.9,0.0,2.9,0.0,2.9,0.0,0.0,1.0,2,0,0,
+2016-04-01,C172,N461MW,KSNA,KSNA,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,
+2016-04-05,C172,N461MW,KSNA,KSNA,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2016-04-13,C172,N461MW,KSNA,KSNA,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Marcus Voss
+2016-04-14,C172,N461MW,KSNA,KTRK,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,
+2016-04-16,C172,N461MW,KSNA,KSNA,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,5,0,0,
+2016-04-17,C172,N461MW,KSNA,KCRQ,2.8,2.8,0.0,2.8,2.8,0.0,0.0,0.0,2,0,0,Stage check w/ Hank Okafor
+2016-04-17,C172,N461MW,KOXR,KSNA,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.8,1,0,0,"Practice area, smooth air"
+2016-04-20,C172,N461MW,KSNA,KSNA,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Amara Delacroix"
+2016-04-23,C172,N461MW,KSNA,KSJC,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2016-04-24,C172,N461MW,KSNA,KSNA,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,2,0,0,Flew with Lucía Raman as safety pilot
+2016-05-01,C172,N461MW,KBFI,KSNA,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,2,0,0,
+2016-05-01,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2016-05-07,C172,N461MW,KSNA,KTRK,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,1,0,0,
+2016-05-08,C172,N461MW,KSNA,KPAO,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2016-05-11,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Theo Okafor before rental
+2016-05-12,C172,N461MW,KSNA,KSAC,2.4,0.0,2.4,0.0,2.4,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Amara Brennan"
+2016-05-21,C172,N461MW,KSAC,KSNA,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,2,0,0,Night currency
+2016-05-26,C172,N461MW,KMOD,KSNA,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,
+2016-06-03,C172,N461MW,KCRQ,KSNA,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,Night currency
+2016-06-11,C172,N461MW,KSNA,KSAC,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.5,1,0,0,
+2016-06-12,C172,N461MW,KSNA,KSNA,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2016-06-13,C172,N461MW,KSNA,KBFI,2.3,2.3,0.0,0.0,2.3,1.6,0.0,0.0,0,2,0,Night currency
+2016-06-14,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2016-06-24,C172,N461MW,KSNA,KSNA,1.5,1.5,0.0,0.0,0.0,0.8,0.0,0.0,5,3,0,"Ground reference maneuvers, Dana Halvorsen"
+2016-07-03,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.2,2,0,1,
+2016-07-15,C172,N461MW,KSNA,KSJC,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2016-08-03,C172,N461MW,KSNA,KCRQ,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Delacroix"
+2016-09-02,C172,N461MW,KOXR,KSNA,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2016-09-03,C172,N461MW,KSNA,KSNA,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2016-09-07,C172,N461MW,KSNA,KSNA,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2016-09-14,C172,N461MW,KSNA,KSNA,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Dana Okafor before rental
+2016-09-23,C172,N461MW,KSNA,KPAO,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,Pattern work with CFI Lucía Nakashima
+2016-09-29,C172,N461MW,KSNA,KSNA,1.1,1.1,0.0,0.0,0.0,0.4,0.0,0.0,0,1,0,Engine out practice
+2016-09-30,C172,N461MW,KSNA,KOXR,3.1,3.1,0.0,0.0,3.1,2.4,0.0,0.0,0,1,0,Flew with Ingrid Halvorsen as safety pilot
+2016-09-30,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2016-10-09,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Marcus Whitfield
+2016-10-10,C172,N461MW,KSNA,KMOD,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,Flew with Marcus Pruitt as safety pilot
+2016-10-13,C172,N461MW,KMOD,KSNA,3.1,3.1,0.0,0.0,3.1,0.0,0.2,0.0,2,0,1,Flew with Marcus Nakashima as safety pilot
+2016-10-29,C172,N461MW,KSNA,KSNA,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2016-11-03,C172,N461MW,KOXR,KSNA,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,
+2016-11-09,C172,N461MW,KSNA,KSAC,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,
+2016-11-14,C172,N461MW,KSNA,KSNA,1.1,1.1,0.0,0.0,0.0,0.0,0.4,0.0,1,0,1,Short and soft field landings
+2016-11-19,C172,N461MW,KSNA,KSNA,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2016-11-30,C172,N461MW,KSNA,KSNA,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2016-12-02,C172,N461MW,KSNA,KSNA,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2016-12-03,C172,N461MW,KSNA,KTRK,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,Night currency
+2016-12-09,C172,N461MW,KOXR,KSNA,2.4,2.4,0.0,0.0,2.4,0.8,0.0,0.0,1,1,0,ILS and RNAV approaches
+2016-12-22,C172,N461MW,KSNA,KSNA,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Mei Pruitt
+2016-12-25,C172,N461MW,KSNA,KSNA,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2017-01-05,C172,N461MW,KSNA,KSNA,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2017-01-09,C172,N461MW,KSNA,KSNA,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.4,1,0,1,
+2017-01-15,C172,N461MW,KSNA,KOXR,3.8,3.8,0.0,0.0,3.8,0.0,0.0,0.0,1,0,0,
+2017-01-17,C172,N461MW,KSNA,KSNA,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2017-01-20,C172,N461MW,KSNA,KBFI,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2017-02-10,C172,N461MW,KSNA,KSNA,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.8,1,0,2,Flew with Mei Castellano as safety pilot
+2017-02-13,C172,N461MW,KSNA,KSNA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,2,0,3,"Steep turns, slow flight, stalls. Instructor: Amara Castellano"
+2017-02-25,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Theo Mensah
+2017-03-05,C172,N461MW,KSNA,KOXR,1.8,0.0,1.8,0.0,1.8,0.0,0.0,1.0,1,0,1,
+2017-03-07,C172,N461MW,KSNA,KSNA,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Bjorn Abernathy as safety pilot
+2017-03-08,C172,N461MW,KSNA,KSNA,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Theo Nakashima
+2017-03-10,C172,N461MW,KSJC,KSNA,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,
+2017-03-20,C172,N461MW,KSNA,KSNA,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Raman"
+2017-03-22,C172,N461MW,KSNA,KSNA,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Bjorn Voss
+2017-04-01,C172,N461MW,KSNA,KSNA,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Gusty crosswind
+2017-04-05,C172,N461MW,KSNA,KSNA,1.6,1.6,0.0,0.0,0.0,0.5,0.0,0.0,1,1,0,"Ground reference maneuvers, Rafael Halvorsen"
+2017-04-10,C172,N461MW,KSNA,KSNA,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2017-04-11,C172,N461MW,KSNA,KSNA,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Theo Brennan before rental
+2017-04-11,C172,N461MW,KMOD,KSNA,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,
+2017-04-22,C172,N461MW,KSNA,KSNA,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2017-05-07,C172,N461MW,KSNA,KSNA,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2017-05-11,C172,N461MW,KSAC,KSNA,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,Flew with Zoë Lindqvist as safety pilot
+2017-05-14,C172,N461MW,KSNA,KSNA,0.9,0.9,0.0,0.0,0.0,0.0,0.5,0.0,2,0,2,Flew with Jules Mensah as safety pilot
+2017-05-26,C172,N461MW,KSNA,KSNA,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Mei Abernathy"
+2017-05-29,C172,N461MW,KSNA,KSNA,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Bjorn Okafor
+2017-05-30,C172,N461MW,KSNA,KSNA,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Nakashima"
+2017-06-15,C172,N461MW,KSNA,KSNA,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2017-06-16,C172,N461MW,KSNA,KTRK,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2017-06-16,C172,N461MW,KSNA,KSNA,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2017-07-14,C172,N461MW,KSNA,KSNA,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2017-07-15,C172,N461MW,KSNA,KSNA,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2017-07-22,C172,N461MW,KOXR,KSNA,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,1,0,0,
+2017-07-28,C172,N461MW,KSNA,KSNA,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2017-07-30,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.8,1,0,4,Flew with Ingrid Raman as safety pilot
+2017-08-06,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.6,2,0,2,Stage check w/ Mei Delacroix
+2017-08-11,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2017-08-12,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Lucía Whitfield before rental
+2017-08-17,C172,N461MW,KSNA,KSNA,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2017-08-21,C172,N461MW,KSNA,KSNA,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2017-08-27,C172,N461MW,KBFI,KSNA,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Ingrid Okafor"
+2017-08-30,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Dana Raman
+2017-09-11,C172,N461MW,KSNA,KPAO,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2017-09-21,C172,N461MW,KSNA,KSNA,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2017-09-30,C172,N461MW,KSNA,KMOD,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,2,0,0,Checkout with Olga Whitfield before rental
+2017-10-03,C172,N461MW,KSNA,KSNA,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Lucía Quintero"
+2017-10-05,C172,N461MW,KSNA,KSNA,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Zoë Abernathy
+2017-10-12,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Zoë Whitfield"
+2017-10-26,C172,N461MW,KSNA,KTRK,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2017-11-12,C172,N461MW,KSNA,KSNA,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2017-11-12,C172,N461MW,KSNA,KSNA,1.8,1.8,0.0,0.0,0.0,0.9,0.0,0.0,4,2,0,"Practice area, smooth air"
+2017-11-30,C172,N461MW,KSNA,KSNA,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
+2017-11-30,C172,N461MW,KSNA,KSJC,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2017-12-12,C172,N461MW,KSNA,KSNA,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Practice area, smooth air"
+2017-12-13,C172,N461MW,KSNA,KSNA,1.4,1.4,0.0,0.0,0.0,1.3,0.0,0.0,3,2,0,"Ground reference maneuvers, Lucía Mensah"
+2017-12-17,C172,N461MW,KSNA,KSNA,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Ingrid Halvorsen as safety pilot
+2017-12-21,C172,N461MW,KOXR,KSNA,3.5,0.0,3.5,0.0,3.5,3.3,0.0,0.2,0,2,1,Night currency
+2017-12-23,C172,N461MW,KSNA,KCRQ,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,Engine out practice
+2017-12-26,C172,N461MW,KSNA,KPAO,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2017-12-28,C172,N461MW,KSNA,KSNA,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Theo Mensah as safety pilot
+2018-01-06,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Dana Whitfield before rental
+2018-01-23,C172,N461MW,KSNA,KSNA,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,2,0,1,Pattern work with CFI Ingrid Raman
+2018-01-30,C172,N461MW,KSNA,KSNA,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2018-02-07,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2018-02-10,C172,N461MW,KSNA,KOXR,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,1,0,0,Night currency
+2018-03-04,C172,N461MW,KSNA,KSNA,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Rafael Whitfield
+2018-03-07,C172,N461MW,KSNA,KSNA,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2018-03-13,C172,N461MW,KSNA,KSNA,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,Checkout with Marcus Quintero before rental
+2018-03-15,C172,N461MW,KSAC,KSNA,3.7,3.7,0.0,0.0,3.7,1.9,0.0,0.0,0,1,0,
+2018-04-01,C172,N461MW,KSNA,KSNA,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2018-04-07,C172,N461MW,KBFI,KSNA,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2018-04-12,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.9,1,0,3,Engine out practice
+2018-04-15,C172,N461MW,KSNA,KSNA,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Castellano"
+2018-04-18,C172,N461MW,KSNA,KOXR,3.7,0.0,3.7,0.0,3.7,3.0,0.0,0.3,0,2,4,Flew with Jules Raman as safety pilot
+2018-04-25,C172,N461MW,KSNA,KSNA,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2018-04-25,C172,N461MW,KSNA,KSNA,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Amara Whitfield
+2018-04-29,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Ingrid Pruitt
+2018-05-02,C172,N461MW,KSNA,KTRK,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Theo Raman"
+2018-05-02,C172,N461MW,KSNA,KSNA,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2018-05-02,C172,N461MW,KSNA,KSNA,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Ground reference maneuvers, Lucía Okafor"
+2018-05-16,C172,N461MW,KMOD,KSNA,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,
+2018-05-21,C172,N461MW,KSNA,KMOD,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,
+2018-05-23,C172,N461MW,KSJC,KSNA,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2018-05-27,C172,N461MW,KSNA,KMOD,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.2,2,0,1,
+2018-06-07,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Marcus Mensah"
+2018-06-08,C172,N461MW,KSNA,KSNA,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2018-06-11,C172,N461MW,KSNA,KSNA,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Zoë Mensah before rental
+2018-06-25,C172,N461MW,KSNA,KBFI,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,2,0,0,Flew with Theo Quintero as safety pilot
+2018-06-30,C172,N461MW,KSNA,KOXR,2.5,2.5,0.0,0.0,2.5,1.8,0.0,0.0,1,1,0,
+2018-07-05,C172,N461MW,KSNA,KSJC,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.9,1,0,1,"Ground reference maneuvers, Ingrid Mensah"
+2018-07-13,C172,N461MW,KOXR,KSNA,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2018-07-15,C172,N461MW,KSNA,KSNA,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2018-07-30,C172,N461MW,KSNA,KSNA,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Hank Delacroix as safety pilot
+2018-08-09,C172,N461MW,KSJC,KSNA,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2018-08-14,C172,N461MW,KSNA,KTRK,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.4,1,0,2,Engine out practice
+2018-08-19,C172,N461MW,KBFI,KSNA,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,Night currency

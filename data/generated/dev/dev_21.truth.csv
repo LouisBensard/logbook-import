@@ -1,50 +1,202 @@
 date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
-2021-03-23,DA40,N309L,KLAX,KONT,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,Discovery flight with Amara Raman
-2021-03-29,DA40,N309L,KONT,KONT,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.9,8,0,0,Engine out practice
-2021-04-03,DA40,N21T,KONT,KONT,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2021-04-03,DA40,N21T,KONT,KONT,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
-2021-04-20,DA40,N309L,KONT,KONT,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,4,0,0,Short and soft field landings
-2021-04-22,DA40,N309L,KONT,KONT,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Whitfield"
-2021-04-24,DA40,N21T,KONT,KONT,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
-2021-05-01,DA40,N21T,KONT,KONT,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.2,6,0,0,
-2021-05-01,DA40,N21T,KONT,KONT,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
-2021-05-07,DA40,N21T,KONT,KHND,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.3,1,0,0,Checkout with Bjorn Lindqvist before rental
-2021-05-12,DA40,N309L,KONT,KONT,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Jules Mensah
-2021-05-24,DA40,N21T,KONT,KONT,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2021-05-25,DA40,N309L,KONT,KONT,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2021-05-29,DA40,N309L,KONT,KONT,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.4,1,0,0,
-2021-06-15,DA40,N309L,KONT,KONT,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
-2021-06-17,DA40,N309L,KONT,KONT,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,
-2021-06-20,DA40,N309L,KONT,KONT,0.8,0.0,0.8,0.0,0.0,0.4,0.0,0.0,7,1,0,Checkout with Ingrid Raman before rental
-2021-06-26,DA40,N309L,KONT,KONT,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
-2021-06-29,DA40,N21T,KONT,KONT,1.9,0.0,1.9,0.0,0.0,1.9,0.0,0.0,0,2,0,
-2021-07-03,DA40,N309L,KMRY,KONT,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.7,2,0,0,Short and soft field landings
-2021-07-07,DA40,N21T,KONT,KONT,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Kofi Castellano
-2021-07-13,DA40,N309L,KLAX,KONT,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,2,0,0,Gusty crosswind
-2021-07-14,DA40,N21T,KONT,KONT,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Jules Brennan
-2021-07-24,DA40,N21T,KONT,KONT,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,1,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Abernathy"
-2021-07-26,DA40,N309L,KONT,KONT,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,5,0,0,Night currency
-2021-08-05,DA40,N309L,KONT,KONT,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,7,0,0,
-2021-08-14,DA40,N21T,KONT,KAPC,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,
-2021-08-20,DA40,N309L,KONT,KONT,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,4,0,0,Night currency
-2021-08-22,DA40,N21T,KONT,KONT,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Mei Brennan as safety pilot
-2021-08-27,DA40,N309L,KONT,KONT,1.4,1.4,0.0,0.0,0.0,0.0,0.4,0.0,2,0,1,
-2021-08-27,DA40,N309L,KONT,KSAC,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Ingrid Pruitt"
-2021-08-30,DA40,N21T,KONT,KONT,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
-2021-09-11,DA40,N21T,KONT,KRHV,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2021-09-14,DA40,N21T,KONT,KLAX,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2021-09-27,DA40,N21T,KONT,KLAX,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,2,0,0,Flew with Kofi Abernathy as safety pilot
-2021-10-04,DA40,N21T,KONT,KONT,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Night currency
-2021-10-07,DA40,N309L,KONT,KRHV,3.7,3.7,0.0,0.0,3.7,0.0,0.0,0.0,1,0,0,Engine out practice
-2021-10-07,DA40,N21T,KONT,KONT,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Mei Lindqvist as safety pilot
-2021-10-08,DA40,N309L,KONT,KLAX,1.4,1.4,0.0,0.0,1.4,0.0,0.1,0.0,1,0,1,Gusty crosswind
-2021-10-10,DA40,N21T,KRHV,KONT,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,
-2021-10-20,DA40,N309L,KONT,KONT,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,1,0,3,Stage check w/ Mei Brennan
-2021-10-23,DA40,N21T,KONT,KONT,0.8,0.8,0.0,0.0,0.0,0.0,0.3,0.0,1,0,1,
-2021-11-10,DA40,N21T,KONT,KONT,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
-2021-11-15,DA40,N309L,KONT,KONT,1.1,1.1,0.0,0.0,0.0,0.9,0.0,0.0,5,3,0,
-2021-11-27,DA40,N21T,KSAC,KONT,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2021-12-06,DA40,N21T,KONT,KSAC,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,Night currency
-2021-12-06,DA40,N309L,KONT,KONT,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,2,0,2,"Ground reference maneuvers, Amara Abernathy"
-2021-12-10,DA40,N309L,KONT,KONT,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Ingrid Okafor"
-2021-12-12,DA40,N309L,KONT,KSAC,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.3,2,0,4,"Practice area, smooth air"
+2019-09-14,PA28,N76LA,KMCC,KMCC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Discovery flight with Theo Whitfield
+2019-09-19,PA28,N249,KMCC,KMCC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2019-09-20,PA28,N76LA,KMCC,KMCC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Kofi Okafor
+2019-09-29,PA28,N76LA,KMCC,KMCC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Voss"
+2019-09-29,PA28,N249,KSBA,KMCC,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.0,1,0,0,Engine out practice
+2019-09-29,PA28,N76LA,KMCC,KPRB,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.0,2,0,0,
+2019-10-01,PA28,N249,KMCC,KMCC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,4,0,0,Flew with Marcus Voss as safety pilot
+2019-10-02,PA28,N76LA,KMCC,KMCC,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Mensah"
+2019-10-09,PA28,N249,KMCC,KTUS,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,2,0,0,
+2019-10-11,PA28,N249,KMCC,KMCC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.1,5,0,0,
+2019-10-12,PA28,N76LA,KMCC,KMCC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.7,6,0,0,Gusty crosswind
+2019-10-17,PA28,N76LA,KMCC,KMCC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,5,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Nakashima"
+2019-10-21,PA28,N76LA,KMCC,KMCC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2019-10-28,PA28,N76LA,KMCC,KMCC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,2,0,0,"Ground reference maneuvers, Rafael Halvorsen"
+2019-10-28,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2019-11-01,PA28,N76LA,KMCC,KTRK,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Lindqvist"
+2019-11-03,PA28,N76LA,KMCC,KSBA,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2019-11-04,PA28,N249,KMCC,KMCC,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.2,6,0,0,"Ground reference maneuvers, Hank Pruitt"
+2019-11-04,PA28,N76LA,KMCC,KMCC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2019-11-07,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Ingrid Voss before rental
+2019-11-10,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Marcus Castellano
+2019-11-13,PA28,N249,KMCC,KMCC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2019-11-14,PA28,N76LA,KMCC,KMCC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2019-11-14,PA28,N76LA,KMCC,KMCC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.7,1,0,0,Stage check w/ Lucía Mensah
+2019-11-19,PA28,N249,KMCC,KMCC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.1,8,0,0,"Practice area, smooth air"
+2019-11-20,PA28,N76LA,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2019-11-25,PA28,N249,KMCC,KMCC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
+2019-11-26,PA28,N249,KMCC,KMCC,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Jules Raman"
+2019-11-26,PA28,N76LA,KMCC,KMCC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2019-11-29,PA28,N76LA,KMCC,KMCC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2019-11-30,PA28,N76LA,KMCC,KMCC,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Priya Raman
+2019-12-01,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.7,7,0,0,"Ground reference maneuvers, Dana Voss"
+2019-12-01,PA28,N249,KMCC,KSBP,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Abernathy"
+2019-12-01,PA28,N249,KMCC,KMCC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2019-12-04,PA28,N249,KMCC,KMCC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2019-12-05,PA28,N76LA,KMCC,KMCC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2019-12-12,PA28,N249,KMCC,KSNA,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.3,1,0,0,Short and soft field landings
+2019-12-16,PA28,N76LA,KMCC,KMCC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2019-12-18,PA28,N76LA,KMCC,KMCC,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Zoë Brennan"
+2019-12-20,PA28,N76LA,KMCC,KMCC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2019-12-21,PA28,N76LA,KMCC,KMCC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2019-12-22,PA28,N249,KMCC,KMCC,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2019-12-22,PA28,N76LA,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2019-12-24,PA28,N249,KMCC,KMCC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,Flew with Hank Whitfield as safety pilot
+2019-12-29,PA28,N76LA,KMCC,KMCC,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2020-01-05,PA28,N76LA,KMCC,KMCC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1.1,1,0,0,Flew with Marcus Voss as safety pilot
+2020-01-09,PA28,N249,KMCC,KMCC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Rafael Pruitt as safety pilot
+2020-01-09,PA28,N249,KMCC,KMCC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.5,8,0,0,Checkout with Dana Castellano before rental
+2020-01-26,PA28,N249,KMCC,KMCC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
+2020-01-28,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.7,2,0,0,Flew with Jules Whitfield as safety pilot
+2020-02-02,PA28,N249,KMCC,KMCC,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2020-02-02,PA28,N76LA,KMCC,KTUS,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,2,0,0,Stage check w/ Dana Mensah
+2020-02-03,PA28,N249,KMCC,KMCC,0.7,0.0,0.7,0.0,0.0,0.6,0.0,0.0,6,2,0,"Steep turns, slow flight, stalls. Instructor: Mei Abernathy"
+2020-02-05,PA28,N76LA,KMCC,KTUS,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2020-02-06,PA28,N249,KMCC,KMCC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2020-02-07,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.6,0.0,0.0,0,1,0,Stage check w/ Ingrid Lindqvist
+2020-02-15,PA28,N249,KMCC,KMCC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Priya Nakashima as safety pilot
+2020-02-17,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.5,7,0,0,ILS and RNAV approaches
+2020-02-19,PA28,N76LA,KMCC,KMCC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2020-02-20,PA28,N249,KMCC,KMCC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2020-02-20,PA28,N249,KMCC,KMCC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2020-02-27,PA28,N249,KMCC,KTUS,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Amara Whitfield"
+2020-02-27,PA28,N249,KMCC,KMCC,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.2,1,0,0,Pattern work with CFI Rafael Delacroix
+2020-03-04,PA28,N76LA,KMCC,KMCC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.7,3,0,0,Gusty crosswind
+2020-03-07,PA28,N249,KMCC,KMCC,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2020-03-08,PA28,N249,KMCC,KMCC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2020-03-09,PA28,N249,KMCC,KMCC,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Checkout with Lucía Pruitt before rental
+2020-03-11,PA28,N249,KMCC,KMCC,1.2,0.0,1.2,0.0,0.0,0.9,0.0,0.0,1,1,0,
+2020-03-12,PA28,N76LA,KMCC,KMCC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2020-03-13,PA28,N249,KMCC,KMCC,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2020-03-16,PA28,N249,KMCC,KMCC,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2020-03-22,PA28,N76LA,KMCC,KMCC,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,3,0,0,Checkout with Tomás Brennan before rental
+2020-03-22,PA28,N76LA,KMCC,KMCC,0.9,0.9,0.0,0.9,0.0,0.3,0.0,0.0,2,2,0,Pattern work with CFI Jules Abernathy
+2020-03-30,PA28,N76LA,KMCC,KMCC,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2020-03-31,PA28,N76LA,KBOI,KMCC,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,1,0,0,Stage check w/ Dana Castellano
+2020-04-07,PA28,N76LA,KTRK,KMCC,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,
+2020-04-10,PA28,N76LA,KVGT,KMCC,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Ingrid Castellano"
+2020-04-11,PA28,N76LA,KVGT,KMCC,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,Night currency
+2020-04-11,PA28,N249,KMCC,KMCC,1.9,1.9,0.0,1.9,0.0,1.1,0.0,0.0,4,2,0,Short and soft field landings
+2020-04-12,PA28,N76LA,KMCC,KPRB,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,2,0,0,Night currency
+2020-04-12,PA28,N76LA,KMCC,KMCC,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,1,0,0,
+2020-04-18,PA28,N76LA,KMCC,KMCC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2020-04-20,PA28,N76LA,KMCC,KMCC,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,3,0,0,Flew with Olga Brennan as safety pilot
+2020-04-23,PA28,N249,KSNA,KMCC,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,
+2020-04-25,PA28,N76LA,KMCC,KMCC,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,2,0,0,Flew with Mei Okafor as safety pilot
+2020-05-04,PA28,N249,KMCC,KMCC,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2020-05-05,PA28,N76LA,KSBA,KMCC,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,2,0,0,
+2020-05-14,PA28,N249,KMCC,KMCC,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,Checkout with Zoë Pruitt before rental
+2020-05-15,PA28,N249,KBOI,KMCC,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,2,0,0,Solo pattern work
+2020-05-16,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2020-05-17,PA28,N249,KMCC,KMCC,0.7,0.7,0.0,0.7,0.0,0.3,0.0,0.0,5,2,0,Flew with Rafael Mensah as safety pilot
+2020-05-19,PA28,N249,KMCC,KSBA,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,2,0,0,Checkout with Kofi Quintero before rental
+2020-05-21,PA28,N249,KBOI,KMCC,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2020-05-22,PA28,N249,KVGT,KMCC,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Whitfield"
+2020-05-23,PA28,N76LA,KMCC,KMCC,1.7,0.0,1.7,0.0,0.0,1.2,0.0,0.8,5,1,0,Pattern work with CFI Bjorn Lindqvist
+2020-05-27,PA28,N249,KMCC,KMCC,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.5,5,0,0,
+2020-05-31,PA28,N76LA,KMCC,KMCC,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,4,0,0,Checkout with Theo Pruitt before rental
+2020-06-06,PA28,N76LA,KMCC,KBOI,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,1,0,0,
+2020-06-06,PA28,N76LA,KMCC,KMCC,1.6,1.6,0.0,1.6,0.0,1.2,0.0,0.0,4,2,0,Engine out practice
+2020-06-07,PA28,N249,KMCC,KMCC,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2020-06-11,PA28,N76LA,KMCC,KMCC,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,3,0,0,Checkout with Jules Brennan before rental
+2020-06-21,PA28,N76LA,KMCC,KMCC,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1,0,0,Checkout with Theo Pruitt before rental
+2020-06-22,PA28,N76LA,KBOI,KMCC,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,1,0,0,Checkout with Tomás Nakashima before rental
+2020-06-23,PA28,N76LA,KMCC,KMCC,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Halvorsen"
+2020-06-25,PA28,N249,KMCC,KMCC,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2020-06-25,PA28,N249,KMCC,KTRK,3.7,3.7,0.0,3.7,3.7,3.4,0.0,0.0,0,1,0,Stage check w/ Dana Mensah
+2020-06-29,PA28,N76LA,KMCC,KMCC,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2020-06-30,PA28,N76LA,KMCC,KMCC,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,4,0,0,Checkout with Zoë Lindqvist before rental
+2020-07-04,PA28,N76LA,KSNA,KMCC,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,1,0,0,Flew with Rafael Delacroix as safety pilot
+2020-07-05,PA28,N76LA,KMCC,KMCC,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Theo Delacroix
+2020-07-08,PA28,N249,KMCC,KMCC,0.7,0.0,0.7,0.0,0.0,0.3,0.0,0.0,2,1,0,Stage check w/ Olga Lindqvist
+2020-07-13,PA28,N76LA,KMCC,KMCC,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,8,0,0,Solo pattern work
+2020-07-14,PA28,N249,KMCC,KSBP,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2020-07-14,PA28,N76LA,KMCC,KMCC,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,3,0,0,
+2020-07-16,PA28,N76LA,KMCC,KMCC,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,8,0,0,Night currency
+2020-07-19,PA28,N76LA,KMCC,KMCC,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,4,0,0,
+2020-07-20,PA28,N249,KMCC,KPRB,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2020-07-22,PA28,N249,KSBP,KMCC,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Olga Nakashima"
+2020-07-28,PA28,N76LA,KMCC,KMCC,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Jules Brennan"
+2020-07-31,PA28,N76LA,KPRB,KMCC,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,1,0,0,Stage check w/ Zoë Brennan
+2020-08-01,PA28,N76LA,KMCC,KMCC,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2020-08-07,PA28,N249,KMCC,KSBP,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2020-08-08,PA28,N249,KMCC,KVGT,1.8,1.8,0.0,0.0,1.8,0.0,0.6,0.0,1,0,2,"Ground reference maneuvers, Dana Mensah"
+2020-08-13,PA28,N249,KMCC,KMCC,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,2,0,2,Checkout with Amara Quintero before rental
+2020-08-28,PA28,N249,KMCC,KTRK,2.0,2.0,0.0,0.0,2.0,1.6,0.0,0.0,1,1,0,
+2020-09-02,PA28,N249,KPRB,KMCC,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.8,2,0,1,"Practice area, smooth air"
+2020-09-02,PA28,N76LA,KMCC,KMCC,1.5,1.5,0.0,0.0,0.0,0.0,0.5,0.0,2,0,1,
+2020-09-05,PA28,N76LA,KMCC,KMCC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2020-09-05,PA28,N249,KPRB,KMCC,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,2,0,0,
+2020-09-10,PA28,N76LA,KMCC,KMCC,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Bjorn Quintero
+2020-09-10,PA28,N76LA,KMCC,KMCC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2020-09-11,PA28,N249,KMCC,KVGT,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,2,0,0,
+2020-09-11,PA28,N76LA,KMCC,KMCC,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Whitfield"
+2020-09-18,PA28,N76LA,KMCC,KMCC,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Voss"
+2020-09-21,PA28,N76LA,KSBP,KMCC,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,2,0,0,Night currency
+2020-09-23,PA28,N249,KSBA,KMCC,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,
+2020-10-01,PA28,N249,KMCC,KMCC,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2020-10-03,PA28,N249,KMCC,KSBP,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Okafor"
+2020-10-03,PA28,N249,KMCC,KMCC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2020-10-05,PA28,N76LA,KMCC,KMCC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2020-10-07,PA28,N249,KTUS,KMCC,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,
+2020-10-09,PA28,N249,KMCC,KMCC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2020-10-09,PA28,N76LA,KMCC,KMCC,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Olga Lindqvist
+2020-10-12,PA28,N76LA,KMCC,KMCC,1.1,1.1,0.0,0.0,0.0,1.1,0.0,0.0,0,2,0,Short and soft field landings
+2020-10-19,PA28,N76LA,KMCC,KMCC,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.7,2,0,2,Gusty crosswind
+2020-10-20,PA28,N249,KMCC,KMCC,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2020-10-25,PA28,N76LA,KMCC,KMCC,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2020-11-14,PA28,N249,KMCC,KSBP,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,
+2020-11-16,PA28,N76LA,KMCC,KMCC,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2020-11-18,PA28,N249,KMCC,KMCC,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Bjorn Brennan
+2020-11-21,PA28,N249,KMCC,KMCC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,Stage check w/ Bjorn Brennan
+2020-11-26,PA28,N76LA,KMCC,KTRK,3.0,0.0,3.0,0.0,3.0,0.0,0.0,1.2,2,0,4,"Steep turns, slow flight, stalls. Instructor: Dana Mensah"
+2020-11-26,PA28,N76LA,KSBA,KMCC,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,
+2020-11-27,PA28,N249,KMCC,KVGT,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,1,0,0,
+2020-11-29,PA28,N76LA,KMCC,KMCC,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2020-11-30,PA28,N249,KMCC,KMCC,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,ILS and RNAV approaches
+2020-12-02,PA28,N249,KSNA,KMCC,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2020-12-07,PA28,N76LA,KMCC,KSBA,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2020-12-07,PA28,N249,KPRB,KMCC,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,2,0,0,Flew with Theo Castellano as safety pilot
+2020-12-08,PA28,N76LA,KMCC,KMCC,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2020-12-13,PA28,N249,KMCC,KTUS,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,Flew with Ingrid Brennan as safety pilot
+2020-12-18,PA28,N249,KMCC,KBOI,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,
+2020-12-21,PA28,N249,KMCC,KMCC,1.8,1.8,0.0,0.0,0.0,0.0,0.6,0.0,2,0,2,"Steep turns, slow flight, stalls. Instructor: Rafael Quintero"
+2020-12-25,PA28,N249,KBOI,KMCC,2.6,2.6,0.0,0.0,2.6,0.0,0.0,0.0,2,0,0,Engine out practice
+2020-12-26,PA28,N76LA,KMCC,KMCC,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2020-12-27,PA28,N249,KMCC,KBOI,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,
+2020-12-31,PA28,N249,KMCC,KBOI,2.9,2.9,0.0,0.0,2.9,0.0,0.6,0.0,1,0,2,Checkout with Lucía Pruitt before rental
+2021-01-08,PA28,N76LA,KMCC,KMCC,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Hank Pruitt
+2021-01-09,PA28,N76LA,KMCC,KMCC,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2021-01-10,PA28,N249,KMCC,KMCC,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Lucía Abernathy as safety pilot
+2021-01-12,PA28,N76LA,KMCC,KMCC,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Tomás Raman as safety pilot
+2021-01-13,PA28,N76LA,KMCC,KSBP,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.5,2,0,4,"Practice area, smooth air"
+2021-01-14,PA28,N76LA,KMCC,KPRB,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2021-01-14,PA28,N249,KMCC,KMCC,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2021-01-14,PA28,N249,KTRK,KMCC,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Castellano"
+2021-01-16,PA28,N249,KMCC,KSNA,3.6,3.6,0.0,0.0,3.6,0.0,0.5,0.0,1,0,2,Short and soft field landings
+2021-01-20,PA28,N249,KMCC,KMCC,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Priya Okafor
+2021-01-22,PA28,N249,KMCC,KBOI,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.0,1,0,0,
+2021-01-22,PA28,N76LA,KTUS,KMCC,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,1,0,0,Engine out practice
+2021-02-01,PA28,N76LA,KMCC,KMCC,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Marcus Quintero
+2021-02-04,PA28,N76LA,KMCC,KMCC,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2021-02-10,PA28,N76LA,KMCC,KSBP,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,
+2021-02-13,PA28,N249,KMCC,KSNA,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2021-02-14,PA28,N249,KMCC,KPRB,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2021-02-15,PA28,N76LA,KMCC,KMCC,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2021-02-15,PA28,N76LA,KMCC,KTRK,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,Pattern work with CFI Jules Delacroix
+2021-02-18,PA28,N249,KPRB,KMCC,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,Stage check w/ Hank Castellano
+2021-02-28,PA28,N249,KPRB,KMCC,1.8,1.8,0.0,0.0,1.8,0.0,0.1,0.0,2,0,1,Pattern work with CFI Priya Voss
+2021-03-03,PA28,N76LA,KMCC,KMCC,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2021-03-03,PA28,N76LA,KVGT,KMCC,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,
+2021-03-05,PA28,N76LA,KMCC,KSBP,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,Flew with Priya Whitfield as safety pilot
+2021-03-06,PA28,N76LA,KMCC,KTUS,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Zoë Delacroix"
+2021-03-06,PA28,N249,KMCC,KMCC,1.2,1.2,0.0,0.0,0.0,1.1,0.0,0.0,1,2,0,Pattern work with CFI Theo Lindqvist
+2021-03-15,PA28,N249,KSNA,KMCC,2.3,2.3,0.0,0.0,2.3,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2021-03-19,PA28,N76LA,KMCC,KPRB,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.2,1,0,3,Gusty crosswind
+2021-03-27,PA28,N76LA,KMCC,KSBA,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.6,1,0,1,Night currency
+2021-03-29,PA28,N76LA,KMCC,KMCC,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2021-03-30,PA28,N249,KMCC,KPRB,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2021-04-04,PA28,N249,KMCC,KMCC,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.6,2,0,2,
+2021-04-04,PA28,N76LA,KMCC,KSNA,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2021-04-09,PA28,N76LA,KMCC,KMCC,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,1,0,4,Pattern work with CFI Hank Castellano

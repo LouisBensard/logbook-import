@@ -1,150 +1,131 @@
 date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
-2012-01-24,C152,N511,KRAL,KRAL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,2,0,0,Discovery flight with Marcus Quintero
-2012-01-25,C152,N4818,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
-2012-01-28,C152,N4818,KAPC,KRAL,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,Night currency
-2012-01-30,C152,N511,KRAL,KCHD,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2012-02-03,C152,N4818,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
-2012-02-05,C152,N511,KRAL,KRAL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
-2012-02-05,C152,N4818,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,7,0,0,Stage check w/ Dana Mensah
-2012-02-08,C152,N511,KRAL,KCHD,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,Checkout with Amara Abernathy before rental
-2012-02-13,C152,N511,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
-2012-02-13,C152,N511,KRAL,KCHD,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.7,2,0,0,Short and soft field landings
-2012-02-18,C152,N4818,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Tomás Raman as safety pilot
-2012-02-20,C152,N511,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.3,4,0,0,ILS and RNAV approaches
-2012-02-22,C152,N511,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,
-2012-02-23,C152,N4818,KRAL,KSEA,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
-2012-03-02,C152,N4818,KRAL,KRAL,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.3,8,0,0,"Hood work, VOR tracking"
-2012-03-05,C152,N4818,KRAL,KSEA,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,
-2012-03-07,C152,N511,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.2,3,0,0,
-2012-03-11,C152,N511,KRAL,KRAL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.7,3,0,0,Gusty crosswind
-2012-03-13,C152,N511,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
-2012-03-13,C152,N4818,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Lucía Brennan
-2012-03-15,C152,N4818,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Zoë Abernathy as safety pilot
-2012-03-18,C152,N4818,KRAL,KRAL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
-2012-03-20,C152,N4818,KRAL,KRAL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
-2012-03-24,C152,N511,KRAL,KRAL,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
-2012-03-27,C152,N511,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2012-04-08,C152,N4818,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.1,7,0,0,"Practice area, smooth air"
-2012-04-12,C152,N511,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,
-2012-04-14,C152,N4818,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
-2012-04-21,C152,N511,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2012-04-23,C152,N511,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Tomás Quintero"
-2012-04-30,C152,N511,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,
-2012-04-30,C152,N511,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,6,0,0,"Ground reference maneuvers, Rafael Lindqvist"
-2012-05-01,C152,N4818,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,
-2012-05-02,C152,N511,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Mei Raman"
-2012-05-03,C152,N4818,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.7,2,0,0,
-2012-05-07,C152,N511,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.1,8,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Brennan"
-2012-05-07,C152,N511,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.4,8,0,0,Engine out practice
-2012-05-08,C152,N4818,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Engine out practice
-2012-05-08,C152,N4818,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2012-05-09,C152,N511,KRAL,KRAL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Hank Abernathy"
-2012-05-13,C152,N511,KABQ,KRAL,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.8,2,0,0,Night currency
-2012-05-14,C152,N511,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,7,0,0,
-2012-05-19,C152,N4818,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
-2012-05-21,C152,N4818,KCMA,KRAL,2.0,0.0,2.0,0.0,2.0,1.6,0.0,0.0,1,1,0,Engine out practice
-2012-05-22,C152,N511,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Raman"
-2012-05-23,C152,N511,KRAL,KRAL,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,"Steep turns, slow flight, stalls. Instructor: Mei Lindqvist"
-2012-05-23,C152,N511,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
-2012-06-01,C152,N511,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
-2012-06-09,C152,N511,KRAL,KRAL,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
-2012-06-14,C152,N4818,KRAL,KRAL,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
-2012-06-27,C152,N511,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,6,0,0,Night currency
-2012-06-28,C152,N4818,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,7,0,0,Flew with Ingrid Whitfield as safety pilot
-2012-07-03,C152,N511,KRAL,KSNS,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,2,0,0,Engine out practice
-2012-07-06,C152,N4818,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Tomás Nakashima as safety pilot
-2012-07-08,C152,N511,KRAL,KSNS,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,1,0,0,
-2012-07-09,C152,N4818,KRAL,KRAL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.3,3,0,0,Pattern work with CFI Bjorn Okafor
-2012-07-12,C152,N4818,KRAL,KSMO,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2012-07-22,C152,N511,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Olga Okafor
-2012-07-25,C152,N4818,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.4,1,0,0,
-2012-07-25,C152,N4818,KRAL,KSMO,2.2,2.2,0.0,2.2,2.2,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2012-07-29,C152,N4818,KRAL,KRAL,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
-2012-08-06,C152,N4818,KRAL,KCMA,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,1,0,0,Night currency
-2012-08-08,C152,N4818,KFFZ,KRAL,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,2,0,0,
-2012-08-10,C152,N4818,KRAL,KRAL,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
-2012-08-14,C152,N4818,KRAL,KRAL,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,3,0,0,ILS and RNAV approaches
-2012-08-15,C152,N4818,KCMA,KRAL,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
-2012-08-15,C152,N511,KRAL,KRAL,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,3,0,0,Checkout with Lucía Raman before rental
-2012-08-18,C152,N511,KRAL,KRAL,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
-2012-08-22,C152,N511,KRAL,KRAL,0.8,0.8,0.0,0.8,0.0,0.3,0.0,0.0,5,2,0,Engine out practice
-2012-09-05,C152,N4818,KAPC,KRAL,3.4,0.0,3.4,0.0,3.4,2.1,0.0,0.0,0,1,0,
-2012-09-07,C152,N511,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,1.1,0.0,0.0,2,2,0,"Hood work, VOR tracking"
-2012-09-09,C152,N511,KRAL,KRAL,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
-2012-09-09,C152,N511,KRAL,KFFZ,2.0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,1,0,0,
-2012-09-16,C152,N511,KAPC,KRAL,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,1,0,0,
-2012-09-22,C152,N511,KRAL,KRAL,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
-2012-09-23,C152,N511,KRAL,KRAL,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,2,0,0,
-2012-09-30,C152,N511,KSEA,KRAL,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,Engine out practice
-2012-10-04,C152,N4818,KFFZ,KRAL,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,2,0,0,Checkout with Kofi Nakashima before rental
-2012-10-10,C152,N4818,KRAL,KRAL,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,2,0,0,
-2012-10-11,C152,N4818,KRAL,KRAL,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,3,0,0,"Steep turns, slow flight, stalls. Instructor: Kofi Lindqvist"
-2012-10-12,C152,N4818,KRAL,KABQ,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,2,0,0,Flew with Zoë Halvorsen as safety pilot
-2012-10-29,C152,N4818,KRAL,KRAL,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
-2012-10-30,C152,N511,KRAL,KRAL,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
-2012-11-01,C152,N511,KAPC,KRAL,1.8,1.8,0.0,1.8,1.8,0.0,0.0,0.0,2,0,0,Solo pattern work
-2012-11-07,C152,N4818,KRAL,KFFZ,3.4,0.0,3.4,0.0,3.4,2.7,0.0,0.0,0,1,0,
-2012-11-09,C152,N4818,KRAL,KRAL,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
-2012-11-10,C152,N4818,KRAL,KABQ,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,2,0,0,
-2012-11-16,C152,N511,KRAL,KRAL,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,2,0,0,Solo pattern work
-2012-11-20,C152,N4818,KRAL,KRAL,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,3,0,0,
-2012-11-30,C152,N511,KRAL,KRAL,1.0,1.0,0.0,0.0,0.0,0.6,0.0,0.0,6,1,0,Checkout with Hank Mensah before rental
-2012-12-04,C152,N4818,KSNS,KRAL,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2012-12-04,C152,N4818,KRAL,KRAL,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2012-12-22,C152,N511,KRAL,KRAL,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Lucía Halvorsen
-2012-12-31,C152,N4818,KFFZ,KRAL,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,Checkout with Kofi Abernathy before rental
-2012-12-31,C152,N4818,KAPC,KRAL,3.4,0.0,3.4,0.0,3.4,0.0,0.0,0.0,1,0,0,Short and soft field landings
-2013-01-01,C152,N4818,KCMA,KRAL,3.2,3.2,0.0,0.0,3.2,0.0,0.0,0.0,2,0,0,
-2013-01-03,C152,N4818,KRAL,KCHD,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,
-2013-01-10,C152,N511,KRAL,KRAL,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
-2013-01-15,C152,N4818,KRAL,KRAL,0.9,0.9,0.0,0.0,0.0,0.7,0.0,0.0,5,2,0,"Practice area, smooth air"
-2013-01-18,C152,N4818,KSNS,KRAL,3.7,3.7,0.0,0.0,3.7,2.9,0.0,0.0,1,1,0,"Ground reference maneuvers, Rafael Mensah"
-2013-01-28,C152,N4818,KRAL,KSMO,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,Pattern work with CFI Jules Lindqvist
-2013-01-30,C152,N511,KSEA,KRAL,2.9,2.9,0.0,0.0,2.9,0.0,0.2,0.0,2,0,1,"Ground reference maneuvers, Bjorn Pruitt"
-2013-02-03,C152,N511,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.3,1,0,1,Gusty crosswind
-2013-02-17,C152,N511,KRAL,KABQ,3.2,3.2,0.0,0.0,3.2,0.5,0.0,0.0,0,1,0,Checkout with Marcus Pruitt before rental
-2013-02-18,C152,N511,KFFZ,KRAL,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,1,0,0,
-2013-02-21,C152,N511,KRAL,KRAL,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Checkout with Olga Quintero before rental
-2013-03-07,C152,N511,KRAL,KRAL,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,
-2013-03-10,C152,N511,KRAL,KRAL,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,1,0,4,Engine out practice
-2013-03-10,C152,N4818,KRAL,KSMO,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,Engine out practice
-2013-03-20,C152,N4818,KRAL,KCMA,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Pattern work with CFI Priya Raman
-2013-03-21,C152,N511,KRAL,KRAL,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
-2013-03-25,C152,N511,KRAL,KRAL,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
-2013-03-25,C152,N4818,KRAL,KRAL,1.8,0.0,1.8,0.0,0.0,1.2,0.0,0.0,7,1,0,Short and soft field landings
-2013-03-30,C152,N4818,KSEA,KRAL,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
-2013-04-01,C152,N4818,KRAL,KRAL,1.0,1.0,0.0,0.0,0.0,0.5,0.0,0.0,2,3,0,Short and soft field landings
-2013-04-04,C152,N4818,KRAL,KCMA,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,
-2013-04-13,C152,N4818,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.3,2,0,3,
-2013-04-19,C152,N511,KRAL,KSMO,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,Gusty crosswind
-2013-04-22,C152,N511,KRAL,KRAL,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.5,1,0,2,"Hood work, VOR tracking"
-2013-04-23,C152,N4818,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,6,0,0,
-2013-05-11,C152,N511,KRAL,KSEA,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
-2013-05-12,C152,N511,KRAL,KCHD,2.0,0.0,2.0,0.0,2.0,2.0,0.0,0.0,1,1,0,Stage check w/ Rafael Abernathy
-2013-05-12,C152,N511,KRAL,KRAL,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Zoë Halvorsen
-2013-05-14,C152,N4818,KABQ,KRAL,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,2,0,0,Gusty crosswind
-2013-05-14,C152,N511,KRAL,KRAL,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
-2013-05-16,C152,N511,KRAL,KRAL,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
-2013-05-17,C152,N511,KRAL,KRAL,0.8,0.8,0.0,0.0,0.0,0.5,0.0,0.0,0,1,0,
-2013-05-18,C152,N4818,KRAL,KRAL,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Pattern work with CFI Rafael Delacroix
-2013-05-21,C152,N4818,KAPC,KRAL,1.8,0.0,1.8,0.0,1.8,0.6,0.0,0.0,0,2,0,"Ground reference maneuvers, Dana Whitfield"
-2013-05-27,C152,N4818,KRAL,KRAL,1.4,0.0,1.4,0.0,0.0,1.4,0.0,0.4,0,1,1,Flew with Priya Nakashima as safety pilot
-2013-05-31,C152,N511,KRAL,KSNS,2.0,0.0,2.0,0.0,2.0,0.0,0.0,1.2,2,0,3,Checkout with Dana Quintero before rental
-2013-06-06,C152,N4818,KRAL,KRAL,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,3,0,0,Night currency
-2013-06-12,C152,N511,KRAL,KRAL,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.7,2,0,1,Stage check w/ Theo Abernathy
-2013-06-12,C152,N511,KRAL,KRAL,1.4,1.4,0.0,0.0,0.0,0.7,0.0,0.0,4,1,0,Stage check w/ Jules Halvorsen
-2013-06-16,C152,N511,KCHD,KRAL,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
-2013-06-16,C152,N511,KRAL,KABQ,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.0,1,0,0,Checkout with Olga Lindqvist before rental
-2013-06-18,C152,N511,KRAL,KRAL,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,Engine out practice
-2013-06-21,C152,N511,KRAL,KRAL,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
-2013-06-23,C152,N4818,KRAL,KRAL,1.5,1.5,0.0,0.0,0.0,0.8,0.0,0.0,1,2,0,Flew with Kofi Nakashima as safety pilot
-2013-06-28,C152,N4818,KRAL,KRAL,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
-2013-07-03,C152,N4818,KABQ,KRAL,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,1,0,0,
-2013-07-09,C152,N4818,KRAL,KRAL,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Hank Okafor before rental
-2013-07-10,C152,N511,KRAL,KRAL,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Mei Halvorsen as safety pilot
-2013-07-14,C152,N4818,KSNS,KRAL,1.7,1.7,0.0,0.0,1.7,1.1,0.0,0.0,0,2,0,Engine out practice
-2013-07-14,C152,N4818,KRAL,KRAL,1.2,1.2,0.0,0.0,0.0,0.7,0.0,0.0,3,2,0,
-2013-07-15,C152,N511,KSEA,KRAL,2.2,2.2,0.0,0.0,2.2,1.5,0.0,0.0,0,1,0,
-2013-07-16,C152,N4818,KRAL,KSNS,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
-2013-07-22,C152,N511,KRAL,KFFZ,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.0,2,0,0,Pattern work with CFI Zoë Castellano
-2013-07-23,C152,N4818,KCMA,KRAL,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2015-03-25,DA40,N2675,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.6,6,0,0,Discovery flight with Theo Okafor
+2015-04-07,DA40,N2675,KSMF,KSMF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2015-04-14,DA40,N2675,KSMF,KSMF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,3,0,0,Short and soft field landings
+2015-04-19,DA40,N2675,KSMF,KSMF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,"Hood work, VOR tracking"
+2015-04-20,DA40,N2675,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,5,0,0,
+2015-04-25,DA40,N2675,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.5,1,0,0,Engine out practice
+2015-04-26,DA40,N2675,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Olga Delacroix
+2015-04-28,DA40,N2675,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2015-04-29,DA40,N2675,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2015-04-29,DA40,N2675,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.6,7,0,0,ILS and RNAV approaches
+2015-05-01,DA40,N2675,KSMF,KSTS,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.3,2,0,0,"Hood work, VOR tracking"
+2015-05-05,DA40,N2675,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2015-05-06,DA40,N2675,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Engine out practice
+2015-05-07,DA40,N2675,KPDX,KSMF,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2015-05-13,DA40,N2675,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2015-05-17,DA40,N2675,KSTS,KSMF,3.4,0.0,3.4,0.0,3.4,0.0,0.0,1.0,1,0,0,ILS and RNAV approaches
+2015-05-23,DA40,N2675,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2015-05-26,DA40,N2675,KSMF,KSAC,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,2,0,0,Checkout with Rafael Quintero before rental
+2015-05-28,DA40,N2675,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.6,8,0,0,
+2015-06-03,DA40,N2675,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,Checkout with Amara Abernathy before rental
+2015-06-05,DA40,N2675,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,3,0,0,"Hood work, VOR tracking"
+2015-06-10,DA40,N2675,KSMF,KTRK,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.4,1,0,0,Checkout with Priya Whitfield before rental
+2015-06-19,DA40,N2675,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,5,0,0,
+2015-06-21,DA40,N2675,KSMF,KSMF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2015-06-25,DA40,N2675,KSMF,KSMF,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Hank Castellano"
+2015-07-09,DA40,N2675,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Dana Mensah"
+2015-07-17,DA40,N2675,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.6,2,0,0,Pattern work with CFI Olga Brennan
+2015-07-20,DA40,N2675,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,4,0,0,Pattern work with CFI Jules Halvorsen
+2015-07-21,DA40,N2675,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Lucía Castellano"
+2015-07-22,DA40,N2675,KSMF,KSMF,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,Night currency
+2015-08-06,DA40,N2675,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2015-08-07,DA40,N2675,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,Engine out practice
+2015-08-10,DA40,N2675,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,Pattern work with CFI Priya Delacroix
+2015-08-13,DA40,N2675,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.8,2,0,0,Night currency
+2015-08-15,DA40,N2675,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.9,0.0,0.0,0,1,0,
+2015-08-22,DA40,N2675,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,3,0,0,Pattern work with CFI Tomás Voss
+2015-08-23,DA40,N2675,KSMF,KSMF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,7,0,0,"Ground reference maneuvers, Lucía Halvorsen"
+2015-08-30,DA40,N2675,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Jules Brennan before rental
+2015-09-02,DA40,N2675,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,3,0,0,Gusty crosswind
+2015-09-02,DA40,N2675,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2015-09-09,DA40,N2675,KSMF,KSMF,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Hank Nakashima as safety pilot
+2015-09-12,DA40,N2675,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.8,0.0,0.3,0,1,0,"Practice area, smooth air"
+2015-09-15,DA40,N2675,KSMF,KSMF,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2015-09-17,DA40,N2675,KSMF,KSMF,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2015-10-10,DA40,N2675,KSMF,KSEA,1.5,0.0,1.5,0.0,1.5,0.0,0.0,0.7,2,0,0,"Hood work, VOR tracking"
+2015-10-16,DA40,N2675,KSMF,KSMF,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.5,1,0,0,Engine out practice
+2015-10-25,DA40,N2675,KPDX,KSMF,1.6,0.0,1.6,0.0,1.6,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2015-10-27,DA40,N2675,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,4,0,0,Pattern work with CFI Zoë Voss
+2015-10-31,DA40,N2675,KSMF,KSMF,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,4,0,0,
+2015-11-04,DA40,N2675,KOAK,KSMF,1.2,1.2,0.0,1.2,1.2,0.0,0.0,0.0,2,0,0,Solo pattern work
+2015-11-05,DA40,N2675,KSMF,KTRK,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2015-11-17,DA40,N2675,KSMF,KSAN,3.7,3.7,0.0,3.7,3.7,0.0,0.0,0.0,2,0,0,Solo pattern work
+2015-11-19,DA40,N2675,KSMF,KSMF,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,3,0,0,
+2015-11-19,DA40,N2675,KPDX,KSMF,1.8,1.8,0.0,1.8,1.8,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2015-11-24,DA40,N2675,KSMF,KSMF,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,7,0,0,ILS and RNAV approaches
+2015-11-28,DA40,N2675,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,8,0,0,Short and soft field landings
+2015-11-29,DA40,N2675,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.4,5,0,0,
+2015-11-30,DA40,N2675,KSMF,KSMF,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2015-12-04,DA40,N2675,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.7,2,0,0,Short and soft field landings
+2015-12-11,DA40,N2675,KPDX,KSMF,1.2,0.0,1.2,0.0,1.2,0.0,0.0,0.4,1,0,0,Stage check w/ Theo Delacroix
+2015-12-18,DA40,N2675,KSMF,KSMF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2015-12-22,DA40,N2675,KSMF,KSEA,1.6,1.6,0.0,1.6,1.6,0.0,0.0,0.0,1,0,0,Flew with Tomás Castellano as safety pilot
+2016-01-01,DA40,N2675,KSMF,KSFO,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-01-02,DA40,N2675,KSMF,KSAC,2.9,2.9,0.0,2.9,2.9,0.0,0.0,0.0,1,0,0,Checkout with Lucía Voss before rental
+2016-01-06,DA40,N2675,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,1.1,0.0,0.0,7,1,0,"Practice area, smooth air"
+2016-01-25,DA40,N2675,KSMF,KPDX,1.8,0.0,1.8,0.0,1.8,0.0,0.0,0.3,1,0,0,"Hood work, VOR tracking"
+2016-01-27,DA40,N2675,KSMF,KSMF,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,3,0,0,Stage check w/ Jules Quintero
+2016-01-31,DA40,N2675,KTRK,KSMF,1.7,0.0,1.7,0.0,1.7,0.0,0.0,0.3,2,0,0,
+2016-02-19,DA40,N2675,KSMF,KSMF,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Tomás Mensah"
+2016-02-23,DA40,N2675,KSAN,KSMF,1.4,0.0,1.4,0.0,1.4,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2016-02-26,DA40,N2675,KSMF,KSMF,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.6,7,0,0,"Practice area, smooth air"
+2016-02-27,DA40,N2675,KSMF,KSAC,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,Flew with Kofi Okafor as safety pilot
+2016-03-03,DA40,N2675,KSMF,KSMF,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,5,0,0,Gusty crosswind
+2016-03-11,DA40,N2675,KSMF,KSMF,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2016-03-22,DA40,N2675,KSAC,KSMF,3.2,3.2,0.0,3.2,3.2,0.0,0.0,0.0,1,0,0,Solo pattern work
+2016-03-25,DA40,N2675,KSMF,KSMF,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2016-04-06,DA40,N2675,KSMF,KSMF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Tomás Quintero as safety pilot
+2016-04-07,DA40,N2675,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Kofi Abernathy
+2016-04-15,DA40,N2675,KSMF,KTRK,3.4,3.4,0.0,0.0,3.4,0.6,0.0,0.0,1,1,0,"Practice area, smooth air"
+2016-05-05,DA40,N2675,KSMF,KSMF,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Lucía Pruitt"
+2016-05-05,DA40,N2675,KSMF,KTRK,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,2,0,0,Stage check w/ Olga Abernathy
+2016-05-07,DA40,N2675,KSMF,KSMF,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.3,1,0,4,"Ground reference maneuvers, Tomás Nakashima"
+2016-05-31,DA40,N2675,KSTS,KSMF,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,2,0,0,ILS and RNAV approaches
+2016-06-02,DA40,N2675,KSMF,KSMF,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Marcus Lindqvist"
+2016-06-13,DA40,N2675,KSMF,KSMF,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Theo Delacroix as safety pilot
+2016-06-16,DA40,N2675,KSMF,KOAK,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2016-06-16,DA40,N2675,KSMF,KSMF,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Jules Brennan
+2016-06-19,DA40,N2675,KSMF,KSMF,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2016-06-20,DA40,N2675,KSFO,KSMF,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2016-06-24,DA40,N2675,KSMF,KSMF,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2016-07-01,DA40,N2675,KSMF,KSEA,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Nakashima"
+2016-07-08,DA40,N2675,KSMF,KSMF,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2016-07-10,DA40,N2675,KPDX,KSMF,1.6,1.6,0.0,0.0,1.6,0.0,0.2,0.0,1,0,2,
+2016-07-17,DA40,N2675,KSMF,KSMF,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Zoë Whitfield as safety pilot
+2016-07-18,DA40,N2675,KSMF,KSMF,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Engine out practice
+2016-07-20,DA40,N2675,KSMF,KSMF,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Flew with Lucía Raman as safety pilot
+2016-07-28,DA40,N2675,KSMF,KSMF,1.8,1.8,0.0,0.0,0.0,1.8,0.0,0.0,1,1,0,"Practice area, smooth air"
+2016-08-07,DA40,N2675,KSMF,KSMF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2016-08-09,DA40,N2675,KSMF,KSMF,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2016-08-15,DA40,N2675,KSMF,KSMF,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Pattern work with CFI Kofi Halvorsen
+2016-09-02,DA40,N2675,KSMF,KSTS,3.7,0.0,3.7,0.0,3.7,0.0,0.0,1.0,1,0,2,"Steep turns, slow flight, stalls. Instructor: Jules Pruitt"
+2016-09-05,DA40,N2675,KSFO,KSMF,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Zoë Raman"
+2016-09-08,DA40,N2675,KSMF,KSMF,0.9,0.9,0.0,0.0,0.0,0.0,0.5,0.0,1,0,2,Short and soft field landings
+2016-09-12,DA40,N2675,KSAN,KSMF,1.6,0.0,1.6,0.0,1.6,0.0,0.0,1.1,1,0,4,Engine out practice
+2016-09-13,DA40,N2675,KSMF,KSMF,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,1,0,2,
+2016-09-18,DA40,N2675,KSMF,KTRK,1.5,1.5,0.0,0.0,1.5,0.0,0.1,0.0,2,0,2,Engine out practice
+2016-09-25,DA40,N2675,KSMF,KSMF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Short and soft field landings
+2016-09-28,DA40,N2675,KSMF,KSMF,1.3,1.3,0.0,0.0,0.0,0.6,0.0,0.0,5,1,0,"Steep turns, slow flight, stalls. Instructor: Tomás Pruitt"
+2016-10-16,DA40,N2675,KPDX,KSMF,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2016-10-24,DA40,N2675,KSMF,KTRK,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2016-10-24,DA40,N2675,KSAC,KSMF,3.5,3.5,0.0,0.0,3.5,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Theo Okafor"
+2016-10-27,DA40,N2675,KSMF,KSMF,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2016-11-10,DA40,N2675,KSMF,KSMF,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2016-11-11,DA40,N2675,KSMF,KSFO,1.6,1.6,0.0,0.0,1.6,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2016-11-13,DA40,N2675,KSMF,KSMF,1.1,0.0,1.1,0.0,0.0,0.8,0.0,0.0,4,2,0,"Ground reference maneuvers, Hank Raman"
+2016-11-22,DA40,N2675,KSMF,KSEA,3.1,0.0,3.1,0.0,3.1,3.0,0.0,1.1,1,1,3,Gusty crosswind
+2016-11-22,DA40,N2675,KSMF,KSMF,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Engine out practice
+2016-11-26,DA40,N2675,KSMF,KSMF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2016-12-05,DA40,N2675,KSMF,KSMF,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.7,1,0,1,
+2016-12-10,DA40,N2675,KSMF,KSMF,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Marcus Castellano"
+2016-12-12,DA40,N2675,KSMF,KSMF,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.5,2,0,2,"Practice area, smooth air"
+2016-12-12,DA40,N2675,KSMF,KSMF,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2016-12-19,DA40,N2675,KOAK,KSMF,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,Pattern work with CFI Jules Mensah
+2016-12-23,DA40,N2675,KSMF,KSMF,0.6,0.6,0.0,0.0,0.0,0.5,0.0,0.0,2,3,0,Gusty crosswind
+2016-12-25,DA40,N2675,KSMF,KSFO,1.5,1.5,0.0,0.0,1.5,1.3,0.8,0.0,1,1,1,Night currency
+2016-12-25,DA40,N2675,KSMF,KSMF,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Steep turns, slow flight, stalls. Instructor: Amara Whitfield"
+2017-01-13,DA40,N2675,KSMF,KSMF,1.7,1.7,0.0,0.0,0.0,1.5,0.0,0.0,5,2,0,"Practice area, smooth air"
+2017-01-14,DA40,N2675,KSMF,KSEA,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,1,0,0,Night currency
+2017-01-22,DA40,N2675,KSAC,KSMF,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2017-01-30,DA40,N2675,KSMF,KOAK,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"

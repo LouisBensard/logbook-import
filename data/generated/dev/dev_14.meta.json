@@ -10,8 +10,8 @@
   "trap_details": {
     "route_variant": "column"
   },
-  "n_flights": 218,
-  "rows_written": 220,
+  "n_flights": 213,
+  "rows_written": 215,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%-m/%-d/%Y",

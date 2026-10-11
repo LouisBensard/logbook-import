@@ -1,0 +1,8 @@
+{
+  "name": "baseline",
+  "mapper": "baseline",
+  "agent": false,
+  "batch": false,
+  "label": "baseline",
+  "model": null
+}

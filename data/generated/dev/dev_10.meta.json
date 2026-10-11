@@ -6,9 +6,11 @@
     "hhmm_hours",
     "totals_row"
   ],
-  "trap_details": {},
-  "n_flights": 100,
-  "rows_written": 102,
+  "trap_details": {
+    "hours_style": "hhmm"
+  },
+  "n_flights": 133,
+  "rows_written": 135,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%Y-%m-%d %H:%M",

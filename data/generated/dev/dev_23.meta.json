@@ -8,18 +8,17 @@
   ],
   "trap_details": {
     "extra_columns": [
-      "Tach",
       "Instructor",
       "Hobbs In",
-      "Fuel Added (gal)"
+      "Custom: Endorsement"
     ],
-    "appended_cut": 112,
+    "appended_cut": 103,
     "appended_overlap": 1,
     "second_date_format": "%m/%d/%Y",
     "repeated_header": false
   },
-  "n_flights": 255,
-  "rows_written": 266,
+  "n_flights": 214,
+  "rows_written": 225,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%Y-%m-%d",

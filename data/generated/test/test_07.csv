@@ -1,28 +1,97 @@
-Flight,,,Route of flight,,Instrument,Notes,Landings,,Time,,,,,,,
-DATE,AIRCRAFT MAKE & MODEL,AIRCRAFT IDENT,FROM,TO,NR INST APP,"REMARKS, PROCEDURES, MANEUVERS",NR DAY LDG,NR NIGHT LDG,CROSS COUNTRY,NIGHT,ACTUAL INSTRUMENT,SIMULATED INSTRUMENT,DUAL RECEIVED,SOLO,PILOT IN COMMAND,TOTAL DURATION OF FLIGHT
-4/27/16,PA-28,N5420J,SMO,SMO,,Discovery flight with Lucía Voss,4,,,,,,1:18,,,1:18
-5/4/16,PA-28,N5420J,SM0,SMO,,Flew with Tomás Voss as safety pilot,7,,,,,0.18,0.54,,,0:54
-5/4/16,PA28,N562,SMO,SMO,,Night currency,8,,,,,,1:12,,,1:12
-5/6/16,PA-28,N562,SMO,CRQ,,,2,,3:18,,,,3:18,,,3:18
-5/13/16,PA28,n357vr,SMO,SMO,,,6,,,,,0:36,1:12,,,1:12
-5/13/16,PA-28,N5420J,SMO,SMO,,ILS and RNAV approaches,1,,,,,0:18,1:30,,,1:30
-5/24/16,PA-28,N357VR,SMO,SMO,,"Steep turns, slow flight, stalls. Instructor: Ingrid Lindqvist",8,,,,,,0:48,,,0:48
-6/27/16,PA28,N357VR,SMO,SMO,,Gusty crosswind,3,,,,,,1:48,,,1:48
-6/27/16,PA-28,N562,SMO,SMO,,Short and soft field landings,3,,,,,0:30,1:48,,,1:48
-7/7/16,PA-28,N5420J,SMO,SMO,,Engine out practice,1,,,,,,,1:42,1:42,1:42
-7/10/16,PA-28,N5420J,SMO,STS,,Checkout with Mei Castellano before rental,2,,1:12,,,,,1:12,1.12,1:12
-7/14/16,PA28,N5420J,SMO,SMO,,,2,,,,,,1:30,,,1:30
-7/14/16,PA-28,N5420J,SMO,SMO,,Pattern work with CFI Mei Voss,3,,,,,,,0:54,0:54,0:54
-7/17/16,PA28,N357VR,RHV,SMO,,Short and soft field landings,1,,3.48,,,,,3.48,3:48,3:48
-7/17/16,PA-28,N357VR,SMO,SMO,,ILS and RNAV approaches,8,,,,,,,1:00,1:00,1.00
-7/22/16,PA-28,N357VR,SMO,SMO,,"Ground reference maneuvers, Hank Whitfield",5,,,,,,1.42,,,1:42
-7/29/16,PA28,N5420J,SMO,SCK,1,"Practice area, smooth air",1,,2:06,,,0:48,2:06,,,2.06
-7/30/16,PA28,n562,SMO,SMO,,Gusty crosswind,6,,,,,,,,1.42,1:42
-7/31/16,PA28,N5420J,SMO,SMO,,Night currency,2,,,,,,,,1:24,1:24
-7/31/16,PA28,N562,SMO,SMO,,,6,,,,,,,,0:48,0.48
-8/3/16,PA28,N562,SMO,SMO,,Flew with Hank Pruitt as safety pilot,5,,,,,,,,1:00,1:00
-8/6/16,PA-28,N5420J,SMO,SMO,,,6,,,,,,,,1:42,1:42
-8/10/16,PA28,N357VR,SMO,CRQ,2,Gusty crosswind,2,,1:36,,0:30,,,,1:36,1:36
-8/11/16,PA28,N562,LGB,SMO,,,,1,2:00,1:12,,,,,2:00,2:00
-8/11/16,PA-28,N5420J,SMO,LVK,1,,2,,3:36,,0:36,,,,3.36,3.36
-8/16/16,PA-28,N562,SMO,SMO,,"Practice area, smooth air",8,,,,,,,,1:24,1:24
+Flight,,,Custom,,Route of flight,,Instrument,Notes,Landings,,Time,,,Custom,Time,,,,,Custom
+DATE,AIRCRAFT MAKE & MODEL,AIRCRAFT IDENT,Custom: Endorsement,Hobbs Out,FROM,TO,NR INST APP,"REMARKS, PROCEDURES, MANEUVERS",NR DAY LDG,NR NIGHT LDG,CROSS COUNTRY,NIGHT,ACTUAL INSTRUMENT,Flight Review,SIMULATED INSTRUMENT,DUAL RECEIVED,SOLO,PILOT IN COMMAND,TOTAL DURATION OF FLIGHT,Instructor
+4/7/18,BE-36,N1610M,BFR,2862.8,CMA,KCMA,,Discovery flight with Tomás Abernathy,4,,,,,yes,,1.36,,,1.36,Mei Brennan
+4/7/18,BE36,N1610M,BFR,2862.8,KCMA,CMA,,Stage check w/ Theo Castellano,8,,,,,,,1.00,,,1.00,Mei Brennan
+4/13/18,BE-36,N40,,2862.8,KCMA,KMCC,,,1,,1.30,,,,1.06,1.30,,,1.30,Lucía Pruitt
+4/16/18,BE-36,n40,BFR,2862.8,KCMA,CMA,,Short and soft field landings,5,,,,,yes,,0.42,,,0.42,Mei Brennan
+4/20/18,BE-36,N349,BFR,2862.8,KCMA,KCMA,,"Hood work, VOR tracking",1,,,,,,0.48,1.06,,,1.06,Mei Brennan
+4/22/18,BE-36,N349,61.93,2862.8,KCMA,KCMA,,,4,,,,,yes,0.54,1.36,,,1.36,Lucía Pruitt
+4/26/18,BE-36,n1610m,61.93,2862.8,KCMA,KCMA,,Gusty crosswind,6,,,,,yes,,0.48,,,0.48,Mei Brennan
+4/28/18,BE36,N1610M,61.87(n),2862.8,KCMA,CMA,,Stage check w/ Ingrid Pruitt,8,,,,,,1.00,1.24,,,1.24,Mei Brennan
+4/28/18,BE36,N1610M,61.93,2862.8,KCMA,CMA,,,6,,,,,,0.24,1.00,,,1.00,Mei Brennan
+4/30/18,BE36,N40,BFR,2862.8,CMA,CMA,,"Steep turns, slow flight, stalls. Instructor: Lucía Brennan",8,,,,,,0.48,1.36,,,1.36,Mei Brennan
+4/30/18,BE-36,N40,,2862.8,KCMA,KSJC,,Engine out practice,1,,3.42,,,,,3.42,,,3.42,Mei Brennan
+5/2/18,BE36,N1610M,,2862.8,KCMA,KCMA,,Checkout with Marcus Lindqvist before rental,6,,,,,,,0.48,,,0.48,Mei Brennan
+5/2/18,BE36,n40,61.87(n),2862.8,PDX,KCMA,,Flew with Marcus Okafor as safety pilot,2,,3.24,,,,,3.24,,,3.24,Mei Brennan
+5/4/18,BE-36,N349,BFR,2862.8,KCMA,KCMA,,"Ground reference maneuvers, Dana Castellano",5,,,,,,0.30,1.36,,,1.36,Lucía Pruitt
+5/5/18,BE36,N40,,2862.8,KCMA,CMA,,,3,,,,,,,1.42,,,1.42,Mei Brennan
+5/7/18,BE36,N349,BFR,2862.8,KCMA,CMA,,,5,,,,,,,1.00,,,1.00,Mei Brennan
+5/7/18,BE36,N349,,2862.8,CMA,KPDX,,"Practice area, smooth air",1,,2.42,,,,1.00,2.42,,,2.42,Mei Brennan
+5/8/18,BE36,N40,,2862.8,CMA,CMA,,,7,,,,,,0.48,1.42,,,1.42,Mei Brennan
+5/8/18,BE-36,N40,61.93,2862.8,KAPA,KCMA,,ILS and RNAV approaches,1,,2.30,,,,,2.30,,,2.30,Lucía Pruitt
+5/9/18,BE-36,N349,,2862.8,KCMA,KCMA,,ILS and RNAV approaches,6,,,,,,0.30,0.36,,,0.36,Lucía Pruitt
+5/11/18,BE-36,N1610M,,2862.8,CMA,CMA,,"Practice area, smooth air",8,,,,,,,1.06,,,1.06,Lucía Pruitt
+5/11/18,BE36,N1610M,61.87(n),2862.8,KCMA,CMA,,Short and soft field landings,5,,,,,yes,1.06,1.48,,,1.48,Mei Brennan
+5/12/18,BE36,N349,61.87(n),2862.8,KCMA,KCMA,,Engine out practice,2,,,,,,,1.06,,,1.06,Mei Brennan
+5/13/18,BE36,N40,,2862.8,KCMA,KCMA,,Checkout with Mei Raman before rental,5,,,,,yes,,1.48,,,1.48,Lucía Pruitt
+5/17/18,BE36,N40,61.87(n),2862.8,KCMA,KCMA,,Checkout with Ingrid Pruitt before rental,8,,,,,,,0.54,,,0.54,Mei Brennan
+5/19/18,BE36,N1610M,,2862.8,KCMA,KCMA,,Flew with Dana Nakashima as safety pilot,6,,,,,,,1.06,,,1.06,Lucía Pruitt
+5/20/18,BE36,N349,61.93,2862.8,KCMA,CMA,,,2,,,,,,,1.18,,,1.18,Mei Brennan
+5/21/18,BE-36,N1610M,61.93,2862.8,KCMA,CMA,,Engine out practice,6,,,,,,0.54,1.18,,,1.18,Lucía Pruitt
+5/22/18,BE-36,N40,,2862.8,KVNY,CMA,,ILS and RNAV approaches,2,,2.12,,,,0.18,2.12,,,2.12,Mei Brennan
+5/22/18,BE-36,N40,,2862.8,KCMA,KCMA,,"Hood work, VOR tracking",4,,,,,,0.54,1.12,,,1.12,Lucía Pruitt
+5/23/18,BE36,N40,61.93,2862.8,CMA,KVNY,,Gusty crosswind,2,,1.12,,,,,1.12,,,1.12,Mei Brennan
+5/24/18,BE36,N40,61.93,2862.8,KCMA,KCMA,,Flew with Ingrid Abernathy as safety pilot,4,,,,,,,1.06,,,1.06,Lucía Pruitt
+5/25/18,BE-36,N1610M,,2862.8,CMA,KCMA,,,6,,,,,,,1.30,,,1.30,Lucía Pruitt
+5/26/18,BE-36,N1610M,61.93,2862.8,CMA,KCMA,,,6,,,,,,,0.48,,,0.48,Mei Brennan
+6/1/18,BE36,n349,,2862.8,CMA,KCMA,,ILS and RNAV approaches,7,,,,,,,,0.36,0.36,0.36,
+6/3/18,BE-36,n349,,2862.8,KCMA,KPDX,,"Practice area, smooth air",1,,2.24,,,,1.06,2.24,,,2.24,Mei Brennan
+6/3/18,BE-36,N40,,2862.8,CMA,FUL,,,2,,2.30,,,,,,2.30,2.30,2.30,
+6/5/18,BE36,N349,,2862.8,KCMA,CMA,,,2,,,,,yes,,,1.12,1.12,1.12,
+6/8/18,BE36,N349,,2862.8,CMA,KCMA,,,7,,,,,,,,0.48,0.48,0.48,
+6/11/18,BE36,N349,,2862.8,APA,CMA,,,1,,1.42,,,,,1.42,,,1.42,Lucía Pruitt
+6/14/18,BE36,N1610M,,2862.8,CMA,CMA,,"Ground reference maneuvers, Rafael Castellano",7,,,,,,,,1.24,1.24,1.24,
+6/16/18,BE36,N349,61.87(n),2862.8,CMA,KSCK,,,2,,3.24,,,,,,3.24,3.24,3.24,
+6/18/18,BE-36,N40,BFR,2862.8,KCMA,PDX,,Short and soft field landings,1,,2.18,,,,,,2.18,2.18,2.18,
+6/19/18,BE36,N349,61.93,2862.8,KCMA,KCMA,,"Steep turns, slow flight, stalls. Instructor: Amara Brennan",4,,,,,,,,1.54,1.54,1.54,
+6/22/18,BE-36,n40,61.87(n),2862.8,CMA,KCMA,,"Hood work, VOR tracking",3,,,,,yes,,,1.12,1.12,1.12,
+6/26/18,BE36,N349,,2862.8,KCMA,KCMA,,"Ground reference maneuvers, Bjorn Lindqvist",8,,,,,,,1.12,,,1.12,Lucía Pruitt
+6/27/18,BE-36,N40,61.93,2862.8,CMA,FUL,,Flew with Lucía Raman as safety pilot,2,,3.18,,,,,3.18,,,3.18,Lucía Pruitt
+6/30/18,BE36,n349,,2862.8,KSJC,CMA,,,1,,2.18,,,,,,2.18,2.18,2.18,
+7/2/18,BE-36,N1610M,,2862.8,KCMA,SCK,,"Hood work, VOR tracking",1,,3.36,,,yes,,3.36,,,3.36,Mei Brennan
+7/11/18,BE36,n40,,2862.8,KCMA,CMA,,Pattern work with CFI Olga Delacroix,8,,,,,yes,,1.36,,,1.36,Mei Brennan
+7/11/18,BE-36,n40,BFR,2862.8,CMA,CMA,,Stage check w/ Zoë Halvorsen,6,,,,,yes,,,1.30,1.30,1.30,
+7/13/18,BE-36,N40,61.87(n),2862.8,KCMA,KCMA,,Solo pattern work,6,,,,,,,,1.30,1.30,1.30,
+7/16/18,BE36,n40,,2862.8,KCMA,CMA,,"Hood work, VOR tracking",7,,,,,,,1.42,,,1.42,Lucía Pruitt
+7/20/18,BE-36,N40,,2862.8,CMA,CMA,,Gusty crosswind,7,,,,,,,,0.42,0.42,0.42,
+8/7/18,BE36,N349,BFR,2862.8,KCMA,SLC,,Checkout with Dana Halvorsen before rental,1,,2.42,,,,,2.42,,,2.42,Mei Brennan
+8/11/18,BE-36,N1610M,61.87(n),2862.8,KVNY,CMA,,ILS and RNAV approaches,2,,3.48,,,,,3.48,,,3.48,Lucía Pruitt
+8/13/18,BE36,N1610M,,2862.8,SLC,KCMA,,Night currency,,1,2.30,0.48,,,,2.30,,,2.30,Lucía Pruitt
+8/14/18,BE36,N349,,2862.8,CMA,CMA,,Flew with Lucía Quintero as safety pilot,1,,,,,,,,,1.00,1.00,
+8/15/18,BE36,N40,61.93,2862.8,CMA,KCMA,,"Practice area, smooth air",2,,,,,,,,,1.24,1.24,
+8/23/18,BE-36,N1610M,,2862.8,KCMA,KCMA,,,7,,,,,,,0.48,,,0.48,Lucía Pruitt
+8/30/18,BE-36,N40,,2862.8,CMA,MCC,,Night currency,2,,2.18,,,,,,,2.18,2.18,
+9/1/18,BE-36,N40,61.87(n),2862.8,KCMA,CMA,,Night currency,7,,,,,,,,,0.54,0.54,
+9/1/18,BE36,N1610M,,2862.8,CMA,CMA,1,"Practice area, smooth air",1,,,,0.12,,,,,1.36,1.36,
+9/2/18,BE36,N349,61.93,2862.8,KCMA,CMA,,"Practice area, smooth air",4,,,,,,,,,0.54,0.54,
+9/2/18,BE-36,N349,61.87(n),2862.8,KAPA,KCMA,1,,1,,3.30,,,,0.18,3.30,,,3.30,Mei Brennan
+9/7/18,BE36,N1610M,,2862.8,KCMA,CMA,,"Steep turns, slow flight, stalls. Instructor: Ingrid Lindqvist",8,,,,,,,,,1.12,1.12,
+9/10/18,BE36,N349,,2862.8,SLC,CMA,1,Pattern work with CFI Dana Quintero,2,,3.30,,,,0.36,3.30,,,3.30,Lucía Pruitt
+9/12/18,BE36,N1610M,,2862.8,CMA,SJC,,"Practice area, smooth air",1,,2.00,,,,,2.00,,,2.00,Mei Brennan
+9/17/18,BE-36,n349,61.93,2862.8,KCMA,CMA,,"Hood work, VOR tracking",7,,,,,,,,,1.30,1.30,
+9/18/18,BE36,n40,61.87(n),2862.8,KCMA,CMA,,Engine out practice,4,,,,,yes,,0.42,,,0.42,Lucía Pruitt
+9/23/18,BE-36,N40,BFR,2862.8,SJC,KCMA,,Stage check w/ Bjorn Nakashima,1,,1.36,,,,,,,1.36,1.36,
+9/25/18,BE-36,N40,,2862.8,KCMA,KVNY,,"Practice area, smooth air",1,1,3.42,0.48,,,,,,3.42,3.42,
+9/28/18,BE-36,N1610M,BFR,2862.8,KCMA,KCMA,,Engine out practice,4,,,,,yes,,,,1.48,1.48,
+9/28/18,BE36,N40,61.87(n),2862.8,KCMA,CMA,,Night currency,8,,,,,,,,,1.24,1.24,
+9/30/18,BE-36,n1610m,61.93,2862.8,KSJC,KCMA,,"Steep turns, slow flight, stalls. Instructor: Dana Abernathy",1,,2.18,,,,,,,2.18,2.18,
+10/6/18,BE36,N349,BFR,2862.8,KCMA,CMA,,Checkout with Bjorn Voss before rental,8,,,,,,,,,0.54,0.54,
+10/6/18,BE-36,n349,BFR,2862.8,KCMA,KCMA,,,6,,,,,,,,,1.00,1.00,
+10/7/18,BE36,N349,,2862.8,KCMA,CMA,,"Practice area, smooth air",8,,,,,,,,,0.54,0.54,
+10/8/18,BE36,N40,61.87(n),2862.8,KCMA,SCK,,Night currency,2,,3.12,,,,,,,3.12,3.12,
+10/11/18,BE36,N1610M,BFR,2862.8,KCMA,KCMA,,Night currency,1,3,,1.24,,,,1.48,,,1.48,Mei Brennan
+10/13/18,BE36,N349,61.87(n),2862.8,CMA,CMA,,Engine out practice,5,,,,,,,1.48,,,1.48,Lucía Pruitt
+10/14/18,BE-36,N1610M,61.93,2862.8,CMA,KCMA,,"Hood work, VOR tracking",5,,,,,yes,,,,1.06,1.06,
+10/16/18,BE36,N1610M,BFR,2862.8,KCMA,CMA,,,5,,,,,yes,,,,1.06,1.06,
+10/16/18,BE36,N349,,2862.8,KCMA,CMA,,"Steep turns, slow flight, stalls. Instructor: Jules Brennan",8,,,,,yes,,0.54,,,0.54,Mei Brennan
+10/18/18,BE-36,N1610M,61.93,2862.8,KFUL,KCMA,,Checkout with Dana Halvorsen before rental,1,,2.12,,,yes,,,,2.12,2.12,
+10/24/18,BE-36,n349,,2862.8,KCMA,SLC,,Gusty crosswind,2,,1.30,,,,,,,1.30,1.30,
+10/26/18,BE-36,N1610M,,2862.8,KCMA,CMA,,Flew with Theo Okafor as safety pilot,7,,,,,,,,,0.42,0.42,
+10/30/18,BE36,N349,,2862.8,CMA,KCMA,,Pattern work with CFI Olga Castellano,2,,,,,,,,,1.48,1.48,
+10/31/18,BE-36,N349,,2862.8,CMA,CMA,,"Steep turns, slow flight, stalls. Instructor: Kofi Quintero",4,,,,,,,,,1.06,1.06,
+10/31/18,BE-36,N349,61.87(n),2862.8,CMA,CMA,4,,2,,,,,,0.48,1.12,,,1.12,Mei Brennan
+11/3/18,BE36,N40,,2862.8,KCMA,CMA,,,3,3,,1.12,,yes,,,,1.42,1.42,
+11/7/18,BE36,N349,61.93,2862.8,KCMA,KCMA,1,Stage check w/ Bjorn Halvorsen,2,,,,,,0.30,1.48,,,1.48,Mei Brennan
+11/8/18,BE-36,n40,BFR,2862.8,CMA,KCMA,,Short and soft field landings,1,,,,,,,,,1.06,1.06,
+11/9/18,BE-36,n40,,2862.8,CMA,FUL,,,2,,1.42,,,,,,,1.42,1.42,
+11/10/18,BE-36,N349,,2862.8,KCMA,KSJC,,"Ground reference maneuvers, Bjorn Raman",1,,3.36,,,,,,,3.36,3.36,

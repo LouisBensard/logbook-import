@@ -1,5 +1,5 @@
 {
-  "file": "dev_07.xlsx",
+  "file": "dev_07.csv",
   "split": "dev",
   "source": "handtyped",
   "traps": [
@@ -7,12 +7,12 @@
     "units_in_header"
   ],
   "trap_details": {
-    "unit_suffix": " (hrs)"
+    "unit_suffix": " [hours]"
   },
-  "n_flights": 213,
-  "rows_written": 214,
-  "encoding": "xlsx",
-  "delimiter": null,
+  "n_flights": 92,
+  "rows_written": 93,
+  "encoding": "cp1252",
+  "delimiter": ",",
   "date_format": "%-m/%-d/%y",
-  "airport_style": "icao"
+  "airport_style": "mixed"
 }

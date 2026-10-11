@@ -3,14 +3,14 @@
   "split": "test",
   "source": "garmin",
   "traps": [
-    "day_first_dates",
-    "totals_row"
+    "no_header",
+    "blank_rows"
   ],
   "trap_details": {
-    "day_first_format": "%d/%m/%Y"
+    "blank_rows_added": 4
   },
-  "n_flights": 350,
-  "rows_written": 352,
+  "n_flights": 307,
+  "rows_written": 311,
   "encoding": "utf-8",
   "delimiter": ",",
   "date_format": "%Y-%m-%d %H:%M",

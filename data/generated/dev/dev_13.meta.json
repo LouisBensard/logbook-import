@@ -8,12 +8,12 @@
   ],
   "trap_details": {
     "extra_columns": [
-      "Hobbs In",
-      "Flight Review"
+      "Flight Review",
+      "Tach"
     ]
   },
-  "n_flights": 286,
-  "rows_written": 286,
+  "n_flights": 394,
+  "rows_written": 394,
   "encoding": "utf-16",
   "delimiter": "\t",
   "date_format": "%m/%d/%Y",

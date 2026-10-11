@@ -1,27 +1,21 @@
 {
-  "file": "test_08.csv",
+  "file": "test_08.txt",
   "split": "test",
-  "source": "foreflight",
+  "source": "logten",
   "traps": [
     "appended_exports",
-    "airport_typos",
-    "extra_columns"
+    "two_header_rows"
   ],
   "trap_details": {
-    "extra_columns": [
-      "Hobbs Out",
-      "Flight Review"
-    ],
-    "typo_rows": 6,
-    "appended_cut": 15,
+    "appended_cut": 154,
     "appended_overlap": 1,
-    "second_date_format": "%m/%d/%Y",
+    "second_date_format": "%Y-%m-%d",
     "repeated_header": true
   },
-  "n_flights": 27,
-  "rows_written": 38,
-  "encoding": "utf-8",
-  "delimiter": ",",
-  "date_format": "%Y-%m-%d",
+  "n_flights": 321,
+  "rows_written": 325,
+  "encoding": "utf-16",
+  "delimiter": "\t",
+  "date_format": "%m/%d/%Y",
   "airport_style": "icao"
 }

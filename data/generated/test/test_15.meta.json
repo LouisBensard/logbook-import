@@ -1,18 +1,24 @@
 {
   "file": "test_15.csv",
   "split": "test",
-  "source": "foreflight",
+  "source": "handtyped",
   "traps": [
-    "landings_slash",
-    "blank_rows"
+    "appended_exports",
+    "blank_rows",
+    "units_in_header"
   ],
   "trap_details": {
-    "blank_rows_added": 6
+    "unit_suffix": " [hours]",
+    "appended_cut": 101,
+    "appended_overlap": 2,
+    "second_date_format": "%Y-%m-%d",
+    "repeated_header": true,
+    "blank_rows_added": 3
   },
-  "n_flights": 365,
-  "rows_written": 381,
-  "encoding": "utf-8",
+  "n_flights": 171,
+  "rows_written": 178,
+  "encoding": "cp1252",
   "delimiter": ",",
-  "date_format": "%Y-%m-%d",
+  "date_format": "%-m/%-d/%y",
   "airport_style": "icao"
 }

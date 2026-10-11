@@ -7,10 +7,10 @@
     "airport_typos"
   ],
   "trap_details": {
-    "typo_rows": 4
+    "typo_rows": 3
   },
-  "n_flights": 49,
-  "rows_written": 49,
+  "n_flights": 201,
+  "rows_written": 201,
   "encoding": "utf-16",
   "delimiter": "\t",
   "date_format": "%m/%d/%Y",

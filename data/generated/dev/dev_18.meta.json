@@ -1,5 +1,5 @@
 {
-  "file": "dev_18.xlsx",
+  "file": "dev_18.csv",
   "split": "dev",
   "source": "handtyped",
   "traps": [
@@ -8,14 +8,14 @@
   ],
   "trap_details": {
     "extra_columns": [
-      "Instructor",
-      "Hobbs In"
+      "Custom: Endorsement",
+      "Fuel Added (gal)"
     ]
   },
-  "n_flights": 252,
-  "rows_written": 253,
-  "encoding": "xlsx",
-  "delimiter": null,
+  "n_flights": 234,
+  "rows_written": 235,
+  "encoding": "cp1252",
+  "delimiter": ",",
   "date_format": "%-m/%-d/%y",
-  "airport_style": "faa3"
+  "airport_style": "icao"
 }

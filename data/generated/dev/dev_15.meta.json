@@ -8,10 +8,10 @@
   ],
   "trap_details": {
     "day_first_format": "%d.%m.%Y",
-    "blank_rows_added": 6
+    "blank_rows_added": 4
   },
-  "n_flights": 211,
-  "rows_written": 218,
+  "n_flights": 81,
+  "rows_written": 86,
   "encoding": "utf-8",
   "delimiter": ";",
   "date_format": "%m/%d/%Y",

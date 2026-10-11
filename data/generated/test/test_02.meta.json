@@ -1,23 +1,27 @@
 {
   "file": "test_02.csv",
   "split": "test",
-  "source": "foreflight",
+  "source": "myflightbook",
   "traps": [
-    "appended_exports",
+    "day_first_dates",
+    "route_combined",
     "totals_row",
-    "airport_typos"
+    "extra_columns"
   ],
   "trap_details": {
-    "typo_rows": 21,
-    "appended_cut": 134,
-    "appended_overlap": 4,
-    "second_date_format": "%m/%d/%Y",
-    "repeated_header": true
+    "day_first_format": "%d/%m/%Y",
+    "extra_columns": [
+      "Flight Review",
+      "Hobbs In",
+      "Tach",
+      "Hobbs Out"
+    ],
+    "route_variant": "column"
   },
-  "n_flights": 374,
-  "rows_written": 389,
+  "n_flights": 323,
+  "rows_written": 325,
   "encoding": "utf-8",
   "delimiter": ",",
-  "date_format": "%Y-%m-%d",
+  "date_format": "%-m/%-d/%Y",
   "airport_style": "icao"
 }

@@ -1,175 +1,214 @@
 date,aircraft_type,tail_number,from_airport,to_airport,total_time,pic,dual_received,solo,cross_country,night,actual_instrument,simulated_instrument,day_landings,night_landings,approaches,remarks
-2020-10-31,PA28,N21U,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Route KTRM-KTRM. Discovery flight with Marcus Lindqvist
-2020-11-04,PA28,N21U,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,7,0,0,KTRM-KTRM Flew with Amara Raman as safety pilot
-2020-11-08,DA40,N113S,KTRM,KCHD,2.3,0.0,2.3,0.0,2.3,0.0,0.0,1.1,1,0,0,KTRM-KCHD
-2020-11-09,DA40,N113S,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,1,0,0,Route KTRM-KTRM. ILS and RNAV approaches
-2020-11-15,PA28,N21U,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,KTRM-KTRM Checkout with Theo Castellano before rental
-2020-11-19,DA40,N113S,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.7,8,0,0,Route KTRM-KTRM. Engine out practice
-2020-11-19,PA28,N49XL,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,5,0,0,Route KTRM-KTRM. Stage check w/ Kofi Voss
-2020-11-26,PA28,N49XL,KTRM,KTRM,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Route KTRM-KTRM. Short and soft field landings
-2020-11-28,PA28,N21U,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,8,0,0,Route KTRM-KTRM.
-2020-12-02,PA28,N49XL,KTRM,KTRK,2.3,0.0,2.3,0.0,2.3,0.0,0.0,0.0,1,0,0,KTRM-KTRK
-2020-12-03,PA28,N21U,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.6,4,0,0,KTRM-KTRM Short and soft field landings
-2020-12-04,PA28,N49XL,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.3,7,0,0,KTRM-KTRM Engine out practice
-2020-12-09,PA28,N21U,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,4,0,0,Route KTRM-KTRM.
-2020-12-17,PA28,N21U,KTRM,KSMO,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,Route KTRM-KSMO.
-2020-12-27,DA40,N113S,KTRM,KSFO,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,1,0,0,KTRM-KSFO Night currency
-2020-12-27,PA28,N21U,KTRM,KTRM,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,4,0,0,KTRM-KTRM Stage check w/ Zoë Quintero
-2021-01-06,DA40,N113S,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"KTRM-KTRM Hood work, VOR tracking"
-2021-01-09,PA28,N21U,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,1.2,5,0,0,KTRM-KTRM ILS and RNAV approaches
-2021-01-10,PA28,N49XL,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,3,0,0,KTRM-KTRM Checkout with Marcus Mensah before rental
-2021-01-11,PA28,N21U,KMOD,KTRM,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,2,0,0,Route KMOD-KTRM. Gusty crosswind
-2021-01-15,DA40,N113S,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.4,5,0,0,"Route KTRM-KTRM. Hood work, VOR tracking"
-2021-01-22,PA28,N49XL,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,8,0,0,"KTRM-KTRM Steep turns, slow flight, stalls. Instructor: Kofi Okafor"
-2021-01-23,PA28,N21U,KTRM,KTRM,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,1,0,0,KTRM-KTRM Engine out practice
-2021-01-24,PA28,N21U,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,Route KTRM-KTRM.
-2021-01-25,PA28,N49XL,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,"Route KTRM-KTRM. Practice area, smooth air"
-2021-01-26,PA28,N21U,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.4,7,0,0,KTRM-KTRM Gusty crosswind
-2021-01-29,PA28,N49XL,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.3,5,0,0,KTRM-KTRM Short and soft field landings
-2021-02-03,PA28,N49XL,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,2,0,0,"KTRM-KTRM Ground reference maneuvers, Olga Mensah"
-2021-02-04,DA40,N113S,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,KTRM-KTRM Gusty crosswind
-2021-02-12,PA28,N21U,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Route KTRM-KTRM. Pattern work with CFI Priya Pruitt
-2021-02-22,PA28,N49XL,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,Route KTRM-KTRM. Checkout with Theo Delacroix before rental
-2021-03-11,PA28,N21U,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,KTRM-KTRM
-2021-03-20,PA28,N49XL,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Route KTRM-KTRM. Pattern work with CFI Tomás Voss
-2021-03-23,PA28,N49XL,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,KTRM-KTRM Gusty crosswind
-2021-03-31,PA28,N21U,KTRM,KSMO,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.8,2,0,0,"Route KTRM-KSMO. Hood work, VOR tracking"
-2021-04-01,DA40,N113S,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Route KTRM-KTRM. Gusty crosswind
-2021-04-02,DA40,N113S,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,6,0,0,KTRM-KTRM
-2021-04-07,PA28,N21U,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,Route KTRM-KTRM. Short and soft field landings
-2021-04-08,DA40,N113S,KLAS,KTRM,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,1,0,0,Route KLAS-KTRM.
-2021-04-08,PA28,N49XL,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,5,0,0,KTRM-KTRM
-2021-04-09,PA28,N49XL,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Route KTRM-KTRM. ILS and RNAV approaches
-2021-04-10,DA40,N113S,KMOD,KTRM,3.0,0.0,3.0,0.0,3.0,0.0,0.0,0.0,1,0,0,"Route KMOD-KTRM. Practice area, smooth air"
-2021-04-11,DA40,N113S,KMRY,KTRM,3.2,0.0,3.2,0.0,3.2,0.0,0.0,0.0,1,0,0,Route KMRY-KTRM. Stage check w/ Theo Mensah
-2021-04-15,DA40,N113S,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.5,7,0,0,"KTRM-KTRM Steep turns, slow flight, stalls. Instructor: Ingrid Okafor"
-2021-04-16,PA28,N21U,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Route KTRM-KTRM.
-2021-04-17,PA28,N21U,KTRM,KTRM,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,"Route KTRM-KTRM. Hood work, VOR tracking"
-2021-04-19,PA28,N21U,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.6,3,0,0,KTRM-KTRM Checkout with Zoë Castellano before rental
-2021-04-21,PA28,N49XL,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.6,8,0,0,Route KTRM-KTRM. Engine out practice
-2021-04-24,PA28,N21U,KTRM,KTRM,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,8,0,0,Route KTRM-KTRM. Pattern work with CFI Priya Raman
-2021-04-27,PA28,N49XL,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,KTRM-KTRM ILS and RNAV approaches
-2021-04-30,DA40,N113S,KTRM,KTRM,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,1,0,0,Route KTRM-KTRM.
-2021-05-07,PA28,N21U,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.7,0.0,0.0,4,3,0,Route KTRM-KTRM. Flew with Kofi Raman as safety pilot
-2021-05-12,PA28,N21U,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.6,6,0,0,KTRM-KTRM
-2021-05-13,PA28,N49XL,KTRM,KTRK,1.4,0.0,1.4,0.0,1.4,0.0,0.0,1.1,1,0,0,Route KTRM-KTRK. Pattern work with CFI Amara Abernathy
-2021-05-21,PA28,N49XL,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,1.0,0.0,0.9,4,3,0,KTRM-KTRM
-2021-05-22,PA28,N49XL,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,3,0,0,"KTRM-KTRM Ground reference maneuvers, Priya Castellano"
-2021-05-22,DA40,N113S,KTRM,KCHD,2.2,0.0,2.2,0.0,2.2,0.0,0.0,1.1,2,0,0,Route KTRM-KCHD. Pattern work with CFI Tomás Castellano
-2021-05-24,PA28,N49XL,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Route KTRM-KTRM.
-2021-05-28,PA28,N21U,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.8,0.0,0.2,1,1,0,KTRM-KTRM Pattern work with CFI Jules Whitfield
-2021-05-29,PA28,N49XL,KTRM,KTRM,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.8,5,0,0,Route KTRM-KTRM. Stage check w/ Mei Castellano
-2021-06-05,PA28,N21U,KTRM,KTRM,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.6,1,0,0,Route KTRM-KTRM.
-2021-06-14,DA40,N113S,KTRM,KMRY,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,2,0,0,KTRM-KMRY Solo pattern work
-2021-06-20,PA28,N21U,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.8,8,0,0,KTRM-KTRM Gusty crosswind
-2021-06-23,PA28,N21U,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,1,0,0,KTRM-KTRM
-2021-06-23,PA28,N49XL,KTRM,KTRM,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,2,0,0,"Route KTRM-KTRM. Ground reference maneuvers, Hank Voss"
-2021-06-30,PA28,N21U,KTRM,KSMO,2.8,2.8,0.0,2.8,2.8,2.0,0.0,0.0,1,1,0,Route KTRM-KSMO. Stage check w/ Hank Whitfield
-2021-07-01,PA28,N21U,KTRM,KTRM,1.1,0.0,1.1,0.0,0.0,0.6,0.0,0.0,1,1,0,KTRM-KTRM
-2021-07-04,DA40,N113S,KTRM,KTRM,0.8,0.8,0.0,0.8,0.0,0.6,0.0,0.0,3,3,0,KTRM-KTRM Pattern work with CFI Hank Voss
-2021-07-06,PA28,N21U,KSMO,KTRM,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,1,0,0,KSMO-KTRM Engine out practice
-2021-07-09,PA28,N49XL,KTRM,KTRM,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.9,7,0,0,KTRM-KTRM
-2021-07-12,DA40,N113S,KTRM,KTRM,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,8,0,0,Route KTRM-KTRM. Gusty crosswind
-2021-07-14,PA28,N21U,KLAS,KTRM,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,1,0,0,Route KLAS-KTRM. Checkout with Hank Raman before rental
-2021-07-15,PA28,N21U,KTRM,KTRM,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,Route KTRM-KTRM. ILS and RNAV approaches
-2021-07-18,PA28,N49XL,KTRM,KMRY,3.6,3.6,0.0,3.6,3.6,1.9,0.0,0.0,0,1,0,KTRM-KMRY Flew with Hank Halvorsen as safety pilot
-2021-07-28,DA40,N113S,KTRM,KTRK,3.5,0.0,3.5,0.0,3.5,0.0,0.0,0.0,1,0,0,KTRM-KTRK Night currency
-2021-07-29,PA28,N49XL,KTRM,KTRM,1.0,1.0,0.0,1.0,0.0,0.8,0.0,0.0,5,3,0,KTRM-KTRM Engine out practice
-2021-08-06,DA40,N113S,KTRM,KTRM,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,2,0,0,KTRM-KTRM Stage check w/ Lucía Raman
-2021-08-09,PA28,N49XL,KTRM,KTRM,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.7,7,0,0,Route KTRM-KTRM.
-2021-08-12,DA40,N113S,KMOD,KTRM,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.2,1,0,0,Route KMOD-KTRM. Pattern work with CFI Zoë Voss
-2021-08-15,PA28,N21U,KTRM,KTRM,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.4,2,0,0,Route KTRM-KTRM. Night currency
-2021-08-16,PA28,N21U,KTRM,KTRM,0.9,0.9,0.0,0.9,0.0,0.3,0.0,0.0,2,1,0,"KTRM-KTRM Steep turns, slow flight, stalls. Instructor: Theo Voss"
-2021-08-21,PA28,N21U,KTRM,KTRM,1.3,1.3,0.0,1.3,0.0,0.0,0.0,0.0,3,0,0,KTRM-KTRM
-2021-08-26,PA28,N49XL,KMRY,KTRM,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.8,1,0,0,KMRY-KTRM
-2021-08-31,DA40,N113S,KTRM,KMRY,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,Route KTRM-KMRY. ILS and RNAV approaches
-2021-09-05,PA28,N49XL,KTRM,KTRM,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,5,0,0,Route KTRM-KTRM. Stage check w/ Hank Okafor
-2021-09-06,DA40,N113S,KTRM,KTRM,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,6,0,0,"Route KTRM-KTRM. Ground reference maneuvers, Jules Lindqvist"
-2021-09-07,PA28,N21U,KTRM,KTRK,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,2,0,0,KTRM-KTRK Flew with Priya Whitfield as safety pilot
-2021-09-07,PA28,N49XL,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.3,0.0,0.0,6,2,0,KTRM-KTRM Flew with Hank Okafor as safety pilot
-2021-09-08,DA40,N113S,KTRM,KTRM,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,7,0,0,KTRM-KTRM Solo pattern work
-2021-09-10,PA28,N49XL,KTRM,KTRM,1.7,1.7,0.0,1.7,0.0,0.0,0.0,0.0,8,0,0,Route KTRM-KTRM.
-2021-09-12,PA28,N49XL,KTRM,KSFO,2.6,2.6,0.0,2.6,2.6,0.0,0.0,0.0,1,0,0,KTRM-KSFO Solo pattern work
-2021-09-22,PA28,N49XL,KMOD,KTRM,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,"Route KMOD-KTRM. Practice area, smooth air"
-2021-10-06,PA28,N49XL,KTRM,KMOD,3.3,0.0,3.3,0.0,3.3,0.0,0.0,0.0,2,0,0,KTRM-KMOD Stage check w/ Amara Lindqvist
-2021-10-10,PA28,N49XL,KTRM,KTRM,0.6,0.0,0.6,0.0,0.0,0.4,0.0,0.3,5,2,0,KTRM-KTRM Engine out practice
-2021-10-12,PA28,N21U,KTRM,KTRM,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,"Route KTRM-KTRM. Ground reference maneuvers, Theo Brennan"
-2021-10-15,PA28,N49XL,KTRM,KCHD,3.4,3.4,0.0,3.4,3.4,0.0,0.0,0.0,2,0,0,"KTRM-KCHD Ground reference maneuvers, Zoë Whitfield"
-2021-10-18,PA28,N49XL,KTRM,KTRM,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,1,0,0,KTRM-KTRM
-2021-10-28,PA28,N49XL,KTRM,KTRM,0.8,0.8,0.0,0.8,0.0,0.0,0.0,0.0,4,0,0,Route KTRM-KTRM. Flew with Jules Okafor as safety pilot
-2021-10-31,PA28,N21U,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,5,0,0,"Route KTRM-KTRM. Hood work, VOR tracking"
-2021-11-01,PA28,N21U,KTRM,KTRM,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,7,0,0,Route KTRM-KTRM.
-2021-11-07,DA40,N113S,KTRM,KTRM,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,8,0,0,"Route KTRM-KTRM. Ground reference maneuvers, Mei Raman"
-2021-11-09,PA28,N21U,KSMO,KTRM,2.3,2.3,0.0,2.3,2.3,0.0,0.0,0.0,2,0,0,"KSMO-KTRM Hood work, VOR tracking"
-2021-11-13,PA28,N21U,KTRM,KTRM,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,6,0,0,"KTRM-KTRM Practice area, smooth air"
-2021-11-23,PA28,N49XL,KTRM,KTRM,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,3,0,0,"KTRM-KTRM Hood work, VOR tracking"
-2021-11-25,PA28,N49XL,KMRY,KTRM,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,KMRY-KTRM Pattern work with CFI Kofi Whitfield
-2021-11-25,PA28,N49XL,KTRM,KTRM,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,3,0,0,"KTRM-KTRM Hood work, VOR tracking"
-2021-11-26,PA28,N21U,KTRM,KTRM,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.3,2,0,2,"Route KTRM-KTRM. Practice area, smooth air"
-2021-12-01,DA40,N113S,KTRM,KTRM,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,KTRM-KTRM Checkout with Marcus Lindqvist before rental
-2021-12-03,PA28,N49XL,KTRM,KTRM,0.9,0.0,0.9,0.0,0.0,0.8,0.0,0.0,2,3,0,KTRM-KTRM
-2021-12-05,DA40,N113S,KSMO,KTRM,2.1,2.1,0.0,0.0,2.1,0.0,0.0,0.0,1,0,0,KSMO-KTRM
-2021-12-06,PA28,N49XL,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Route KTRM-KTRM.
-2021-12-09,PA28,N21U,KTRM,KTRM,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,KTRM-KTRM Stage check w/ Dana Raman
-2021-12-12,DA40,N113S,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Route KTRM-KTRM.
-2021-12-13,DA40,N113S,KPRB,KTRM,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,2,0,0,KPRB-KTRM Gusty crosswind
-2021-12-16,DA40,N113S,KCHD,KTRM,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Route KCHD-KTRM. Hood work, VOR tracking"
-2021-12-17,PA28,N21U,KTRM,KTRM,0.7,0.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,KTRM-KTRM Gusty crosswind
-2021-12-20,PA28,N21U,KSMO,KTRM,1.8,1.8,0.0,0.0,1.8,0.0,0.2,0.0,1,0,1,KSMO-KTRM Checkout with Dana Quintero before rental
-2021-12-20,PA28,N21U,KTRM,KLAS,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Route KTRM-KLAS. Checkout with Tomás Lindqvist before rental
-2021-12-24,DA40,N113S,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.1,0.0,1,0,2,Route KTRM-KTRM.
-2022-01-07,DA40,N113S,KTRM,KPRB,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,Route KTRM-KPRB. Short and soft field landings
-2022-01-08,PA28,N49XL,KTRM,KTRM,1.8,1.8,0.0,0.0,0.0,0.0,0.4,0.0,1,0,1,KTRM-KTRM Short and soft field landings
-2022-01-11,PA28,N49XL,KTRM,KMOD,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"KTRM-KMOD Steep turns, slow flight, stalls. Instructor: Marcus Lindqvist"
-2022-01-12,PA28,N49XL,KTRM,KCHD,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,2,0,0,KTRM-KCHD Gusty crosswind
-2022-01-15,DA40,N113S,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.6,0.8,0.0,0,1,2,KTRM-KTRM Pattern work with CFI Rafael Whitfield
-2022-01-18,PA28,N49XL,KTRM,KLAS,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,Route KTRM-KLAS. Short and soft field landings
-2022-01-22,PA28,N21U,KTRM,KCHD,1.7,1.7,0.0,0.0,1.7,1.6,0.0,0.0,0,1,0,Route KTRM-KCHD.
-2022-01-28,PA28,N49XL,KTRM,KPRB,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.9,2,0,2,KTRM-KPRB
-2022-01-30,PA28,N21U,KTRM,KTRM,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,"Route KTRM-KTRM. Hood work, VOR tracking"
-2022-01-31,DA40,N113S,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"KTRM-KTRM Ground reference maneuvers, Olga Lindqvist"
-2022-01-31,PA28,N21U,KCHD,KTRM,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,Route KCHD-KTRM. Pattern work with CFI Rafael Halvorsen
-2022-02-10,DA40,N113S,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.9,0.0,0.0,1,2,0,"Route KTRM-KTRM. Steep turns, slow flight, stalls. Instructor: Amara Nakashima"
-2022-02-14,PA28,N21U,KTRM,KTRM,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,KTRM-KTRM Flew with Jules Whitfield as safety pilot
-2022-02-22,PA28,N49XL,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,KTRM-KTRM ILS and RNAV approaches
-2022-02-25,DA40,N113S,KTRM,KTRM,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,KTRM-KTRM
-2022-03-01,PA28,N49XL,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,"KTRM-KTRM Steep turns, slow flight, stalls. Instructor: Jules Okafor"
-2022-03-16,PA28,N49XL,KLAS,KTRM,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,"Route KLAS-KTRM. Ground reference maneuvers, Mei Raman"
-2022-03-17,PA28,N49XL,KSFO,KTRM,2.7,2.7,0.0,0.0,2.7,0.0,0.0,0.0,1,0,0,KSFO-KTRM Short and soft field landings
-2022-03-19,PA28,N21U,KTRK,KTRM,2.8,2.8,0.0,0.0,2.8,0.0,0.0,0.0,2,0,0,Route KTRK-KTRM. Gusty crosswind
-2022-03-27,DA40,N113S,KTRM,KTRM,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,KTRM-KTRM
-2022-04-02,PA28,N49XL,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Route KTRM-KTRM. Hood work, VOR tracking"
-2022-04-03,DA40,N113S,KTRM,KTRM,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,KTRM-KTRM Stage check w/ Zoë Okafor
-2022-04-10,PA28,N49XL,KTRM,KTRM,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"KTRM-KTRM Hood work, VOR tracking"
-2022-04-12,PA28,N21U,KTRM,KTRM,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,KTRM-KTRM Gusty crosswind
-2022-04-12,PA28,N49XL,KTRM,KTRM,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,4,0,0,"Route KTRM-KTRM. Hood work, VOR tracking"
-2022-04-17,DA40,N113S,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.0,0.2,0.0,2,0,1,"KTRM-KTRM Steep turns, slow flight, stalls. Instructor: Tomás Voss"
-2022-04-18,DA40,N113S,KTRM,KPRB,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,2,0,0,Route KTRM-KPRB.
-2022-04-19,DA40,N113S,KTRM,KTRM,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Route KTRM-KTRM. Pattern work with CFI Priya Voss
-2022-04-20,DA40,N113S,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"KTRM-KTRM Steep turns, slow flight, stalls. Instructor: Zoë Raman"
-2022-04-24,PA28,N21U,KTRM,KLAS,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,"Route KTRM-KLAS. Steep turns, slow flight, stalls. Instructor: Tomás Pruitt"
-2022-05-02,PA28,N21U,KTRM,KSMO,1.3,1.3,0.0,0.0,1.3,0.8,0.0,0.0,0,2,0,Route KTRM-KSMO. Stage check w/ Rafael Raman
-2022-05-04,DA40,N113S,KTRM,KSFO,2.5,0.0,2.5,0.0,2.5,0.0,0.0,0.5,1,0,1,KTRM-KSFO Pattern work with CFI Marcus Whitfield
-2022-05-22,PA28,N49XL,KTRM,KTRM,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Route KTRM-KTRM.
-2022-05-26,PA28,N49XL,KTRM,KTRM,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Route KTRM-KTRM. Stage check w/ Lucía Pruitt
-2022-06-04,PA28,N49XL,KMRY,KTRM,1.7,1.7,0.0,0.0,1.7,0.0,0.0,0.0,1,0,0,"KMRY-KTRM Hood work, VOR tracking"
-2022-06-06,DA40,N113S,KTRM,KTRM,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,KTRM-KTRM Pattern work with CFI Dana Raman
-2022-06-14,DA40,N113S,KLAS,KTRM,2.4,2.4,0.0,0.0,2.4,0.0,0.8,0.0,2,0,1,KLAS-KTRM ILS and RNAV approaches
-2022-06-18,DA40,N113S,KTRM,KCHD,2.5,2.5,0.0,0.0,2.5,0.0,0.0,0.0,1,0,0,KTRM-KCHD
-2022-06-18,PA28,N49XL,KCHD,KTRM,1.3,1.3,0.0,0.0,1.3,0.0,0.0,0.0,2,0,0,Route KCHD-KTRM. Stage check w/ Zoë Castellano
-2022-06-24,DA40,N113S,KTRM,KTRM,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,KTRM-KTRM Short and soft field landings
-2022-06-27,PA28,N21U,KTRM,KTRM,1.4,1.4,0.0,0.0,0.0,0.7,0.0,0.0,5,1,0,Route KTRM-KTRM.
-2022-07-02,PA28,N21U,KTRM,KTRM,1.4,1.4,0.0,0.0,0.0,0.0,0.7,0.0,2,0,1,KTRM-KTRM Engine out practice
-2022-07-06,PA28,N21U,KPRB,KTRM,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,2,0,0,"KPRB-KTRM Hood work, VOR tracking"
-2022-07-10,DA40,N113S,KTRM,KSMO,2.7,0.0,2.7,0.0,2.7,0.0,0.0,0.3,1,0,3,KTRM-KSMO Engine out practice
-2022-07-16,PA28,N49XL,KSMO,KTRM,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,2,0,0,KSMO-KTRM
-2022-07-21,PA28,N49XL,KTRM,KSMO,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,Route KTRM-KSMO. Engine out practice
-2022-07-24,DA40,N113S,KTRM,KMOD,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,1,0,0,"KTRM-KMOD Hood work, VOR tracking"
-2022-07-28,DA40,N113S,KTRM,KTRM,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Route KTRM-KTRM. Engine out practice
-2022-07-31,DA40,N113S,KTRM,KTRM,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,"KTRM-KTRM Ground reference maneuvers, Lucía Quintero"
-2022-08-02,PA28,N21U,KTRM,KCHD,3.4,3.4,0.0,0.0,3.4,0.0,0.0,0.0,1,0,0,Route KTRM-KCHD. ILS and RNAV approaches
-2022-08-04,DA40,N113S,KMOD,KTRM,3.3,3.3,0.0,0.0,3.3,0.0,0.0,0.0,2,0,0,Route KMOD-KTRM. Short and soft field landings
-2022-08-04,PA28,N21U,KTRM,KMOD,2.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,1,0,0,KTRM-KMOD Short and soft field landings
-2022-08-08,PA28,N21U,KTRM,KTRM,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Route KTRM-KTRM. Ground reference maneuvers, Dana Quintero"
-2022-08-11,DA40,N113S,KTRM,KTRM,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,"Route KTRM-KTRM. Practice area, smooth air"
-2022-08-16,DA40,N113S,KTRM,KTRM,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,8,0,0,Route KTRM-KTRM.
+2023-03-23,SR22,N6938H,KSTS,KSTS,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,7,0,0,Discovery flight with Zoë Pruitt
+2023-03-23,SR22,N6938H,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,2,0,0,Night currency
+2023-03-28,SR22,N6938H,KSTS,KSTS,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Hank Delacroix"
+2023-04-01,SR22,N6938H,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2023-04-06,SR22,N212WL,KSTS,KSTS,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2023-04-07,SR22,N6938H,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2023-04-09,SR22,N212WL,KSTS,KSTS,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.3,3,0,0,Engine out practice
+2023-04-11,SR22,N6938H,KSTS,KSTS,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Theo Halvorsen"
+2023-04-16,SR22,N212WL,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Rafael Raman"
+2023-04-17,SR22,N6938H,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.0,3,0,0,Checkout with Kofi Raman before rental
+2023-04-18,SR22,N6938H,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,4,0,0,"Ground reference maneuvers, Hank Pruitt"
+2023-04-19,SR22,N6938H,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,1,0,0,Flew with Theo Nakashima as safety pilot
+2023-04-20,SR22,N212WL,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.4,4,0,0,ILS and RNAV approaches
+2023-04-25,SR22,N6938H,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.8,6,0,0,Short and soft field landings
+2023-04-26,SR22,N6938H,KSTS,KSTS,1.9,0.0,1.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Amara Pruitt
+2023-05-05,SR22,N212WL,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.3,2,0,0,Short and soft field landings
+2023-05-09,SR22,N6938H,KSTS,KSTS,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2023-05-15,SR22,N212WL,KMOD,KSTS,1.3,0.0,1.3,0.0,1.3,0.0,0.0,0.0,1,0,0,Night currency
+2023-05-23,SR22,N6938H,KSTS,KSTS,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Ingrid Voss
+2023-05-23,SR22,N212WL,KSTS,KSTS,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2023-05-24,SR22,N6938H,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2023-05-27,SR22,N6938H,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2023-05-28,SR22,N212WL,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Tomás Voss as safety pilot
+2023-06-07,SR22,N6938H,KSTS,KSTS,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2023-06-10,SR22,N212WL,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.3,7,0,0,Checkout with Amara Mensah before rental
+2023-06-10,SR22,N212WL,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,5,0,0,Night currency
+2023-06-20,SR22,N6938H,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2023-06-20,SR22,N6938H,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,8,0,0,Short and soft field landings
+2023-06-20,SR22,N212WL,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.5,3,0,0,Flew with Dana Abernathy as safety pilot
+2023-06-23,SR22,N212WL,KSTS,KSTS,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.3,5,0,0,
+2023-06-27,SR22,N212WL,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2023-07-01,SR22,N6938H,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.9,7,0,0,Night currency
+2023-07-03,SR22,N6938H,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,3,0,0,"Ground reference maneuvers, Dana Halvorsen"
+2023-07-11,SR22,N6938H,KSTS,KSTS,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,ILS and RNAV approaches
+2023-07-12,SR22,N212WL,KSTS,KSTS,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Marcus Halvorsen"
+2023-07-14,SR22,N6938H,KSTS,KSTS,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Tomás Quintero"
+2023-07-21,SR22,N6938H,KSTS,KSTS,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Ingrid Quintero before rental
+2023-07-22,SR22,N212WL,KSTS,KSTS,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,6,0,0,Flew with Zoë Quintero as safety pilot
+2023-07-24,SR22,N6938H,KSTS,KSTS,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2023-07-26,SR22,N212WL,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,4,0,0,Engine out practice
+2023-07-31,SR22,N6938H,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Priya Brennan
+2023-08-02,SR22,N6938H,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.5,4,0,0,Pattern work with CFI Theo Quintero
+2023-08-04,SR22,N212WL,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.8,1,0,0,
+2023-08-07,SR22,N212WL,KSTS,KSTS,0.8,0.0,0.8,0.0,0.0,0.0,0.0,0.0,7,0,0,Stage check w/ Marcus Raman
+2023-08-08,SR22,N6938H,KSTS,KSTS,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,3,0,0,
+2023-08-14,SR22,N6938H,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2023-08-31,SR22,N212WL,KSTS,KSTS,1.3,0.0,1.3,0.0,0.0,0.0,0.0,1.1,8,0,0,
+2023-09-03,SR22,N6938H,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.3,1,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Lindqvist"
+2023-09-09,SR22,N6938H,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,7,0,0,"Steep turns, slow flight, stalls. Instructor: Tomás Brennan"
+2023-09-10,SR22,N212WL,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.7,2,0,0,Pattern work with CFI Marcus Whitfield
+2023-09-12,SR22,N212WL,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Hank Nakashima before rental
+2023-09-15,SR22,N6938H,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.9,2,0,0,"Practice area, smooth air"
+2023-09-19,SR22,N212WL,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.4,3,0,0,Stage check w/ Kofi Delacroix
+2023-09-28,SR22,N6938H,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,6,0,0,"Ground reference maneuvers, Priya Raman"
+2023-10-16,SR22,N212WL,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.4,3,0,0,Night currency
+2023-10-16,SR22,N6938H,KBOI,KSTS,2.6,0.0,2.6,0.0,2.6,0.0,0.0,0.0,1,0,0,Short and soft field landings
+2023-10-17,SR22,N6938H,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2023-10-19,SR22,N212WL,KSTS,KSTS,0.7,0.0,0.7,0.0,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2023-10-21,SR22,N212WL,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1.0,4,0,0,
+2023-10-23,SR22,N6938H,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.6,8,0,0,Gusty crosswind
+2023-11-04,SR22,N6938H,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2023-11-06,SR22,N212WL,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.0,0.0,1.1,6,0,0,Checkout with Lucía Halvorsen before rental
+2023-11-20,SR22,N212WL,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.8,0.0,0.0,6,1,0,"Hood work, VOR tracking"
+2023-12-01,SR22,N6938H,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.3,0.0,0.9,1,3,0,ILS and RNAV approaches
+2023-12-03,SR22,N212WL,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.0,5,0,0,Pattern work with CFI Priya Mensah
+2023-12-11,SR22,N212WL,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2023-12-13,SR22,N212WL,KSTS,KSTS,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2023-12-14,SR22,N6938H,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2023-12-14,SR22,N6938H,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,1.0,5,0,0,"Hood work, VOR tracking"
+2023-12-21,SR22,N212WL,KSTS,KSTS,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Flew with Marcus Quintero as safety pilot
+2023-12-23,SR22,N6938H,KSTS,KSTS,1.4,0.0,1.4,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Hank Whitfield as safety pilot
+2023-12-25,SR22,N212WL,KSTS,KSTS,0.6,0.0,0.6,0.0,0.0,0.0,0.0,0.0,5,0,0,ILS and RNAV approaches
+2023-12-28,SR22,N212WL,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2024-01-03,SR22,N212WL,KSTS,KSTS,1.8,0.0,1.8,0.0,0.0,0.3,0.0,1.0,3,3,0,Gusty crosswind
+2024-01-09,SR22,N212WL,KSTS,KSTS,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,6,0,0,"Hood work, VOR tracking"
+2024-01-12,SR22,N212WL,KLAX,KSTS,1.4,1.4,0.0,1.4,1.4,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2024-01-15,SR22,N212WL,KSTS,KSTS,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2024-01-16,SR22,N212WL,KSTS,KSTS,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,5,0,0,"Steep turns, slow flight, stalls. Instructor: Priya Okafor"
+2024-01-21,SR22,N212WL,KSTS,KSTS,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2024-01-24,SR22,N6938H,KSTS,KPDX,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,
+2024-02-02,SR22,N212WL,KDVT,KSTS,1.3,1.3,0.0,1.3,1.3,0.0,0.0,0.0,2,0,0,Solo pattern work
+2024-02-04,SR22,N6938H,KSTS,KMOD,2.8,0.0,2.8,0.0,2.8,0.0,0.0,0.0,1,0,0,Pattern work with CFI Amara Okafor
+2024-02-06,SR22,N212WL,KSTS,KSTS,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Theo Whitfield
+2024-02-12,SR22,N212WL,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.9,4,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Okafor"
+2024-02-13,SR22,N212WL,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-02-13,SR22,N6938H,KSTS,KSTS,0.6,0.6,0.0,0.6,0.0,0.0,0.0,0.0,8,0,0,Solo pattern work
+2024-02-16,SR22,N212WL,KSTS,KSTS,0.7,0.7,0.0,0.7,0.0,0.0,0.0,0.0,7,0,0,Night currency
+2024-02-20,SR22,N212WL,KSTS,KCCR,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-02-26,SR22,N212WL,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.5,5,0,0,Gusty crosswind
+2024-02-26,SR22,N212WL,KSTS,KSTS,1.8,0.0,1.8,0.0,0.0,0.0,0.0,0.0,3,0,0,Flew with Mei Brennan as safety pilot
+2024-03-02,SR22,N212WL,KSTS,KSTS,1.8,1.8,0.0,1.8,0.0,0.0,0.0,0.0,6,0,0,Pattern work with CFI Kofi Lindqvist
+2024-03-10,SR22,N6938H,KSTS,KSTS,1.1,1.1,0.0,1.1,0.0,0.0,0.0,0.0,6,0,0,Engine out practice
+2024-03-11,SR22,N6938H,KSTS,KSTS,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,4,0,0,Solo pattern work
+2024-03-17,SR22,N212WL,KCCR,KSTS,1.2,1.2,0.0,1.2,1.2,0.8,0.0,0.0,0,2,0,
+2024-03-21,SR22,N212WL,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,1.1,0.0,0.0,0,1,0,
+2024-03-23,SR22,N6938H,KSTS,KLGB,1.7,1.7,0.0,1.7,1.7,0.0,0.0,0.0,1,0,0,
+2024-03-25,SR22,N212WL,KSBA,KSTS,1.5,1.5,0.0,1.5,1.5,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2024-03-28,SR22,N6938H,KSTS,KSBA,2.4,2.4,0.0,2.4,2.4,0.0,0.0,0.0,1,0,0,
+2024-03-28,SR22,N212WL,KSTS,KSTS,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,3,0,0,
+2024-03-29,SR22,N212WL,KSTS,KSTS,1.2,1.2,0.0,1.2,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2024-03-30,SR22,N6938H,KSTS,KSTS,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1,0,0,Solo pattern work
+2024-04-02,SR22,N212WL,KSTS,KBOI,2.1,2.1,0.0,2.1,2.1,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2024-04-06,SR22,N6938H,KSTS,KLGB,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,1,0,0,
+2024-04-07,SR22,N6938H,KSTS,KSTS,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,4,0,0,Pattern work with CFI Tomás Delacroix
+2024-04-12,SR22,N6938H,KDVT,KSTS,3.5,3.5,0.0,3.5,3.5,0.0,0.0,0.0,2,0,0,Pattern work with CFI Tomás Lindqvist
+2024-04-12,SR22,N212WL,KDVT,KSTS,2.9,0.0,2.9,0.0,2.9,0.0,0.0,0.6,2,0,0,Engine out practice
+2024-04-16,SR22,N6938H,KSTS,KSTS,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1,0,0,Stage check w/ Amara Delacroix
+2024-04-21,SR22,N6938H,KSTS,KSBA,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,1,0,0,Solo pattern work
+2024-04-22,SR22,N212WL,KSTS,KBOI,2.0,0.0,2.0,0.0,2.0,0.5,0.0,0.0,0,1,0,Gusty crosswind
+2024-05-05,SR22,N6938H,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.8,3,0,0,Gusty crosswind
+2024-05-10,SR22,N6938H,KSTS,KSTS,0.9,0.9,0.0,0.9,0.0,0.0,0.0,0.0,2,0,0,Checkout with Hank Okafor before rental
+2024-05-13,SR22,N6938H,KSTS,KSBA,3.8,3.8,0.0,3.8,3.8,0.0,0.0,0.0,2,0,0,Engine out practice
+2024-05-19,SR22,N212WL,KBOI,KSTS,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-05-27,SR22,N212WL,KSTS,KSTS,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,6,0,0,Checkout with Marcus Mensah before rental
+2024-05-27,SR22,N6938H,KBOI,KSTS,2.5,2.5,0.0,2.5,2.5,0.0,0.0,0.0,2,0,0,Engine out practice
+2024-05-27,SR22,N6938H,KSTS,KSTS,1.4,1.4,0.0,1.4,0.0,0.0,0.0,0.0,5,0,0,Flew with Jules Abernathy as safety pilot
+2024-05-28,SR22,N6938H,KSTS,KBOI,2.9,0.0,2.9,0.0,2.9,0.0,0.0,1.0,2,0,0,
+2024-06-06,SR22,N6938H,KLAX,KSTS,3.1,3.1,0.0,3.1,3.1,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-06-08,SR22,N212WL,KSTS,KPDX,3.6,0.0,3.6,0.0,3.6,0.0,0.0,0.9,1,0,0,ILS and RNAV approaches
+2024-06-16,SR22,N6938H,KLGB,KSTS,3.0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-06-16,SR22,N212WL,KSBA,KSTS,3.3,3.3,0.0,3.3,3.3,0.0,0.0,0.0,1,0,0,"Ground reference maneuvers, Priya Pruitt"
+2024-06-21,SR22,N6938H,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.0,0.0,0.5,3,0,0,"Ground reference maneuvers, Olga Okafor"
+2024-06-26,SR22,N6938H,KSTS,KSTS,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Lucía Okafor
+2024-07-01,SR22,N212WL,KSTS,KSTS,1.5,1.5,0.0,1.5,0.0,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Jules Quintero"
+2024-07-01,SR22,N212WL,KSTS,KSTS,1.6,1.6,0.0,1.6,0.0,0.0,0.0,0.0,7,0,0,"Practice area, smooth air"
+2024-07-07,SR22,N212WL,KSTS,KCCR,3.6,3.6,0.0,3.6,3.6,0.0,0.0,0.0,2,0,0,Checkout with Ingrid Brennan before rental
+2024-07-09,SR22,N6938H,KSTS,KSBA,3.3,3.3,0.0,3.3,3.3,2.1,0.0,0.0,1,1,0,Gusty crosswind
+2024-07-10,SR22,N212WL,KSTS,KSTS,1.9,1.9,0.0,1.9,0.0,0.0,0.0,0.0,6,0,0,"Practice area, smooth air"
+2024-07-13,SR22,N212WL,KDVT,KSTS,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,Checkout with Dana Raman before rental
+2024-07-17,SR22,N6938H,KSTS,KLAX,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,Night currency
+2024-07-29,SR22,N212WL,KSTS,KSTS,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Gusty crosswind
+2024-08-04,SR22,N212WL,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,2,0,0,Checkout with Rafael Brennan before rental
+2024-08-10,SR22,N6938H,KLAX,KSTS,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,
+2024-08-11,SR22,N212WL,KSTS,KSTS,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,"Hood work, VOR tracking"
+2024-08-23,SR22,N212WL,KSTS,KSTS,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2024-08-28,SR22,N6938H,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,
+2024-09-03,SR22,N6938H,KSTS,KSTS,1.9,1.9,0.0,0.0,0.0,0.0,0.4,0.0,1,0,2,ILS and RNAV approaches
+2024-09-07,SR22,N212WL,KSTS,KSTS,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2024-09-22,SR22,N6938H,KSTS,KBOI,1.4,0.0,1.4,0.0,1.4,0.0,0.0,1.0,1,0,3,
+2024-09-25,SR22,N212WL,KSTS,KSTS,1.6,1.6,0.0,0.0,0.0,0.3,0.6,0.0,0,1,1,"Ground reference maneuvers, Amara Brennan"
+2024-09-26,SR22,N212WL,KSTS,KSTS,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Tomás Halvorsen
+2024-09-29,SR22,N212WL,KSTS,KSTS,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Flew with Dana Okafor as safety pilot
+2024-10-01,SR22,N212WL,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.2,2,0,4,Flew with Ingrid Raman as safety pilot
+2024-10-02,SR22,N6938H,KMOD,KSTS,1.5,1.5,0.0,0.0,1.5,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2024-10-04,SR22,N212WL,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.0,8,0,0,Checkout with Hank Okafor before rental
+2024-10-10,SR22,N212WL,KSBA,KSTS,3.0,3.0,0.0,0.0,3.0,0.0,0.0,0.0,2,0,0,Flew with Hank Pruitt as safety pilot
+2024-10-17,SR22,N6938H,KCCR,KSTS,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Amara Delacroix"
+2024-10-19,SR22,N212WL,KSTS,KMOD,1.9,0.0,1.9,0.0,1.9,0.0,0.0,0.0,1,0,0,"Hood work, VOR tracking"
+2024-10-24,SR22,N212WL,KSTS,KLGB,1.2,1.2,0.0,0.0,1.2,0.0,0.0,0.0,2,0,0,
+2024-10-25,SR22,N6938H,KSTS,KSTS,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,
+2024-10-26,SR22,N212WL,KSTS,KSTS,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2024-10-28,SR22,N212WL,KMOD,KSTS,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,"Steep turns, slow flight, stalls. Instructor: Bjorn Mensah"
+2024-10-29,SR22,N6938H,KSTS,KSTS,0.9,0.0,0.9,0.0,0.0,0.0,0.0,0.7,1,0,4,Night currency
+2024-11-03,SR22,N212WL,KSTS,KSTS,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Practice area, smooth air"
+2024-11-07,SR22,N6938H,KSTS,KSTS,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2024-11-07,SR22,N6938H,KSTS,KSTS,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency
+2024-11-10,SR22,N6938H,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,1,0,0,"Practice area, smooth air"
+2024-11-11,SR22,N6938H,KSTS,KSTS,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Zoë Brennan
+2024-11-12,SR22,N6938H,KSTS,KSTS,0.9,0.9,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,"Ground reference maneuvers, Theo Delacroix"
+2024-11-14,SR22,N212WL,KLGB,KSTS,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,"Ground reference maneuvers, Mei Pruitt"
+2024-11-22,SR22,N6938H,KSTS,KSTS,1.3,0.0,1.3,0.0,0.0,0.0,0.0,0.0,8,0,0,ILS and RNAV approaches
+2024-11-23,SR22,N6938H,KDVT,KSTS,2.4,2.4,0.0,0.0,2.4,0.0,0.0,0.0,2,0,0,Stage check w/ Marcus Castellano
+2024-11-24,SR22,N212WL,KSTS,KSTS,1.3,1.3,0.0,0.0,0.0,0.0,0.7,0.0,1,0,1,
+2024-11-24,SR22,N6938H,KSTS,KCCR,3.6,3.6,0.0,0.0,3.6,0.0,0.0,0.0,1,0,0,"Steep turns, slow flight, stalls. Instructor: Olga Raman"
+2024-11-25,SR22,N6938H,KLAX,KSTS,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,Night currency
+2024-11-27,SR22,N212WL,KSTS,KSTS,1.2,1.2,0.0,0.0,0.0,0.9,0.0,0.0,4,3,0,Stage check w/ Dana Halvorsen
+2024-11-29,SR22,N6938H,KSTS,KSTS,1.4,1.4,0.0,0.0,0.0,1.2,0.0,0.0,4,3,0,
+2024-11-30,SR22,N212WL,KSTS,KSTS,1.1,0.0,1.1,0.0,0.0,0.8,0.0,0.0,4,2,0,Flew with Amara Quintero as safety pilot
+2024-12-01,SR22,N212WL,KSTS,KSTS,1.9,1.9,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Checkout with Jules Delacroix before rental
+2024-12-03,SR22,N212WL,KSTS,KSTS,1.8,1.8,0.0,0.0,0.0,1.4,0.0,0.0,0,1,0,"Steep turns, slow flight, stalls. Instructor: Dana Voss"
+2024-12-04,SR22,N212WL,KLAX,KSTS,1.8,1.8,0.0,0.0,1.8,0.0,0.0,0.0,1,0,0,
+2024-12-08,SR22,N212WL,KBOI,KSTS,1.4,1.4,0.0,0.0,1.4,0.0,0.0,0.0,2,0,0,Gusty crosswind
+2024-12-11,SR22,N212WL,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,5,0,0,Short and soft field landings
+2024-12-13,SR22,N212WL,KSTS,KSTS,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,2,0,0,Flew with Priya Pruitt as safety pilot
+2024-12-14,SR22,N6938H,KSTS,KSTS,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,Short and soft field landings
+2024-12-18,SR22,N212WL,KSTS,KSTS,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Stage check w/ Amara Castellano
+2024-12-22,SR22,N212WL,KSTS,KLAX,3.8,0.0,3.8,0.0,3.8,0.0,0.0,0.0,2,0,0,
+2024-12-22,SR22,N212WL,KSTS,KSTS,1.5,0.0,1.5,0.0,0.0,0.0,0.0,1.1,1,0,4,Engine out practice
+2024-12-30,SR22,N212WL,KSTS,KSTS,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Pattern work with CFI Dana Raman
+2025-01-09,SR22,N212WL,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.5,2,0,4,"Hood work, VOR tracking"
+2025-01-09,SR22,N212WL,KSTS,KSTS,1.3,1.3,0.0,0.0,0.0,0.0,0.8,0.0,2,0,2,Flew with Rafael Abernathy as safety pilot
+2025-01-12,SR22,N212WL,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,"Practice area, smooth air"
+2025-01-13,SR22,N212WL,KSTS,KCCR,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,Pattern work with CFI Zoë Pruitt
+2025-01-16,SR22,N6938H,KSTS,KSTS,1.6,1.6,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,Flew with Theo Abernathy as safety pilot
+2025-01-19,SR22,N6938H,KSTS,KBOI,3.1,3.1,0.0,0.0,3.1,0.0,0.0,0.0,1,0,0,Night currency
+2025-01-21,SR22,N212WL,KSTS,KSTS,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,Gusty crosswind
+2025-01-22,SR22,N212WL,KSTS,KSTS,0.6,0.6,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,
+2025-01-22,SR22,N6938H,KSTS,KSTS,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,
+2025-01-25,SR22,N212WL,KSTS,KSTS,0.8,0.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Stage check w/ Marcus Whitfield
+2025-02-01,SR22,N212WL,KLGB,KSTS,1.9,1.9,0.0,0.0,1.9,0.0,0.0,0.0,1,0,0,Gusty crosswind
+2025-02-03,SR22,N212WL,KSTS,KSTS,1.4,1.4,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,
+2025-02-04,SR22,N212WL,KSTS,KSTS,1.6,0.0,1.6,0.0,0.0,0.0,0.0,0.0,8,0,0,"Hood work, VOR tracking"
+2025-02-05,SR22,N212WL,KPDX,KSTS,2.1,0.0,2.1,0.0,2.1,0.0,0.0,0.0,1,0,0,
+2025-02-06,SR22,N6938H,KLAX,KSTS,2.2,2.2,0.0,0.0,2.2,0.0,0.0,0.0,2,0,0,Pattern work with CFI Zoë Delacroix
+2025-02-06,SR22,N6938H,KSTS,KSTS,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,7,0,0,
+2025-02-06,SR22,N212WL,KSTS,KSTS,1.2,0.0,1.2,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2025-02-10,SR22,N6938H,KSTS,KSTS,1.5,0.0,1.5,0.0,0.0,0.0,0.0,0.0,2,0,0,Stage check w/ Marcus Mensah
+2025-02-13,SR22,N6938H,KSTS,KSTS,1.3,1.3,0.0,0.0,0.0,0.0,0.0,0.0,4,0,0,"Hood work, VOR tracking"
+2025-02-16,SR22,N212WL,KCCR,KSTS,3.7,0.0,3.7,0.0,3.7,0.0,0.0,0.9,1,0,2,"Practice area, smooth air"
+2025-02-16,SR22,N212WL,KSTS,KBOI,3.2,0.0,3.2,0.0,3.2,1.9,0.0,0.0,1,1,0,"Hood work, VOR tracking"
+2025-02-27,SR22,N6938H,KSTS,KSTS,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,Gusty crosswind
+2025-02-27,SR22,N6938H,KSTS,KSTS,1.7,0.0,1.7,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Lucía Raman
+2025-03-10,SR22,N6938H,KSTS,KSTS,1.5,1.5,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Pattern work with CFI Bjorn Castellano
+2025-03-11,SR22,N212WL,KSTS,KSTS,1.7,1.7,0.0,0.0,0.0,0.0,0.3,0.0,1,0,2,Checkout with Lucía Abernathy before rental
+2025-03-13,SR22,N212WL,KSTS,KSTS,1.2,1.2,0.0,0.0,0.0,0.0,0.0,0.0,6,0,0,Night currency
+2025-03-15,SR22,N6938H,KSTS,KSBA,3.1,0.0,3.1,0.0,3.1,0.0,0.0,0.0,2,0,0,Short and soft field landings
+2025-03-18,SR22,N212WL,KDVT,KSTS,3.2,0.0,3.2,0.0,3.2,0.0,0.0,1.1,1,0,1,
+2025-03-19,SR22,N6938H,KSTS,KSTS,1.7,1.7,0.0,0.0,0.0,0.0,0.0,0.0,8,0,0,
+2025-03-22,SR22,N212WL,KSTS,KLGB,2.9,2.9,0.0,0.0,2.9,0.0,0.0,0.0,2,0,0,Stage check w/ Ingrid Quintero
+2025-03-23,SR22,N212WL,KSTS,KLAX,2.2,0.0,2.2,0.0,2.2,0.0,0.0,0.0,1,0,0,ILS and RNAV approaches
+2025-03-25,SR22,N6938H,KSTS,KSTS,1.8,1.8,0.0,0.0,0.0,0.0,0.0,0.0,5,0,0,"Practice area, smooth air"
+2025-04-12,SR22,N6938H,KSTS,KDVT,2.0,2.0,0.0,0.0,2.0,0.0,0.0,0.0,2,0,0,"Practice area, smooth air"
+2025-04-13,SR22,N6938H,KSTS,KSTS,1.1,1.1,0.0,0.0,0.0,0.0,0.0,0.0,1,0,0,Night currency

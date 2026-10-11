@@ -1,0 +1,62 @@
+{
+ "score": {
+  "truth_rows": 66,
+  "output_rows": 66,
+  "matched": 66,
+  "missing": 0,
+  "extra": 0,
+  "cells": 1122,
+  "correct": 1122,
+  "field_correct": {
+   "date": 66,
+   "aircraft_type": 66,
+   "tail_number": 66,
+   "from_airport": 66,
+   "to_airport": 66,
+   "total_time": 66,
+   "pic": 66,
+   "dual_received": 66,
+   "solo": 66,
+   "cross_country": 66,
+   "night": 66,
+   "actual_instrument": 66,
+   "simulated_instrument": 66,
+   "day_landings": 66,
+   "night_landings": 66,
+   "approaches": 66,
+   "remarks": 66
+  },
+  "perfect": true,
+  "wrong": []
+ },
+ "auto_score": {
+  "truth_rows": 66,
+  "output_rows": 0,
+  "matched": 0,
+  "missing": 66,
+  "extra": 0,
+  "cells": 1122,
+  "correct": 0,
+  "field_correct": {
+   "date": 0,
+   "aircraft_type": 0,
+   "tail_number": 0,
+   "from_airport": 0,
+   "to_airport": 0,
+   "total_time": 0,
+   "pic": 0,
+   "dual_received": 0,
+   "solo": 0,
+   "cross_country": 0,
+   "night": 0,
+   "actual_instrument": 0,
+   "simulated_instrument": 0,
+   "day_landings": 0,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": 0
+  },
+  "perfect": false,
+  "wrong": []
+ }
+}

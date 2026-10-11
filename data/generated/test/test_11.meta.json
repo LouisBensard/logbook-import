@@ -3,15 +3,14 @@
   "split": "test",
   "source": "logten",
   "traps": [
-    "day_first_dates",
-    "duplicates"
+    "no_header",
+    "blank_rows"
   ],
   "trap_details": {
-    "day_first_format": "%d/%m/%Y",
-    "duplicates_added": 7
+    "blank_rows_added": 8
   },
-  "n_flights": 303,
-  "rows_written": 311,
+  "n_flights": 121,
+  "rows_written": 129,
   "encoding": "utf-16",
   "delimiter": "\t",
   "date_format": "%m/%d/%Y",

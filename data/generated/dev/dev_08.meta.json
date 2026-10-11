@@ -8,10 +8,10 @@
   ],
   "trap_details": {
     "route_variant": "remarks",
-    "blank_rows_added": 8
+    "blank_rows_added": 3
   },
-  "n_flights": 247,
-  "rows_written": 256,
+  "n_flights": 66,
+  "rows_written": 70,
   "encoding": "utf-8",
   "delimiter": ";",
   "date_format": "%m/%d/%Y",

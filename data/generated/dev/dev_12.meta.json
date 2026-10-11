@@ -7,10 +7,10 @@
     "two_header_rows"
   ],
   "trap_details": {},
-  "n_flights": 27,
-  "rows_written": 30,
+  "n_flights": 194,
+  "rows_written": 197,
   "encoding": "cp1252",
   "delimiter": ",",
   "date_format": "%-m/%-d/%y",
-  "airport_style": "icao"
+  "airport_style": "mixed"
 }
