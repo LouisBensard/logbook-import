@@ -316,7 +316,11 @@ def is_blank_row(row: list[str]) -> bool:
 
 
 def is_totals_row(row: list[str]) -> bool:
-    return any(TOTALS_RE.match(str(c)) for c in row if str(c).strip())
+    """A cell says 'Total' (or similar) and no cell holds a date: a flight row always has one."""
+    from logbook.read import is_date_like
+
+    cells = [str(c).strip() for c in row if str(c).strip()]
+    return any(TOTALS_RE.match(c) for c in cells) and not any(is_date_like(c) for c in cells)
 
 
 DEFAULT_DEDUPE_KEYS: list[FieldName] = [

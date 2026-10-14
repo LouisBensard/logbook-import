@@ -250,7 +250,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.009,
+      "time_s": 0.008,
       "route": [
         "seg0: baseline mapper",
         "imported automatically"
@@ -322,7 +322,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.039,
+      "time_s": 0.046,
       "route": [
         "seg0: baseline mapper",
         "seg1: baseline mapper",
@@ -347,7 +347,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.047,
+      "time_s": 0.05,
       "route": [
         "seg1: baseline mapper",
         "imported automatically"
@@ -371,7 +371,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.012,
+      "time_s": 0.013,
       "route": [
         "seg1: baseline mapper",
         "imported automatically"
@@ -395,7 +395,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.009,
+      "time_s": 0.01,
       "route": [
         "seg0: baseline mapper",
         "imported automatically"
@@ -444,7 +444,7 @@
       "human_minutes": 20.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.019,
+      "time_s": 0.021,
       "route": [
         "seg0: baseline mapper",
         "validation failed and there is nothing to ask",
@@ -493,7 +493,7 @@
       "human_minutes": 20.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.014,
+      "time_s": 0.015,
       "route": [
         "seg0: baseline mapper",
         "validation failed and there is nothing to ask",
@@ -518,7 +518,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.016,
+      "time_s": 0.018,
       "route": [
         "seg0: baseline mapper",
         "imported automatically"
@@ -542,7 +542,7 @@
       "human_minutes": 20.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.059,
+      "time_s": 0.065,
       "route": [
         "seg0: baseline mapper",
         "validation failed and there is nothing to ask",
@@ -568,7 +568,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.024,
+      "time_s": 0.026,
       "route": [
         "seg0: baseline mapper",
         "imported automatically"
@@ -592,7 +592,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.009,
+      "time_s": 0.01,
       "route": [
         "seg0: baseline mapper",
         "imported automatically"
@@ -616,7 +616,7 @@
       "human_minutes": 20.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.018,
+      "time_s": 0.02,
       "route": [
         "seg0: baseline mapper",
         "validation failed and there is nothing to ask",
@@ -642,7 +642,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.018,
+      "time_s": 0.022,
       "route": [
         "seg0: baseline mapper",
         "imported automatically"
@@ -666,7 +666,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.02,
+      "time_s": 0.024,
       "route": [
         "seg0: baseline mapper",
         "imported automatically"
@@ -690,7 +690,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.009,
+      "time_s": 0.01,
       "route": [
         "seg0: baseline mapper",
         "imported automatically"
@@ -714,7 +714,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.011,
+      "time_s": 0.012,
       "route": [
         "seg1: baseline mapper",
         "imported automatically"
@@ -738,7 +738,7 @@
       "human_minutes": 20.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.025,
+      "time_s": 0.028,
       "route": [
         "seg0: baseline mapper",
         "validation failed and there is nothing to ask",
@@ -764,7 +764,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.018,
+      "time_s": 0.019,
       "route": [
         "seg0: baseline mapper",
         "seg1: baseline mapper",
@@ -789,7 +789,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.028,
+      "time_s": 0.032,
       "route": [
         "seg1: baseline mapper",
         "seg2: baseline mapper",
@@ -814,7 +814,7 @@
       "human_minutes": 0.0,
       "questions": 0,
       "model_cost_usd": 0,
-      "time_s": 0.004,
+      "time_s": 0.005,
       "route": [
         "seg0: saved mapping 31d9668368e314c2",
         "seg1: baseline mapper",

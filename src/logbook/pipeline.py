@@ -94,7 +94,7 @@ class Context(BaseModel):
     config: Config
     store: MappingStore
     queue: HumanQueue
-    client: CachedClient | None = None
+    client: Any = None  # CachedClient, or a test double with the same create()
     human: SimulatedHuman | None = None
     traces_dir: Path | None = None
 
