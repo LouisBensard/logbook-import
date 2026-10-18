@@ -293,6 +293,8 @@ def ask_people(raw: RawFile, source: str, mappings: dict[int, Mapping], v: Valid
     out.route.append(f"{len(items)} questions to the queue")
     if ctx.human is None:
         out.status = "pending"
+        for seg in raw.flight_segments:
+            ctx.store.save_pending(out.fingerprints[seg.index], source, seg, mappings[seg.index], raw.path)
         return True
     answers: dict[int, list[Answer]] = {}
     for si, item, q in items:
@@ -317,3 +319,41 @@ def ask_people(raw: RawFile, source: str, mappings: dict[int, Mapping], v: Valid
                               file=out.file, answers=answers.get(seg.index))
     out.route.append("imported after answers")
     return True
+
+
+# ------------------------------------------------------------------- live mode (no simulated human)
+
+LIVE_DIR = Path(__file__).resolve().parents[2] / "runs" / "live"
+
+
+def live_context(config: str) -> Context:
+    return Context(config=CONFIGS[config], store=MappingStore(LIVE_DIR / "mappings"),
+                   queue=HumanQueue(LIVE_DIR / "queue.json"), client=CachedClient(), traces_dir=LIVE_DIR / "traces")
+
+
+def main() -> None:
+    """Import files as production would: questions wait in runs/live/queue.json for the review screen.
+
+    uv run python -m logbook.pipeline <file> --source <app> [--config haiku]
+    """
+    import argparse
+    import json
+
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+    ap = argparse.ArgumentParser()
+    ap.add_argument("files", nargs="+", type=Path)
+    ap.add_argument("--source", required=True)
+    ap.add_argument("--config", default="haiku", choices=sorted(CONFIGS))
+    args = ap.parse_args()
+    ctx = live_context(args.config)
+    for f in args.files:
+        o = process_file(f, args.source, ctx)
+        if o.status in ("auto", "answered"):
+            (LIVE_DIR / "imported").mkdir(parents=True, exist_ok=True)
+            (LIVE_DIR / "imported" / f"{o.file}.json").write_text(json.dumps(o.final_rows, indent=1))
+        print(f"{o.file}: {o.status}; {len(o.queue_items)} questions; route: {' > '.join(o.route)}")
+
+
+if __name__ == "__main__":
+    main()

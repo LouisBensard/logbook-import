@@ -63,6 +63,7 @@ class SavedMapping(BaseModel):
     approved_at: str = ""
     files: list[str] = Field(default_factory=list)
     answers: list[Answer] = Field(default_factory=list)
+    pending_file: str | None = None  # a file waiting for answers before this mapping is approved
 
 
 class MappingStore:
@@ -101,6 +102,15 @@ class MappingStore:
         if file not in sm.files:
             sm.files.append(file)
         sm.answers += answers or []
+        self.save(sm)
+        return sm
+
+    def save_pending(self, fp: str, source: str, seg: Segment, mapping: Mapping, file_path: str) -> SavedMapping:
+        """Keep a mapping that waits for a person's answers. It is not used until approved."""
+        sm = self.load(fp) or SavedMapping(fingerprint=fp, source=source, columns=seg.columns, mapping=mapping)
+        if not sm.approved:
+            sm.mapping = mapping
+        sm.pending_file = file_path
         self.save(sm)
         return sm
 
