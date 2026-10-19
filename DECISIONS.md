@@ -81,3 +81,4 @@ Each line: context → decision → reason.
 - A file sent whole to a person scores as the truth (100%) but not no-touch → spec section 8.
 - Routing precision and recall compare "sent to a person" with "the output before any person would not be perfect".
 - `--split test` only runs with `--config best`, and only once (it refuses if the run exists) → never tune on test.
+- The model-call cache (`runs/cache/`) is committed → it holds only masked requests and model answers, and it lets anyone re-run every eval for $0.
