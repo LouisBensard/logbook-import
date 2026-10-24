@@ -82,3 +82,4 @@ Each line: context → decision → reason.
 - Routing precision and recall compare "sent to a person" with "the output before any person would not be perfect".
 - `--split test` only runs with `--config best`, and only once (it refuses if the run exists) → never tune on test.
 - The model-call cache (`runs/cache/`) is committed → it holds only masked requests and model answers, and it lets anyone re-run every eval for $0.
+- After the first Haiku dev run, a file imported 8 duplicate flights: the mapper left out `dedupe`, and questions only cover fields → I added a file check that fails a file when imported rows repeat a flight → plain code catches it, and the retry tells the mapper to add `dedupe`. Found on dev, not test.
