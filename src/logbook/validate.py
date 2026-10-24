@@ -29,7 +29,7 @@ from logbook.schema import (
     TAIL_RE,
     today,
 )
-from logbook.steps import DurationUnit, Mapping, StepName
+from logbook.steps import DEFAULT_DEDUPE_KEYS, DurationUnit, Mapping, RowStepName, StepName, dedupe_key
 
 log = logging.getLogger(__name__)
 
@@ -157,6 +157,19 @@ def validate(raw: RawFile, mappings: dict[int, Mapping], result: RunResult) -> t
         else:
             good.append(r)
     issues = column_issues(raw, mappings, result.rows)
+    seen: set[tuple[Any, ...]] = set()
+    repeats = 0
+    for r in good:
+        k = dedupe_key(r.values, DEFAULT_DEDUPE_KEYS)
+        repeats += k in seen
+        seen.add(k)
+    if repeats:
+        has_dedupe = any(rs.step == RowStepName.dedupe for m in mappings.values() for rs in m.row_steps)
+        issues.append(ColumnIssue(
+            field="(rows)",
+            message=f"{repeats} rows repeat an earlier flight (same date, tail, from, to, total)"
+            + ("" if has_dedupe else "; add the dedupe row step"),
+        ))
     rows_dropped = len(result.drops)
     accounting_ok = result.rows_in == len(good) + rows_dropped + len(quarantine)
     considered = max(1, len(result.rows))

@@ -149,3 +149,12 @@ def test_column_check_flags_skipped_required_field(tmp_csv) -> None:
     m.fields[idx] = FieldMapping(field=m.fields[idx].field, source_column=None, steps=[StepCall(step=StepName.skip)])
     v, _ = validate(raw, {0: m}, run_file(raw, {0: m}))
     assert any(i.field == "tail_number" and "skipped" in i.message for i in v.column_issues)
+
+
+def test_file_check_flags_duplicate_flights_without_dedupe(tmp_csv) -> None:
+    p = make_file(tmp_csv, n=5, extra=ROW.format(d=1))
+    raw = read_file(p)
+    m = base_map(p)
+    m.row_steps = [RowStep(step=RowStepName.drop_blank_rows)]
+    v, _ = validate(raw, {0: m}, run_file(raw, {0: m}))
+    assert not v.passed and any("repeat an earlier flight" in i.message for i in v.column_issues)
