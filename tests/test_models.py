@@ -228,7 +228,7 @@ def test_agent_submits_and_traces(tmp_path, dev_metas) -> None:
     client = ScriptedAgentClient([
         [{"type": "tool_use", "id": "t1", "name": "show_rows", "input": {"start": 0, "n": 5}}],
         [{"type": "tool_use", "id": "t2", "name": "try_mapping", "input": {"mapping": good}}],
-        [{"type": "tool_use", "id": "t3", "name": "submit_mapping", "input": {"mapping": good}}],
+        [{"type": "tool_use", "id": "t3", "name": "submit_mapping", "input": {"attempt": 1}}],
     ])
     res = run_agent(client, "claude-haiku-5-5", meta["source"], raw, seg, {}, Masker(salt="x"), meta["file"],
                     start_mapping=None, errors="test", trace_dir=tmp_path)
@@ -253,10 +253,13 @@ def test_agent_tool_errors_are_returned_not_raised(tmp_path, dev_metas) -> None:
     meta, raw, seg, good = agent_inputs(dev_metas)
     client = ScriptedAgentClient([
         [{"type": "tool_use", "id": "t1", "name": "profile_column", "input": {"column": "nope", "row_start": 0, "row_end": 10}}],
-        [{"type": "tool_use", "id": "t2", "name": "submit_mapping", "input": {"mapping": good}}],
+        [{"type": "tool_use", "id": "t2", "name": "submit_mapping", "input": {"attempt": 1}}],
+        [{"type": "tool_use", "id": "t3", "name": "try_mapping", "input": {"mapping": good}}],
+        [{"type": "tool_use", "id": "t4", "name": "submit_mapping", "input": {"attempt": 1}}],
     ])
     res = run_agent(client, "claude-haiku-5-5", meta["source"], raw, seg, {}, Masker(salt="x"), meta["file"],
                     start_mapping=None, errors="test", trace_dir=tmp_path)
     lines = [json.loads(x) for x in Path(res.trace_path).read_text().splitlines()]
     assert next(e for e in lines if e.get("tool") == "profile_column")["is_error"] is True
-    assert res.status == "submitted"
+    assert next(e for e in lines if e.get("tool") == "submit_mapping")["is_error"] is True  # no attempt yet
+    assert res.status == "submitted" and res.steps == 4

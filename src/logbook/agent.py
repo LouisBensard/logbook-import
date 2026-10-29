@@ -15,18 +15,18 @@ import json
 import logging
 import time
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field, ValidationError
 
 from logbook.llm import CachedClient, LLMResponse
-from logbook.mapper import AgentMapping, OutCandidate, compact_profiles, sample_table, segment_context, strict_schema, to_mapping
+from logbook.mapper import AgentMapping, OutRowStep, compact_profiles, sample_table, segment_context, strict_schema, to_mapping
 from logbook.queue import SimulatedHuman
 from logbook.read import Masker, RawFile, Segment, column_values, profile_column
 from logbook.runner import MappingError, run_file, run_segment
-from logbook.schema import FIELDS, schema_description
+from logbook.schema import FIELDS, FieldName, schema_description
 from logbook.queue import apply_answer
-from logbook.steps import Candidate, Mapping, menu_description
+from logbook.steps import Candidate, Mapping, PatternName, StepName, menu_description
 from logbook.validate import validate
 
 log = logging.getLogger(__name__)
@@ -36,9 +36,67 @@ MAX_COST_USD = 0.10
 MAX_SECONDS = 120.0
 SLICE_ROWS = 200
 
-MAPPING_SCHEMA = strict_schema(AgentMapping)
-CANDIDATE_SCHEMA = strict_schema(OutCandidate)
-FIELD_ENUM = {"anyOf": [{"type": "string", "enum": FIELDS}, {"type": "null"}]}
+# Strict tools allow at most 16 nullable (union) parameters in all. The tool schemas therefore use
+# plain strings: "" or "none" means "not used". unflatten() turns them back into nulls.
+
+
+class TParams(BaseModel):
+    format: str
+    unit: Literal["decimal", "hhmm", "none"]
+    separator: str
+    part: int
+    pattern: Literal[tuple([p.value for p in PatternName] + ["none"])]  # type: ignore[valid-type]
+    value: str
+
+
+class TStep(BaseModel):
+    step: StepName
+    params: TParams
+
+
+class TField(BaseModel):
+    field: FieldName
+    source_column: str
+    steps: list[TStep]
+    confidence: float
+    reason: str
+
+
+class TMapping(BaseModel):
+    fields: list[TField]
+    row_steps: list[OutRowStep]
+
+
+class TCandidate(BaseModel):
+    label: str
+    source_column: str
+    steps: list[TStep]
+
+
+def unflatten_steps(steps: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    out = []
+    for st in steps:
+        params = {k: (None if v in ("", "none") else v) for k, v in dict(st.get("params", {})).items()}
+        if st.get("step") != StepName.split.value:
+            params["part"] = None
+        out.append({"step": st.get("step"), "params": params})
+    return out
+
+
+def unflatten_mapping(data: dict[str, Any]) -> dict[str, Any]:
+    fields = []
+    for f in data.get("fields", []):
+        fields.append({**f, "source_column": f.get("source_column") or None, "steps": unflatten_steps(f.get("steps", []))})
+    return {"fields": fields, "row_steps": data.get("row_steps", [])}
+
+
+def unflatten_candidate(c: dict[str, Any]) -> dict[str, Any]:
+    return {"label": c.get("label", ""), "source_column": c.get("source_column") or None, "steps": unflatten_steps(c.get("steps", []))}
+
+
+MAPPING_SCHEMA = strict_schema(TMapping)
+CANDIDATE_SCHEMA = strict_schema(TCandidate)
+FIELD_ENUM = {"type": "string", "enum": FIELDS + ["none"]}
 
 
 def obj(props: dict[str, Any]) -> dict[str, Any]:
@@ -77,9 +135,9 @@ TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "submit_mapping",
-        "description": "Submit the final mapping. It runs on every row of the segment. If validation fails you get the errors back.",
+        "description": "Submit the mapping of one try_mapping attempt (its attempt number) as final. It runs on every row of the segment. If validation fails you get the errors back.",
         "strict": True,
-        "input_schema": obj({"mapping": MAPPING_SCHEMA}),
+        "input_schema": obj({"attempt": {"type": "integer"}}),
     },
 ]
 
@@ -93,9 +151,10 @@ Target schema (one row per flight):
 
 How to work:
 - Read the errors. Look at the data with show_rows or profile_column only where it helps.
-- Test a full mapping with try_mapping, then fix it. When it is clean, call submit_mapping.
+- Test a full mapping with try_mapping (it returns an attempt number), then fix it. When an attempt is clean, call submit_mapping with that attempt number.
 - Give exactly one entry per target field, all {len(FIELDS)}. source_column must be an exact column name or null.
-- Fill only the params a step uses; set the rest to null. Airport fields end with fix_airport_code.
+- Every step lists all params. Fill only the ones the step uses; put "" (or "none", or 0 for part) in the rest.
+  source_column is "" for constant and skip. Airport fields end with fix_airport_code.
 - Confidence (0-1) is your probability that the field is right for every row. Use 0.9 or more only when the data makes it clear.
 - If only a person can settle a field (the data cannot), call ask_human once for it, with candidates.
 - You have at most {MAX_STEPS} steps. Data is masked: names and tail numbers are fake but keep their format."""
@@ -157,9 +216,10 @@ class AgentTools:
         self.questions = 0
         self.best: tuple[float, Mapping] | None = None
         self.answered: dict[str, Candidate] = {}
+        self.attempts: list[Mapping] = []  # every mapping tried, by attempt number (1-based)
 
     def _mapping(self, data: dict[str, Any]) -> Mapping:
-        m = to_mapping(AgentMapping.model_validate(data))
+        m = to_mapping(AgentMapping.model_validate(unflatten_mapping(data)))
         for field, cand in self.answered.items():  # a person's answer always wins
             m = apply_answer(m, field, cand)
         return m
@@ -199,16 +259,22 @@ class AgentTools:
 
     def try_mapping(self, mapping: dict[str, Any]) -> dict[str, Any]:
         m = self._mapping(mapping)
+        self.attempts.append(m)
+        attempt = len(self.attempts)
         seg = self.seg.model_copy(update={"rows": self.seg.rows[:SLICE_ROWS], "line_numbers": self.seg.line_numbers[:SLICE_ROWS]})
         try:
             report, bad, _ = self._report(m, seg)
         except MappingError as e:
-            return {"passed": False, "error": str(e)}
+            return {"attempt": attempt, "passed": False, "error": str(e)}
         self._remember(m, bad)
-        return report
+        return {"attempt": attempt, **report}
 
-    def submit(self, mapping: dict[str, Any]) -> tuple[dict[str, Any], Mapping, bool]:
-        m = self._mapping(mapping)
+    def submit(self, attempt: int) -> tuple[dict[str, Any], Mapping, bool]:
+        if not 1 <= attempt <= len(self.attempts):
+            raise ValueError(f"no try_mapping attempt {attempt}; there are {len(self.attempts)}")
+        m = self.attempts[attempt - 1]
+        for field, cand in self.answered.items():  # answers given after the attempt also apply
+            m = apply_answer(m, field, cand)
         try:
             report, bad, passed = self._report(m, self.seg)
         except MappingError as e:
@@ -221,7 +287,8 @@ class AgentTools:
             self.best = (bad, m)
 
     def ask_human(self, question: str, evidence: str, field: str | None, candidates: list[dict[str, Any]]) -> dict[str, Any]:
-        cands = [Candidate.model_validate(c) for c in candidates]
+        cands = [Candidate.model_validate(unflatten_candidate(c)) for c in candidates]
+        field = None if field in (None, "", "none") else field
         self.questions += 1
         if self.human is None:
             return {"answer": "queued for a person; no answer yet. Continue with your best guess and a low confidence."}
@@ -287,7 +354,15 @@ def run_agent(
             "model": model, "max_tokens": 16000, "system": SYSTEM, "tools": TOOLS, "messages": messages,
             "output_config": {"effort": "low"}, "cache_control": {"type": "ephemeral"},
         }
-        resp = client.create(params, purpose="agent", file=file)
+        try:
+            resp = client.create(params, purpose="agent", file=file)
+        except Exception as e:  # an API error ends the loop; the file goes to the queue
+            if type(e).__module__.split(".")[0] != "anthropic":
+                raise
+            result.status = "error"
+            tracer.write(step=result.steps, event="api_error", error=str(e)[:500])
+            log.warning("agent %s: API error: %s", file, e)
+            break
         result.responses.append(resp)
         result.steps += 1
         result.cost_usd += resp.cost_usd
@@ -318,7 +393,7 @@ def run_agent(
                 elif name == "ask_human":
                     output = tools.ask_human(**args)
                 elif name == "submit_mapping":
-                    output, m, passed = tools.submit(args["mapping"])
+                    output, m, passed = tools.submit(int(args["attempt"]))
                     if passed:
                         result.mapping = m
                         result.status = "submitted"
