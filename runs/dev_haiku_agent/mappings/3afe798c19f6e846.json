@@ -1,0 +1,595 @@
+{
+  "fingerprint": "3afe798c19f6e846",
+  "source": "zululog",
+  "columns": [
+    "date",
+    "tail",
+    "type",
+    "total",
+    "pic",
+    "dual_rcvd",
+    "solo",
+    "xc",
+    "night",
+    "imc",
+    "hood",
+    "ldg_day",
+    "ldg_night",
+    "apps",
+    "notes"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Date column with month-first values (second part goes above 12)."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "type",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.98,
+        "reason": "Type column holds SR22 codes."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "tail",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Tail column holds N-numbers."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "notes",
+        "steps": [
+          {
+            "step": "extract_from_remarks",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "route_from",
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Route from notes"
+      },
+      {
+        "field": "to_airport",
+        "source_column": "notes",
+        "steps": [
+          {
+            "step": "extract_from_remarks",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "route_to",
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Route to from notes"
+      },
+      {
+        "field": "total_time",
+        "source_column": "total",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Decimal hours column."
+      },
+      {
+        "field": "pic",
+        "source_column": "pic",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Decimal hours column."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "dual_rcvd",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Decimal hours column."
+      },
+      {
+        "field": "solo",
+        "source_column": "solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Decimal hours column."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "xc",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "XC column in decimal hours."
+      },
+      {
+        "field": "night",
+        "source_column": "night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Decimal hours column."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "imc",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: IMC column as actual instrument"
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "hood",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Hood column as simulated instrument"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "ldg_day",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Plain integer count."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "ldg_night",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Plain integer count."
+      },
+      {
+        "field": "approaches",
+        "source_column": "apps",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Plain integer count."
+      },
+      {
+        "field": "remarks",
+        "source_column": "notes",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Free text notes."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      }
+    ],
+    "questions": [
+      {
+        "field": "from_airport",
+        "question": "Is the departure airport taken from the route in the notes (for example KPHX in 'Route KPHX-KSEA')?",
+        "why_unsure": "Airport codes are only in the notes text, and some notes have no 'Route' prefix.",
+        "candidates": [
+          {
+            "label": "Route from notes",
+            "source_column": "notes",
+            "steps": [
+              {
+                "step": "extract_from_remarks",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": "route_from",
+                  "value": null
+                }
+              },
+              {
+                "step": "fix_airport_code",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "First code in notes",
+            "source_column": "notes",
+            "steps": [
+              {
+                "step": "split",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": " ",
+                  "part": 0,
+                  "pattern": null,
+                  "value": null
+                }
+              },
+              {
+                "step": "fix_airport_code",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "to_airport",
+        "question": "Is the arrival airport taken from the route in the notes (for example KSEA in 'KPHX-KSEA')?",
+        "why_unsure": "Airport codes are only in the notes text, and the route format varies.",
+        "candidates": [
+          {
+            "label": "Route to from notes",
+            "source_column": "notes",
+            "steps": [
+              {
+                "step": "extract_from_remarks",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": "route_to",
+                  "value": null
+                }
+              },
+              {
+                "step": "fix_airport_code",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "actual_instrument",
+        "question": "Does the 'imc' column mean actual instrument time?",
+        "why_unsure": "The column name is an abbreviation and no header explains it.",
+        "candidates": [
+          {
+            "label": "IMC column as actual instrument",
+            "source_column": "imc",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Skip, no actual instrument data",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "simulated_instrument",
+        "question": "Does the 'hood' column mean simulated instrument time?",
+        "why_unsure": "The column name is an abbreviation and no header explains it.",
+        "candidates": [
+          {
+            "label": "Hood column as simulated instrument",
+            "source_column": "hood",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Skip, no simulated instrument data",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:24:52+00:00",
+  "files": [
+    "dev_08.csv"
+  ],
+  "answers": [
+    {
+      "question": "Is the departure airport taken from the route in the notes (for example KPHX in 'Route KPHX-KSEA')?",
+      "field": "from_airport",
+      "answer": "candidate: Route from notes",
+      "by": "simulated human",
+      "at": "2026-10-29T21:24:52+00:00"
+    },
+    {
+      "question": "Is the arrival airport taken from the route in the notes (for example KSEA in 'KPHX-KSEA')?",
+      "field": "to_airport",
+      "answer": "candidate: Route to from notes",
+      "by": "simulated human",
+      "at": "2026-10-29T21:24:52+00:00"
+    },
+    {
+      "question": "Does the 'imc' column mean actual instrument time?",
+      "field": "actual_instrument",
+      "answer": "candidate: IMC column as actual instrument",
+      "by": "simulated human",
+      "at": "2026-10-29T21:24:52+00:00"
+    },
+    {
+      "question": "Does the 'hood' column mean simulated instrument time?",
+      "field": "simulated_instrument",
+      "answer": "candidate: Hood column as simulated instrument",
+      "by": "simulated human",
+      "at": "2026-10-29T21:24:52+00:00"
+    }
+  ],
+  "pending_file": null
+}

@@ -1,0 +1,424 @@
+{
+  "fingerprint": "0a0c09f948a09171",
+  "source": "foreflight",
+  "columns": [
+    "Date",
+    "AircraftID",
+    "Custom: Endorsement",
+    "From",
+    "To",
+    "Route",
+    "TimeOut",
+    "TimeIn",
+    "TotalTime",
+    "PIC",
+    "SIC",
+    "Night",
+    "Solo",
+    "CrossCountry",
+    "Instructor",
+    "Hobbs In",
+    "ActualInstrument",
+    "SimulatedInstrument",
+    "DualGiven",
+    "DualReceived",
+    "DayTakeoffs",
+    "DayLandingsFullStop",
+    "NightTakeoffs",
+    "NightLandingsFullStop",
+    "AllLandings",
+    "Approaches",
+    "InstructorName",
+    "PilotComments",
+    "Aircraft.TypeCode",
+    "Aircraft.Year",
+    "Aircraft.Make",
+    "Aircraft.Model",
+    "Aircraft.Category",
+    "Aircraft.Class",
+    "Aircraft.GearType",
+    "Aircraft.EngineType"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "Date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%Y-%m-%d",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "ISO dates; first part is the year."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "Aircraft.TypeCode",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Type code DA40 matches the type format."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "AircraftID",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Tail numbers in N-format."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "From",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Four-letter ICAO codes."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "To",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Four-letter ICAO codes."
+      },
+      {
+        "field": "total_time",
+        "source_column": "TotalTime",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "pic",
+        "source_column": "PIC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "DualReceived",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Decimal hours for instruction received."
+      },
+      {
+        "field": "solo",
+        "source_column": "Solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "CrossCountry",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "night",
+        "source_column": "Night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "skip",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "ActualInstrument column is empty."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "SimulatedInstrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "DayLandingsFullStop",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Full-stop day landings; blank means 0."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "NightLandingsFullStop",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Full-stop night landings; blank means 0."
+      },
+      {
+        "field": "approaches",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "skip",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "remarks",
+        "source_column": "PilotComments",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free-text comments."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": [
+          "date",
+          "tail_number",
+          "from_airport",
+          "to_airport",
+          "total_time"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:26:16+00:00",
+  "files": [
+    "dev_23.csv"
+  ],
+  "answers": [
+    {
+      "question": "Is this the right source and steps for approaches?",
+      "field": "approaches",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:16+00:00"
+    }
+  ],
+  "pending_file": null
+}

@@ -1,0 +1,1331 @@
+{
+ "file": "dev_03.csv",
+ "source": "garmin",
+ "traps": [
+  "hhmm_hours",
+  "duplicates"
+ ],
+ "status": "auto",
+ "route": [
+  "seg0: sonnet mapper",
+  "imported automatically"
+ ],
+ "human_minutes": 0.0,
+ "questions": 0,
+ "model_calls": 1,
+ "model_cost_usd": 0.036376,
+ "model_latency_s": 10.439,
+ "compute_s": 0.005,
+ "time_s": 10.444,
+ "saved_mapping_hits": 0,
+ "fingerprints": {
+  "0": "31d9668368e314c2"
+ },
+ "mappings": {
+  "0": {
+   "fields": [
+    {
+     "field": "date",
+     "source_column": "Flight Date",
+     "steps": [
+      {
+       "step": "parse_date",
+       "params": {
+        "format": "%Y-%m-%d %H:%M",
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.97,
+     "reason": "ISO date with time part; year first so no day/month doubt."
+    },
+    {
+     "field": "aircraft_type",
+     "source_column": "Make/Model",
+     "steps": [
+      {
+       "step": "rename",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "Values like C152."
+    },
+    {
+     "field": "tail_number",
+     "source_column": "Tail",
+     "steps": [
+      {
+       "step": "rename",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "Tail column, N-number format."
+    },
+    {
+     "field": "from_airport",
+     "source_column": "Origin",
+     "steps": [
+      {
+       "step": "rename",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      },
+      {
+       "step": "fix_airport_code",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.96,
+     "reason": "Origin holds 4-letter ICAO codes."
+    },
+    {
+     "field": "to_airport",
+     "source_column": "Destination",
+     "steps": [
+      {
+       "step": "rename",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      },
+      {
+       "step": "fix_airport_code",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.96,
+     "reason": "Destination holds 4-letter ICAO codes."
+    },
+    {
+     "field": "total_time",
+     "source_column": "Total",
+     "steps": [
+      {
+       "step": "parse_duration",
+       "params": {
+        "format": null,
+        "unit": "hhmm",
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "h:mm values; a few use '.' as in 1.12, read as hours.minutes."
+    },
+    {
+     "field": "pic",
+     "source_column": "Pilot In Command",
+     "steps": [
+      {
+       "step": "parse_duration",
+       "params": {
+        "format": null,
+        "unit": "hhmm",
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "h:mm column."
+    },
+    {
+     "field": "dual_received",
+     "source_column": "Dual Rcvd",
+     "steps": [
+      {
+       "step": "parse_duration",
+       "params": {
+        "format": null,
+        "unit": "hhmm",
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "h:mm column."
+    },
+    {
+     "field": "solo",
+     "source_column": "Solo",
+     "steps": [
+      {
+       "step": "parse_duration",
+       "params": {
+        "format": null,
+        "unit": "hhmm",
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "h:mm column."
+    },
+    {
+     "field": "cross_country",
+     "source_column": "XC",
+     "steps": [
+      {
+       "step": "parse_duration",
+       "params": {
+        "format": null,
+        "unit": "hhmm",
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "h:mm column."
+    },
+    {
+     "field": "night",
+     "source_column": "Night",
+     "steps": [
+      {
+       "step": "parse_duration",
+       "params": {
+        "format": null,
+        "unit": "hhmm",
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "h:mm column."
+    },
+    {
+     "field": "actual_instrument",
+     "source_column": "Actual IMC",
+     "steps": [
+      {
+       "step": "parse_duration",
+       "params": {
+        "format": null,
+        "unit": "hhmm",
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "h:mm column."
+    },
+    {
+     "field": "simulated_instrument",
+     "source_column": "Simulated IMC",
+     "steps": [
+      {
+       "step": "parse_duration",
+       "params": {
+        "format": null,
+        "unit": "hhmm",
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "h:mm column."
+    },
+    {
+     "field": "day_landings",
+     "source_column": "Landings Day",
+     "steps": [
+      {
+       "step": "parse_landings",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": "integer",
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.96,
+     "reason": "Plain integer."
+    },
+    {
+     "field": "night_landings",
+     "source_column": "Landings Night",
+     "steps": [
+      {
+       "step": "parse_landings",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": "integer",
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.96,
+     "reason": "Plain integer."
+    },
+    {
+     "field": "approaches",
+     "source_column": "Approach Count",
+     "steps": [
+      {
+       "step": "rename",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.95,
+     "reason": "Plain integer."
+    },
+    {
+     "field": "remarks",
+     "source_column": "Notes",
+     "steps": [
+      {
+       "step": "rename",
+       "params": {
+        "format": null,
+        "unit": null,
+        "separator": null,
+        "part": null,
+        "pattern": null,
+        "value": null
+       }
+      }
+     ],
+     "confidence": 0.96,
+     "reason": "Free text notes."
+    }
+   ],
+   "row_steps": [
+    {
+     "step": "drop_blank_rows",
+     "keys": []
+    },
+    {
+     "step": "drop_totals_row",
+     "keys": []
+    },
+    {
+     "step": "dedupe",
+     "keys": [
+      "date",
+      "tail_number",
+      "from_airport",
+      "to_airport",
+      "total_time"
+     ]
+    }
+   ],
+   "questions": []
+  }
+ },
+ "auto_rows": [
+  {
+   "date": "2014-02-06",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.8,
+   "pic": 0.0,
+   "dual_received": 1.8,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 6,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Discovery flight with Luc\u00eda Lindqvist"
+  },
+  {
+   "date": "2014-02-08",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KSFO",
+   "total_time": 1.6,
+   "pic": 0.0,
+   "dual_received": 1.6,
+   "solo": 0.0,
+   "cross_country": 1.6,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.7,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Ground reference maneuvers, Jules Quintero"
+  },
+  {
+   "date": "2014-02-10",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.2,
+   "pic": 0.0,
+   "dual_received": 1.2,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Engine out practice"
+  },
+  {
+   "date": "2014-02-11",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.7,
+   "pic": 0.0,
+   "dual_received": 1.7,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.9,
+   "day_landings": 6,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-02-13",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.9,
+   "pic": 0.0,
+   "dual_received": 1.9,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.6,
+   "day_landings": 8,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Night currency"
+  },
+  {
+   "date": "2014-02-17",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 0.8,
+   "pic": 0.0,
+   "dual_received": 0.8,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.8,
+   "day_landings": 4,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Short and soft field landings"
+  },
+  {
+   "date": "2014-02-18",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.4,
+   "pic": 0.0,
+   "dual_received": 1.4,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 5,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Stage check w/ Dana Okafor"
+  },
+  {
+   "date": "2014-03-02",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.2,
+   "pic": 0.0,
+   "dual_received": 1.2,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 6,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Ground reference maneuvers, Marcus Pruitt"
+  },
+  {
+   "date": "2014-03-03",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.3,
+   "pic": 0.0,
+   "dual_received": 1.3,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-03-10",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.0,
+   "pic": 0.0,
+   "dual_received": 1.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.8,
+   "day_landings": 4,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Checkout with Theo Castellano before rental"
+  },
+  {
+   "date": "2014-03-20",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KDVT",
+   "total_time": 1.7,
+   "pic": 0.0,
+   "dual_received": 1.7,
+   "solo": 0.0,
+   "cross_country": 1.7,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-03-23",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.3,
+   "pic": 1.3,
+   "dual_received": 0.0,
+   "solo": 1.3,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 3,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Pattern work with CFI Olga Nakashima"
+  },
+  {
+   "date": "2014-03-25",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.2,
+   "pic": 0.0,
+   "dual_received": 1.2,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 4,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Engine out practice"
+  },
+  {
+   "date": "2014-03-28",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.6,
+   "pic": 1.6,
+   "dual_received": 0.0,
+   "solo": 1.6,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 4,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-03-31",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBJC",
+   "total_time": 3.6,
+   "pic": 3.6,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 3.6,
+   "night": 2.6,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 0,
+   "night_landings": 1,
+   "approaches": 0,
+   "remarks": ""
+  },
+  {
+   "date": "2014-04-06",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KLAS",
+   "total_time": 1.3,
+   "pic": 1.3,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 1.3,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Short and soft field landings"
+  },
+  {
+   "date": "2014-04-08",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KFFZ",
+   "total_time": 3.2,
+   "pic": 3.2,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 3.2,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "ILS and RNAV approaches"
+  },
+  {
+   "date": "2014-04-14",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KFFZ",
+   "total_time": 3.1,
+   "pic": 3.1,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 3.1,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Flew with Kofi Abernathy as safety pilot"
+  },
+  {
+   "date": "2014-04-16",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.7,
+   "pic": 1.7,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 5,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Short and soft field landings"
+  },
+  {
+   "date": "2014-04-17",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.6,
+   "pic": 0.0,
+   "dual_received": 1.6,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.5,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 2,
+   "remarks": ""
+  },
+  {
+   "date": "2014-04-23",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KSFO",
+   "total_time": 3.3,
+   "pic": 3.3,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 3.3,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": ""
+  },
+  {
+   "date": "2014-04-26",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.1,
+   "pic": 1.1,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-05-01",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.2,
+   "pic": 1.2,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": ""
+  },
+  {
+   "date": "2014-05-07",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 0.6,
+   "pic": 0.6,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.4,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 5,
+   "night_landings": 1,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  }
+ ],
+ "final_rows": [
+  {
+   "date": "2014-02-06",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.8,
+   "pic": 0.0,
+   "dual_received": 1.8,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 6,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Discovery flight with Luc\u00eda Lindqvist"
+  },
+  {
+   "date": "2014-02-08",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KSFO",
+   "total_time": 1.6,
+   "pic": 0.0,
+   "dual_received": 1.6,
+   "solo": 0.0,
+   "cross_country": 1.6,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.7,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Ground reference maneuvers, Jules Quintero"
+  },
+  {
+   "date": "2014-02-10",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.2,
+   "pic": 0.0,
+   "dual_received": 1.2,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Engine out practice"
+  },
+  {
+   "date": "2014-02-11",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.7,
+   "pic": 0.0,
+   "dual_received": 1.7,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.9,
+   "day_landings": 6,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-02-13",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.9,
+   "pic": 0.0,
+   "dual_received": 1.9,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.6,
+   "day_landings": 8,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Night currency"
+  },
+  {
+   "date": "2014-02-17",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 0.8,
+   "pic": 0.0,
+   "dual_received": 0.8,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.8,
+   "day_landings": 4,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Short and soft field landings"
+  },
+  {
+   "date": "2014-02-18",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.4,
+   "pic": 0.0,
+   "dual_received": 1.4,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 5,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Stage check w/ Dana Okafor"
+  },
+  {
+   "date": "2014-03-02",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.2,
+   "pic": 0.0,
+   "dual_received": 1.2,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 6,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Ground reference maneuvers, Marcus Pruitt"
+  },
+  {
+   "date": "2014-03-03",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.3,
+   "pic": 0.0,
+   "dual_received": 1.3,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-03-10",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.0,
+   "pic": 0.0,
+   "dual_received": 1.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.8,
+   "day_landings": 4,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Checkout with Theo Castellano before rental"
+  },
+  {
+   "date": "2014-03-20",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KDVT",
+   "total_time": 1.7,
+   "pic": 0.0,
+   "dual_received": 1.7,
+   "solo": 0.0,
+   "cross_country": 1.7,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-03-23",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.3,
+   "pic": 1.3,
+   "dual_received": 0.0,
+   "solo": 1.3,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 3,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Pattern work with CFI Olga Nakashima"
+  },
+  {
+   "date": "2014-03-25",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.2,
+   "pic": 0.0,
+   "dual_received": 1.2,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 4,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Engine out practice"
+  },
+  {
+   "date": "2014-03-28",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.6,
+   "pic": 1.6,
+   "dual_received": 0.0,
+   "solo": 1.6,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 4,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-03-31",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBJC",
+   "total_time": 3.6,
+   "pic": 3.6,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 3.6,
+   "night": 2.6,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 0,
+   "night_landings": 1,
+   "approaches": 0,
+   "remarks": ""
+  },
+  {
+   "date": "2014-04-06",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KLAS",
+   "total_time": 1.3,
+   "pic": 1.3,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 1.3,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Short and soft field landings"
+  },
+  {
+   "date": "2014-04-08",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KFFZ",
+   "total_time": 3.2,
+   "pic": 3.2,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 3.2,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "ILS and RNAV approaches"
+  },
+  {
+   "date": "2014-04-14",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KFFZ",
+   "total_time": 3.1,
+   "pic": 3.1,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 3.1,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Flew with Kofi Abernathy as safety pilot"
+  },
+  {
+   "date": "2014-04-16",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.7,
+   "pic": 1.7,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 5,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Short and soft field landings"
+  },
+  {
+   "date": "2014-04-17",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.6,
+   "pic": 0.0,
+   "dual_received": 1.6,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.5,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 2,
+   "remarks": ""
+  },
+  {
+   "date": "2014-04-23",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KSFO",
+   "total_time": 3.3,
+   "pic": 3.3,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 3.3,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": ""
+  },
+  {
+   "date": "2014-04-26",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.1,
+   "pic": 1.1,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 1,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  },
+  {
+   "date": "2014-05-01",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 1.2,
+   "pic": 1.2,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.0,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 2,
+   "night_landings": 0,
+   "approaches": 0,
+   "remarks": ""
+  },
+  {
+   "date": "2014-05-07",
+   "aircraft_type": "C152",
+   "tail_number": "N96B",
+   "from_airport": "KBFI",
+   "to_airport": "KBFI",
+   "total_time": 0.6,
+   "pic": 0.6,
+   "dual_received": 0.0,
+   "solo": 0.0,
+   "cross_country": 0.0,
+   "night": 0.4,
+   "actual_instrument": 0.0,
+   "simulated_instrument": 0.0,
+   "day_landings": 5,
+   "night_landings": 1,
+   "approaches": 0,
+   "remarks": "Gusty crosswind"
+  }
+ ],
+ "validation": {
+  "rows_in": 26,
+  "rows_out": 24,
+  "rows_dropped": 2,
+  "rows_quarantined": 0,
+  "accounting_ok": true,
+  "bad_share": 0.0,
+  "passed": true,
+  "drop_reasons": {
+   "duplicate": 2
+  },
+  "rule_counts": {},
+  "column_issues": [],
+  "quarantine": []
+ },
+ "auto_validation_passed": true,
+ "min_confidence": 0.95,
+ "agent": null,
+ "queue_items": []
+}

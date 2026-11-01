@@ -1,0 +1,863 @@
+{
+  "headline": {
+    "files": 25,
+    "no_touch_rate": 0.84,
+    "accuracy": 1.0,
+    "min_field_accuracy": 1.0,
+    "perfect_rate": 1.0,
+    "routing_precision": 0.0,
+    "routing_recall": null,
+    "human_minutes_per_import": 1.08,
+    "model_cost_per_import": 0.0438,
+    "time_p50_s": 10.44,
+    "time_p95_s": 21.02,
+    "share_within_10_min": 1.0,
+    "manual_files": 0,
+    "answered_files": 4,
+    "silent_errors": 0,
+    "missing_rows": 0,
+    "extra_rows": 0,
+    "model_calls": 27,
+    "saved_mapping_hits": 3,
+    "files_reaching_agent": 0
+  },
+  "targets": [
+    {
+      "target": "Imports with no human touch",
+      "metric": "no_touch_rate",
+      "threshold": ">= 0.8",
+      "result": 0.84,
+      "met": true
+    },
+    {
+      "target": "Accuracy per field (lowest field)",
+      "metric": "min_field_accuracy",
+      "threshold": ">= 0.99",
+      "result": 1.0,
+      "met": true
+    },
+    {
+      "target": "Average human minutes per import",
+      "metric": "human_minutes_per_import",
+      "threshold": "<= 2.0",
+      "result": 1.08,
+      "met": true
+    },
+    {
+      "target": "Model cost per import (USD)",
+      "metric": "model_cost_per_import",
+      "threshold": "<= 0.25",
+      "result": 0.0438,
+      "met": true
+    },
+    {
+      "target": "Imports finished within 10 minutes",
+      "metric": "share_within_10_min",
+      "threshold": ">= 0.95",
+      "result": 1.0,
+      "met": true
+    }
+  ],
+  "per_field": {
+    "date": 1.0,
+    "aircraft_type": 1.0,
+    "tail_number": 1.0,
+    "from_airport": 1.0,
+    "to_airport": 1.0,
+    "total_time": 1.0,
+    "pic": 1.0,
+    "dual_received": 1.0,
+    "solo": 1.0,
+    "cross_country": 1.0,
+    "night": 1.0,
+    "actual_instrument": 1.0,
+    "simulated_instrument": 1.0,
+    "day_landings": 1.0,
+    "night_landings": 1.0,
+    "approaches": 1.0,
+    "remarks": 1.0
+  },
+  "per_source": {
+    "foreflight": {
+      "files": 5,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.05188
+    },
+    "garmin": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 0.75,
+      "human_minutes_per_import": 0.5,
+      "model_cost_per_import": 0.038
+    },
+    "handtyped": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 0.75,
+      "human_minutes_per_import": 2.0,
+      "model_cost_per_import": 0.03817
+    },
+    "logten": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 0.5,
+      "human_minutes_per_import": 4.25,
+      "model_cost_per_import": 0.04892
+    },
+    "myflightbook": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.04787
+    },
+    "zululog": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.03596
+    }
+  },
+  "per_trap": {
+    "hhmm_hours": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 0.75,
+      "human_minutes_per_import": 2.0,
+      "model_cost_per_import": 0.02879
+    },
+    "day_first_dates": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.03844
+    },
+    "appended_exports": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.07669
+    },
+    "no_header": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 0.25,
+      "human_minutes_per_import": 4.75,
+      "model_cost_per_import": 0.04224
+    },
+    "route_combined": {
+      "files": 6,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.04491
+    },
+    "landings_slash": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.03726
+    },
+    "totals_row": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.03084
+    },
+    "two_header_rows": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.03903
+    },
+    "blank_rows": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.03748
+    },
+    "duplicates": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 0.5,
+      "human_minutes_per_import": 4.5,
+      "model_cost_per_import": 0.0524
+    },
+    "airport_typos": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 0.75,
+      "human_minutes_per_import": 0.5,
+      "model_cost_per_import": 0.03845
+    },
+    "units_in_header": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 1.0,
+      "human_minutes_per_import": 0.0,
+      "model_cost_per_import": 0.04026
+    },
+    "extra_columns": {
+      "files": 4,
+      "accuracy": 1.0,
+      "perfect_rate": 1.0,
+      "no_touch_rate": 0.75,
+      "human_minutes_per_import": 1.75,
+      "model_cost_per_import": 0.06615
+    }
+  },
+  "files": [
+    {
+      "file": "dev_01.csv",
+      "source": "zululog",
+      "traps": [
+        "day_first_dates",
+        "two_header_rows"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.036506,
+      "time_s": 10.887,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.95,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_02.csv",
+      "source": "foreflight",
+      "traps": [
+        "totals_row",
+        "blank_rows"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.042558,
+      "time_s": 10.242,
+      "route": [
+        "seg1: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.95,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_03.csv",
+      "source": "garmin",
+      "traps": [
+        "hhmm_hours",
+        "duplicates"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.036376,
+      "time_s": 10.444,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.95,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_04.txt",
+      "source": "logten",
+      "traps": [
+        "appended_exports",
+        "extra_columns"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.076192,
+      "time_s": 19.57,
+      "route": [
+        "seg0: sonnet mapper",
+        "seg1: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.95,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_05.csv",
+      "source": "foreflight",
+      "traps": [
+        "day_first_dates",
+        "units_in_header"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.043378,
+      "time_s": 10.309,
+      "route": [
+        "seg1: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.95,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_06.csv",
+      "source": "foreflight",
+      "traps": [
+        "totals_row",
+        "two_header_rows"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.043022,
+      "time_s": 9.882,
+      "route": [
+        "seg1: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.93,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_07.csv",
+      "source": "handtyped",
+      "traps": [
+        "landings_slash",
+        "units_in_header"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.037156,
+      "time_s": 10.569,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.9,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_08.csv",
+      "source": "zululog",
+      "traps": [
+        "route_combined",
+        "blank_rows"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.035908,
+      "time_s": 10.149,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.93,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_09.csv",
+      "source": "garmin",
+      "traps": [
+        "no_header",
+        "airport_typos"
+      ],
+      "status": "answered",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 2.0,
+      "questions": 2,
+      "model_cost_usd": 0.04947,
+      "time_s": 19.511,
+      "route": [
+        "seg0: sonnet mapper",
+        "2 questions to the queue",
+        "imported after answers"
+      ],
+      "min_confidence": 0.7,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_10.csv",
+      "source": "garmin",
+      "traps": [
+        "hhmm_hours",
+        "totals_row"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0,
+      "time_s": 0.012,
+      "route": [
+        "seg0: saved mapping 31d9668368e314c2",
+        "imported automatically"
+      ],
+      "min_confidence": 0.95,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_11.csv",
+      "source": "handtyped",
+      "traps": [
+        "hhmm_hours",
+        "duplicates"
+      ],
+      "status": "answered",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 8.0,
+      "questions": 8,
+      "model_cost_usd": 0.040382,
+      "time_s": 12.972,
+      "route": [
+        "seg0: sonnet mapper",
+        "8 questions to the queue",
+        "imported after answers"
+      ],
+      "min_confidence": 0.85,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_12.csv",
+      "source": "handtyped",
+      "traps": [
+        "totals_row",
+        "two_header_rows"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.037798,
+      "time_s": 10.833,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.9,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_13.txt",
+      "source": "logten",
+      "traps": [
+        "no_header",
+        "extra_columns"
+      ],
+      "status": "answered",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 7.0,
+      "questions": 7,
+      "model_cost_usd": 0.062724,
+      "time_s": 25.365,
+      "route": [
+        "seg0: sonnet mapper",
+        "7 questions to the queue",
+        "imported after answers"
+      ],
+      "min_confidence": 0.5,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_14.csv",
+      "source": "myflightbook",
+      "traps": [
+        "route_combined",
+        "landings_slash",
+        "two_header_rows"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.038812,
+      "time_s": 10.644,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.93,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_15.csv",
+      "source": "zululog",
+      "traps": [
+        "day_first_dates",
+        "blank_rows"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.035716,
+      "time_s": 9.098,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.93,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_16.txt",
+      "source": "logten",
+      "traps": [
+        "no_header",
+        "duplicates"
+      ],
+      "status": "answered",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 10.0,
+      "questions": 10,
+      "model_cost_usd": 0.05677,
+      "time_s": 21.252,
+      "route": [
+        "seg0: sonnet mapper",
+        "10 questions to the queue",
+        "imported after answers"
+      ],
+      "min_confidence": 0.6,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_17.csv",
+      "source": "myflightbook",
+      "traps": [
+        "day_first_dates",
+        "route_combined",
+        "airport_typos"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.038178,
+      "time_s": 10.239,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.95,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_18.csv",
+      "source": "handtyped",
+      "traps": [
+        "landings_slash",
+        "extra_columns"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.037346,
+      "time_s": 10.412,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.9,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_19.csv",
+      "source": "zululog",
+      "traps": [
+        "landings_slash",
+        "blank_rows"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.03573,
+      "time_s": 9.998,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.93,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_20.csv",
+      "source": "foreflight",
+      "traps": [
+        "route_combined",
+        "units_in_header"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.042086,
+      "time_s": 9.914,
+      "route": [
+        "seg1: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.93,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_21.txt",
+      "source": "logten",
+      "traps": [
+        "no_header",
+        "airport_typos"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0,
+      "time_s": 0.02,
+      "route": [
+        "seg0: saved mapping 8038d1860497c1e1",
+        "imported automatically"
+      ],
+      "min_confidence": 0.9,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_22.csv",
+      "source": "myflightbook",
+      "traps": [
+        "appended_exports",
+        "route_combined",
+        "duplicates"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.076072,
+      "time_s": 20.081,
+      "route": [
+        "seg0: sonnet mapper",
+        "seg1: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.93,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_23.csv",
+      "source": "foreflight",
+      "traps": [
+        "appended_exports",
+        "extra_columns"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.088334,
+      "time_s": 19.351,
+      "route": [
+        "seg1: sonnet mapper",
+        "seg2: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.93,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_24.csv",
+      "source": "garmin",
+      "traps": [
+        "appended_exports",
+        "airport_typos"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.066152,
+      "time_s": 19.481,
+      "route": [
+        "seg0: saved mapping 31d9668368e314c2",
+        "seg1: sonnet mapper",
+        "saved mapping failed validation; mapping again",
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.95,
+      "wrong_fields": []
+    },
+    {
+      "file": "dev_25.csv",
+      "source": "myflightbook",
+      "traps": [
+        "hhmm_hours",
+        "route_combined",
+        "units_in_header"
+      ],
+      "status": "auto",
+      "accuracy": 1.0,
+      "perfect": true,
+      "auto_perfect": true,
+      "missing": 0,
+      "extra": 0,
+      "human_minutes": 0.0,
+      "questions": 0,
+      "model_cost_usd": 0.038402,
+      "time_s": 9.983,
+      "route": [
+        "seg0: sonnet mapper",
+        "imported automatically"
+      ],
+      "min_confidence": 0.92,
+      "wrong_fields": []
+    }
+  ],
+  "config": {
+    "name": "sonnet",
+    "mapper": "sonnet",
+    "agent": false,
+    "batch": false,
+    "label": "sonnet",
+    "model": "claude-sonnet-5-5"
+  },
+  "split": "dev",
+  "api_spend_this_run_usd": 0.0,
+  "api_spend_total_usd": 1.1919
+}

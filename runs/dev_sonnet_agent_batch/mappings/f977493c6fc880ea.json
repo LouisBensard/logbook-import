@@ -1,0 +1,400 @@
+{
+  "fingerprint": "f977493c6fc880ea",
+  "source": "handtyped",
+  "columns": [
+    "DATE",
+    "AIRCRAFT MAKE & MODEL",
+    "AIRCRAFT IDENT",
+    "FROM",
+    "TO",
+    "NR INST APP",
+    "REMARKS, PROCEDURES, MANEUVERS",
+    "LDG D/N",
+    "CROSS COUNTRY [hours]",
+    "NIGHT [hours]",
+    "ACTUAL INSTRUMENT [hours]",
+    "SIMULATED INSTRUMENT [hours]",
+    "DUAL RECEIVED [hours]",
+    "SOLO [hours]",
+    "PILOT IN COMMAND",
+    "TOTAL DURATION OF FLIGHT [hours]"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "DATE",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Second part goes above 12, so month comes first; 2-digit year."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "AIRCRAFT MAKE & MODEL",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Clear column; values BE-36 and BE36 both appear and are copied as is."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "AIRCRAFT IDENT",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Clear column; some values are lowercase."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "FROM",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "3-letter codes get a K added."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "TO",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "3-letter codes get a K added."
+      },
+      {
+        "field": "total_time",
+        "source_column": "TOTAL DURATION OF FLIGHT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours, never blank."
+      },
+      {
+        "field": "pic",
+        "source_column": "PILOT IN COMMAND",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours; blank is 0."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "DUAL RECEIVED [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours; blank is 0."
+      },
+      {
+        "field": "solo",
+        "source_column": "SOLO [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours; blank is 0."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "CROSS COUNTRY [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours; blank is 0."
+      },
+      {
+        "field": "night",
+        "source_column": "NIGHT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours; blank is 0."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "ACTUAL INSTRUMENT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours; blank is 0."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "SIMULATED INSTRUMENT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours; blank is 0."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "LDG D/N",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "day_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Day/night pair, first number is day."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "LDG D/N",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "night_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Day/night pair, second number is night."
+      },
+      {
+        "field": "approaches",
+        "source_column": "NR INST APP",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Plain integer count; blank is 0."
+      },
+      {
+        "field": "remarks",
+        "source_column": "REMARKS, PROCEDURES, MANEUVERS",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free text copied as is."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": [
+          "date",
+          "tail_number",
+          "from_airport",
+          "to_airport",
+          "total_time"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "auto",
+  "approved_at": "2026-11-01T15:08:18+00:00",
+  "files": [
+    "dev_07.csv"
+  ],
+  "answers": [],
+  "pending_file": null
+}

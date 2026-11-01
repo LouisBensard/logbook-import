@@ -1,0 +1,452 @@
+{
+  "fingerprint": "754b886008015366",
+  "source": "myflightbook",
+  "columns": [
+    "Date",
+    "Tail Number",
+    "Model",
+    "Route",
+    "Approaches",
+    "Hold",
+    "Landings",
+    "FS Day Landings",
+    "FS Night Landings",
+    "X-Country",
+    "Night",
+    "Simulated Instrument",
+    "Ground Simulator",
+    "IMC",
+    "Dual Received",
+    "CFI",
+    "SIC",
+    "PIC",
+    "Solo",
+    "Total Flight Time",
+    "Comments"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "Date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%d.%m.%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Day-first dates with parts above 12 in the first position."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "Model",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Model holds type codes like SR22."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "Tail Number",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Tail numbers already in N-format."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "Route",
+        "steps": [
+          {
+            "step": "split",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": " ",
+              "part": 0,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "First route code; some codes have a 0-for-O typo."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "Route",
+        "steps": [
+          {
+            "step": "split",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": " ",
+              "part": 1,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Second route code; some codes have a 0-for-O typo."
+      },
+      {
+        "field": "total_time",
+        "source_column": "Total Flight Time",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "pic",
+        "source_column": "PIC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "Dual Received",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "solo",
+        "source_column": "Solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "X-Country",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "night",
+        "source_column": "Night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "IMC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: IMC as actual instrument"
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "Simulated Instrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours, matching name."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "FS Day Landings",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "night_landings",
+        "source_column": "FS Night Landings",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Integer night landings."
+      },
+      {
+        "field": "approaches",
+        "source_column": "Approaches",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Integer approach count."
+      },
+      {
+        "field": "remarks",
+        "source_column": "Comments",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free text comments."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      }
+    ],
+    "questions": [
+      {
+        "field": "actual_instrument",
+        "question": "Should the IMC column be mapped to actual instrument time?",
+        "why_unsure": "IMC may mean actual instrument time, or the column may not be used for it.",
+        "candidates": [
+          {
+            "label": "IMC as actual instrument",
+            "source_column": "IMC",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "No actual instrument time",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:26:15+00:00",
+  "files": [
+    "dev_17.csv"
+  ],
+  "answers": [
+    {
+      "question": "Should the IMC column be mapped to actual instrument time?",
+      "field": "actual_instrument",
+      "answer": "candidate: IMC as actual instrument",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:15+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for day_landings?",
+      "field": "day_landings",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:15+00:00"
+    }
+  ],
+  "pending_file": null
+}

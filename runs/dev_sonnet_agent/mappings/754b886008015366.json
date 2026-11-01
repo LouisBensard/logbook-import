@@ -1,0 +1,405 @@
+{
+  "fingerprint": "754b886008015366",
+  "source": "myflightbook",
+  "columns": [
+    "Date",
+    "Tail Number",
+    "Model",
+    "Route",
+    "Approaches",
+    "Hold",
+    "Landings",
+    "FS Day Landings",
+    "FS Night Landings",
+    "X-Country",
+    "Night",
+    "Simulated Instrument",
+    "Ground Simulator",
+    "IMC",
+    "Dual Received",
+    "CFI",
+    "SIC",
+    "PIC",
+    "Solo",
+    "Total Flight Time",
+    "Comments"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "Date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%d.%m.%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Dotted dates; first part goes above 12, so day-first."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "Model",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Model holds SR22."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "Tail Number",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.98,
+        "reason": "Tail number column."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "Route",
+        "steps": [
+          {
+            "step": "split",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": " ",
+              "part": 0,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Route is space separated; first part is the origin. Some codes have typos like KBO1."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "Route",
+        "steps": [
+          {
+            "step": "split",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": " ",
+              "part": -1,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Last part of the route is the destination."
+      },
+      {
+        "field": "total_time",
+        "source_column": "Total Flight Time",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "pic",
+        "source_column": "PIC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "PIC decimal hours."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "Dual Received",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Dual received decimal hours."
+      },
+      {
+        "field": "solo",
+        "source_column": "Solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Solo decimal hours."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "X-Country",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Cross-country decimal hours."
+      },
+      {
+        "field": "night",
+        "source_column": "Night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Night decimal hours."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "IMC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "IMC is actual instrument time."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "Simulated Instrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Simulated instrument decimal hours."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "FS Day Landings",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Day landings integer column."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "FS Night Landings",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Night landings integer column."
+      },
+      {
+        "field": "approaches",
+        "source_column": "Approaches",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Plain integer approaches."
+      },
+      {
+        "field": "remarks",
+        "source_column": "Comments",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Comments are free text."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": [
+          "date",
+          "tail_number",
+          "from_airport",
+          "to_airport",
+          "total_time"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "auto",
+  "approved_at": "2026-10-29T21:22:43+00:00",
+  "files": [
+    "dev_17.csv"
+  ],
+  "answers": [],
+  "pending_file": null
+}

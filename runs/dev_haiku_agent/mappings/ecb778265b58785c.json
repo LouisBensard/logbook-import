@@ -1,0 +1,455 @@
+{
+  "fingerprint": "ecb778265b58785c",
+  "source": "logten",
+  "columns": [
+    "col_1",
+    "col_2",
+    "col_3",
+    "col_4",
+    "col_5",
+    "col_6",
+    "col_7",
+    "col_8",
+    "col_9",
+    "col_10",
+    "col_11",
+    "col_12",
+    "col_13",
+    "col_14",
+    "col_15",
+    "col_16",
+    "col_17",
+    "col_18",
+    "col_19"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "col_1",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Month-first dates."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "col_3",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Type code."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "col_2",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Tail."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "col_4",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Airport."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "col_5",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Airport."
+      },
+      {
+        "field": "total_time",
+        "source_column": "col_6",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Total hours."
+      },
+      {
+        "field": "pic",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_8 as decimal hours"
+      },
+      {
+        "field": "dual_received",
+        "source_column": "col_9",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_9 as decimal hours"
+      },
+      {
+        "field": "solo",
+        "source_column": "col_10",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_10 as decimal hours"
+      },
+      {
+        "field": "cross_country",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "night",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_14 as decimal hours"
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "col_16",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "night_landings",
+        "source_column": "col_17",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "approaches",
+        "source_column": "col_18",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "remarks",
+        "source_column": "col_19",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free text."
+      }
+    ],
+    "row_steps": [],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:26:14+00:00",
+  "files": [
+    "dev_13.txt"
+  ],
+  "answers": [
+    {
+      "question": "Is this the right source and steps for pic?",
+      "field": "pic",
+      "answer": "free text: use column 'col_8' with steps parse_duration(unit=decimal)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:13+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for dual_received?",
+      "field": "dual_received",
+      "answer": "free text: use column 'col_9' with steps parse_duration(unit=decimal)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:13+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for solo?",
+      "field": "solo",
+      "answer": "free text: use column 'col_10' with steps parse_duration(unit=decimal)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:13+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for cross_country?",
+      "field": "cross_country",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:13+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for night?",
+      "field": "night",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:13+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for actual_instrument?",
+      "field": "actual_instrument",
+      "answer": "free text: use column 'col_14' with steps parse_duration(unit=decimal)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:14+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for simulated_instrument?",
+      "field": "simulated_instrument",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:14+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for day_landings?",
+      "field": "day_landings",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:14+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for night_landings?",
+      "field": "night_landings",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:14+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for approaches?",
+      "field": "approaches",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:26:14+00:00"
+    }
+  ],
+  "pending_file": null
+}

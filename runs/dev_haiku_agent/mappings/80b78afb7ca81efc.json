@@ -1,0 +1,401 @@
+{
+  "fingerprint": "80b78afb7ca81efc",
+  "source": "zululog",
+  "columns": [
+    "date",
+    "tail",
+    "type",
+    "dep",
+    "arr",
+    "total",
+    "pic",
+    "dual_rcvd",
+    "solo",
+    "xc",
+    "night",
+    "imc",
+    "hood",
+    "ldg_day",
+    "ldg_night",
+    "apps",
+    "notes"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%d.%m.%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Day-first dates with dots; first part goes above 12."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "type",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.98,
+        "reason": "Type column holds C152 values."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "tail",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Tail values are N-numbers."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "dep",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Departure ICAO codes."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "arr",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Arrival ICAO codes."
+      },
+      {
+        "field": "total_time",
+        "source_column": "total",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours like 1.6."
+      },
+      {
+        "field": "pic",
+        "source_column": "pic",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal PIC hours."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "dual_rcvd",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal dual hours."
+      },
+      {
+        "field": "solo",
+        "source_column": "solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal solo hours."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "xc",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal cross-country hours."
+      },
+      {
+        "field": "night",
+        "source_column": "night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal night hours."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "imc",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "IMC column in decimal hours."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "hood",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Hood time in decimal hours."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "ldg_day",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain day landing counts."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "ldg_night",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain night landing counts."
+      },
+      {
+        "field": "approaches",
+        "source_column": "apps",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Plain approach counts."
+      },
+      {
+        "field": "remarks",
+        "source_column": "notes",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free-text notes."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": [
+          "date",
+          "tail_number",
+          "from_airport",
+          "to_airport",
+          "total_time"
+        ]
+      }
+    ],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "auto",
+  "approved_at": "2026-10-29T21:26:14+00:00",
+  "files": [
+    "dev_15.csv"
+  ],
+  "answers": [],
+  "pending_file": null
+}

@@ -1,0 +1,396 @@
+{
+  "fingerprint": "de76b78f3c1be7f6",
+  "source": "handtyped",
+  "columns": [
+    "DATE",
+    "Fuel Added (gal)",
+    "AIRCRAFT MAKE & MODEL",
+    "AIRCRAFT IDENT",
+    "FROM",
+    "TO",
+    "NR INST APP",
+    "REMARKS, PROCEDURES, MANEUVERS",
+    "LDG D/N",
+    "Custom: Endorsement",
+    "CROSS COUNTRY",
+    "NIGHT",
+    "ACTUAL INSTRUMENT",
+    "SIMULATED INSTRUMENT",
+    "DUAL RECEIVED",
+    "SOLO",
+    "PILOT IN COMMAND",
+    "TOTAL DURATION OF FLIGHT"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "DATE",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Second part goes above 12, so dates are month-first with 2-digit year."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "AIRCRAFT MAKE & MODEL",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Clear column. Values like C-152 and C152 may need cleanup downstream."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "AIRCRAFT IDENT",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Clear column. Some values are lowercase."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "FROM",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "FROM holds 4-letter codes."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "TO",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "TO holds 4-letter codes."
+      },
+      {
+        "field": "total_time",
+        "source_column": "TOTAL DURATION OF FLIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours like 1.5."
+      },
+      {
+        "field": "pic",
+        "source_column": "PILOT IN COMMAND",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "DUAL RECEIVED",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "solo",
+        "source_column": "SOLO",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "CROSS COUNTRY",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "night",
+        "source_column": "NIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "ACTUAL INSTRUMENT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "SIMULATED INSTRUMENT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "LDG D/N",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "day_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Day/night pair, day part."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "LDG D/N",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "night_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Day/night pair, night part."
+      },
+      {
+        "field": "approaches",
+        "source_column": "NR INST APP",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain integer count of approaches."
+      },
+      {
+        "field": "remarks",
+        "source_column": "REMARKS, PROCEDURES, MANEUVERS",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free text remarks."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": []
+      }
+    ],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "auto",
+  "approved_at": "2026-11-01T15:08:21+00:00",
+  "files": [
+    "dev_18.csv"
+  ],
+  "answers": [],
+  "pending_file": null
+}

@@ -1,0 +1,152 @@
+read dev_01.csv: kind=csv encoding=utf-8 delimiter=';' lines=34 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_01.csv: rows in=32 out=32 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_01.csv: in=32 out=32 dropped=0 quarantined=0 passed=True
+saved mapping 79b1fac423238635 (approved=True, by=auto)
+dev_01.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_02.csv: kind=csv encoding=utf-8 delimiter=',' lines=190 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_02.csv: rows in=181 out=177 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_02.csv: in=181 out=177 dropped=4 quarantined=0 passed=True
+saved mapping 53e1466baad7832e (approved=True, by=auto)
+dev_02.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg1: baseline mapper > imported automatically
+read dev_03.csv: kind=csv encoding=utf-8 delimiter=',' lines=27 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_03.csv: rows in=26 out=24 dropped=2
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_03.csv: in=26 out=24 dropped=2 quarantined=0 passed=True
+saved mapping 31d9668368e314c2 (approved=True, by=auto)
+dev_03.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_04.txt: kind=csv encoding=utf-16 delimiter='\t' lines=371 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_04.txt: rows in=370 out=369 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_04.txt: in=370 out=369 dropped=1 quarantined=0 passed=True
+saved mapping ae24e5abefd31f97 (approved=True, by=auto)
+saved mapping ab229a68731106d9 (approved=True, by=auto)
+dev_04.txt: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > seg1: baseline mapper > imported automatically
+read dev_05.csv: kind=csv encoding=utf-8 delimiter=',' lines=373 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_05.csv: rows in=363 out=363 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_05.csv: in=363 out=363 dropped=0 quarantined=0 passed=True
+saved mapping 266fe7a9798262e7 (approved=True, by=auto)
+dev_05.csv: status=auto minutes=0 cost=$0.0000 time=0.1s route=seg1: baseline mapper > imported automatically
+read dev_06.csv: kind=csv encoding=utf-8 delimiter=',' lines=93 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_06.csv: rows in=84 out=83 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_06.csv: in=84 out=83 dropped=1 quarantined=0 passed=True
+saved mapping 178072d80e6cae41 (approved=True, by=auto)
+dev_06.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg1: baseline mapper > imported automatically
+read dev_07.csv: kind=csv encoding=cp1252 delimiter=',' lines=93 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_07.csv: rows in=92 out=92 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_07.csv: in=92 out=92 dropped=0 quarantined=0 passed=True
+saved mapping f977493c6fc880ea (approved=True, by=auto)
+dev_07.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_08.csv: kind=csv encoding=utf-8 delimiter=';' lines=70 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_08.csv: rows in=69 out=66 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_08.csv: in=69 out=0 dropped=3 quarantined=66 passed=False
+dev_08.csv: status=manual minutes=20 cost=$0.0000 time=0.0s route=seg0: baseline mapper > validation failed and there is nothing to ask > sent whole to a person
+read dev_09.csv: kind=csv encoding=utf-8 delimiter=',' lines=148 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=0 dropped=0 quarantined=148 passed=False
+dev_09.csv: status=manual minutes=20 cost=$0.0000 time=0.0s route=seg0: baseline mapper > validation failed and there is nothing to ask > sent whole to a person
+read dev_10.csv: kind=csv encoding=utf-8 delimiter=',' lines=135 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_10.csv: rows in=134 out=133 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_10.csv: in=134 out=133 dropped=1 quarantined=0 passed=True
+dev_10.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: saved mapping 31d9668368e314c2 > imported automatically
+read dev_11.csv: kind=csv encoding=cp1252 delimiter=',' lines=134 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+dev_11.csv: status=manual minutes=20 cost=$0.0000 time=0.0s route=seg0: baseline mapper > validation failed and there is nothing to ask > sent whole to a person
+read dev_12.csv: kind=csv encoding=cp1252 delimiter=',' lines=197 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_12.csv: rows in=195 out=194 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_12.csv: in=195 out=194 dropped=1 quarantined=0 passed=True
+saved mapping d7967306b3d0d0ed (approved=True, by=auto)
+dev_12.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_13.txt: kind=csv encoding=utf-16 delimiter='\t' lines=394 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=0 dropped=0 quarantined=394 passed=False
+dev_13.txt: status=manual minutes=20 cost=$0.0000 time=0.1s route=seg0: baseline mapper > validation failed and there is nothing to ask > sent whole to a person
+read dev_14.csv: kind=csv encoding=utf-8 delimiter=',' lines=215 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_14.csv: rows in=213 out=213 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_14.csv: in=213 out=213 dropped=0 quarantined=0 passed=True
+saved mapping e9cfad2bf70cdda5 (approved=True, by=auto)
+dev_14.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_15.csv: kind=csv encoding=utf-8 delimiter=';' lines=86 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_15.csv: rows in=85 out=81 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_15.csv: in=85 out=81 dropped=4 quarantined=0 passed=True
+saved mapping 80b78afb7ca81efc (approved=True, by=auto)
+dev_15.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_16.txt: kind=csv encoding=utf-16 delimiter='\t' lines=139 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+dev_16.txt: status=manual minutes=20 cost=$0.0000 time=0.0s route=seg0: baseline mapper > validation failed and there is nothing to ask > sent whole to a person
+read dev_17.csv: kind=csv encoding=utf-8 delimiter=',' lines=157 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_17.csv: rows in=156 out=156 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_17.csv: in=156 out=156 dropped=0 quarantined=0 passed=True
+saved mapping 754b886008015366 (approved=True, by=auto)
+dev_17.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_18.csv: kind=csv encoding=cp1252 delimiter=',' lines=235 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_18.csv: rows in=234 out=234 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_18.csv: in=234 out=234 dropped=0 quarantined=0 passed=True
+saved mapping de76b78f3c1be7f6 (approved=True, by=auto)
+dev_18.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_19.csv: kind=csv encoding=utf-8 delimiter=';' lines=92 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_19.csv: rows in=91 out=89 dropped=2
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_19.csv: in=91 out=89 dropped=2 quarantined=0 passed=True
+saved mapping ea105df5aecb4e7c (approved=True, by=auto)
+dev_19.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+read dev_20.csv: kind=csv encoding=utf-8 delimiter=',' lines=91 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_20.csv: rows in=81 out=81 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_20.csv: in=81 out=81 dropped=0 quarantined=0 passed=True
+saved mapping 9b01072d2b26798d (approved=True, by=auto)
+dev_20.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg1: baseline mapper > imported automatically
+read dev_21.txt: kind=csv encoding=utf-16 delimiter='\t' lines=201 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_21.txt: rows in=201 out=201 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_21.txt: in=201 out=0 dropped=0 quarantined=201 passed=False
+dev_21.txt: status=manual minutes=20 cost=$0.0000 time=0.0s route=seg0: baseline mapper > validation failed and there is nothing to ask > sent whole to a person
+read dev_22.csv: kind=csv encoding=utf-8 delimiter=',' lines=162 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_22.csv: rows in=161 out=155 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_22.csv: in=161 out=155 dropped=6 quarantined=0 passed=True
+saved mapping dfd58924f5b88847 (approved=True, by=auto)
+saved mapping de1e0fe0eda0924d (approved=True, by=auto)
+dev_22.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > seg1: baseline mapper > imported automatically
+read dev_23.csv: kind=csv encoding=utf-8 delimiter=',' lines=225 segments=3
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_23.csv: rows in=215 out=214 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_23.csv: in=215 out=214 dropped=1 quarantined=0 passed=True
+saved mapping 0a0c09f948a09171 (approved=True, by=auto)
+saved mapping 1b767bfc2738cbd4 (approved=True, by=auto)
+dev_23.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg1: baseline mapper > seg2: baseline mapper > imported automatically
+read dev_24.csv: kind=csv encoding=utf-8 delimiter=',' lines=25 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_24.csv: rows in=23 out=23 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_24.csv: in=23 out=19 dropped=0 quarantined=4 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_24.csv: rows in=23 out=22 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_24.csv: in=23 out=22 dropped=1 quarantined=0 passed=True
+saved mapping 31d9668368e314c2 (approved=True, by=auto)
+saved mapping 0d383f3989ceb4c8 (approved=True, by=auto)
+dev_24.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: saved mapping 31d9668368e314c2 > seg1: baseline mapper > saved mapping failed validation; mapping again > seg0: baseline mapper > imported automatically
+read dev_25.csv: kind=csv encoding=utf-8 delimiter=',' lines=26 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_25.csv: rows in=25 out=25 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_25.csv: in=25 out=25 dropped=0 quarantined=0 passed=True
+saved mapping 8e53f6cec5b179c2 (approved=True, by=auto)
+dev_25.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: baseline mapper > imported automatically
+run dev_baseline done: {"files": 25, "no_touch_rate": 0.76, "accuracy": 1.0, "min_field_accuracy": 1.0, "perfect_rate": 1.0, "routing_precision": 1.0, "routing_recall": 1.0, "human_minutes_per_import": 4.8, "model_cost_per_import": 0.0, "time_p50_s": 0.02, "time_p95_s": 0.05, "share_within_10_min": 1.0, "manual_files": 6, "answered_files": 0, "silent_errors": 0, "missing_rows": 0, "extra_rows": 0, "model_calls": 0, "saved_mapping_hits": 2, "files_reaching_agent": 0}
+{
+  "files": 25,
+  "no_touch_rate": 0.76,
+  "accuracy": 1.0,
+  "min_field_accuracy": 1.0,
+  "perfect_rate": 1.0,
+  "routing_precision": 1.0,
+  "routing_recall": 1.0,
+  "human_minutes_per_import": 4.8,
+  "model_cost_per_import": 0.0,
+  "time_p50_s": 0.02,
+  "time_p95_s": 0.05,
+  "share_within_10_min": 1.0,
+  "manual_files": 6,
+  "answered_files": 0,
+  "silent_errors": 0,
+  "missing_rows": 0,
+  "extra_rows": 0,
+  "model_calls": 0,
+  "saved_mapping_hits": 2,
+  "files_reaching_agent": 0
+}
+Imports with no human touch                     >= 0.8      0.76  MISSED
+Accuracy per field (lowest field)              >= 0.99       1.0  met
+Average human minutes per import                <= 2.0       4.8  MISSED
+Model cost per import (USD)                    <= 0.25       0.0  met
+Imports finished within 10 minutes             >= 0.95       1.0  met

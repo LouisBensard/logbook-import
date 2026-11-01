@@ -1,0 +1,877 @@
+{
+  "fingerprint": "8038d1860497c1e1",
+  "source": "logten",
+  "columns": [
+    "col_1",
+    "col_2",
+    "col_3",
+    "col_4",
+    "col_5",
+    "col_6",
+    "col_7",
+    "col_8",
+    "col_9",
+    "col_10",
+    "col_11",
+    "col_12",
+    "col_13",
+    "col_14",
+    "col_15",
+    "col_16",
+    "col_17"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "col_1",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Second part goes above 12, so dates are month-first."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "col_3",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Values like DA40."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "col_2",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Values like N3644."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "col_4",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "First airport column is departure."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "col_5",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Second airport column is arrival."
+      },
+      {
+        "field": "total_time",
+        "source_column": "col_6",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Decimal hours; equals solo plus dual."
+      },
+      {
+        "field": "pic",
+        "source_column": "col_7",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_7"
+      },
+      {
+        "field": "dual_received",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_8"
+      },
+      {
+        "field": "solo",
+        "source_column": "col_9",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_9"
+      },
+      {
+        "field": "cross_country",
+        "source_column": "col_10",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_10"
+      },
+      {
+        "field": "night",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_11"
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_12"
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_13"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_14"
+      },
+      {
+        "field": "night_landings",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_15"
+      },
+      {
+        "field": "approaches",
+        "source_column": "col_16",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_16"
+      },
+      {
+        "field": "remarks",
+        "source_column": "col_17",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free text."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": []
+      }
+    ],
+    "questions": [
+      {
+        "field": "pic",
+        "question": "Which column holds pilot-in-command hours?",
+        "why_unsure": "No header; col_7 is 0 on dual flights and equals total on solo flights.",
+        "candidates": [
+          {
+            "label": "col_7",
+            "source_column": "col_7",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "col_9",
+            "source_column": "col_9",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "solo",
+        "question": "Which column holds solo hours?",
+        "why_unsure": "No header; col_9 matches solo remarks but is unclear.",
+        "candidates": [
+          {
+            "label": "col_9",
+            "source_column": "col_9",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "col_7",
+            "source_column": "col_7",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "night",
+        "question": "Which column holds night hours?",
+        "why_unsure": "col_11 and col_12 both look like small night/instrument values.",
+        "candidates": [
+          {
+            "label": "col_11",
+            "source_column": "col_11",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "col_12",
+            "source_column": "col_12",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "actual_instrument",
+        "question": "Which column holds actual instrument hours?",
+        "why_unsure": "No header; col_12 is small and rare.",
+        "candidates": [
+          {
+            "label": "col_12",
+            "source_column": "col_12",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Skip",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "simulated_instrument",
+        "question": "Which column holds simulated instrument hours?",
+        "why_unsure": "No header; col_13 fits hood work remarks.",
+        "candidates": [
+          {
+            "label": "col_13",
+            "source_column": "col_13",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "col_12",
+            "source_column": "col_12",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "night_landings",
+        "question": "Which column holds night landings?",
+        "why_unsure": "No header; col_15 and col_16 are both small integers.",
+        "candidates": [
+          {
+            "label": "col_15",
+            "source_column": "col_15",
+            "steps": [
+              {
+                "step": "parse_landings",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": "integer",
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "col_16",
+            "source_column": "col_16",
+            "steps": [
+              {
+                "step": "parse_landings",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": "integer",
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "approaches",
+        "question": "Which column holds approaches?",
+        "why_unsure": "No header; col_16 is a small integer.",
+        "candidates": [
+          {
+            "label": "col_16",
+            "source_column": "col_16",
+            "steps": [
+              {
+                "step": "parse_landings",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": "integer",
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "col_15",
+            "source_column": "col_15",
+            "steps": [
+              {
+                "step": "parse_landings",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": "integer",
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "dual_received",
+        "question": "Which column holds dual received hours?",
+        "why_unsure": "No header; col_8 matches dual flights.",
+        "candidates": [
+          {
+            "label": "col_8",
+            "source_column": "col_8",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "col_7",
+            "source_column": "col_7",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "cross_country",
+        "question": "Which column holds cross-country hours?",
+        "why_unsure": "No header; col_10 fits cross-country flights.",
+        "candidates": [
+          {
+            "label": "col_10",
+            "source_column": "col_10",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Skip",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "day_landings",
+        "question": "Which column holds day landings?",
+        "why_unsure": "No header; col_14 is an integer count.",
+        "candidates": [
+          {
+            "label": "col_14",
+            "source_column": "col_14",
+            "steps": [
+              {
+                "step": "parse_landings",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": "integer",
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "col_15",
+            "source_column": "col_15",
+            "steps": [
+              {
+                "step": "parse_landings",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": "integer",
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:22:24+00:00",
+  "files": [
+    "dev_16.txt"
+  ],
+  "answers": [
+    {
+      "question": "Which column holds pilot-in-command hours?",
+      "field": "pic",
+      "answer": "candidate: col_7",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:23+00:00"
+    },
+    {
+      "question": "Which column holds solo hours?",
+      "field": "solo",
+      "answer": "candidate: col_9",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:23+00:00"
+    },
+    {
+      "question": "Which column holds night hours?",
+      "field": "night",
+      "answer": "candidate: col_11",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:23+00:00"
+    },
+    {
+      "question": "Which column holds actual instrument hours?",
+      "field": "actual_instrument",
+      "answer": "candidate: col_12",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:23+00:00"
+    },
+    {
+      "question": "Which column holds simulated instrument hours?",
+      "field": "simulated_instrument",
+      "answer": "candidate: col_13",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:23+00:00"
+    },
+    {
+      "question": "Which column holds night landings?",
+      "field": "night_landings",
+      "answer": "candidate: col_15",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:23+00:00"
+    },
+    {
+      "question": "Which column holds approaches?",
+      "field": "approaches",
+      "answer": "candidate: col_16",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:23+00:00"
+    },
+    {
+      "question": "Which column holds dual received hours?",
+      "field": "dual_received",
+      "answer": "candidate: col_8",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:24+00:00"
+    },
+    {
+      "question": "Which column holds cross-country hours?",
+      "field": "cross_country",
+      "answer": "candidate: col_10",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:24+00:00"
+    },
+    {
+      "question": "Which column holds day landings?",
+      "field": "day_landings",
+      "answer": "candidate: col_14",
+      "by": "simulated human",
+      "at": "2026-10-29T21:22:24+00:00"
+    }
+  ],
+  "pending_file": null
+}

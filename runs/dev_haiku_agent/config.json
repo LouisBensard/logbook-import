@@ -1,0 +1,8 @@
+{
+  "name": "haiku_agent",
+  "mapper": "haiku",
+  "agent": true,
+  "batch": false,
+  "label": "haiku_agent",
+  "model": "claude-haiku-5-5"
+}

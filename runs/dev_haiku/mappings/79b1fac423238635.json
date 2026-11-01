@@ -1,0 +1,447 @@
+{
+  "fingerprint": "79b1fac423238635",
+  "source": "zululog",
+  "columns": [
+    "Flight / date",
+    "Flight / tail",
+    "Flight / type",
+    "Route / dep",
+    "Route / arr",
+    "Time / total",
+    "Time / pic",
+    "Time / dual_rcvd",
+    "Time / solo",
+    "Time / xc",
+    "Time / night",
+    "Time / imc",
+    "Time / hood",
+    "Landings / ldg_day",
+    "Landings / ldg_night",
+    "Instrument / apps",
+    "Notes / notes"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "Flight / date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%d/%m/%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Day-first dates; first part goes above 12."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "Flight / type",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.98,
+        "reason": "Plain aircraft type code."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "Flight / tail",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Tail number column."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "Route / dep",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Departure ICAO code."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "Route / arr",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Arrival ICAO code."
+      },
+      {
+        "field": "total_time",
+        "source_column": "Time / total",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Decimal hours total."
+      },
+      {
+        "field": "pic",
+        "source_column": "Time / pic",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal PIC hours."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "Time / dual_rcvd",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal dual received hours."
+      },
+      {
+        "field": "solo",
+        "source_column": "Time / solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal solo hours."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "Time / xc",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal cross-country hours."
+      },
+      {
+        "field": "night",
+        "source_column": "Time / night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal night hours."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "Time / imc",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "IMC is actual instrument time."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "Time / hood",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Hood column as simulated instrument"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "Landings / ldg_day",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Plain day landing count."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "Landings / ldg_night",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Plain night landing count."
+      },
+      {
+        "field": "approaches",
+        "source_column": "Instrument / apps",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Approach count."
+      },
+      {
+        "field": "remarks",
+        "source_column": "Notes / notes",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Free text notes."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": [
+          "date",
+          "tail_number",
+          "from_airport",
+          "to_airport",
+          "total_time"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "field": "simulated_instrument",
+        "question": "Does the Time / hood column mean simulated instrument (hood) time?",
+        "why_unsure": "Hood time is usually simulated instrument, but the export does not name it.",
+        "candidates": [
+          {
+            "label": "Hood column as simulated instrument",
+            "source_column": "Time / hood",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Skip, no simulated instrument data",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:21:24+00:00",
+  "files": [
+    "dev_01.csv"
+  ],
+  "answers": [
+    {
+      "question": "Does the Time / hood column mean simulated instrument (hood) time?",
+      "field": "simulated_instrument",
+      "answer": "candidate: Hood column as simulated instrument",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:24+00:00"
+    }
+  ],
+  "pending_file": null
+}

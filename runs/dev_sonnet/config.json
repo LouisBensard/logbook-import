@@ -1,0 +1,8 @@
+{
+  "name": "sonnet",
+  "mapper": "sonnet",
+  "agent": false,
+  "batch": false,
+  "label": "sonnet",
+  "model": "claude-sonnet-5-5"
+}

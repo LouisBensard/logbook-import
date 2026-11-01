@@ -1,0 +1,33 @@
+{
+  "run": "dev_haiku_agent",
+  "n": 2,
+  "agent_alone_perfect": 0,
+  "mean_accuracy": 0.9091,
+  "all_replays_match_traces": true,
+  "files": [
+    {
+      "file": "dev_09.csv",
+      "agent_status": [
+        "submitted"
+      ],
+      "replay_matches_trace": true,
+      "accuracy": 0.9567,
+      "perfect": false,
+      "missing": 0,
+      "extra": 0,
+      "final_status": "answered"
+    },
+    {
+      "file": "dev_13.txt",
+      "agent_status": [
+        "submitted"
+      ],
+      "replay_matches_trace": true,
+      "accuracy": 0.8615,
+      "perfect": false,
+      "missing": 0,
+      "extra": 0,
+      "final_status": "answered"
+    }
+  ]
+}

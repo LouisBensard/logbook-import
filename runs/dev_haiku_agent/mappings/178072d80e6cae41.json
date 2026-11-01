@@ -1,0 +1,505 @@
+{
+  "fingerprint": "178072d80e6cae41",
+  "source": "foreflight",
+  "columns": [
+    "Flight / Date",
+    "Flight / AircraftID",
+    "Route / From",
+    "Route / To",
+    "Route / Route",
+    "Times / TimeOut",
+    "Times / TimeIn",
+    "Time / TotalTime",
+    "Time / PIC",
+    "Time / SIC",
+    "Time / Night",
+    "Time / Solo",
+    "Time / CrossCountry",
+    "Time / ActualInstrument",
+    "Time / SimulatedInstrument",
+    "Time / DualGiven",
+    "Time / DualReceived",
+    "Landings / DayTakeoffs",
+    "Landings / DayLandingsFullStop",
+    "Landings / NightTakeoffs",
+    "Landings / NightLandingsFullStop",
+    "Landings / AllLandings",
+    "Instrument / Approaches",
+    "People / InstructorName",
+    "Notes / PilotComments",
+    "Aircraft.TypeCode",
+    "Aircraft.Year",
+    "Aircraft.Make",
+    "Aircraft.Model",
+    "Aircraft.Category",
+    "Aircraft.Class",
+    "Aircraft.GearType",
+    "Aircraft.EngineType"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "Flight / Date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%Y-%m-%d",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "ISO dates in the date column; totals row handled separately."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "Aircraft.TypeCode",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Type code like BE36 in its own column."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "Flight / AircraftID",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Tail number column in N-format."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "Route / From",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Four-letter ICAO codes already."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "Route / To",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Four-letter ICAO codes already."
+      },
+      {
+        "field": "total_time",
+        "source_column": "Time / TotalTime",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "pic",
+        "source_column": "Time / PIC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "Time / DualReceived",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "solo",
+        "source_column": "Time / Solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "Time / CrossCountry",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "night",
+        "source_column": "Time / Night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "Time / ActualInstrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "Time / SimulatedInstrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Decimal hours; blank means 0."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "Landings / DayLandingsFullStop",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Day full-stop landings"
+      },
+      {
+        "field": "night_landings",
+        "source_column": "Landings / NightLandingsFullStop",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Night full-stop landings"
+      },
+      {
+        "field": "approaches",
+        "source_column": "Instrument / Approaches",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Plain integer count; blank means 0."
+      },
+      {
+        "field": "remarks",
+        "source_column": "Notes / PilotComments",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Free-text comments."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      }
+    ],
+    "questions": [
+      {
+        "field": "day_landings",
+        "question": "Which column holds day landings: full-stop landings or takeoffs?",
+        "why_unsure": "Both columns have matching values, and the export may count takeoffs.",
+        "candidates": [
+          {
+            "label": "Day full-stop landings",
+            "source_column": "Landings / DayLandingsFullStop",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Day takeoffs",
+            "source_column": "Landings / DayTakeoffs",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "night_landings",
+        "question": "Which column holds night landings: full-stop landings or takeoffs?",
+        "why_unsure": "Both columns have matching values, and the export may count takeoffs.",
+        "candidates": [
+          {
+            "label": "Night full-stop landings",
+            "source_column": "Landings / NightLandingsFullStop",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Night takeoffs",
+            "source_column": "Landings / NightTakeoffs",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:24:52+00:00",
+  "files": [
+    "dev_06.csv"
+  ],
+  "answers": [
+    {
+      "question": "Which column holds day landings: full-stop landings or takeoffs?",
+      "field": "day_landings",
+      "answer": "candidate: Day full-stop landings",
+      "by": "simulated human",
+      "at": "2026-10-29T21:24:51+00:00"
+    },
+    {
+      "question": "Which column holds night landings: full-stop landings or takeoffs?",
+      "field": "night_landings",
+      "answer": "candidate: Night full-stop landings",
+      "by": "simulated human",
+      "at": "2026-10-29T21:24:52+00:00"
+    }
+  ],
+  "pending_file": null
+}

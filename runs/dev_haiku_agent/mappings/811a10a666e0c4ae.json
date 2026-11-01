@@ -1,0 +1,784 @@
+{
+  "fingerprint": "811a10a666e0c4ae",
+  "source": "handtyped",
+  "columns": [
+    "DATE",
+    "AIRCRAFT MAKE & MODEL",
+    "AIRCRAFT IDENT",
+    "FROM",
+    "TO",
+    "NR INST APP",
+    "REMARKS, PROCEDURES, MANEUVERS",
+    "NR DAY LDG",
+    "NR NIGHT LDG",
+    "CROSS COUNTRY",
+    "NIGHT",
+    "ACTUAL INSTRUMENT",
+    "SIMULATED INSTRUMENT",
+    "DUAL RECEIVED",
+    "SOLO",
+    "PILOT IN COMMAND",
+    "TOTAL DURATION OF FLIGHT"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "DATE",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.92,
+        "reason": "Month-first dates; second part goes above 12."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "AIRCRAFT MAKE & MODEL",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Type column; values are DA40 or DA-40."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "AIRCRAFT IDENT",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Tail column; some values use lowercase n, which is kept as is."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "FROM",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain 3-letter airport codes."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "TO",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain 3-letter airport codes."
+      },
+      {
+        "field": "total_time",
+        "source_column": "TOTAL DURATION OF FLIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (hhmm)"
+      },
+      {
+        "field": "pic",
+        "source_column": "PILOT IN COMMAND",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (hhmm)"
+      },
+      {
+        "field": "dual_received",
+        "source_column": "DUAL RECEIVED",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (hhmm)"
+      },
+      {
+        "field": "solo",
+        "source_column": "SOLO",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (hhmm)"
+      },
+      {
+        "field": "cross_country",
+        "source_column": "CROSS COUNTRY",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (hhmm)"
+      },
+      {
+        "field": "night",
+        "source_column": "NIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (hhmm)"
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "ACTUAL INSTRUMENT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (hhmm)"
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "SIMULATED INSTRUMENT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (hhmm)"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "NR DAY LDG",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain integer landings."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "NR NIGHT LDG",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain integer landings; blank means 0."
+      },
+      {
+        "field": "approaches",
+        "source_column": "NR INST APP",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "Plain integer count of instrument approaches."
+      },
+      {
+        "field": "remarks",
+        "source_column": "REMARKS, PROCEDURES, MANEUVERS",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free text remarks."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": [
+          "date",
+          "aircraft_type",
+          "tail_number",
+          "from_airport",
+          "to_airport",
+          "total_time"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "field": "total_time",
+        "question": "Are the flight time columns in h.mm (1.30 = 1 h 30 min) or decimal hours (1.30 = 1.3 h)?",
+        "why_unsure": "Values like 0.06 and 1.30 fit either reading. This applies to all hour columns.",
+        "candidates": [
+          {
+            "label": "h.mm (hhmm)",
+            "source_column": "TOTAL DURATION OF FLIGHT",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Decimal hours",
+            "source_column": "TOTAL DURATION OF FLIGHT",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "pic",
+        "question": "Are the pilot-in-command hours in h.mm or decimal hours?",
+        "why_unsure": "Same ambiguity as total time.",
+        "candidates": [
+          {
+            "label": "h.mm (hhmm)",
+            "source_column": "PILOT IN COMMAND",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Decimal hours",
+            "source_column": "PILOT IN COMMAND",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "dual_received",
+        "question": "Are the dual received hours in h.mm or decimal hours?",
+        "why_unsure": "Same ambiguity as total time.",
+        "candidates": [
+          {
+            "label": "h.mm (hhmm)",
+            "source_column": "DUAL RECEIVED",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Decimal hours",
+            "source_column": "DUAL RECEIVED",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "solo",
+        "question": "Are the solo hours in h.mm or decimal hours?",
+        "why_unsure": "Same ambiguity as total time.",
+        "candidates": [
+          {
+            "label": "h.mm (hhmm)",
+            "source_column": "SOLO",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Decimal hours",
+            "source_column": "SOLO",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "cross_country",
+        "question": "Are the cross-country hours in h.mm or decimal hours?",
+        "why_unsure": "Same ambiguity as total time.",
+        "candidates": [
+          {
+            "label": "h.mm (hhmm)",
+            "source_column": "CROSS COUNTRY",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Decimal hours",
+            "source_column": "CROSS COUNTRY",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "night",
+        "question": "Are the night hours in h.mm or decimal hours?",
+        "why_unsure": "Same ambiguity as total time.",
+        "candidates": [
+          {
+            "label": "h.mm (hhmm)",
+            "source_column": "NIGHT",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Decimal hours",
+            "source_column": "NIGHT",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "actual_instrument",
+        "question": "Are the actual instrument hours in h.mm or decimal hours?",
+        "why_unsure": "Same ambiguity as total time.",
+        "candidates": [
+          {
+            "label": "h.mm (hhmm)",
+            "source_column": "ACTUAL INSTRUMENT",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Decimal hours",
+            "source_column": "ACTUAL INSTRUMENT",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "simulated_instrument",
+        "question": "Are the simulated instrument hours in h.mm or decimal hours?",
+        "why_unsure": "Same ambiguity as total time.",
+        "candidates": [
+          {
+            "label": "h.mm (hhmm)",
+            "source_column": "SIMULATED INSTRUMENT",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Decimal hours",
+            "source_column": "SIMULATED INSTRUMENT",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:25:51+00:00",
+  "files": [
+    "dev_11.csv"
+  ],
+  "answers": [
+    {
+      "question": "Are the flight time columns in h.mm (1.30 = 1 h 30 min) or decimal hours (1.30 = 1.3 h)?",
+      "field": "total_time",
+      "answer": "candidate: h.mm (hhmm)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:25:50+00:00"
+    },
+    {
+      "question": "Are the pilot-in-command hours in h.mm or decimal hours?",
+      "field": "pic",
+      "answer": "candidate: h.mm (hhmm)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:25:50+00:00"
+    },
+    {
+      "question": "Are the dual received hours in h.mm or decimal hours?",
+      "field": "dual_received",
+      "answer": "candidate: h.mm (hhmm)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:25:51+00:00"
+    },
+    {
+      "question": "Are the solo hours in h.mm or decimal hours?",
+      "field": "solo",
+      "answer": "candidate: h.mm (hhmm)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:25:51+00:00"
+    },
+    {
+      "question": "Are the cross-country hours in h.mm or decimal hours?",
+      "field": "cross_country",
+      "answer": "candidate: h.mm (hhmm)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:25:51+00:00"
+    },
+    {
+      "question": "Are the night hours in h.mm or decimal hours?",
+      "field": "night",
+      "answer": "candidate: h.mm (hhmm)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:25:51+00:00"
+    },
+    {
+      "question": "Are the actual instrument hours in h.mm or decimal hours?",
+      "field": "actual_instrument",
+      "answer": "candidate: h.mm (hhmm)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:25:51+00:00"
+    },
+    {
+      "question": "Are the simulated instrument hours in h.mm or decimal hours?",
+      "field": "simulated_instrument",
+      "answer": "candidate: h.mm (hhmm)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:25:51+00:00"
+    }
+  ],
+  "pending_file": null
+}

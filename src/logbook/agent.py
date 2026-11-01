@@ -432,7 +432,8 @@ def replay(run_dir: Path) -> dict[str, Any]:
     from logbook.pipeline import FileOutcome
     from logbook.read import read_file
 
-    outcomes = [FileOutcome.model_validate_json(p.read_text()) for p in sorted((run_dir / "files").glob("*.json"))]
+    outcomes = [FileOutcome.model_validate_json(p.read_text()) for p in sorted((run_dir / "files").glob("*.json"))
+                if not p.name.endswith(".score.json")]
     reached = [o for o in outcomes if o.agent]
     split = run_dir.name.split("_")[0]
     cfg = json.loads((run_dir / "config.json").read_text())

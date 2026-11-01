@@ -1,0 +1,818 @@
+{
+  "fingerprint": "ecb778265b58785c",
+  "source": "logten",
+  "columns": [
+    "col_1",
+    "col_2",
+    "col_3",
+    "col_4",
+    "col_5",
+    "col_6",
+    "col_7",
+    "col_8",
+    "col_9",
+    "col_10",
+    "col_11",
+    "col_12",
+    "col_13",
+    "col_14",
+    "col_15",
+    "col_16",
+    "col_17",
+    "col_18",
+    "col_19"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "col_1",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Month-first dates; second part goes above 12."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "col_3",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Aircraft type codes like SR22."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "col_2",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Tail numbers in N-format."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "col_4",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "4-letter airport codes."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "col_5",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "4-letter airport codes."
+      },
+      {
+        "field": "total_time",
+        "source_column": "col_6",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.93,
+        "reason": "Decimal hours; matches the sum of the time columns."
+      },
+      {
+        "field": "pic",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: PIC from col_8"
+      },
+      {
+        "field": "dual_received",
+        "source_column": "col_9",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Dual from col_9"
+      },
+      {
+        "field": "solo",
+        "source_column": "col_10",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_10 as decimal hours"
+      },
+      {
+        "field": "cross_country",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_11 as decimal hours"
+      },
+      {
+        "field": "night",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: col_12 as decimal hours"
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Actual instrument from col_14"
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Simulated from col_15"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "col_16",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "night_landings",
+        "source_column": "col_17",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Night landings from col_17"
+      },
+      {
+        "field": "approaches",
+        "source_column": "col_18",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Approaches from col_18"
+      },
+      {
+        "field": "remarks",
+        "source_column": "col_19",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free text notes."
+      }
+    ],
+    "row_steps": [],
+    "questions": [
+      {
+        "field": "pic",
+        "question": "Does col_8 hold PIC time or solo time?",
+        "why_unsure": "col_8 equals total time on rows with no instructor, so it could be either.",
+        "candidates": [
+          {
+            "label": "PIC from col_8",
+            "source_column": "col_8",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "PIC from col_6 (total)",
+            "source_column": "col_6",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "solo",
+        "question": "Is col_8 solo time, and should solo be filled from it?",
+        "why_unsure": "No solo column is labelled; col_8 may be solo time.",
+        "candidates": [
+          {
+            "label": "Solo from col_8",
+            "source_column": "col_8",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Solo skipped",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "dual_received",
+        "question": "Is col_9 dual received (instruction) time?",
+        "why_unsure": "Set on instructor-led rows but the column is unlabelled.",
+        "candidates": [
+          {
+            "label": "Dual from col_9",
+            "source_column": "col_9",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Dual from col_8",
+            "source_column": "col_8",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "night",
+        "question": "Is col_11 night time?",
+        "why_unsure": "Nonzero only on a few rows, which fits night time but is not confirmed.",
+        "candidates": [
+          {
+            "label": "Night from col_11",
+            "source_column": "col_11",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Night from col_14",
+            "source_column": "col_14",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "actual_instrument",
+        "question": "Which hours column is actual instrument time?",
+        "why_unsure": "Several small hours columns are unlabelled.",
+        "candidates": [
+          {
+            "label": "Actual instrument from col_12",
+            "source_column": "col_12",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Actual instrument from col_14",
+            "source_column": "col_14",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Actual instrument skipped",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "simulated_instrument",
+        "question": "Does any column hold simulated instrument time?",
+        "why_unsure": "No column is clearly simulated instrument time.",
+        "candidates": [
+          {
+            "label": "Simulated from col_15",
+            "source_column": "col_15",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Simulated skipped",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "night_landings",
+        "question": "Which integer column holds night landings?",
+        "why_unsure": "col_17 caused night-landing errors on rows with no night time.",
+        "candidates": [
+          {
+            "label": "Night landings from col_18",
+            "source_column": "col_18",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Night landings from col_17",
+            "source_column": "col_17",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "approaches",
+        "question": "Which integer column counts approaches?",
+        "why_unsure": "Approach remarks do not match any integer column.",
+        "candidates": [
+          {
+            "label": "Approaches from col_17",
+            "source_column": "col_17",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Approaches from col_18",
+            "source_column": "col_18",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Approaches skipped",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "skip",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-10-29T21:21:30+00:00",
+  "files": [
+    "dev_13.txt"
+  ],
+  "answers": [
+    {
+      "question": "Does col_8 hold PIC time or solo time?",
+      "field": "pic",
+      "answer": "candidate: PIC from col_8",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:27+00:00"
+    },
+    {
+      "question": "Is col_8 solo time, and should solo be filled from it?",
+      "field": "solo",
+      "answer": "free text: use column 'col_10' with steps parse_duration(unit=decimal)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:28+00:00"
+    },
+    {
+      "question": "Is col_9 dual received (instruction) time?",
+      "field": "dual_received",
+      "answer": "candidate: Dual from col_9",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:28+00:00"
+    },
+    {
+      "question": "Is col_11 night time?",
+      "field": "night",
+      "answer": "free text: use column 'col_12' with steps parse_duration(unit=decimal)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:28+00:00"
+    },
+    {
+      "question": "Which hours column is actual instrument time?",
+      "field": "actual_instrument",
+      "answer": "candidate: Actual instrument from col_14",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:29+00:00"
+    },
+    {
+      "question": "Does any column hold simulated instrument time?",
+      "field": "simulated_instrument",
+      "answer": "candidate: Simulated from col_15",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:29+00:00"
+    },
+    {
+      "question": "Which integer column holds night landings?",
+      "field": "night_landings",
+      "answer": "candidate: Night landings from col_17",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:29+00:00"
+    },
+    {
+      "question": "Which integer column counts approaches?",
+      "field": "approaches",
+      "answer": "candidate: Approaches from col_18",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:29+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for cross_country?",
+      "field": "cross_country",
+      "answer": "free text: use column 'col_11' with steps parse_duration(unit=decimal)",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:30+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for day_landings?",
+      "field": "day_landings",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-10-29T21:21:30+00:00"
+    }
+  ],
+  "pending_file": null
+}

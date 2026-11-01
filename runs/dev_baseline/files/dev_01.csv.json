@@ -15,8 +15,8 @@
  "model_calls": 0,
  "model_cost_usd": 0.0,
  "model_latency_s": 0.0,
- "compute_s": 0.008,
- "time_s": 0.008,
+ "compute_s": 0.011,
+ "time_s": 0.011,
  "saved_mapping_hits": 0,
  "fingerprints": {
   "0": "79b1fac423238635"

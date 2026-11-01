@@ -1,0 +1,1076 @@
+read dev_01.csv: kind=csv encoding=utf-8 delimiter=';' lines=34 segments=1
+read dev_02.csv: kind=csv encoding=utf-8 delimiter=',' lines=190 segments=2
+read dev_03.csv: kind=csv encoding=utf-8 delimiter=',' lines=27 segments=1
+read dev_04.txt: kind=csv encoding=utf-16 delimiter='\t' lines=371 segments=2
+read dev_05.csv: kind=csv encoding=utf-8 delimiter=',' lines=373 segments=2
+read dev_06.csv: kind=csv encoding=utf-8 delimiter=',' lines=93 segments=2
+read dev_07.csv: kind=csv encoding=cp1252 delimiter=',' lines=93 segments=1
+read dev_08.csv: kind=csv encoding=utf-8 delimiter=';' lines=70 segments=1
+read dev_09.csv: kind=csv encoding=utf-8 delimiter=',' lines=148 segments=1
+read dev_10.csv: kind=csv encoding=utf-8 delimiter=',' lines=135 segments=1
+read dev_11.csv: kind=csv encoding=cp1252 delimiter=',' lines=134 segments=1
+read dev_12.csv: kind=csv encoding=cp1252 delimiter=',' lines=197 segments=1
+read dev_13.txt: kind=csv encoding=utf-16 delimiter='\t' lines=394 segments=1
+read dev_14.csv: kind=csv encoding=utf-8 delimiter=',' lines=215 segments=1
+read dev_15.csv: kind=csv encoding=utf-8 delimiter=';' lines=86 segments=1
+read dev_16.txt: kind=csv encoding=utf-16 delimiter='\t' lines=139 segments=1
+read dev_17.csv: kind=csv encoding=utf-8 delimiter=',' lines=157 segments=1
+read dev_18.csv: kind=csv encoding=cp1252 delimiter=',' lines=235 segments=1
+read dev_19.csv: kind=csv encoding=utf-8 delimiter=';' lines=92 segments=1
+read dev_20.csv: kind=csv encoding=utf-8 delimiter=',' lines=91 segments=2
+read dev_21.txt: kind=csv encoding=utf-16 delimiter='\t' lines=201 segments=1
+read dev_22.csv: kind=csv encoding=utf-8 delimiter=',' lines=162 segments=2
+read dev_23.csv: kind=csv encoding=utf-8 delimiter=',' lines=225 segments=3
+read dev_24.csv: kind=csv encoding=utf-8 delimiter=',' lines=25 segments=2
+read dev_25.csv: kind=csv encoding=utf-8 delimiter=',' lines=26 segments=1
+prefetching 26 mapper requests in one batch
+batch msgbatch_015PLfrPJQKRzsrTwEXhTqjF: 26 requests submitted
+batch msgbatch_015PLfrPJQKRzsrTwEXhTqjF ended after 105s: MessageBatchRequestCounts(canceled=0, errored=0, expired=0, processing=0, succeeded=26)
+read dev_01.csv: kind=csv encoding=utf-8 delimiter=';' lines=34 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_01.csv: rows in=32 out=32 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_01.csv: in=32 out=32 dropped=0 quarantined=0 passed=True
+saved mapping 79b1fac423238635 (approved=True, by=auto)
+dev_01.csv: status=auto minutes=0 cost=$0.0184 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_02.csv: kind=csv encoding=utf-8 delimiter=',' lines=190 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_02.csv: rows in=181 out=177 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_02.csv: in=181 out=177 dropped=4 quarantined=0 passed=True
+saved mapping 53e1466baad7832e (approved=True, by=auto)
+dev_02.csv: status=auto minutes=0 cost=$0.0210 time=105.1s route=seg1: sonnet mapper > imported automatically
+read dev_03.csv: kind=csv encoding=utf-8 delimiter=',' lines=27 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_03.csv: rows in=26 out=24 dropped=2
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_03.csv: in=26 out=24 dropped=2 quarantined=0 passed=True
+saved mapping 31d9668368e314c2 (approved=True, by=auto)
+dev_03.csv: status=auto minutes=0 cost=$0.0180 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_04.txt: kind=csv encoding=utf-16 delimiter='\t' lines=371 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_04.txt: rows in=370 out=369 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_04.txt: in=370 out=369 dropped=1 quarantined=0 passed=True
+saved mapping ae24e5abefd31f97 (approved=True, by=auto)
+saved mapping ab229a68731106d9 (approved=True, by=auto)
+dev_04.txt: status=auto minutes=0 cost=$0.0381 time=210.2s route=seg0: sonnet mapper > seg1: sonnet mapper > imported automatically
+read dev_05.csv: kind=csv encoding=utf-8 delimiter=',' lines=373 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_05.csv: rows in=363 out=363 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_05.csv: in=363 out=363 dropped=0 quarantined=0 passed=True
+saved mapping 266fe7a9798262e7 (approved=True, by=auto)
+dev_05.csv: status=auto minutes=0 cost=$0.0216 time=105.2s route=seg1: sonnet mapper > imported automatically
+read dev_06.csv: kind=csv encoding=utf-8 delimiter=',' lines=93 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_06.csv: rows in=84 out=83 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_06.csv: in=84 out=83 dropped=1 quarantined=0 passed=True
+saved mapping 178072d80e6cae41 (approved=True, by=auto)
+dev_06.csv: status=auto minutes=0 cost=$0.0215 time=105.1s route=seg1: sonnet mapper > imported automatically
+read dev_07.csv: kind=csv encoding=cp1252 delimiter=',' lines=93 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_07.csv: rows in=92 out=92 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_07.csv: in=92 out=92 dropped=0 quarantined=0 passed=True
+saved mapping f977493c6fc880ea (approved=True, by=auto)
+dev_07.csv: status=auto minutes=0 cost=$0.0187 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_08.csv: kind=csv encoding=utf-8 delimiter=';' lines=70 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_08.csv: rows in=69 out=66 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_08.csv: in=69 out=66 dropped=3 quarantined=0 passed=True
+saved mapping 3afe798c19f6e846 (approved=True, by=auto)
+dev_08.csv: status=auto minutes=0 cost=$0.0177 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_09.csv: kind=csv encoding=utf-8 delimiter=',' lines=148 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=135 dropped=0 quarantined=13 passed=False
+simulated human answered night: candidate: col_11 is night (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+simulated human answered actual_instrument: candidate: col_12 is actual instrument (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: col_13 is simulated instrument (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=133 dropped=0 quarantined=15 passed=False
+simulated human answered night_landings: candidate: col_15 is night landings (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+simulated human answered approaches: candidate: col_16 is approaches (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: rows in=148 out=148 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_09.csv: in=148 out=148 dropped=0 quarantined=0 passed=True
+saved mapping 91b52c6787035765 (approved=True, by=simulated human)
+dev_09.csv: status=answered minutes=5 cost=$0.0278 time=105.2s route=seg0: sonnet mapper > 5 questions to the queue > imported after answers
+read dev_10.csv: kind=csv encoding=utf-8 delimiter=',' lines=135 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_10.csv: rows in=134 out=133 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_10.csv: in=134 out=133 dropped=1 quarantined=0 passed=True
+dev_10.csv: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: saved mapping 31d9668368e314c2 > imported automatically
+read dev_11.csv: kind=csv encoding=cp1252 delimiter=',' lines=134 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=14 dropped=3 quarantined=116 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=128 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=7 dropped=5 quarantined=121 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=128 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=7 dropped=5 quarantined=121 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=89 dropped=3 quarantined=41 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=89 dropped=3 quarantined=41 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=3 dropped=6 quarantined=124 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=3 dropped=6 quarantined=124 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=5 dropped=6 quarantined=122 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=41 dropped=6 quarantined=86 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=0 dropped=6 quarantined=127 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=1 dropped=6 quarantined=126 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=0 dropped=6 quarantined=127 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=0 dropped=6 quarantined=127 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=129 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=0 dropped=4 quarantined=129 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=129 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=2 dropped=4 quarantined=127 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=8 dropped=3 quarantined=122 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=70 dropped=3 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=1 dropped=6 quarantined=126 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=19 dropped=6 quarantined=108 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=128 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=6 dropped=5 quarantined=122 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=128 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=60 dropped=5 quarantined=68 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=14 dropped=3 quarantined=116 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=127 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=0 dropped=6 quarantined=127 passed=False
+simulated human answered total_time: candidate: h.mm (1.24 = 1h24m) (field accuracy 0.977)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=120 dropped=3 quarantined=10 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=120 dropped=3 quarantined=10 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=25 dropped=3 quarantined=105 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=25 dropped=3 quarantined=105 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=115 dropped=3 quarantined=15 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=115 dropped=3 quarantined=15 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=125 dropped=3 quarantined=5 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=125 dropped=3 quarantined=5 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=100 dropped=3 quarantined=30 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=100 dropped=3 quarantined=30 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=60 dropped=3 quarantined=70 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=60 dropped=3 quarantined=70 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=60 dropped=3 quarantined=70 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=60 dropped=3 quarantined=70 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+simulated human answered pic: candidate: mapper's choice (field accuracy 0.977)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=122 dropped=3 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=122 dropped=3 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=19 dropped=3 quarantined=111 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=19 dropped=3 quarantined=111 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=104 dropped=3 quarantined=26 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=104 dropped=3 quarantined=26 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=124 dropped=3 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=124 dropped=3 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=128 dropped=3 quarantined=2 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=111 dropped=3 quarantined=19 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=111 dropped=3 quarantined=19 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=70 dropped=3 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=70 dropped=3 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=70 dropped=3 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=70 dropped=3 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+simulated human answered dual_received: candidate: mapper's choice (field accuracy 0.977)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=42 dropped=3 quarantined=88 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=42 dropped=3 quarantined=88 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+simulated human answered solo: candidate: mapper's choice (field accuracy 0.977)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=42 dropped=3 quarantined=88 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=42 dropped=3 quarantined=88 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+simulated human answered cross_country: candidate: mapper's choice (field accuracy 0.977)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=114 dropped=3 quarantined=16 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=114 dropped=3 quarantined=16 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=40 dropped=3 quarantined=90 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=40 dropped=3 quarantined=90 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=122 dropped=3 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=122 dropped=3 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=120 dropped=3 quarantined=10 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=120 dropped=3 quarantined=10 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=121 dropped=3 quarantined=9 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=121 dropped=3 quarantined=9 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=124 dropped=3 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=124 dropped=3 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=119 dropped=3 quarantined=11 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=119 dropped=3 quarantined=11 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=125 dropped=3 quarantined=5 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=125 dropped=3 quarantined=5 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=119 dropped=3 quarantined=11 passed=False
+simulated human answered night: candidate: mapper's choice (field accuracy 0.977)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=42 dropped=3 quarantined=88 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=42 dropped=3 quarantined=88 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+simulated human answered actual_instrument: candidate: mapper's choice (field accuracy 0.977)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=123 dropped=3 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=42 dropped=3 quarantined=88 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=42 dropped=3 quarantined=88 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=127 dropped=3 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: mapper's choice (field accuracy 0.977)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: rows in=133 out=130 dropped=3
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_11.csv: in=133 out=130 dropped=3 quarantined=0 passed=True
+saved mapping 811a10a666e0c4ae (approved=True, by=simulated human)
+dev_11.csv: status=answered minutes=8 cost=$0.0200 time=106.1s route=seg0: sonnet mapper > 8 questions to the queue > imported after answers
+read dev_12.csv: kind=csv encoding=cp1252 delimiter=',' lines=197 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_12.csv: rows in=195 out=194 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_12.csv: in=195 out=194 dropped=1 quarantined=0 passed=True
+saved mapping d7967306b3d0d0ed (approved=True, by=auto)
+dev_12.csv: status=auto minutes=0 cost=$0.0188 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_13.txt: kind=csv encoding=utf-16 delimiter='\t' lines=394 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=186 dropped=0 quarantined=208 passed=False
+simulated human answered pic: candidate: col_8 is PIC (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=208 dropped=0 quarantined=186 passed=False
+simulated human answered dual_received: candidate: col_9 is dual (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+simulated human answered actual_instrument: candidate: col_14 is actual (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: col_15 is simulated (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+simulated human answered approaches: candidate: col_18 is approaches (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+simulated human answered solo: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: rows in=394 out=394 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_13.txt: in=394 out=394 dropped=0 quarantined=0 passed=True
+saved mapping ecb778265b58785c (approved=True, by=simulated human)
+dev_13.txt: status=answered minutes=6 cost=$0.0290 time=105.3s route=seg0: sonnet mapper > 6 questions to the queue > imported after answers
+read dev_14.csv: kind=csv encoding=utf-8 delimiter=',' lines=215 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_14.csv: rows in=213 out=213 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_14.csv: in=213 out=213 dropped=0 quarantined=0 passed=True
+saved mapping e9cfad2bf70cdda5 (approved=True, by=auto)
+dev_14.csv: status=auto minutes=0 cost=$0.0195 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_15.csv: kind=csv encoding=utf-8 delimiter=';' lines=86 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_15.csv: rows in=85 out=81 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_15.csv: in=85 out=81 dropped=4 quarantined=0 passed=True
+saved mapping 80b78afb7ca81efc (approved=True, by=auto)
+dev_15.csv: status=auto minutes=0 cost=$0.0180 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_16.txt: kind=csv encoding=utf-16 delimiter='\t' lines=139 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=63 dropped=8 quarantined=68 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=135 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=6 dropped=4 quarantined=129 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=134 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=74 dropped=5 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=63 dropped=8 quarantined=68 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=63 dropped=7 quarantined=69 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=112 dropped=6 quarantined=21 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=112 dropped=8 quarantined=19 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=95 dropped=7 quarantined=37 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=8 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=121 dropped=6 quarantined=12 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=130 dropped=8 quarantined=1 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=106 dropped=8 quarantined=25 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=106 dropped=8 quarantined=25 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=31 dropped=8 quarantined=100 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=31 dropped=8 quarantined=100 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=119 dropped=8 quarantined=12 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=119 dropped=8 quarantined=12 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=8 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=8 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+simulated human answered pic: candidate: col_7 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=68 dropped=8 quarantined=63 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=135 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=3 dropped=4 quarantined=132 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=68 dropped=8 quarantined=63 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=134 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=68 dropped=5 quarantined=66 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=66 dropped=7 quarantined=66 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=112 dropped=8 quarantined=19 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=112 dropped=6 quarantined=21 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=110 dropped=8 quarantined=21 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=91 dropped=7 quarantined=41 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=123 dropped=8 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=121 dropped=6 quarantined=12 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=126 dropped=8 quarantined=5 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=126 dropped=8 quarantined=5 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=118 dropped=8 quarantined=13 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=30 dropped=8 quarantined=101 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=30 dropped=8 quarantined=101 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=122 dropped=8 quarantined=9 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=122 dropped=8 quarantined=9 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=8 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=8 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+simulated human answered dual_received: candidate: col_8 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=135 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=9 dropped=4 quarantined=126 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=134 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=74 dropped=5 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=66 dropped=7 quarantined=66 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=112 dropped=6 quarantined=21 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=95 dropped=7 quarantined=37 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=6 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=130 dropped=8 quarantined=1 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=118 dropped=8 quarantined=13 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=51 dropped=8 quarantined=80 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=51 dropped=8 quarantined=80 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=128 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=128 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+simulated human answered solo: candidate: col_9 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=135 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=9 dropped=4 quarantined=126 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=134 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=74 dropped=5 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=66 dropped=7 quarantined=66 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=112 dropped=6 quarantined=21 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=95 dropped=7 quarantined=37 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=6 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=130 dropped=8 quarantined=1 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=118 dropped=8 quarantined=13 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=51 dropped=8 quarantined=80 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=51 dropped=8 quarantined=80 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=128 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=128 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+simulated human answered cross_country: candidate: col_10 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=117 dropped=8 quarantined=14 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=135 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=9 dropped=4 quarantined=126 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=8 quarantined=6 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=134 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=68 dropped=5 quarantined=66 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=123 dropped=8 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=58 dropped=7 quarantined=74 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=118 dropped=8 quarantined=13 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=99 dropped=6 quarantined=34 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=122 dropped=8 quarantined=9 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=86 dropped=7 quarantined=46 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=6 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=117 dropped=8 quarantined=14 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=116 dropped=8 quarantined=15 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=120 dropped=8 quarantined=11 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=107 dropped=8 quarantined=24 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=41 dropped=8 quarantined=90 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=41 dropped=8 quarantined=90 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=115 dropped=8 quarantined=16 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=115 dropped=8 quarantined=16 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=117 dropped=8 quarantined=14 passed=False
+simulated human answered night: candidate: col_11 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=135 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=9 dropped=4 quarantined=126 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=134 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=74 dropped=5 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=66 dropped=7 quarantined=66 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=112 dropped=6 quarantined=21 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=95 dropped=7 quarantined=37 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=6 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=130 dropped=8 quarantined=1 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=118 dropped=8 quarantined=13 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=51 dropped=8 quarantined=80 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=51 dropped=8 quarantined=80 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=128 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=128 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+simulated human answered actual_instrument: candidate: col_12 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=135 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=9 dropped=4 quarantined=126 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=134 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=74 dropped=5 quarantined=60 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=66 dropped=7 quarantined=66 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=112 dropped=6 quarantined=21 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=132 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=95 dropped=7 quarantined=37 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=133 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=125 dropped=6 quarantined=8 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=130 dropped=8 quarantined=1 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=118 dropped=8 quarantined=13 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=51 dropped=8 quarantined=80 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=51 dropped=8 quarantined=80 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=124 dropped=8 quarantined=7 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=128 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=128 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: col_13 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=14 dropped=8 quarantined=117 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=14 dropped=8 quarantined=117 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=22 dropped=8 quarantined=109 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=14 dropped=8 quarantined=117 passed=False
+simulated human answered day_landings: candidate: col_14 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=113 dropped=8 quarantined=18 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=4 dropped=8 quarantined=127 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=113 dropped=8 quarantined=18 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=121 dropped=8 quarantined=10 passed=False
+simulated human answered night_landings: candidate: col_15 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=139 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=0 dropped=0 quarantined=139 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+simulated human answered approaches: candidate: col_16 (field accuracy 0.942)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: rows in=139 out=131 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_16.txt: in=139 out=131 dropped=8 quarantined=0 passed=True
+saved mapping 8038d1860497c1e1 (approved=True, by=simulated human)
+dev_16.txt: status=answered minutes=10 cost=$0.0282 time=106.4s route=seg0: sonnet mapper > 10 questions to the queue > imported after answers
+read dev_17.csv: kind=csv encoding=utf-8 delimiter=',' lines=157 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_17.csv: rows in=156 out=156 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_17.csv: in=156 out=156 dropped=0 quarantined=0 passed=True
+saved mapping 754b886008015366 (approved=True, by=auto)
+dev_17.csv: status=auto minutes=0 cost=$0.0191 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_18.csv: kind=csv encoding=cp1252 delimiter=',' lines=235 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_18.csv: rows in=234 out=234 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_18.csv: in=234 out=234 dropped=0 quarantined=0 passed=True
+saved mapping de76b78f3c1be7f6 (approved=True, by=auto)
+dev_18.csv: status=auto minutes=0 cost=$0.0187 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_19.csv: kind=csv encoding=utf-8 delimiter=';' lines=92 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_19.csv: rows in=91 out=89 dropped=2
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_19.csv: in=91 out=89 dropped=2 quarantined=0 passed=True
+saved mapping ea105df5aecb4e7c (approved=True, by=auto)
+dev_19.csv: status=auto minutes=0 cost=$0.0179 time=105.1s route=seg0: sonnet mapper > imported automatically
+read dev_20.csv: kind=csv encoding=utf-8 delimiter=',' lines=91 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_20.csv: rows in=81 out=81 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_20.csv: in=81 out=81 dropped=0 quarantined=0 passed=True
+saved mapping 9b01072d2b26798d (approved=True, by=auto)
+dev_20.csv: status=auto minutes=0 cost=$0.0211 time=105.1s route=seg1: sonnet mapper > imported automatically
+read dev_21.txt: kind=csv encoding=utf-16 delimiter='\t' lines=201 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_21.txt: rows in=201 out=201 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_21.txt: in=201 out=201 dropped=0 quarantined=0 passed=True
+dev_21.txt: status=auto minutes=0 cost=$0.0000 time=0.0s route=seg0: saved mapping 8038d1860497c1e1 > imported automatically
+read dev_22.csv: kind=csv encoding=utf-8 delimiter=',' lines=162 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_22.csv: rows in=161 out=155 dropped=6
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_22.csv: in=161 out=155 dropped=6 quarantined=0 passed=True
+saved mapping dfd58924f5b88847 (approved=True, by=auto)
+saved mapping de1e0fe0eda0924d (approved=True, by=auto)
+dev_22.csv: status=auto minutes=0 cost=$0.0379 time=210.2s route=seg0: sonnet mapper > seg1: sonnet mapper > imported automatically
+read dev_23.csv: kind=csv encoding=utf-8 delimiter=',' lines=225 segments=3
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_23.csv: rows in=215 out=214 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_23.csv: in=215 out=214 dropped=1 quarantined=0 passed=True
+saved mapping 0a0c09f948a09171 (approved=True, by=auto)
+saved mapping 1b767bfc2738cbd4 (approved=True, by=auto)
+dev_23.csv: status=auto minutes=0 cost=$0.0440 time=210.2s route=seg1: sonnet mapper > seg2: sonnet mapper > imported automatically
+read dev_24.csv: kind=csv encoding=utf-8 delimiter=',' lines=25 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_24.csv: rows in=23 out=23 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_24.csv: in=23 out=19 dropped=0 quarantined=4 passed=False
+batch msgbatch_01WiWKBZZvdmr6SGg82FoEbW: 1 requests submitted
+batch msgbatch_01WiWKBZZvdmr6SGg82FoEbW ended after 73s: MessageBatchRequestCounts(canceled=0, errored=0, expired=0, processing=0, succeeded=1)
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_24.csv: rows in=23 out=22 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_24.csv: in=23 out=22 dropped=1 quarantined=0 passed=True
+saved mapping 31d9668368e314c2 (approved=True, by=auto)
+saved mapping 0d383f3989ceb4c8 (approved=True, by=auto)
+dev_24.csv: status=auto minutes=0 cost=$0.0333 time=179.0s route=seg0: saved mapping 31d9668368e314c2 > seg1: sonnet mapper > saved mapping failed validation; mapping again > seg0: sonnet mapper > imported automatically
+read dev_25.csv: kind=csv encoding=utf-8 delimiter=',' lines=26 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_25.csv: rows in=25 out=25 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/dev/dev_25.csv: in=25 out=25 dropped=0 quarantined=0 passed=True
+saved mapping 8e53f6cec5b179c2 (approved=True, by=auto)
+dev_25.csv: status=auto minutes=0 cost=$0.0192 time=105.1s route=seg0: sonnet mapper > imported automatically
+run dev_sonnet_agent_batch done: {"files": 25, "no_touch_rate": 0.84, "accuracy": 1.0, "min_field_accuracy": 1.0, "perfect_rate": 1.0, "routing_precision": 0.0, "routing_recall": null, "human_minutes_per_import": 1.16, "model_cost_per_import": 0.0219, "time_p50_s": 105.09, "time_p95_s": 210.18, "share_within_10_min": 1.0, "manual_files": 0, "answered_files": 4, "silent_errors": 0, "missing_rows": 0, "extra_rows": 0, "model_calls": 27, "saved_mapping_hits": 3, "files_reaching_agent": 0}
+{
+  "files": 25,
+  "no_touch_rate": 0.84,
+  "accuracy": 1.0,
+  "min_field_accuracy": 1.0,
+  "perfect_rate": 1.0,
+  "routing_precision": 0.0,
+  "routing_recall": null,
+  "human_minutes_per_import": 1.16,
+  "model_cost_per_import": 0.0219,
+  "time_p50_s": 105.09,
+  "time_p95_s": 210.18,
+  "share_within_10_min": 1.0,
+  "manual_files": 0,
+  "answered_files": 4,
+  "silent_errors": 0,
+  "missing_rows": 0,
+  "extra_rows": 0,
+  "model_calls": 27,
+  "saved_mapping_hits": 3,
+  "files_reaching_agent": 0
+}
+Imports with no human touch                     >= 0.8      0.84  met
+Accuracy per field (lowest field)              >= 0.99       1.0  met
+Average human minutes per import                <= 2.0      1.16  met
+Model cost per import (USD)                    <= 0.25    0.0219  met
+Imports finished within 10 minutes             >= 0.95       1.0  met
