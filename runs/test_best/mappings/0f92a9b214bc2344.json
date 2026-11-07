@@ -1,0 +1,395 @@
+{
+  "fingerprint": "0f92a9b214bc2344",
+  "source": "logten",
+  "columns": [
+    "Flight / Date",
+    "Flight / Aircraft ID",
+    "Flight / Aircraft Type",
+    "Route / From",
+    "Route / To",
+    "Time / Total Time",
+    "Time / PIC",
+    "Time / Dual Received",
+    "Time / Solo",
+    "Time / Cross Country",
+    "Time / Night",
+    "Time / Actual Instrument",
+    "Time / Simulated Instrument",
+    "Landings / Day Landings",
+    "Landings / Night Landings",
+    "Instrument / Approaches",
+    "Notes / Remarks"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "Flight / Date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Second part goes above 12, so dates are month-first."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "Flight / Aircraft Type",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Clear column name, SR22 values."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "Flight / Aircraft ID",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Aircraft ID holds N-numbers."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "Route / From",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "4-letter codes in From column."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "Route / To",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "4-letter codes in To column."
+      },
+      {
+        "field": "total_time",
+        "source_column": "Time / Total Time",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours like 1.2."
+      },
+      {
+        "field": "pic",
+        "source_column": "Time / PIC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "Time / Dual Received",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "solo",
+        "source_column": "Time / Solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "Time / Cross Country",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "night",
+        "source_column": "Time / Night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "Time / Actual Instrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours, all zero."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "Time / Simulated Instrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "Landings / Day Landings",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Plain integers."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "Landings / Night Landings",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Plain integers."
+      },
+      {
+        "field": "approaches",
+        "source_column": "Instrument / Approaches",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.96,
+        "reason": "Plain integer column."
+      },
+      {
+        "field": "remarks",
+        "source_column": "Notes / Remarks",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Free text notes."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": []
+      }
+    ],
+    "questions": []
+  },
+  "approved": true,
+  "approved_by": "auto",
+  "approved_at": "2026-11-07T13:41:29+00:00",
+  "files": [
+    "test_08.txt"
+  ],
+  "answers": [],
+  "pending_file": null
+}

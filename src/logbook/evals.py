@@ -402,6 +402,49 @@ def compare_table() -> str:
     return "\n".join(lines)
 
 
+# ------------------------------------------------------------------- failure analysis
+
+
+def failure_analysis(labels: list[str]) -> dict[str, Any]:
+    """Worst files and most common wrong fields, from the automatic output (before any person),
+    plus the fields people were asked about. Reads stored runs only."""
+    files = []
+    wrong_fields: dict[str, int] = defaultdict(int)
+    asked: dict[str, int] = defaultdict(int)
+    for label in labels:
+        rdir = RUNS_DIR / label
+        split = label.split("_")[0]
+        for p in sorted((rdir / "files").glob("*.json")):
+            if p.name.endswith(".score.json"):
+                continue
+            o = FileOutcome.model_validate_json(p.read_text())
+            truth = load_truth(split, o.file)
+            auto = score_rows(o.auto_rows, truth, keep_wrong=100000)
+            per_field: dict[str, int] = defaultdict(int)
+            for w in auto.wrong:
+                per_field[w["field"]] += 1
+            for f, n in per_field.items():
+                wrong_fields[f] += 1  # files with this field wrong
+            q = HumanQueue(rdir / "queue.json")
+            for item in q.items:
+                if item.file == o.file and item.field:
+                    asked[item.field] += 1
+            files.append({
+                "run": label, "file": o.file, "source": o.source, "traps": o.traps, "status": o.status,
+                "human_minutes": o.human_minutes, "auto_accuracy": round(auto.accuracy, 4),
+                "auto_missing": auto.missing, "auto_extra": auto.extra,
+                "auto_wrong_fields": dict(sorted(per_field.items(), key=lambda x: -x[1])),
+                "min_confidence": o.min_confidence, "route": o.route,
+            })
+    rank = {"manual": 0, "answered": 1, "pending": 1, "auto": 2}
+    worst = sorted(files, key=lambda f: (rank[f["status"]], -f["human_minutes"], f["auto_accuracy"]))[:10]
+    return {
+        "worst_files": worst,
+        "wrong_fields_in_auto_output": dict(sorted(wrong_fields.items(), key=lambda x: -x[1])),
+        "fields_asked": dict(sorted(asked.items(), key=lambda x: -x[1])),
+    }
+
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     for noisy in ("httpx", "httpx2", "anthropic"):
@@ -412,9 +455,13 @@ def main() -> None:
     ap.add_argument("--select-best", action="store_true")
     ap.add_argument("--compare", action="store_true")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--failures", nargs="+", metavar="RUN", help="failure analysis over stored runs, e.g. dev_sonnet_agent_batch test_best")
     args = ap.parse_args()
     if args.select_best:
         print(json.dumps(select_best(), indent=2))
+        return
+    if args.failures:
+        print(json.dumps(failure_analysis(args.failures), indent=1))
         return
     if args.compare:
         print(compare_table())

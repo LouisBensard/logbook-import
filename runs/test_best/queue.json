@@ -1,0 +1,4415 @@
+[
+  {
+    "id": "329ecf8d3c82",
+    "file": "test_06.csv",
+    "segment": 0,
+    "fingerprint": "607ce115609ce15b",
+    "field": "total_time",
+    "question": "Are hour values like 1.36 hours and minutes (1:36) or decimal hours?",
+    "why_unsure": "All values have two decimals with the part after the point below .60, which suggests h.mm.",
+    "evidence": {
+      "current_mapping": {
+        "field": "total_time",
+        "source_column": "Total Flight Time",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.88,
+        "reason": "Values like 1.36 and 3.36 all have minutes below 60, so they read as h.mm."
+      },
+      "confidence": 0.88,
+      "column_profiles": [
+        {
+          "name": "Total Flight Time",
+          "position": 18,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 22,
+          "min": "0.36",
+          "max": "3.36",
+          "examples": [
+            "0.42",
+            "2.54",
+            "0.48",
+            "1.54",
+            "1.06"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "h.mm (1.36 = 1h36m)",
+        "source_column": "Total Flight Time",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "decimal hours",
+        "source_column": "Total Flight Time",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: h.mm (1.36 = 1h36m)",
+    "chosen": {
+      "label": "h.mm (1.36 = 1h36m)",
+      "source_column": "Total Flight Time",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "504facea8a26",
+    "file": "test_06.csv",
+    "segment": 0,
+    "fingerprint": "607ce115609ce15b",
+    "field": "pic",
+    "question": "Is this the right source and steps for pic?",
+    "why_unsure": "mapper confidence 0.88: Same h.mm format as total time.",
+    "evidence": {
+      "current_mapping": {
+        "field": "pic",
+        "source_column": "PIC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.88,
+        "reason": "Same h.mm format as total time."
+      },
+      "confidence": 0.88,
+      "column_profiles": [
+        {
+          "name": "PIC",
+          "position": 16,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 16,
+          "min": "0",
+          "max": "3.36",
+          "examples": [
+            "0.00",
+            "3.36",
+            "1.48",
+            "1.42",
+            "1.00"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "PIC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "PIC",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "a8cdcf2afa89",
+    "file": "test_06.csv",
+    "segment": 0,
+    "fingerprint": "607ce115609ce15b",
+    "field": "dual_received",
+    "question": "Is this the right source and steps for dual_received?",
+    "why_unsure": "mapper confidence 0.88: Same h.mm format as total time.",
+    "evidence": {
+      "current_mapping": {
+        "field": "dual_received",
+        "source_column": "Dual Received",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.88,
+        "reason": "Same h.mm format as total time."
+      },
+      "confidence": 0.88,
+      "column_profiles": [
+        {
+          "name": "Dual Received",
+          "position": 13,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 16,
+          "min": "0",
+          "max": "3.12",
+          "examples": [
+            "0.42",
+            "1.24",
+            "0.36",
+            "1.30",
+            "0.00"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Dual Received",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Dual Received",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "445606f268f7",
+    "file": "test_06.csv",
+    "segment": 0,
+    "fingerprint": "607ce115609ce15b",
+    "field": "solo",
+    "question": "Is this the right source and steps for solo?",
+    "why_unsure": "mapper confidence 0.88: Same h.mm format as total time.",
+    "evidence": {
+      "current_mapping": {
+        "field": "solo",
+        "source_column": "Solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.88,
+        "reason": "Same h.mm format as total time."
+      },
+      "confidence": 0.88,
+      "column_profiles": [
+        {
+          "name": "Solo",
+          "position": 17,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 9,
+          "min": "0",
+          "max": "3.36",
+          "examples": [
+            "0.00",
+            "1.54",
+            "1.36",
+            "3.36",
+            "2.06"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Solo",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "cd8e1b6e4684",
+    "file": "test_06.csv",
+    "segment": 0,
+    "fingerprint": "607ce115609ce15b",
+    "field": "cross_country",
+    "question": "Is this the right source and steps for cross_country?",
+    "why_unsure": "mapper confidence 0.88: Same h.mm format as total time.",
+    "evidence": {
+      "current_mapping": {
+        "field": "cross_country",
+        "source_column": "X-Country",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.88,
+        "reason": "Same h.mm format as total time."
+      },
+      "confidence": 0.88,
+      "column_profiles": [
+        {
+          "name": "X-Country",
+          "position": 8,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 16,
+          "min": "0",
+          "max": "3.36",
+          "examples": [
+            "0.00",
+            "1.30",
+            "2.06",
+            "1.18",
+            "3.12"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "X-Country",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "X-Country",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "e486ac8343d8",
+    "file": "test_06.csv",
+    "segment": 0,
+    "fingerprint": "607ce115609ce15b",
+    "field": "night",
+    "question": "Is this the right source and steps for night?",
+    "why_unsure": "mapper confidence 0.88: Same h.mm format as total time.",
+    "evidence": {
+      "current_mapping": {
+        "field": "night",
+        "source_column": "Night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.88,
+        "reason": "Same h.mm format as total time."
+      },
+      "confidence": 0.88,
+      "column_profiles": [
+        {
+          "name": "Night",
+          "position": 9,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 4,
+          "min": "0",
+          "max": "0.42",
+          "examples": [
+            "0.00",
+            "0.30",
+            "0.18",
+            "0.42"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Night",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "0e34fb80f097",
+    "file": "test_06.csv",
+    "segment": 0,
+    "fingerprint": "607ce115609ce15b",
+    "field": "simulated_instrument",
+    "question": "Is this the right source and steps for simulated_instrument?",
+    "why_unsure": "mapper confidence 0.88: Same h.mm format as total time.",
+    "evidence": {
+      "current_mapping": {
+        "field": "simulated_instrument",
+        "source_column": "Simulated Instrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.88,
+        "reason": "Same h.mm format as total time."
+      },
+      "confidence": 0.88,
+      "column_profiles": [
+        {
+          "name": "Simulated Instrument",
+          "position": 10,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 8,
+          "min": "0",
+          "max": "1.06",
+          "examples": [
+            "0.00",
+            "0.12",
+            "0.42",
+            "0.54",
+            "0.36"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Simulated Instrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Simulated Instrument",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "0c1aaa3f8229",
+    "file": "test_07.csv",
+    "segment": 0,
+    "fingerprint": "d69e833b930f4f9d",
+    "field": "total_time",
+    "question": "Are the time values like 1.36 hours and minutes (1h36m) or decimal hours?",
+    "why_unsure": "All values have 2 decimals and stay below .60, which points to h.mm.",
+    "evidence": {
+      "current_mapping": {
+        "field": "total_time",
+        "source_column": "Time / TOTAL DURATION OF FLIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Values like 1.36 and 3.48 have minutes below .60, so they look like h.mm."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "Time / TOTAL DURATION OF FLIGHT",
+          "position": 19,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 27,
+          "min": "0.36",
+          "max": "3.48",
+          "examples": [
+            "1.36",
+            "0.48",
+            "2.42",
+            "1.18",
+            "1.54"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "h.mm (1.36 = 1h36m)",
+        "source_column": "Time / TOTAL DURATION OF FLIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "Decimal hours",
+        "source_column": "Time / TOTAL DURATION OF FLIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: h.mm (1.36 = 1h36m)",
+    "chosen": {
+      "label": "h.mm (1.36 = 1h36m)",
+      "source_column": "Time / TOTAL DURATION OF FLIGHT",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "fcdd70c4305c",
+    "file": "test_07.csv",
+    "segment": 0,
+    "fingerprint": "d69e833b930f4f9d",
+    "field": "pic",
+    "question": "Is this the right source and steps for pic?",
+    "why_unsure": "mapper confidence 0.85: Same h.mm pattern as the other time columns.",
+    "evidence": {
+      "current_mapping": {
+        "field": "pic",
+        "source_column": "Time / PILOT IN COMMAND",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Same h.mm pattern as the other time columns."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "Time / PILOT IN COMMAND",
+          "position": 18,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.568,
+          "distinct": 20,
+          "min": "0.36",
+          "max": "3.42",
+          "examples": [
+            "0.36",
+            "1.24",
+            "1.30",
+            "1.36",
+            "1.06"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Time / PILOT IN COMMAND",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Time / PILOT IN COMMAND",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "56d4f2d04906",
+    "file": "test_07.csv",
+    "segment": 0,
+    "fingerprint": "d69e833b930f4f9d",
+    "field": "dual_received",
+    "question": "Is this the right source and steps for dual_received?",
+    "why_unsure": "mapper confidence 0.85: Same h.mm pattern as the other time columns.",
+    "evidence": {
+      "current_mapping": {
+        "field": "dual_received",
+        "source_column": "Time / DUAL RECEIVED",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Same h.mm pattern as the other time columns."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "Time / DUAL RECEIVED",
+          "position": 16,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.432,
+          "distinct": 24,
+          "min": "0.36",
+          "max": "3.48",
+          "examples": [
+            "1.36",
+            "1.06",
+            "3.24",
+            "0.36",
+            "2.12"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Time / DUAL RECEIVED",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Time / DUAL RECEIVED",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "b3eded879892",
+    "file": "test_07.csv",
+    "segment": 0,
+    "fingerprint": "d69e833b930f4f9d",
+    "field": "solo",
+    "question": "Is this the right source and steps for solo?",
+    "why_unsure": "mapper confidence 0.85: Same h.mm pattern as the other time columns.",
+    "evidence": {
+      "current_mapping": {
+        "field": "solo",
+        "source_column": "Time / SOLO",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Same h.mm pattern as the other time columns."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "Time / SOLO",
+          "position": 17,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.863,
+          "distinct": 10,
+          "min": "0.36",
+          "max": "3.24",
+          "examples": [
+            "0.36",
+            "1.12",
+            "1.24",
+            "2.18",
+            "1.30"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Time / SOLO",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Time / SOLO",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "2bb7850a1855",
+    "file": "test_07.csv",
+    "segment": 0,
+    "fingerprint": "d69e833b930f4f9d",
+    "field": "cross_country",
+    "question": "Is this the right source and steps for cross_country?",
+    "why_unsure": "mapper confidence 0.85: Same h.mm pattern as the other time columns.",
+    "evidence": {
+      "current_mapping": {
+        "field": "cross_country",
+        "source_column": "Time / CROSS COUNTRY",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Same h.mm pattern as the other time columns."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "Time / CROSS COUNTRY",
+          "position": 11,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.684,
+          "distinct": 17,
+          "min": "1.12",
+          "max": "3.48",
+          "examples": [
+            "1.30",
+            "2.42",
+            "1.12",
+            "2.18",
+            "3.48"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Time / CROSS COUNTRY",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Time / CROSS COUNTRY",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "c6893d5ddd06",
+    "file": "test_07.csv",
+    "segment": 0,
+    "fingerprint": "d69e833b930f4f9d",
+    "field": "night",
+    "question": "Is this the right source and steps for night?",
+    "why_unsure": "mapper confidence 0.85: Same h.mm pattern as the other time columns.",
+    "evidence": {
+      "current_mapping": {
+        "field": "night",
+        "source_column": "Time / NIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Same h.mm pattern as the other time columns."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "Time / NIGHT",
+          "position": 12,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.958,
+          "distinct": 3,
+          "min": "0.48",
+          "max": "1.24",
+          "examples": [
+            "0.48",
+            "1.24",
+            "1.12"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Time / NIGHT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Time / NIGHT",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "de254dbf16cd",
+    "file": "test_07.csv",
+    "segment": 0,
+    "fingerprint": "d69e833b930f4f9d",
+    "field": "actual_instrument",
+    "question": "Is this the right source and steps for actual_instrument?",
+    "why_unsure": "mapper confidence 0.85: Same h.mm pattern as the other time columns.",
+    "evidence": {
+      "current_mapping": {
+        "field": "actual_instrument",
+        "source_column": "Time / ACTUAL INSTRUMENT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Same h.mm pattern as the other time columns."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "Time / ACTUAL INSTRUMENT",
+          "position": 13,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.989,
+          "distinct": 1,
+          "min": "0.12",
+          "max": "0.12",
+          "examples": [
+            "0.12"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Time / ACTUAL INSTRUMENT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Time / ACTUAL INSTRUMENT",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "c2bc77adc937",
+    "file": "test_07.csv",
+    "segment": 0,
+    "fingerprint": "d69e833b930f4f9d",
+    "field": "simulated_instrument",
+    "question": "Is this the right source and steps for simulated_instrument?",
+    "why_unsure": "mapper confidence 0.85: Same h.mm pattern as the other time columns.",
+    "evidence": {
+      "current_mapping": {
+        "field": "simulated_instrument",
+        "source_column": "Time / SIMULATED INSTRUMENT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Same h.mm pattern as the other time columns."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "Time / SIMULATED INSTRUMENT",
+          "position": 15,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.dd",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.8,
+          "distinct": 8,
+          "min": "0.18",
+          "max": "1.06",
+          "examples": [
+            "1.06",
+            "0.48",
+            "0.54",
+            "1.00",
+            "0.24"
+          ],
+          "notes": [
+            "most values have 2 decimals and all are below .60: they may be h.mm, not decimal hours"
+          ]
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "Time / SIMULATED INSTRUMENT",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "Time / SIMULATED INSTRUMENT",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "hhmm",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:29+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "6cfef1a17845",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "pic",
+    "question": "Which column is PIC time?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "pic",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.6,
+        "reason": "Column order is a guess; col_7 and col_8 split total time."
+      },
+      "confidence": 0.6,
+      "column_profiles": [
+        {
+          "name": "col_8",
+          "position": 7,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 23,
+          "min": "0",
+          "max": "3.6",
+          "examples": [
+            "0.8",
+            "3.6",
+            "1.0",
+            "3.0",
+            "2.8"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_8",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_7",
+        "source_column": "col_7",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_7",
+    "chosen": {
+      "label": "col_7",
+      "source_column": "col_7",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "3ed76344b42c",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "dual_received",
+    "question": "Which column is dual received?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "dual_received",
+        "source_column": "col_7",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.55,
+        "reason": "Could be col_7 or col_8; no header to confirm."
+      },
+      "confidence": 0.55,
+      "column_profiles": [
+        {
+          "name": "col_7",
+          "position": 6,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 27,
+          "min": "0",
+          "max": "3.6",
+          "examples": [
+            "0.0",
+            "3.2",
+            "0.8",
+            "1.0",
+            "2.6"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_7",
+        "source_column": "col_7",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_8",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_8",
+    "chosen": {
+      "label": "col_8",
+      "source_column": "col_8",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "ed3f9bfc0b03",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "solo",
+    "question": "Is there a solo time column?",
+    "why_unsure": "Skipped, but col_9 may be solo.",
+    "evidence": {
+      "current_mapping": {
+        "field": "solo",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "skip",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.5,
+        "reason": "No clear solo column; col_9 might be it."
+      },
+      "confidence": 0.5,
+      "column_profiles": []
+    },
+    "candidates": [
+      {
+        "label": "No solo data",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "skip",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_9",
+        "source_column": "col_9",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_9",
+    "chosen": {
+      "label": "col_9",
+      "source_column": "col_9",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "de926a695331",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "cross_country",
+    "question": "Is col_10 cross country time?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "cross_country",
+        "source_column": "col_10",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.6,
+        "reason": "Hours are positive on longer trips, so likely cross country."
+      },
+      "confidence": 0.6,
+      "column_profiles": [
+        {
+          "name": "col_10",
+          "position": 9,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 23,
+          "min": "0",
+          "max": "3.6",
+          "examples": [
+            "0.0",
+            "3.1",
+            "3.5",
+            "1.8",
+            "2.3"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_10",
+        "source_column": "col_10",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_9",
+        "source_column": "col_9",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_10",
+    "chosen": {
+      "label": "col_10",
+      "source_column": "col_10",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "7342cba9f4cc",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "night",
+    "question": "Is col_11 night time?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "night",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.5,
+        "reason": "Guess by column position."
+      },
+      "confidence": 0.5,
+      "column_profiles": [
+        {
+          "name": "col_11",
+          "position": 10,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 12,
+          "min": "0",
+          "max": "3.2",
+          "examples": [
+            "0.0",
+            "1.1",
+            "0.3",
+            "0.4",
+            "1.2"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_11",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_12",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_11",
+    "chosen": {
+      "label": "col_11",
+      "source_column": "col_11",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "d7b4362fbad2",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "actual_instrument",
+    "question": "Is col_12 actual instrument time?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "actual_instrument",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.5,
+        "reason": "Guess by column position."
+      },
+      "confidence": 0.5,
+      "column_profiles": [
+        {
+          "name": "col_12",
+          "position": 11,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 3,
+          "min": "0",
+          "max": "0.7",
+          "examples": [
+            "0.0",
+            "0.7",
+            "0.6"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_12",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_13",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_12",
+    "chosen": {
+      "label": "col_12",
+      "source_column": "col_12",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "23b86213c7e2",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "simulated_instrument",
+    "question": "Is col_13 simulated instrument time?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "simulated_instrument",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.5,
+        "reason": "Guess by column position."
+      },
+      "confidence": 0.5,
+      "column_profiles": [
+        {
+          "name": "col_13",
+          "position": 12,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 9,
+          "min": "0",
+          "max": "1.1",
+          "examples": [
+            "0.0",
+            "0.5",
+            "0.9",
+            "0.7",
+            "0.3"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_13",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_12",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_13",
+    "chosen": {
+      "label": "col_13",
+      "source_column": "col_13",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "c57b4bf61d73",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "day_landings",
+    "question": "Is col_14 day landings?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "day_landings",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.7,
+        "reason": "Integer column with larger counts, likely day landings."
+      },
+      "confidence": 0.7,
+      "column_profiles": [
+        {
+          "name": "col_14",
+          "position": 13,
+          "inferred_type": "integer",
+          "shapes": [
+            {
+              "shape": "d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 9,
+          "min": "0",
+          "max": "8",
+          "examples": [
+            "5",
+            "1",
+            "8",
+            "2",
+            "7"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_14",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_15",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_14",
+    "chosen": {
+      "label": "col_14",
+      "source_column": "col_14",
+      "steps": [
+        {
+          "step": "parse_landings",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": "integer",
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "1469cf1c500d",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "night_landings",
+    "question": "Is col_15 night landings?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "night_landings",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.6,
+        "reason": "Small integer column; night landings guess."
+      },
+      "confidence": 0.6,
+      "column_profiles": [
+        {
+          "name": "col_15",
+          "position": 14,
+          "inferred_type": "integer",
+          "shapes": [
+            {
+              "shape": "d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 4,
+          "min": "0",
+          "max": "3",
+          "examples": [
+            "0",
+            "1",
+            "3",
+            "2"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_15",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_16",
+        "source_column": "col_16",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_15",
+    "chosen": {
+      "label": "col_15",
+      "source_column": "col_15",
+      "steps": [
+        {
+          "step": "parse_landings",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": "integer",
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "9ea19fdfe900",
+    "file": "test_11.txt",
+    "segment": 0,
+    "fingerprint": "8038d1860497c1e1",
+    "field": "approaches",
+    "question": "Is col_16 approaches?",
+    "why_unsure": "No header row.",
+    "evidence": {
+      "current_mapping": {
+        "field": "approaches",
+        "source_column": "col_16",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.6,
+        "reason": "Small integer column; approaches guess."
+      },
+      "confidence": 0.6,
+      "column_profiles": [
+        {
+          "name": "col_16",
+          "position": 15,
+          "inferred_type": "integer",
+          "shapes": [
+            {
+              "shape": "d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 4,
+          "min": "0",
+          "max": "4",
+          "examples": [
+            "0",
+            "1",
+            "4",
+            "2"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_16",
+        "source_column": "col_16",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_15",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_16",
+    "chosen": {
+      "label": "col_16",
+      "source_column": "col_16",
+      "steps": [
+        {
+          "step": "rename",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:29+00:00"
+  },
+  {
+    "id": "35393478d8c2",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "pic",
+    "question": "Which column holds PIC time?",
+    "why_unsure": "No header row; col_7 and col_8 are complementary.",
+    "evidence": {
+      "current_mapping": {
+        "field": "pic",
+        "source_column": "col_7",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.6,
+        "reason": "Zero when col_8 equals total, so col_7 looks like PIC."
+      },
+      "confidence": 0.6,
+      "column_profiles": [
+        {
+          "name": "col_7",
+          "position": 6,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 32,
+          "min": "0",
+          "max": "3.7",
+          "examples": [
+            "0.0",
+            "1.3",
+            "1.5",
+            "3.4",
+            "3.5"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_7 is PIC",
+        "source_column": "col_7",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_8 is PIC",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_7 is PIC",
+    "chosen": {
+      "label": "col_7 is PIC",
+      "source_column": "col_7",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "c3b4eb7b0b89",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "dual_received",
+    "question": "Which column holds dual received?",
+    "why_unsure": "No header row; col_7 and col_8 are complementary.",
+    "evidence": {
+      "current_mapping": {
+        "field": "dual_received",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.6,
+        "reason": "Complements col_7, so likely dual."
+      },
+      "confidence": 0.6,
+      "column_profiles": [
+        {
+          "name": "col_8",
+          "position": 7,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 27,
+          "min": "0",
+          "max": "3.7",
+          "examples": [
+            "1.3",
+            "1.5",
+            "1.1",
+            "3.6",
+            "2.5"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_8 is dual",
+        "source_column": "col_8",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_7 is dual",
+        "source_column": "col_7",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_8 is dual",
+    "chosen": {
+      "label": "col_8 is dual",
+      "source_column": "col_8",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "5facf0043bdd",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "solo",
+    "question": "Which column holds solo time?",
+    "why_unsure": "col_9 might be solo or something else; the source may have no solo data.",
+    "evidence": {
+      "current_mapping": {
+        "field": "solo",
+        "source_column": "col_9",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.45,
+        "reason": "Zero or equal to PIC time; could be solo."
+      },
+      "confidence": 0.45,
+      "column_profiles": [
+        {
+          "name": "col_9",
+          "position": 8,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 22,
+          "min": "0",
+          "max": "3.6",
+          "examples": [
+            "0.0",
+            "1.9",
+            "1.0",
+            "1.5",
+            "1.6"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_9 is solo",
+        "source_column": "col_9",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_7 is solo",
+        "source_column": "col_7",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "No solo data",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "skip",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_9 is solo",
+    "chosen": {
+      "label": "col_9 is solo",
+      "source_column": "col_9",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "83d67a31845c",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "cross_country",
+    "question": "Is col_10 cross-country time?",
+    "why_unsure": "Column order is a guess without headers.",
+    "evidence": {
+      "current_mapping": {
+        "field": "cross_country",
+        "source_column": "col_10",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.7,
+        "reason": "Matches total on flights between different airports."
+      },
+      "confidence": 0.7,
+      "column_profiles": [
+        {
+          "name": "col_10",
+          "position": 9,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 27,
+          "min": "0",
+          "max": "3.7",
+          "examples": [
+            "0.0",
+            "1.8",
+            "2.9",
+            "3.1",
+            "1.2"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_10",
+        "source_column": "col_10",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_9",
+        "source_column": "col_9",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_10",
+    "chosen": {
+      "label": "col_10",
+      "source_column": "col_10",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "5473c56ded2b",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "night",
+    "question": "Is col_11 night time?",
+    "why_unsure": "Column order is a guess without headers.",
+    "evidence": {
+      "current_mapping": {
+        "field": "night",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.55,
+        "reason": "Fits night, and night landings show in col_14."
+      },
+      "confidence": 0.55,
+      "column_profiles": [
+        {
+          "name": "col_11",
+          "position": 10,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 13,
+          "min": "0",
+          "max": "2.5",
+          "examples": [
+            "0.0",
+            "0.7",
+            "1.3",
+            "1.2",
+            "0.5"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_11",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_13",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_11",
+    "chosen": {
+      "label": "col_11",
+      "source_column": "col_11",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "0111f635c5d0",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "actual_instrument",
+    "question": "Which column is actual instrument?",
+    "why_unsure": "col_12 and col_13 both fit instrument time.",
+    "evidence": {
+      "current_mapping": {
+        "field": "actual_instrument",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.45,
+        "reason": "Small values; could be actual or simulated instrument."
+      },
+      "confidence": 0.45,
+      "column_profiles": [
+        {
+          "name": "col_12",
+          "position": 11,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 5,
+          "min": "0",
+          "max": "0.6",
+          "examples": [
+            "0.0",
+            "0.5",
+            "0.3",
+            "0.4",
+            "0.6"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_12",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_13",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_12",
+    "chosen": {
+      "label": "col_12",
+      "source_column": "col_12",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "e4f5db16ddeb",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "simulated_instrument",
+    "question": "Which column is simulated instrument?",
+    "why_unsure": "col_12 and col_13 both fit instrument time.",
+    "evidence": {
+      "current_mapping": {
+        "field": "simulated_instrument",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.45,
+        "reason": "Small values; could be actual or simulated instrument."
+      },
+      "confidence": 0.45,
+      "column_profiles": [
+        {
+          "name": "col_13",
+          "position": 12,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 12,
+          "min": "0",
+          "max": "1.2",
+          "examples": [
+            "0.7",
+            "0.0",
+            "0.5",
+            "1.1",
+            "1.0"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_13",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_12",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_13",
+    "chosen": {
+      "label": "col_13",
+      "source_column": "col_13",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "bd06560beb94",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "day_landings",
+    "question": "Is this the right source and steps for day_landings?",
+    "why_unsure": "mapper confidence 0.85: Day/night pair; first part is day.",
+    "evidence": {
+      "current_mapping": {
+        "field": "day_landings",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "day_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Day/night pair; first part is day."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "col_14",
+          "position": 13,
+          "inferred_type": "slash_pair",
+          "shapes": [
+            {
+              "shape": "d/d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 18,
+          "min": "0/1",
+          "max": "8/0",
+          "examples": [
+            "1/0",
+            "3/0",
+            "8/0",
+            "4/1",
+            "3/3"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "day_of_day_night",
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "col_14",
+      "steps": [
+        {
+          "step": "parse_landings",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": "day_of_day_night",
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "7d0b1bae542f",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "night_landings",
+    "question": "Is this the right source and steps for night_landings?",
+    "why_unsure": "mapper confidence 0.85: Second part of day/night pair.",
+    "evidence": {
+      "current_mapping": {
+        "field": "night_landings",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "night_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Second part of day/night pair."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "col_14",
+          "position": 13,
+          "inferred_type": "slash_pair",
+          "shapes": [
+            {
+              "shape": "d/d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 18,
+          "min": "0/1",
+          "max": "8/0",
+          "examples": [
+            "1/0",
+            "3/0",
+            "8/0",
+            "4/1",
+            "3/3"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "col_14",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "night_of_day_night",
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "col_14",
+      "steps": [
+        {
+          "step": "parse_landings",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": "night_of_day_night",
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "fd1ac3e69005",
+    "file": "test_13.csv",
+    "segment": 0,
+    "fingerprint": "bf99c3949a557ae5",
+    "field": "approaches",
+    "question": "Is this the right source and steps for approaches?",
+    "why_unsure": "mapper confidence 0.85: Small integer 0 to 4 fits approach count.",
+    "evidence": {
+      "current_mapping": {
+        "field": "approaches",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.85,
+        "reason": "Small integer 0 to 4 fits approach count."
+      },
+      "confidence": 0.85,
+      "column_profiles": [
+        {
+          "name": "col_15",
+          "position": 14,
+          "inferred_type": "integer",
+          "shapes": [
+            {
+              "shape": "d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 5,
+          "min": "0",
+          "max": "4",
+          "examples": [
+            "0",
+            "2",
+            "3",
+            "4",
+            "1"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "mapper's choice",
+        "source_column": "col_15",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: mapper's choice",
+    "chosen": {
+      "label": "mapper's choice",
+      "source_column": "col_15",
+      "steps": [
+        {
+          "step": "rename",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "11e7583c24b8",
+    "file": "test_14.csv",
+    "segment": 0,
+    "fingerprint": "91b52c6787035765",
+    "field": "night",
+    "question": "Which column is night time?",
+    "why_unsure": "No header row; col_11 is a guess.",
+    "evidence": {
+      "current_mapping": {
+        "field": "night",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.7,
+        "reason": "No header; order after cross country is a guess."
+      },
+      "confidence": 0.7,
+      "column_profiles": [
+        {
+          "name": "col_11",
+          "position": 10,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 17,
+          "min": "0",
+          "max": "3.3",
+          "examples": [
+            "0.0",
+            "1.0",
+            "1.9",
+            "1.4",
+            "2.4"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_11 as night hours",
+        "source_column": "col_11",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "No night data",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "skip",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_11 as night hours",
+    "chosen": {
+      "label": "col_11 as night hours",
+      "source_column": "col_11",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "2a348188f3f3",
+    "file": "test_14.csv",
+    "segment": 0,
+    "fingerprint": "91b52c6787035765",
+    "field": "actual_instrument",
+    "question": "Is col_12 actual instrument time?",
+    "why_unsure": "No header row; small values only.",
+    "evidence": {
+      "current_mapping": {
+        "field": "actual_instrument",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.65,
+        "reason": "No header; small values, order guessed."
+      },
+      "confidence": 0.65,
+      "column_profiles": [
+        {
+          "name": "col_12",
+          "position": 11,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 4,
+          "min": "0",
+          "max": "0.5",
+          "examples": [
+            "0.0",
+            "0.2",
+            "0.4",
+            "0.5"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_12 as actual instrument",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_13 as actual instrument",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_12 as actual instrument",
+    "chosen": {
+      "label": "col_12 as actual instrument",
+      "source_column": "col_12",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "ce8ee13e890f",
+    "file": "test_14.csv",
+    "segment": 0,
+    "fingerprint": "91b52c6787035765",
+    "field": "simulated_instrument",
+    "question": "Is col_13 simulated instrument time?",
+    "why_unsure": "No header row; order is guessed.",
+    "evidence": {
+      "current_mapping": {
+        "field": "simulated_instrument",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.7,
+        "reason": "Non-zero on hood work rows."
+      },
+      "confidence": 0.7,
+      "column_profiles": [
+        {
+          "name": "col_13",
+          "position": 12,
+          "inferred_type": "decimal",
+          "shapes": [
+            {
+              "shape": "d.d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 12,
+          "min": "0",
+          "max": "1.2",
+          "examples": [
+            "0.0",
+            "0.7",
+            "0.4",
+            "0.6",
+            "0.9"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_13 as simulated instrument",
+        "source_column": "col_13",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "col_12 as simulated instrument",
+        "source_column": "col_12",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_13 as simulated instrument",
+    "chosen": {
+      "label": "col_13 as simulated instrument",
+      "source_column": "col_13",
+      "steps": [
+        {
+          "step": "parse_duration",
+          "params": {
+            "format": null,
+            "unit": "decimal",
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "8a0fc0e5ed7d",
+    "file": "test_14.csv",
+    "segment": 0,
+    "fingerprint": "91b52c6787035765",
+    "field": "approaches",
+    "question": "Is col_16 the approach count?",
+    "why_unsure": "No header row; some approach remarks show 0.",
+    "evidence": {
+      "current_mapping": {
+        "field": "approaches",
+        "source_column": "col_16",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.75,
+        "reason": "Last integer column; no header."
+      },
+      "confidence": 0.75,
+      "column_profiles": [
+        {
+          "name": "col_16",
+          "position": 15,
+          "inferred_type": "integer",
+          "shapes": [
+            {
+              "shape": "d",
+              "share": 1.0
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 5,
+          "min": "0",
+          "max": "4",
+          "examples": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "col_16 as approaches",
+        "source_column": "col_16",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "Count from remarks",
+        "source_column": "col_17",
+        "steps": [
+          {
+            "step": "extract_from_remarks",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "approach_count",
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: col_16 as approaches",
+    "chosen": {
+      "label": "col_16 as approaches",
+      "source_column": "col_16",
+      "steps": [
+        {
+          "step": "rename",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "9582a4bea519",
+    "file": "test_15.csv",
+    "segment": 0,
+    "fingerprint": "9be157999bd7b3d7",
+    "field": "aircraft_type",
+    "question": "Should PA-28 be kept with the hyphen or changed to PA28?",
+    "why_unsure": "The column mixes both forms and no step removes the hyphen.",
+    "evidence": {
+      "current_mapping": {
+        "field": "aircraft_type",
+        "source_column": "AIRCRAFT MAKE & MODEL",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.7,
+        "reason": "Values mix PA-28 and PA28; the target example format has no hyphen."
+      },
+      "confidence": 0.7,
+      "column_profiles": [
+        {
+          "name": "AIRCRAFT MAKE & MODEL",
+          "position": 1,
+          "inferred_type": "aircraft_type",
+          "shapes": [
+            {
+              "shape": "AA-dd",
+              "share": 0.515
+            },
+            {
+              "shape": "AAdd",
+              "share": 0.485
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 2,
+          "min": "PA-28",
+          "max": "PA28",
+          "examples": [
+            "PA-28",
+            "PA28"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "Keep values as typed",
+        "source_column": "AIRCRAFT MAKE & MODEL",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "Use constant PA28",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "constant",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": "PA28"
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: Keep values as typed",
+    "chosen": {
+      "label": "Keep values as typed",
+      "source_column": "AIRCRAFT MAKE & MODEL",
+      "steps": [
+        {
+          "step": "rename",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  },
+  {
+    "id": "b7eb4cc30b00",
+    "file": "test_15.csv",
+    "segment": 0,
+    "fingerprint": "9be157999bd7b3d7",
+    "field": "tail_number",
+    "question": "Is it fine that lowercase tail numbers such as n21gp stay lowercase?",
+    "why_unsure": "No step can uppercase tail numbers, so some may fail validation.",
+    "evidence": {
+      "current_mapping": {
+        "field": "tail_number",
+        "source_column": "AIRCRAFT IDENT",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.75,
+        "reason": "Some tail numbers are lowercase; rename does not uppercase them."
+      },
+      "confidence": 0.75,
+      "column_profiles": [
+        {
+          "name": "AIRCRAFT IDENT",
+          "position": 2,
+          "inferred_type": "tail_number",
+          "shapes": [
+            {
+              "shape": "Addd",
+              "share": 0.327
+            },
+            {
+              "shape": "AddddA",
+              "share": 0.317
+            },
+            {
+              "shape": "AddAA",
+              "share": 0.257
+            },
+            {
+              "shape": "adddda",
+              "share": 0.05
+            },
+            {
+              "shape": "addaa",
+              "share": 0.04
+            }
+          ],
+          "blank_share": 0.0,
+          "distinct": 6,
+          "min": null,
+          "max": null,
+          "examples": [
+            "N21GP",
+            "N8694J",
+            "N723",
+            "n21gp",
+            "n8694j"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    "candidates": [
+      {
+        "label": "Copy as typed",
+        "source_column": "AIRCRAFT IDENT",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "answer": "candidate: Copy as typed",
+    "chosen": {
+      "label": "Copy as typed",
+      "source_column": "AIRCRAFT IDENT",
+      "steps": [
+        {
+          "step": "rename",
+          "params": {
+            "format": null,
+            "unit": null,
+            "separator": null,
+            "part": null,
+            "pattern": null,
+            "value": null
+          }
+        }
+      ]
+    },
+    "answered_by": "simulated human",
+    "answered_at": "2026-11-07T13:41:30+00:00",
+    "created_at": "2026-11-07T13:41:30+00:00"
+  }
+]

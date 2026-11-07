@@ -13,7 +13,7 @@ import pandas as pd
 import streamlit as st
 
 from logbook.costs import COST_LOG, total_spend
-from logbook.evals import RUNS_DIR, TARGETS, list_files, load_truth, match_rows
+from logbook.evals import RUNS_DIR, list_files, load_truth, match_rows
 from logbook.fingerprint import Answer, MappingStore
 from logbook.pipeline import LIVE_DIR, FileOutcome, run_and_validate
 from logbook.queue import HumanQueue, QueueItem, apply_answer
@@ -181,14 +181,24 @@ def dashboard_screen() -> None:
     m = json.loads((RUNS_DIR / pick / "metrics.json").read_text())
     h = m["headline"]
     st.caption(f"{h['files']} files · config {m['config']['name']} · model {m['config'].get('model') or 'none'}")
-    cols = st.columns(len(TARGETS))
-    for col, t in zip(cols, m["targets"]):
-        val = t["result"]
-        shown = f"{val:.1%}" if t["metric"] in ("no_touch_rate", "min_field_accuracy", "share_within_10_min") else (f"${val:.4f}" if "cost" in t["metric"] else f"{val}")
-        col.metric(t["target"], shown, delta="met" if t["met"] else "missed", delta_color="normal" if t["met"] else "inverse")
+    st.markdown("#### Targets (from the brief)")
+
+    def fmt(metric: str, val: Any) -> str:
+        if val is None:
+            return "n/a"
+        if metric in ("no_touch_rate", "min_field_accuracy", "share_within_10_min"):
+            return f"{val:.1%}"
+        if "cost" in metric:
+            return f"${val:.4f}"
+        return f"{val}"
+
+    st.table(pd.DataFrame([
+        {"Target": t["target"], "Threshold": t["threshold"].replace(">=", "≥").replace("<=", "≤"), "Result": fmt(t["metric"], t["result"]),
+         "Status": "✅ met" if t["met"] else "❌ missed"}
+        for t in m["targets"]
+    ]).set_index("Target"))
     st.markdown("#### All metrics")
-    other = {k: v for k, v in h.items()}
-    st.dataframe(pd.DataFrame([other]).T.rename(columns={0: "value"}), use_container_width=True)
+    st.table(pd.DataFrame([{"metric": k, "value": "n/a" if v is None else str(v)} for k, v in h.items()]).set_index("metric"))
     c1, c2 = st.columns(2)
     with c1:
         st.markdown("#### Per field")
@@ -248,7 +258,8 @@ def inspector_screen() -> None:
             st.caption("Row steps: " + ", ".join(r.step.value for r in mp.row_steps))
     with tab_out:
         truth = load_truth(split, fname)
-        out_rows = o.final_rows
+        before = st.toggle("Show the automatic output (before any person touched the file)", value=False)
+        out_rows = o.auto_rows if before else o.final_rows
         pairs, missing, extra = match_rows(out_rows, truth)
         st.caption(f"{len(pairs)} matched · {len(missing)} missing · {len(extra)} extra" + (" · manual file: output is the person's work" if o.status == "manual" else ""))
         by_truth = {ti: oi for oi, ti in pairs}

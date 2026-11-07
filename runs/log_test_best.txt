@@ -1,0 +1,359 @@
+read test_01.csv: kind=csv encoding=utf-8 delimiter=',' lines=231 segments=3
+read test_02.csv: kind=csv encoding=utf-8 delimiter=',' lines=325 segments=1
+read test_03.txt: kind=csv encoding=utf-16 delimiter='\t' lines=246 segments=1
+read test_04.csv: kind=csv encoding=utf-8 delimiter=';' lines=271 segments=1
+read test_05.csv: kind=csv encoding=utf-8 delimiter=',' lines=68 segments=1
+read test_06.csv: kind=csv encoding=utf-8 delimiter=',' lines=54 segments=1
+read test_07.csv: kind=csv encoding=cp1252 delimiter=',' lines=97 segments=1
+read test_08.txt: kind=csv encoding=utf-16 delimiter='\t' lines=325 segments=2
+read test_09.csv: kind=csv encoding=utf-8 delimiter=',' lines=220 segments=2
+read test_10.csv: kind=csv encoding=utf-8 delimiter=',' lines=131 segments=2
+read test_11.txt: kind=csv encoding=utf-16 delimiter='\t' lines=129 segments=1
+read test_12.csv: kind=csv encoding=utf-8 delimiter=';' lines=227 segments=1
+read test_13.csv: kind=csv encoding=utf-8 delimiter=',' lines=287 segments=1
+read test_14.csv: kind=csv encoding=utf-8 delimiter=',' lines=311 segments=1
+read test_15.csv: kind=csv encoding=cp1252 delimiter=',' lines=178 segments=2
+prefetching 18 mapper requests in one batch
+batch msgbatch_01McdjRUxhXkLuZSZfb4nDWU: 18 requests submitted
+batch msgbatch_01McdjRUxhXkLuZSZfb4nDWU ended after 136s: MessageBatchRequestCounts(canceled=0, errored=0, expired=0, processing=0, succeeded=18)
+read test_01.csv: kind=csv encoding=utf-8 delimiter=',' lines=231 segments=3
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_01.csv: rows in=222 out=213 dropped=9
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_01.csv: in=222 out=213 dropped=9 quarantined=0 passed=True
+saved mapping 53e1466baad7832e (approved=True, by=auto)
+saved mapping e4b8aba6454b8835 (approved=True, by=auto)
+test_01.csv: status=auto minutes=0 cost=$0.0424 time=271.4s route=seg1: sonnet mapper > seg2: sonnet mapper > imported automatically
+read test_02.csv: kind=csv encoding=utf-8 delimiter=',' lines=325 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_02.csv: rows in=324 out=323 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_02.csv: in=324 out=323 dropped=1 quarantined=0 passed=True
+saved mapping d691ae736e1f7a4d (approved=True, by=auto)
+test_02.csv: status=auto minutes=0 cost=$0.0199 time=135.7s route=seg0: sonnet mapper > imported automatically
+read test_03.txt: kind=csv encoding=utf-16 delimiter='\t' lines=246 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_03.txt: rows in=245 out=244 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_03.txt: in=245 out=244 dropped=1 quarantined=0 passed=True
+saved mapping f26447e7784b30aa (approved=True, by=auto)
+test_03.txt: status=auto minutes=0 cost=$0.0190 time=135.7s route=seg0: sonnet mapper > imported automatically
+read test_04.csv: kind=csv encoding=utf-8 delimiter=';' lines=271 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_04.csv: rows in=270 out=269 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_04.csv: in=270 out=269 dropped=1 quarantined=0 passed=True
+saved mapping 3afe798c19f6e846 (approved=True, by=auto)
+test_04.csv: status=auto minutes=0 cost=$0.0181 time=135.7s route=seg0: sonnet mapper > imported automatically
+read test_05.csv: kind=csv encoding=utf-8 delimiter=',' lines=68 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_05.csv: rows in=67 out=67 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_05.csv: in=67 out=67 dropped=0 quarantined=0 passed=False
+batch msgbatch_01CsX83JEgidTQN1A1eRtbDA: 1 requests submitted
+batch msgbatch_01CsX83JEgidTQN1A1eRtbDA ended after 115s: MessageBatchRequestCounts(canceled=0, errored=0, expired=0, processing=0, succeeded=1)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_05.csv: rows in=67 out=65 dropped=2
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_05.csv: in=67 out=65 dropped=2 quarantined=0 passed=True
+saved mapping dfd58924f5b88847 (approved=True, by=auto)
+test_05.csv: status=auto minutes=0 cost=$0.0399 time=251.2s route=seg0: sonnet mapper > retry with validation errors > imported automatically
+read test_06.csv: kind=csv encoding=utf-8 delimiter=',' lines=54 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=8 dropped=0 quarantined=45 passed=False
+simulated human answered total_time: candidate: h.mm (1.36 = 1h36m) (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+simulated human answered pic: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+simulated human answered dual_received: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+simulated human answered solo: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+simulated human answered cross_country: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+simulated human answered night: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: rows in=53 out=53 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_06.csv: in=53 out=53 dropped=0 quarantined=0 passed=True
+saved mapping 607ce115609ce15b (approved=True, by=simulated human)
+test_06.csv: status=answered minutes=7 cost=$0.0207 time=135.8s route=seg0: sonnet mapper > 7 questions to the queue > imported after answers
+read test_07.csv: kind=csv encoding=cp1252 delimiter=',' lines=97 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=94 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=15 dropped=1 quarantined=79 passed=False
+simulated human answered total_time: candidate: h.mm (1.36 = 1h36m) (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+simulated human answered pic: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+simulated human answered dual_received: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+simulated human answered solo: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+simulated human answered cross_country: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+simulated human answered night: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+simulated human answered actual_instrument: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: rows in=95 out=95 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_07.csv: in=95 out=95 dropped=0 quarantined=0 passed=True
+saved mapping d69e833b930f4f9d (approved=True, by=simulated human)
+test_07.csv: status=answered minutes=8 cost=$0.0218 time=135.7s route=seg0: sonnet mapper > 8 questions to the queue > imported after answers
+read test_08.txt: kind=csv encoding=utf-16 delimiter='\t' lines=325 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_08.txt: rows in=322 out=321 dropped=1
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_08.txt: in=322 out=321 dropped=1 quarantined=0 passed=True
+saved mapping 0f92a9b214bc2344 (approved=True, by=auto)
+saved mapping fd40fd8bb2fcf842 (approved=True, by=auto)
+test_08.txt: status=auto minutes=0 cost=$0.0366 time=271.4s route=seg0: sonnet mapper > seg1: sonnet mapper > imported automatically
+read test_09.csv: kind=csv encoding=utf-8 delimiter=',' lines=220 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_09.csv: rows in=212 out=205 dropped=7
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_09.csv: in=212 out=205 dropped=7 quarantined=0 passed=True
+saved mapping 2fc52d08fbff069a (approved=True, by=auto)
+test_09.csv: status=auto minutes=0 cost=$0.0211 time=135.7s route=seg1: sonnet mapper > imported automatically
+read test_10.csv: kind=csv encoding=utf-8 delimiter=',' lines=131 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_10.csv: rows in=121 out=121 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_10.csv: in=121 out=121 dropped=0 quarantined=0 passed=True
+saved mapping 7b0fa3a7608c6a6c (approved=True, by=auto)
+test_10.csv: status=auto minutes=0 cost=$0.0216 time=135.7s route=seg1: sonnet mapper > imported automatically
+read test_11.txt: kind=csv encoding=utf-16 delimiter='\t' lines=129 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=64 dropped=8 quarantined=57 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=64 dropped=8 quarantined=57 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=6 dropped=8 quarantined=115 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=64 dropped=8 quarantined=57 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=64 dropped=8 quarantined=57 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=63 dropped=8 quarantined=58 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=101 dropped=8 quarantined=20 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=101 dropped=8 quarantined=20 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=96 dropped=8 quarantined=25 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=83 dropped=8 quarantined=38 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=112 dropped=8 quarantined=9 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=110 dropped=8 quarantined=11 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=118 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=118 dropped=8 quarantined=3 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=110 dropped=8 quarantined=11 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=27 dropped=8 quarantined=94 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=27 dropped=8 quarantined=94 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=110 dropped=8 quarantined=11 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=110 dropped=8 quarantined=11 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=116 dropped=8 quarantined=5 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=116 dropped=8 quarantined=5 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+simulated human answered pic: candidate: col_7 (field accuracy 0.529)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=64 dropped=8 quarantined=57 passed=False
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+simulated human answered dual_received: candidate: col_8 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+simulated human answered solo: candidate: col_9 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+simulated human answered cross_country: candidate: col_10 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=107 dropped=8 quarantined=14 passed=False
+simulated human answered night: candidate: col_11 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+simulated human answered actual_instrument: candidate: col_12 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: col_13 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=14 dropped=8 quarantined=107 passed=False
+simulated human answered day_landings: candidate: col_14 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=107 dropped=8 quarantined=14 passed=False
+simulated human answered night_landings: candidate: col_15 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+simulated human answered approaches: candidate: col_16 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: rows in=129 out=121 dropped=8
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_11.txt: in=129 out=121 dropped=8 quarantined=0 passed=True
+saved mapping 8038d1860497c1e1 (approved=True, by=simulated human)
+test_11.txt: status=answered minutes=10 cost=$0.0276 time=136.0s route=seg0: sonnet mapper > 10 questions to the queue > imported after answers
+read test_12.csv: kind=csv encoding=utf-8 delimiter=';' lines=227 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_12.csv: rows in=226 out=226 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_12.csv: in=226 out=226 dropped=0 quarantined=0 passed=True
+saved mapping ff732d1f9879ddd1 (approved=True, by=auto)
+test_12.csv: status=auto minutes=0 cost=$0.0187 time=135.7s route=seg0: sonnet mapper > imported automatically
+read test_13.csv: kind=csv encoding=utf-8 delimiter=',' lines=287 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=130 dropped=0 quarantined=157 passed=False
+simulated human answered pic: candidate: col_7 is PIC (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=157 dropped=0 quarantined=130 passed=False
+simulated human answered dual_received: candidate: col_8 is dual (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+simulated human answered solo: candidate: col_9 is solo (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+simulated human answered cross_country: candidate: col_10 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=265 dropped=0 quarantined=22 passed=False
+simulated human answered night: candidate: col_11 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+simulated human answered actual_instrument: candidate: col_12 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: col_13 (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+simulated human answered day_landings: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+simulated human answered night_landings: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+simulated human answered approaches: candidate: mapper's choice (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: rows in=287 out=287 dropped=0
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_13.csv: in=287 out=287 dropped=0 quarantined=0 passed=True
+saved mapping bf99c3949a557ae5 (approved=True, by=simulated human)
+test_13.csv: status=answered minutes=10 cost=$0.0264 time=136.0s route=seg0: sonnet mapper > 10 questions to the queue > imported after answers
+read test_14.csv: kind=csv encoding=utf-8 delimiter=',' lines=311 segments=1
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=281 dropped=4 quarantined=26 passed=False
+simulated human answered night: candidate: col_11 as night hours (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+simulated human answered actual_instrument: candidate: col_12 as actual instrument (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+simulated human answered simulated_instrument: candidate: col_13 as simulated instrument (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+simulated human answered approaches: candidate: col_16 as approaches (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: rows in=311 out=307 dropped=4
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_14.csv: in=311 out=307 dropped=4 quarantined=0 passed=True
+saved mapping 91b52c6787035765 (approved=True, by=simulated human)
+test_14.csv: status=answered minutes=4 cost=$0.0280 time=135.9s route=seg0: sonnet mapper > 4 questions to the queue > imported after answers
+read test_15.csv: kind=csv encoding=cp1252 delimiter=',' lines=178 segments=2
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: rows in=176 out=171 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: in=176 out=171 dropped=5 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: rows in=176 out=171 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: in=176 out=171 dropped=5 quarantined=0 passed=True
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: rows in=176 out=171 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: in=176 out=171 dropped=5 quarantined=0 passed=True
+simulated human answered aircraft_type: candidate: Keep values as typed (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: rows in=176 out=171 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: in=176 out=171 dropped=5 quarantined=0 passed=True
+simulated human answered tail_number: candidate: Copy as typed (field accuracy 1.000)
+run /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: rows in=176 out=171 dropped=5
+validate /Users/louisbensard/Developer/logbook-import/data/generated/test/test_15.csv: in=176 out=171 dropped=5 quarantined=0 passed=True
+saved mapping 9be157999bd7b3d7 (approved=True, by=simulated human)
+saved mapping 5428727b16e813c0 (approved=True, by=simulated human)
+test_15.csv: status=answered minutes=2 cost=$0.0387 time=271.4s route=seg0: sonnet mapper > seg1: sonnet mapper > 2 questions to the queue > imported after answers
+run test_best done: {"files": 15, "no_touch_rate": 0.6, "accuracy": 1.0, "min_field_accuracy": 1.0, "perfect_rate": 1.0, "routing_precision": 0.1667, "routing_recall": 1.0, "human_minutes_per_import": 2.733, "model_cost_per_import": 0.0267, "time_p50_s": 135.76, "time_p95_s": 271.4, "share_within_10_min": 1.0, "manual_files": 0, "answered_files": 6, "silent_errors": 0, "missing_rows": 0, "extra_rows": 0, "model_calls": 19, "saved_mapping_hits": 0, "files_reaching_agent": 0}
+{
+  "files": 15,
+  "no_touch_rate": 0.6,
+  "accuracy": 1.0,
+  "min_field_accuracy": 1.0,
+  "perfect_rate": 1.0,
+  "routing_precision": 0.1667,
+  "routing_recall": 1.0,
+  "human_minutes_per_import": 2.733,
+  "model_cost_per_import": 0.0267,
+  "time_p50_s": 135.76,
+  "time_p95_s": 271.4,
+  "share_within_10_min": 1.0,
+  "manual_files": 0,
+  "answered_files": 6,
+  "silent_errors": 0,
+  "missing_rows": 0,
+  "extra_rows": 0,
+  "model_calls": 19,
+  "saved_mapping_hits": 0,
+  "files_reaching_agent": 0
+}
+Imports with no human touch                     >= 0.8       0.6  MISSED
+Accuracy per field (lowest field)              >= 0.99       1.0  met
+Average human minutes per import                <= 2.0     2.733  MISSED
+Model cost per import (USD)                    <= 0.25    0.0267  met
+Imports finished within 10 minutes             >= 0.95       1.0  met

@@ -1,0 +1,486 @@
+{
+  "fingerprint": "607ce115609ce15b",
+  "source": "myflightbook",
+  "columns": [
+    "Date",
+    "Tail Number",
+    "Model",
+    "Route",
+    "Approaches",
+    "Hold",
+    "Landings",
+    "Ldg (day/night)",
+    "X-Country",
+    "Night",
+    "Simulated Instrument",
+    "Ground Simulator",
+    "IMC",
+    "Dual Received",
+    "CFI",
+    "SIC",
+    "PIC",
+    "Solo",
+    "Total Flight Time",
+    "Comments"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "Date",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%Y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Second part goes above 12, so dates are month-first."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "Model",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Model holds DA40."
+      },
+      {
+        "field": "tail_number",
+        "source_column": "Tail Number",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Tail number column."
+      },
+      {
+        "field": "from_airport",
+        "source_column": "Route",
+        "steps": [
+          {
+            "step": "split",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": " ",
+              "part": 0,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "First code in the space-separated route; one code has a digit typo."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "Route",
+        "steps": [
+          {
+            "step": "split",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": " ",
+              "part": -1,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Last code in the route."
+      },
+      {
+        "field": "total_time",
+        "source_column": "Total Flight Time",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: h.mm (1.36 = 1h36m)"
+      },
+      {
+        "field": "pic",
+        "source_column": "PIC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "dual_received",
+        "source_column": "Dual Received",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "solo",
+        "source_column": "Solo",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "cross_country",
+        "source_column": "X-Country",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "night",
+        "source_column": "Night",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": "IMC",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "IMC is actual instrument time; all zeros so the format does not matter."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "Simulated Instrument",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "hhmm",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: mapper's choice"
+      },
+      {
+        "field": "day_landings",
+        "source_column": "Ldg (day/night)",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "day_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Day part of the day/night pair."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "Ldg (day/night)",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "night_of_day_night",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Night part of the day/night pair."
+      },
+      {
+        "field": "approaches",
+        "source_column": "Approaches",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain integer count."
+      },
+      {
+        "field": "remarks",
+        "source_column": "Comments",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Free text comments."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      }
+    ],
+    "questions": [
+      {
+        "field": "total_time",
+        "question": "Are hour values like 1.36 hours and minutes (1:36) or decimal hours?",
+        "why_unsure": "All values have two decimals with the part after the point below .60, which suggests h.mm.",
+        "candidates": [
+          {
+            "label": "h.mm (1.36 = 1h36m)",
+            "source_column": "Total Flight Time",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "hhmm",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "decimal hours",
+            "source_column": "Total Flight Time",
+            "steps": [
+              {
+                "step": "parse_duration",
+                "params": {
+                  "format": null,
+                  "unit": "decimal",
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-11-07T13:41:29+00:00",
+  "files": [
+    "test_06.csv"
+  ],
+  "answers": [
+    {
+      "question": "Are hour values like 1.36 hours and minutes (1:36) or decimal hours?",
+      "field": "total_time",
+      "answer": "candidate: h.mm (1.36 = 1h36m)",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:29+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for pic?",
+      "field": "pic",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:29+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for dual_received?",
+      "field": "dual_received",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:29+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for solo?",
+      "field": "solo",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:29+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for cross_country?",
+      "field": "cross_country",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:29+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for night?",
+      "field": "night",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:29+00:00"
+    },
+    {
+      "question": "Is this the right source and steps for simulated_instrument?",
+      "field": "simulated_instrument",
+      "answer": "candidate: mapper's choice",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:29+00:00"
+    }
+  ],
+  "pending_file": null
+}

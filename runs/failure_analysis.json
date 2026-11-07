@@ -1,0 +1,243 @@
+{
+ "worst_files": [
+  {
+   "run": "test_best",
+   "file": "test_11.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "blank_rows"
+   ],
+   "status": "answered",
+   "human_minutes": 10.0,
+   "auto_accuracy": 0.8726,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {
+    "pic": 121,
+    "dual_received": 121,
+    "solo": 20
+   },
+   "min_confidence": 0.5,
+   "route": [
+    "seg0: sonnet mapper",
+    "10 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "dev_sonnet_agent_batch",
+   "file": "dev_16.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "duplicates"
+   ],
+   "status": "answered",
+   "human_minutes": 10.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.6,
+   "route": [
+    "seg0: sonnet mapper",
+    "10 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "test_best",
+   "file": "test_13.csv",
+   "source": "garmin",
+   "traps": [
+    "no_header",
+    "landings_slash"
+   ],
+   "status": "answered",
+   "human_minutes": 10.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.45,
+   "route": [
+    "seg0: sonnet mapper",
+    "10 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "dev_sonnet_agent_batch",
+   "file": "dev_11.csv",
+   "source": "handtyped",
+   "traps": [
+    "hhmm_hours",
+    "duplicates"
+   ],
+   "status": "answered",
+   "human_minutes": 8.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.85,
+   "route": [
+    "seg0: sonnet mapper",
+    "8 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "test_best",
+   "file": "test_07.csv",
+   "source": "handtyped",
+   "traps": [
+    "hhmm_hours",
+    "two_header_rows",
+    "extra_columns"
+   ],
+   "status": "answered",
+   "human_minutes": 8.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.85,
+   "route": [
+    "seg0: sonnet mapper",
+    "8 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "test_best",
+   "file": "test_06.csv",
+   "source": "myflightbook",
+   "traps": [
+    "hhmm_hours",
+    "route_combined",
+    "landings_slash",
+    "airport_typos"
+   ],
+   "status": "answered",
+   "human_minutes": 7.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.88,
+   "route": [
+    "seg0: sonnet mapper",
+    "7 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "dev_sonnet_agent_batch",
+   "file": "dev_13.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "extra_columns"
+   ],
+   "status": "answered",
+   "human_minutes": 6.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.6,
+   "route": [
+    "seg0: sonnet mapper",
+    "6 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "dev_sonnet_agent_batch",
+   "file": "dev_09.csv",
+   "source": "garmin",
+   "traps": [
+    "no_header",
+    "airport_typos"
+   ],
+   "status": "answered",
+   "human_minutes": 5.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.75,
+   "route": [
+    "seg0: sonnet mapper",
+    "5 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "test_best",
+   "file": "test_14.csv",
+   "source": "garmin",
+   "traps": [
+    "no_header",
+    "blank_rows"
+   ],
+   "status": "answered",
+   "human_minutes": 4.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.65,
+   "route": [
+    "seg0: sonnet mapper",
+    "4 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "test_best",
+   "file": "test_15.csv",
+   "source": "handtyped",
+   "traps": [
+    "appended_exports",
+    "blank_rows",
+    "units_in_header"
+   ],
+   "status": "answered",
+   "human_minutes": 2.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.7,
+   "route": [
+    "seg0: sonnet mapper",
+    "seg1: sonnet mapper",
+    "2 questions to the queue",
+    "imported after answers"
+   ]
+  }
+ ],
+ "wrong_fields_in_auto_output": {
+  "pic": 1,
+  "dual_received": 1,
+  "solo": 1
+ },
+ "fields_asked": {
+  "simulated_instrument": 9,
+  "night": 8,
+  "actual_instrument": 8,
+  "pic": 7,
+  "dual_received": 7,
+  "solo": 7,
+  "approaches": 6,
+  "cross_country": 6,
+  "night_landings": 4,
+  "total_time": 3,
+  "day_landings": 3,
+  "aircraft_type": 1,
+  "tail_number": 1
+ }
+}

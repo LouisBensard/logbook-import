@@ -1,0 +1,476 @@
+{
+  "fingerprint": "9be157999bd7b3d7",
+  "source": "handtyped",
+  "columns": [
+    "DATE",
+    "AIRCRAFT MAKE & MODEL",
+    "AIRCRAFT IDENT",
+    "FROM",
+    "TO",
+    "NR INST APP",
+    "REMARKS, PROCEDURES, MANEUVERS",
+    "NR DAY LDG",
+    "NR NIGHT LDG (#)",
+    "CROSS COUNTRY",
+    "NIGHT [hours]",
+    "ACTUAL INSTRUMENT [hours]",
+    "SIMULATED INSTRUMENT [hours]",
+    "DUAL RECEIVED [hours]",
+    "SOLO [hours]",
+    "PILOT IN COMMAND [hours]",
+    "TOTAL DURATION OF FLIGHT [hours]"
+  ],
+  "mapping": {
+    "fields": [
+      {
+        "field": "date",
+        "source_column": "DATE",
+        "steps": [
+          {
+            "step": "parse_date",
+            "params": {
+              "format": "%m/%d/%y",
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Second part goes above 12, so dates are month-first with 2-digit year."
+      },
+      {
+        "field": "aircraft_type",
+        "source_column": "AIRCRAFT MAKE & MODEL",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Keep values as typed"
+      },
+      {
+        "field": "tail_number",
+        "source_column": "AIRCRAFT IDENT",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 1.0,
+        "reason": "answered by a person: Copy as typed"
+      },
+      {
+        "field": "from_airport",
+        "source_column": "FROM",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "FROM holds 4-letter codes."
+      },
+      {
+        "field": "to_airport",
+        "source_column": "TO",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          },
+          {
+            "step": "fix_airport_code",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "TO holds 4-letter codes."
+      },
+      {
+        "field": "total_time",
+        "source_column": "TOTAL DURATION OF FLIGHT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours, never blank."
+      },
+      {
+        "field": "pic",
+        "source_column": "PILOT IN COMMAND [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours, clear column name."
+      },
+      {
+        "field": "dual_received",
+        "source_column": "DUAL RECEIVED [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours, clear column name."
+      },
+      {
+        "field": "solo",
+        "source_column": "SOLO [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours, clear column name."
+      },
+      {
+        "field": "cross_country",
+        "source_column": "CROSS COUNTRY",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "night",
+        "source_column": "NIGHT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "actual_instrument",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "skip",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Column is fully empty."
+      },
+      {
+        "field": "simulated_instrument",
+        "source_column": "SIMULATED INSTRUMENT [hours]",
+        "steps": [
+          {
+            "step": "parse_duration",
+            "params": {
+              "format": null,
+              "unit": "decimal",
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Decimal hours."
+      },
+      {
+        "field": "day_landings",
+        "source_column": "NR DAY LDG",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain integers; blank is 0."
+      },
+      {
+        "field": "night_landings",
+        "source_column": "NR NIGHT LDG (#)",
+        "steps": [
+          {
+            "step": "parse_landings",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": "integer",
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.95,
+        "reason": "Plain integers; blank is 0."
+      },
+      {
+        "field": "approaches",
+        "source_column": null,
+        "steps": [
+          {
+            "step": "skip",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.9,
+        "reason": "NR INST APP is fully empty."
+      },
+      {
+        "field": "remarks",
+        "source_column": "REMARKS, PROCEDURES, MANEUVERS",
+        "steps": [
+          {
+            "step": "rename",
+            "params": {
+              "format": null,
+              "unit": null,
+              "separator": null,
+              "part": null,
+              "pattern": null,
+              "value": null
+            }
+          }
+        ],
+        "confidence": 0.97,
+        "reason": "Free text."
+      }
+    ],
+    "row_steps": [
+      {
+        "step": "drop_blank_rows",
+        "keys": []
+      },
+      {
+        "step": "drop_totals_row",
+        "keys": []
+      },
+      {
+        "step": "dedupe",
+        "keys": []
+      }
+    ],
+    "questions": [
+      {
+        "field": "aircraft_type",
+        "question": "Should PA-28 be kept with the hyphen or changed to PA28?",
+        "why_unsure": "The column mixes both forms and no step removes the hyphen.",
+        "candidates": [
+          {
+            "label": "Keep values as typed",
+            "source_column": "AIRCRAFT MAKE & MODEL",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          },
+          {
+            "label": "Use constant PA28",
+            "source_column": null,
+            "steps": [
+              {
+                "step": "constant",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": "PA28"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "field": "tail_number",
+        "question": "Is it fine that lowercase tail numbers such as n21gp stay lowercase?",
+        "why_unsure": "No step can uppercase tail numbers, so some may fail validation.",
+        "candidates": [
+          {
+            "label": "Copy as typed",
+            "source_column": "AIRCRAFT IDENT",
+            "steps": [
+              {
+                "step": "rename",
+                "params": {
+                  "format": null,
+                  "unit": null,
+                  "separator": null,
+                  "part": null,
+                  "pattern": null,
+                  "value": null
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "approved": true,
+  "approved_by": "simulated human",
+  "approved_at": "2026-11-07T13:41:30+00:00",
+  "files": [
+    "test_15.csv"
+  ],
+  "answers": [
+    {
+      "question": "Should PA-28 be kept with the hyphen or changed to PA28?",
+      "field": "aircraft_type",
+      "answer": "candidate: Keep values as typed",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:30+00:00"
+    },
+    {
+      "question": "Is it fine that lowercase tail numbers such as n21gp stay lowercase?",
+      "field": "tail_number",
+      "answer": "candidate: Copy as typed",
+      "by": "simulated human",
+      "at": "2026-11-07T13:41:30+00:00"
+    }
+  ],
+  "pending_file": null
+}

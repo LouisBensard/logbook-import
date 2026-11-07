@@ -1,0 +1,275 @@
+{
+ "worst_files": [
+  {
+   "run": "dev_baseline",
+   "file": "dev_08.csv",
+   "source": "zululog",
+   "traps": [
+    "route_combined",
+    "blank_rows"
+   ],
+   "status": "manual",
+   "human_minutes": 20.0,
+   "auto_accuracy": 0.0,
+   "auto_missing": 66,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": null,
+   "route": [
+    "seg0: baseline mapper",
+    "validation failed and there is nothing to ask",
+    "sent whole to a person"
+   ]
+  },
+  {
+   "run": "dev_baseline",
+   "file": "dev_09.csv",
+   "source": "garmin",
+   "traps": [
+    "no_header",
+    "airport_typos"
+   ],
+   "status": "manual",
+   "human_minutes": 20.0,
+   "auto_accuracy": 0.0,
+   "auto_missing": 148,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": null,
+   "route": [
+    "seg0: baseline mapper",
+    "validation failed and there is nothing to ask",
+    "sent whole to a person"
+   ]
+  },
+  {
+   "run": "dev_baseline",
+   "file": "dev_13.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "extra_columns"
+   ],
+   "status": "manual",
+   "human_minutes": 20.0,
+   "auto_accuracy": 0.0,
+   "auto_missing": 394,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": null,
+   "route": [
+    "seg0: baseline mapper",
+    "validation failed and there is nothing to ask",
+    "sent whole to a person"
+   ]
+  },
+  {
+   "run": "dev_baseline",
+   "file": "dev_16.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "duplicates"
+   ],
+   "status": "manual",
+   "human_minutes": 20.0,
+   "auto_accuracy": 0.0,
+   "auto_missing": 131,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": null,
+   "route": [
+    "seg0: baseline mapper",
+    "validation failed and there is nothing to ask",
+    "sent whole to a person"
+   ]
+  },
+  {
+   "run": "dev_baseline",
+   "file": "dev_21.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "airport_typos"
+   ],
+   "status": "manual",
+   "human_minutes": 20.0,
+   "auto_accuracy": 0.0,
+   "auto_missing": 201,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": null,
+   "route": [
+    "seg0: baseline mapper",
+    "validation failed and there is nothing to ask",
+    "sent whole to a person"
+   ]
+  },
+  {
+   "run": "dev_baseline",
+   "file": "dev_11.csv",
+   "source": "handtyped",
+   "traps": [
+    "hhmm_hours",
+    "duplicates"
+   ],
+   "status": "manual",
+   "human_minutes": 20.0,
+   "auto_accuracy": 0.2543,
+   "auto_missing": 92,
+   "auto_extra": 92,
+   "auto_wrong_fields": {
+    "total_time": 24,
+    "pic": 13,
+    "dual_received": 11,
+    "cross_country": 10,
+    "solo": 7,
+    "simulated_instrument": 5,
+    "day_landings": 3,
+    "remarks": 3,
+    "night": 3,
+    "from_airport": 1,
+    "to_airport": 1,
+    "actual_instrument": 1,
+    "night_landings": 1,
+    "approaches": 1
+   },
+   "min_confidence": null,
+   "route": [
+    "seg0: baseline mapper",
+    "validation failed and there is nothing to ask",
+    "sent whole to a person"
+   ]
+  },
+  {
+   "run": "dev_haiku",
+   "file": "dev_16.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "duplicates"
+   ],
+   "status": "answered",
+   "human_minutes": 12.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.4,
+   "route": [
+    "seg0: haiku mapper",
+    "retry with validation errors",
+    "12 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "dev_haiku_agent",
+   "file": "dev_16.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "duplicates"
+   ],
+   "status": "answered",
+   "human_minutes": 12.0,
+   "auto_accuracy": 1.0,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {},
+   "min_confidence": 0.4,
+   "route": [
+    "seg0: haiku mapper",
+    "retry with validation errors",
+    "12 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "dev_haiku_agent",
+   "file": "dev_13.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "extra_columns"
+   ],
+   "status": "answered",
+   "human_minutes": 10.0,
+   "auto_accuracy": 0.8615,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {
+    "pic": 394,
+    "dual_received": 394,
+    "actual_instrument": 74,
+    "solo": 66
+   },
+   "min_confidence": 0.3,
+   "route": [
+    "seg0: haiku mapper",
+    "retry with validation errors",
+    "seg0: agent submitted after 2 steps",
+    "10 questions to the queue",
+    "imported after answers"
+   ]
+  },
+  {
+   "run": "test_best",
+   "file": "test_11.txt",
+   "source": "logten",
+   "traps": [
+    "no_header",
+    "blank_rows"
+   ],
+   "status": "answered",
+   "human_minutes": 10.0,
+   "auto_accuracy": 0.8726,
+   "auto_missing": 0,
+   "auto_extra": 0,
+   "auto_wrong_fields": {
+    "pic": 121,
+    "dual_received": 121,
+    "solo": 20
+   },
+   "min_confidence": 0.5,
+   "route": [
+    "seg0: sonnet mapper",
+    "10 questions to the queue",
+    "imported after answers"
+   ]
+  }
+ ],
+ "wrong_fields_in_auto_output": {
+  "solo": 6,
+  "actual_instrument": 5,
+  "simulated_instrument": 3,
+  "dual_received": 3,
+  "cross_country": 3,
+  "pic": 3,
+  "night": 3,
+  "night_landings": 2,
+  "approaches": 2,
+  "total_time": 1,
+  "day_landings": 1,
+  "remarks": 1,
+  "from_airport": 1,
+  "to_airport": 1
+ },
+ "fields_asked": {
+  "actual_instrument": 34,
+  "simulated_instrument": 29,
+  "approaches": 20,
+  "pic": 20,
+  "dual_received": 20,
+  "night": 20,
+  "day_landings": 18,
+  "solo": 18,
+  "cross_country": 16,
+  "night_landings": 14,
+  "total_time": 8,
+  "tail_number": 5,
+  "from_airport": 4,
+  "to_airport": 4,
+  "aircraft_type": 1
+ }
+}

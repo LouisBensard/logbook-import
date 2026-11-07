@@ -1,0 +1,8 @@
+{
+  "name": "sonnet_agent_batch",
+  "mapper": "sonnet",
+  "agent": true,
+  "batch": true,
+  "label": "best",
+  "model": "claude-sonnet-5-5"
+}
