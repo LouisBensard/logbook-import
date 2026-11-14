@@ -1,0 +1,22 @@
+{
+  "label": "Today: support cleans every logbook by hand",
+  "note": "Figures marked 'brief' come from the client brief. Figures marked 'assumed' are illustrative: SkyLog has not measured them. They stand in for a 2-week time-and-error audit of 50 hand-cleaned imports, which is the first thing a real engagement would run.",
+  "imports_per_month": 400,
+  "hourly_rate_usd": 36,
+  "metrics": [
+    {"key": "no_touch_rate", "group": "Coverage", "label": "Imports with no human touch", "value": 0, "unit": "pct", "basis": "definition", "note": "Every file is cleaned by a person."},
+    {"key": "field_accuracy", "group": "Quality", "label": "Field accuracy", "value": 0.992, "unit": "pct", "basis": "assumed", "note": "About 1 cell in 125 typed or copied wrong (hours, dates, airport codes)."},
+    {"key": "file_error_rate", "group": "Quality", "label": "Imports with at least one wrong cell", "value": 0.18, "unit": "pct", "basis": "assumed", "note": "Long logbooks almost always carry a slip."},
+    {"key": "silent_error_rate", "group": "Risk", "label": "Wrong imports nobody flags", "value": 0.18, "unit": "pct", "basis": "assumed", "note": "No rule check runs after a person, so every slip is silent."},
+    {"key": "human_minutes_per_import", "group": "Effort", "label": "Human minutes per import", "value": 20, "unit": "min", "basis": "brief", "note": ""},
+    {"key": "hours_per_month", "group": "Effort", "label": "Support hours per month", "value": 133, "unit": "h", "basis": "brief", "note": "400 × 20 min."},
+    {"key": "cost_per_import_usd", "group": "Cost", "label": "Cost per import", "value": 12, "unit": "usd", "basis": "brief", "note": "20 min at $36 an hour."},
+    {"key": "cost_per_month_usd", "group": "Cost", "label": "Cost per month", "value": 4800, "unit": "usd", "basis": "brief", "note": ""},
+    {"key": "turnaround_hours", "group": "Speed", "label": "Time from upload to import (median)", "value": 60, "unit": "h", "basis": "brief", "note": "2–3 days in the queue."},
+    {"key": "students_lost_per_month", "group": "Business", "label": "Students lost to the wait, per month", "value": 20, "unit": "count", "basis": "assumed", "note": "Brief: 1 in 10 who wait more than 2 days stop. Assumed: half of all students wait more than 2 days (400 × 50% × 10%)."}
+  ],
+  "ai_assumptions": [
+    {"key": "queue_hours", "value": 4, "basis": "assumed", "note": "A file with questions waits up to 4 working hours for support to answer them (one short task, not a 20-minute job)."},
+    {"key": "students_lost_ai", "value": 0, "basis": "assumed", "note": "No file waits more than 2 days, so the brief's drop-off does not apply."}
+  ]
+}

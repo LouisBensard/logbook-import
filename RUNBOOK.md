@@ -4,29 +4,37 @@ For the SkyLog support team and the engineers who keep the import running.
 
 ## 1. How support uses the review queue
 
+> **Status:** this build has no support-facing review screen. The Streamlit screen was removed on
+> 2026-11-14: the web app (`uv run python -m logbook.server`) explains the system and replays runs,
+> with a simulated support person answering the questions. A production review screen belongs in
+> SkyLog's admin tool, behind login, on top of the same queue file and the same `apply_answer()` code.
+
+How the queue works:
+
 1. A student uploads a logbook and says which app it came from. The pipeline imports it:
    ```bash
    uv run python -m logbook.pipeline path/to/export.csv --source foreflight
    ```
    If every field is sure (confidence ≥ 0.9) and the file passes validation, it imports with no person.
-   Otherwise its questions go to `runs/live/queue.json`.
-2. Open the app and pick **Review queue**:
-   ```bash
-   uv run streamlit run app/streamlit_app.py
-   ```
-3. You see one question at a time:
+   Otherwise its questions go to `runs/live/queue.json`, and its mapping waits, not yet approved, in
+   `runs/live/mappings/<fingerprint>.json`.
+2. Each question holds:
    - the field and the question,
    - **why the system is unsure** (the mapper's confidence and reason),
-   - the mapper's current choice, the column profile, and real sample values from the file.
-4. Click the candidate that is right. If none is right, open **Other answer**, pick the column and the
-   step (for example `parse_date` with `%d/%m/%Y`), add a note, and save.
-5. Each answer goes straight into the saved mapping for that layout. When the last question of a file
-   is answered, the app runs the file again. If it passes, the mapping is approved, the flights are
-   imported, and the same layout never asks again. If it still fails, import the file by hand.
-6. A saved mapping is a JSON file in `runs/live/mappings/<fingerprint>.json`. You can read it: one
-   entry per field with the source column, the steps and who approved it.
+   - the mapper's current choice and the column profile,
+   - 1–4 candidate answers, each a source column and steps from the menu.
+3. The person picks the right candidate, or gives their own answer: a column and a step (for example
+   `parse_date` with `%d/%m/%Y`).
+4. Each answer goes into the saved mapping for that layout (`queue.apply_answer`). When the last question
+   of a file is answered, the file runs again. If it passes, the mapping is approved, the flights are
+   imported, and the same layout never asks again. If it still fails, the person cleans the file by hand.
+5. A saved mapping is a readable JSON file: one entry per field with the source column, the steps,
+   the confidence and who approved it.
 
-Time budget: about 1 minute per question. A file you clean by hand is about 20 minutes.
+To see the whole flow, open the web app, go to **Pipeline**, and run the "No header row → questions"
+example: every question, the answer and the minutes it cost appear in the step-by-step log.
+
+Time budget: about 1 minute per question. A file cleaned by hand is about 20 minutes.
 
 ## 2. How to add a new export source
 

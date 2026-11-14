@@ -90,3 +90,14 @@ Each line: context → decision → reason.
 - The test set missed two targets (no-touch 60%, 2.73 human minutes) → I report them as missed and did not change anything after the test run. The fixes are listed as next steps in RESULTS.
 - Failure analysis uses the automatic output (before any person) → final outputs were all perfect, so they hold no failures to analyse.
 - The dashboard shows targets and headline metrics as plain tables, and the inspector can show the automatic output → a canvas grid cut the labels off in a narrow window, and wrong cells only exist before people answer.
+
+## Web app (replaces Streamlit)
+
+- The user did not want Streamlit (the spec named it) → a self-hosted FastAPI server (`src/logbook/server.py`) serving a plain HTML/CSS/JS front end (`web/`), styled after Watch It Think (dark surfaces, orange accent, Inter and JetBrains Mono) → same look as the user's other projects; no Node build step, and the API calls the same Python code as the evals.
+- The app is structured like the engagement: Engagement → Data → Pipeline → Evals → Hand-off → the reader follows the order an Ode team works in.
+- The pipeline and the agent emit events through an optional callback; the server streams them over server-sent events, and the front end animates one file at a time through an SVG diagram → shows where each file goes (saved mapping, rules, Claude, retry, agent, queue) and what each call cost, from the real pipeline, not a mock-up.
+- Runs in the app replay from the disk cache by default; live API calls are opt-in per run and count against the same $4.50 stop → the app is free to explore and cannot spend by accident.
+- "First N" runs the first N files in eval order → saved-mapping reuse matches the eval exactly, so every call is in the cache.
+- Today's manual metrics: the brief's numbers plus labelled assumptions (field accuracy 99.2%, 18% of imports with a wrong cell, 20 students lost a month, 4-hour answer time) in `web/content/manual_baseline.json` → the user asked for made-up company metrics; each is marked "assumed" in the app.
+- The support-facing review screen was removed with Streamlit → the new app is an explainer for readers; questions and answers show in the Pipeline log. A production review screen belongs in SkyLog's admin tool (RUNBOOK section 1).
+- Static files are sent with `Cache-Control: no-cache` → with no build step there are no hashed file names, and browsers kept stale JS modules.

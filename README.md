@@ -33,8 +33,21 @@ uv run python -m logbook.evals --split dev --config haiku
 ```
 
 ```bash
-uv run streamlit run app/streamlit_app.py
+uv run python -m logbook.server
 ```
+
+The last command starts the web app at http://127.0.0.1:8000. It is self-hosted: FastAPI serves a
+plain HTML/CSS/JS front end, with no build step. Five tabs follow the engagement:
+
+1. **Engagement**: the brief, the core questions with their answers, criteria, requirements, risks, decisions.
+2. **Data**: the 6 sources, 13 traps, and any file as the pipeline sees it, raw against masked.
+3. **Pipeline**: run 1 file, the first N or all of them, with any configuration, and watch each file move
+   through the diagram (rules, Claude, retry, agent harness, queue), with the cost of every call.
+4. **Evals**: today's manual process against the AI system on every metric, the design comparison,
+   routing, the dev-to-test gap, failures, how to measure after launch, and the conclusion.
+5. **Hand-off**: the recommendation, the next 4 weeks, and how support runs it.
+
+Runs started in the app replay model calls from the cache ($0) unless you allow live calls.
 
 Model calls need `ANTHROPIC_API_KEY` in `.env` (see `.env.example`). Every call is cached in
 `runs/cache/`, so re-running a committed run costs nothing. Other commands:
@@ -43,7 +56,7 @@ Model calls need `ANTHROPIC_API_KEY` in `.env` (see `.env.example`). Every call 
 - `uv run python -m logbook.evals --compare` (dev run table) and `--select-best`
 - `uv run python -m logbook.evals --split test --config best` (held-out set, runs once)
 - `uv run python -m logbook.agent --replay runs/dev_<config>` (agent replay eval)
-- `uv run python -m logbook.pipeline <file> --source <app>` (live import; questions wait for the review screen)
+- `uv run python -m logbook.pipeline <file> --source <app>` (live import; questions wait in `runs/live/queue.json`)
 
 ## The pipeline
 
@@ -88,7 +101,7 @@ file → read + profile → known layout? ─ yes ─→ apply saved mapping ─
 brief.md  SPEC.md  DECISIONS.md  RESULTS.md  RUNBOOK.md  README.md
 src/logbook/   schema, generate, read, fingerprint, steps, baseline, mapper, llm, runner,
                validate, agent, queue, pipeline, costs, evals
-app/streamlit_app.py   review queue, dashboard, file inspector
+web/                   the self-hosted web app (HTML, CSS, JS; served by src/logbook/server.py)
 data/generated/        25 dev and 15 test files with *.truth.csv and *.meta.json
 runs/                  eval runs, traces, saved mappings, queue, cost log, model-call cache
 tests/                 pytest

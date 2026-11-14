@@ -1,0 +1,67 @@
+{
+  "client": {
+    "name": "SkyLog",
+    "what": "A flight-training app.",
+    "problem": "New students bring logbooks exported from other apps or typed into spreadsheets. A 3-person support team cleans each one by hand before it can be imported.",
+    "today": [
+      {"value": "400", "label": "new students a month"},
+      {"value": "20 min", "label": "of support time per import"},
+      {"value": "133 h", "label": "of support time a month"},
+      {"value": "$4,800", "label": "a month ($12 per import)"},
+      {"value": "2–3 days", "label": "from upload to import"},
+      {"value": "1 in 10", "label": "who wait over 2 days stop using the app"}
+    ]
+  },
+  "phases": [
+    {"name": "Scope", "tab": "engagement", "text": "Write the brief, the targets and the risks with the client before any code."},
+    {"name": "Measure", "tab": "data", "text": "Build a test bed: 40 logbooks in 6 export formats with 13 known traps, and the right answer for each."},
+    {"name": "Build", "tab": "pipeline", "text": "Build the simplest system that can hit the targets: rules first, then Claude only where rules fail."},
+    {"name": "Prove", "tab": "evals", "text": "Compare designs on 25 dev files. Run the best one once on 15 held-out files. Those numbers count."},
+    {"name": "Hand off", "tab": "handoff", "text": "Results, a runbook for support, every decision written down, and a 4-week plan."}
+  ],
+  "questions": [
+    {"q": "Can a system import most logbooks with no person at all?", "measure": "No-touch rate", "target": "≥ 80% of imports", "metric": "no_touch_rate"},
+    {"q": "Can it do that without putting a wrong hour in a pilot's legal record?", "measure": "Field accuracy and silent errors", "target": "≥ 99% per field, no silent errors", "metric": "min_field_accuracy"},
+    {"q": "How much support time is left, and what does the model cost?", "measure": "Human minutes and model cost per import", "target": "≤ 2 min and ≤ $0.25", "metric": "human_minutes_per_import"},
+    {"q": "Is it fast enough that students stop dropping off?", "measure": "Share of imports done within 10 minutes", "target": "≥ 95%", "metric": "share_within_10_min"},
+    {"q": "Where is AI worth it, and where are plain rules enough?", "measure": "Rules-only baseline against Claude on the same files", "target": "A clear choice per layer", "metric": null},
+    {"q": "Can support read, trust and correct what the system does?", "measure": "Every mapping is readable; every unsure field becomes a question", "target": "No black box", "metric": null}
+  ],
+  "criteria": [
+    {"id": "T1", "label": "Imports with no human touch", "threshold": "≥ 80%"},
+    {"id": "T2", "label": "Accuracy per field", "threshold": "≥ 99%"},
+    {"id": "T3", "label": "Average human time per import", "threshold": "≤ 2 min"},
+    {"id": "T4", "label": "Model cost per import", "threshold": "≤ $0.25"},
+    {"id": "T5", "label": "Imports finished within 10 minutes (no time waiting for a person)", "threshold": "≥ 95%"}
+  ],
+  "requirements": [
+    {"title": "The model never sees a full file", "text": "Claude gets column profiles and a masked 30-row sample. Names become fake text of the same length; tail numbers become fake ones in the same format.", "kind": "constraint"},
+    {"title": "The model never writes code that runs on the data", "text": "It only fills in a mapping from a fixed menu of 9 tested steps. Plain code applies it to every row.", "kind": "constraint"},
+    {"title": "Support can read and approve every mapping", "text": "A mapping is one line per field: source column, steps, confidence and a reason in plain words.", "kind": "constraint"},
+    {"title": "Every row is checked", "text": "Field rules, cross-field rules and row accounting. Bad rows go to quarantine with a reason; a file with more than 2% bad rows fails.", "kind": "requirement"},
+    {"title": "Known layouts cost nothing", "text": "An approved mapping is saved by layout fingerprint and reused with no model call.", "kind": "requirement"},
+    {"title": "Proven on data it never saw", "text": "15 test files stay locked until the final run. The test set runs once.", "kind": "requirement"},
+    {"title": "Under $5 of API spend for the whole build", "text": "Every model call is cached on disk, so re-runs cost nothing.", "kind": "constraint"}
+  ],
+  "risks": [
+    {"risk": "Formats never seen before", "mitigation": "Unknown layouts go to Claude; a layout fingerprint catches the next file of the same kind.", "where": "Fingerprint → mapper"},
+    {"risk": "Exports that change format partway through", "mitigation": "The reader splits a file where a column's format changes (windows of 50 rows) or a header repeats; each segment gets its own mapping.", "where": "Read & profile"},
+    {"risk": "Wrong but confident mappings", "mitigation": "Validation runs on every row, and a field under 0.9 confidence goes to a person. Swapped look-alike columns can still pass the rules: plausibility checks are the next step.", "where": "Validate → confidence gate"},
+    {"risk": "Silent errors in hours (a pilot's legal record)", "mitigation": "A plain-code check fails any column that looks like h:mm written as '1.30' but is read as decimal hours.", "where": "Validate"}
+  ],
+  "decisions": [
+    {"title": "Rules first, Claude second", "context": "A synonym table maps known headers for free.", "decision": "Keep a rules-only baseline and measure Claude against it on the same files.", "why": "AI has to earn its place. The baseline reached 76% no-touch on dev by itself."},
+    {"title": "A fixed menu of steps", "context": "A model that writes parsing code could do anything to a pilot's record.", "decision": "Claude picks from 9 steps (rename, parse_date, parse_duration, split, …); each step is unit-tested.", "why": "Every import is explainable and repeatable, and support can read it."},
+    {"title": "Structured outputs for the mapping", "context": "Free-text answers can be malformed.", "decision": "The mapping is JSON that must match a schema; step names are an enum of the menu.", "why": "No parsing failures, no invented steps."},
+    {"title": "Confidence routes to people, not validation alone", "context": "On no-header files, swapped hour columns pass every schema rule.", "decision": "Import only when every field is ≥ 0.9 confident and the file is valid.", "why": "This caught the one wrong automatic output on test (PIC and dual swapped)."},
+    {"title": "Agent loop only for files that fail twice", "context": "Agents cost more and are harder to predict.", "decision": "Mapper → retry with the errors → agent with strict tools, 8 steps, $0.10 and 120 s limits.", "why": "Sonnet never needed it on dev or test; the cheap path handles the common case."},
+    {"title": "Masked data in, real data never out", "context": "Logbooks hold names and tail numbers.", "decision": "Mask names word by word and swap tails; keep airport codes and routes so the model can still map them.", "why": "Meets the privacy constraint without blinding the mapper."},
+    {"title": "Sonnet over Haiku as the mapper", "context": "Haiku costs 10× less but sent 64% of dev files to people.", "decision": "Use Sonnet: 84% no-touch on dev at $0.044 per import.", "why": "Human minutes cost far more than model tokens: one minute of support is about $0.60."},
+    {"title": "Pick the config on dev, run test once", "context": "Tuning on test makes the numbers worthless.", "decision": "A fixed rule picks the best dev config; the test run refuses to run twice.", "why": "The test numbers are honest, including the two missed targets."},
+    {"title": "Batch API in the eval, direct API in production", "context": "Batch halves the cost but adds about 2 minutes per import.", "decision": "The selection rule picked batch; the recommendation for production is the direct API.", "why": "At 400 imports a month, batch saves about $9 and costs students time."}
+  ],
+  "scope": {
+    "in": ["Six export sources and hand-typed spreadsheets", "17 target fields with SkyLog's rules", "Review questions for support", "Evals, cost math and a 4-week plan"],
+    "out": ["SkyLog's real import API", "Real student data (synthetic data only)", "Login, multi-user queue and hosting for production"]
+  }
+}

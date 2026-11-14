@@ -320,8 +320,12 @@ def first_message(source: str, seg: Segment, masker: Masker, start: Mapping | No
 def run_agent(
     client: CachedClient, model: str, source: str, raw: RawFile, seg: Segment, mappings: dict[int, Mapping],
     masker: Masker, file: str, start_mapping: Mapping | None, errors: str,
-    human: SimulatedHuman | None = None, trace_dir: Path | None = None,
+    human: SimulatedHuman | None = None, trace_dir: Path | None = None, on_event: Any = None,
 ) -> AgentResult:
+    def emit(kind: str, **data: Any) -> None:
+        if on_event is not None:
+            on_event({"kind": kind, "file": file, "segment": seg.index, **data})
+
     t0 = time.monotonic()
     trace_path = (trace_dir / f"{file}.seg{seg.index}.jsonl") if trace_dir else None
     tracer = Tracer(trace_path)
@@ -374,6 +378,9 @@ def run_agent(
                      cached=resp.cached, text=resp.text()[:500])
         messages.append({"role": "assistant", "content": resp.content})
         uses = resp.tool_uses()
+        emit("agent_step", step=result.steps, tools=[u["name"] for u in uses], cost=round(resp.cost_usd, 6),
+             cached=resp.cached, latency=resp.latency_s, tokens_in=resp.usage.input_tokens + resp.usage.cache_read_input_tokens,
+             tokens_out=resp.usage.output_tokens)
         if not uses:
             messages.append({"role": "user", "content": "Use the tools: try_mapping, then submit_mapping, or ask_human."})
             continue
@@ -414,6 +421,8 @@ def run_agent(
     result.seconds = elapsed()
     if tools.best is not None:
         result.best_bad_share, result.best_mapping = tools.best[0], tools.best[1]
+    emit("agent_end", status=result.status, steps=result.steps, cost=round(result.cost_usd, 6),
+         questions=result.questions_asked, limit=result.limit_hit)
     tracer.write(event="end", status=result.status, steps=result.steps, cost_usd=round(result.cost_usd, 6),
                  seconds=round(result.seconds, 2), questions=result.questions_asked)
     log.info("agent %s seg %d: %s steps=%d cost=$%.4f questions=%d", file, seg.index, result.status, result.steps,

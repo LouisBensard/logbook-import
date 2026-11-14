@@ -97,6 +97,22 @@ class Context(BaseModel):
     client: Any = None  # CachedClient, or a test double with the same create()
     human: SimulatedHuman | None = None
     traces_dir: Path | None = None
+    on_event: Any = None  # optional callable(dict): the web app streams these to show the flow
+
+    def emit(self, kind: str, **data: Any) -> None:
+        if self.on_event is not None:
+            self.on_event({"kind": kind, **data})
+
+
+def validation_event(v: Validation | None, err: str | None) -> dict[str, Any]:
+    if v is None:
+        return {"passed": False, "error": err}
+    return {
+        "passed": v.passed, "rows_in": v.rows_in, "rows_out": v.rows_out, "dropped": v.rows_dropped,
+        "quarantined": v.rows_quarantined, "bad_share": v.bad_share, "drop_reasons": v.drop_reasons,
+        "issues": [f"{i.field}: {i.message}" for i in v.column_issues][:6],
+        "top_rules": dict(sorted(v.rule_counts.items(), key=lambda x: -x[1])[:4]),
+    }
 
 
 class Tally:
@@ -155,6 +171,10 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
     raw = read_file(path)
     masker = Masker(salt=name)
     out = FileOutcome(file=name, source=source, traps=traps or [], status="auto")
+    ctx.emit("read", file=name, encoding=raw.encoding, delimiter=raw.delimiter, lines=raw.n_lines, notes=raw.notes,
+             segments=[{"index": s.index, "role": s.role, "rows": len(s.rows), "columns": len(s.columns),
+                        "has_header": s.has_header, "header_rows": s.header_rows, "why": s.split_reason}
+                       for s in raw.segments])
 
     mappings: dict[int, Mapping] = {}
     fresh: set[int] = set()  # segments mapped in this run (not from a saved mapping)
@@ -162,18 +182,30 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
         fp = fingerprint(source, seg)
         out.fingerprints[seg.index] = fp
         saved = ctx.store.get_approved(fp)
+        ctx.emit("fingerprint", file=name, segment=seg.index, fingerprint=fp, known=saved is not None)
         if saved is not None:
             mappings[seg.index] = saved.mapping
             out.saved_mapping_hits += 1
             out.route.append(f"seg{seg.index}: saved mapping {fp}")
+            ctx.emit("saved", file=name, segment=seg.index, fingerprint=fp, approved_by=saved.approved_by)
 
     def mapper_call(seg_index: int, previous: Mapping | None = None, errors: str | None = None) -> Mapping | None:
         seg = next(s for s in raw.segments if s.index == seg_index)
         if cfg.mapper == "baseline":
-            return baseline_mapping(seg)
+            m = baseline_mapping(seg)
+            ctx.emit("mapper", file=name, segment=seg_index, via="rules", retry=previous is not None, cost=0.0,
+                     matched=sum(1 for f in m.fields if f.source_column), fields=len(m.fields))
+            return m
         assert ctx.client is not None and cfg.model is not None
         res = map_segment(ctx.client, cfg.model, source, seg, masker, name, previous, errors, batch=cfg.batch)
         tally.add(res.response)
+        r = res.response
+        ctx.emit("mapper", file=name, segment=seg_index, via="claude", model=cfg.model, batch=cfg.batch,
+                 retry=previous is not None, cached=r.cached, cost=round(r.cost_usd, 6), latency=r.latency_s,
+                 tokens_in=r.usage.input_tokens, tokens_out=r.usage.output_tokens,
+                 min_confidence=res.mapping.min_confidence() if res.mapping else None,
+                 low_fields=[f.field.value for f in res.mapping.fields if (f.confidence or 0) < AUTO_CONFIDENCE] if res.mapping else [],
+                 error=res.error)
         return res.mapping
 
     def map_unknown(seg_indexes: list[int]) -> None:
@@ -186,6 +218,7 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
 
     map_unknown([s.index for s in raw.flight_segments if s.index not in mappings])
     v, rows, err = (None, [], "a segment has no mapping") if len(mappings) < len(raw.flight_segments) else run_and_validate(raw, mappings)
+    ctx.emit("validate", file=name, stage="first", **validation_event(v, err))
 
     # A saved mapping that no longer fits (the export changed) is treated as unknown.
     if (v is None or not v.passed) and out.saved_mapping_hits:
@@ -195,11 +228,13 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
             del mappings[si]
         map_unknown(stale)
         v, rows, err = (None, [], "a segment has no mapping") if len(mappings) < len(raw.flight_segments) else run_and_validate(raw, mappings)
+        ctx.emit("validate", file=name, stage="after remapping a stale layout", **validation_event(v, err))
 
     # Retry once with the errors.
     if (v is None or not v.passed) and cfg.mapper != "baseline":
         errors = err or (v.error_summary() if v else "")
         out.route.append("retry with validation errors")
+        ctx.emit("retry", file=name, errors=errors[:600])
         for seg in raw.flight_segments:
             si = seg.index
             m = mapper_call(si, previous=mappings.get(si), errors=errors) if si in mappings else mapper_call(si)
@@ -207,6 +242,7 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
                 mappings[si] = m
                 fresh.add(si)
         v, rows, err = (None, [], "a segment has no mapping") if len(mappings) < len(raw.flight_segments) else run_and_validate(raw, mappings)
+        ctx.emit("validate", file=name, stage="after retry", **validation_event(v, err))
 
     # Fails twice: the agent loop for hard files.
     if (v is None or not v.passed) and cfg.agent:
@@ -218,7 +254,7 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
             ares = run_agent(
                 ctx.client, cfg.model, source, raw, seg, dict(mappings), masker, name,
                 start_mapping=mappings.get(seg.index), errors=errors, human=ctx.human,
-                trace_dir=ctx.traces_dir,
+                trace_dir=ctx.traces_dir, on_event=ctx.on_event,
             )
             for r in ares.responses:
                 tally.add(r)
@@ -231,6 +267,7 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
                 mappings[seg.index] = best
                 fresh.add(seg.index)
         v, rows, err = (None, [], "a segment has no mapping") if len(mappings) < len(raw.flight_segments) else run_and_validate(raw, mappings)
+        ctx.emit("validate", file=name, stage="after agent", **validation_event(v, err))
 
     out.auto_rows = rows if (v is not None) else []
     out.auto_validation_passed = bool(v and v.passed)
@@ -239,6 +276,8 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
     out.min_confidence = min(confs_known) if confs_known else None
     sure = cfg.mapper == "baseline" or (confs_known and min(confs_known) >= AUTO_CONFIDENCE and None not in confs)
     touched_by_agent = out.questions > 0
+    ctx.emit("route", file=name, valid=bool(v and v.passed), sure=bool(sure), min_confidence=out.min_confidence,
+             threshold=AUTO_CONFIDENCE, decision="import" if (v is not None and v.passed and sure) else "people")
 
     if v is not None and v.passed and sure:
         out.status = "answered" if touched_by_agent else "auto"
@@ -255,6 +294,7 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
             out.human_minutes += MINUTES_PER_MANUAL_FILE
             out.final_rows = list(truth_rows) if truth_rows is not None else []
             out.route.append("sent whole to a person")
+            ctx.emit("manual", file=name, minutes=MINUTES_PER_MANUAL_FILE)
     out.mappings = mappings
     out.model_calls = len(tally.responses)
     out.model_cost_usd = round(tally.cost, 6)
@@ -262,6 +302,8 @@ def process_file(path: Path, source: str, ctx: Context, truth_rows: list[dict[st
     wall = time.monotonic() - t_start
     out.compute_s = round(max(0.0, wall - tally.fresh_latency), 3)
     out.time_s = round(out.compute_s + out.model_latency_s, 3)
+    ctx.emit("done", file=name, status=out.status, route=out.route, cost=out.model_cost_usd, calls=out.model_calls,
+             minutes=out.human_minutes, questions=out.questions, time_s=out.time_s, rows=len(out.final_rows))
     log.info("%s: status=%s minutes=%.0f cost=$%.4f time=%.1fs route=%s", name, out.status, out.human_minutes,
              out.model_cost_usd, out.time_s, " > ".join(out.route))
     return out
@@ -291,6 +333,7 @@ def ask_people(raw: RawFile, source: str, mappings: dict[int, Mapping], v: Valid
         out.route.append("validation failed and there is nothing to ask")
         return False
     out.route.append(f"{len(items)} questions to the queue")
+    ctx.emit("queue", file=out.file, questions=[{"field": it.field, "question": it.question, "why": it.why_unsure} for _, it, _ in items])
     if ctx.human is None:
         out.status = "pending"
         for seg in raw.flight_segments:
@@ -300,13 +343,15 @@ def ask_people(raw: RawFile, source: str, mappings: dict[int, Mapping], v: Valid
     for si, item, q in items:
         chosen, text = ctx.human.answer(raw, mappings, si, item.field, item.candidates)
         ctx.queue.record_answer(item, chosen, text, by=ctx.human.name)
+        ctx.emit("answer", file=out.file, field=item.field, answer=text, minutes=MINUTES_PER_QUESTION)
         out.questions += 1
         out.human_minutes += MINUTES_PER_QUESTION
         if chosen is not None and item.field is not None:
             mappings[si] = apply_answer(mappings[si], item.field, chosen)
             answers.setdefault(si, []).append(Answer(question=item.question, field=item.field, answer=text,
                                                      by=ctx.human.name, at=item.answered_at or ""))
-    v2, rows, _ = run_and_validate(raw, mappings)
+    v2, rows, err2 = run_and_validate(raw, mappings)
+    ctx.emit("validate", file=out.file, stage="after answers", **validation_event(v2, err2))
     if v2 is None or not v2.passed:
         out.route.append("still fails after the answers")
         return False
@@ -332,7 +377,7 @@ def live_context(config: str) -> Context:
 
 
 def main() -> None:
-    """Import files as production would: questions wait in runs/live/queue.json for the review screen.
+    """Import files as production would: questions wait in runs/live/queue.json for a person.
 
     uv run python -m logbook.pipeline <file> --source <app> [--config haiku]
     """

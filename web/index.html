@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logbook Import · how an AI import system works</title>
+  <meta name="description" content="A mini engagement: scope, measure, build and prove an AI system that turns messy pilot-logbook exports into one clean logbook.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <div class="brand">
+        <img src="icon.svg" alt="" width="36" height="36">
+        <div>
+          <h1>Logbook Import</h1>
+          <p class="sub">How an AI import system works, built like a client engagement</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <span class="chip mono" id="spend-chip" title="Real Claude API spend for the whole build">API spend …</span>
+        <span class="chip" id="best-chip" title="The configuration picked on dev and run once on test">…</span>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <a role="tab" href="#engagement" data-tab="engagement"><span class="step">1</span>Engagement</a>
+      <a role="tab" href="#data" data-tab="data"><span class="step">2</span>Data</a>
+      <a role="tab" href="#pipeline" data-tab="pipeline"><span class="step">3</span>Pipeline</a>
+      <a role="tab" href="#evals" data-tab="evals"><span class="step">4</span>Evals</a>
+      <a role="tab" href="#handoff" data-tab="handoff"><span class="step">5</span>Hand-off</a>
+      <span class="tab-context" id="tab-context"></span>
+    </nav>
+
+    <main id="view" tabindex="-1"></main>
+
+    <footer class="foot">
+      <span>Synthetic data only: no real student logbook was used. Figures marked <em>assumed</em> are illustrative.</span>
+      <span>Pipeline, evals and UI built from scratch · self-hosted · <a href="/api/docs">API</a></span>
+    </footer>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

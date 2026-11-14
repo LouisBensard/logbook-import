@@ -7,13 +7,17 @@ dependencies = [
     "anthropic",
     "pydantic>=2",
     "pandas",
-    "streamlit",
+    "fastapi",
+    "uvicorn",
     "openpyxl",
     "python-dotenv",
 ]
 
 [dependency-groups]
-dev = ["pytest"]
+dev = [
+    "httpx>=0.29.0",
+    "pytest",
+]
 
 [build-system]
 requires = ["hatchling"]

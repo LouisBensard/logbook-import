@@ -63,7 +63,7 @@ def item_id(file: str, segment: int, field: str | None, question: str) -> str:
 
 
 class HumanQueue:
-    """A JSON file of questions. The Streamlit review screen reads and writes it."""
+    """A JSON file of questions. A review screen (or the simulated human) reads and answers it."""
 
     def __init__(self, path: Path) -> None:
         self.path = Path(path)
