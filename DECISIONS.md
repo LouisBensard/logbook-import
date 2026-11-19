@@ -101,3 +101,4 @@ Each line: context → decision → reason.
 - Today's manual metrics: the brief's numbers plus labelled assumptions (field accuracy 99.2%, 18% of imports with a wrong cell, 20 students lost a month, 4-hour answer time) in `web/content/manual_baseline.json` → the user asked for made-up company metrics; each is marked "assumed" in the app.
 - The support-facing review screen was removed with Streamlit → the new app is an explainer for readers; questions and answers show in the Pipeline log. A production review screen belongs in SkyLog's admin tool (RUNBOOK section 1).
 - Static files are sent with `Cache-Control: no-cache` → with no build step there are no hashed file names, and browsers kept stale JS modules.
+- The diagram had one "Mapper (rules or Claude)" node → it now has separate Rules and Claude mapper nodes, and each file's dot goes to the one it used; the Claude node names the model of the run → the reader sees which mapper handled each file.

@@ -10,10 +10,11 @@ const NODES = {
   read: { x: 156, y: 180, label: "Read & profile", sub: "plain code" },
   known: { diamond: true, cx: 356, cy: 209, label: "Known layout?", sub: "fingerprint" },
   saved: { x: 452, y: 58, w: 140, label: "Saved mapping", sub: "no model call" },
-  mapper: { x: 452, y: 180, w: 140, label: "Mapper", sub: "rules or Claude", cls: "ai" },
+  rules: { x: 452, y: 146, w: 140, label: "Rules mapper", sub: "synonym table · $0" },
+  claude: { x: 452, y: 238, w: 140, label: "Claude mapper", sub: "structured output", cls: "ai" },
   validate: { x: 652, y: 180, label: "Validate", sub: "every row · quarantine" },
-  retry: { x: 652, y: 318, label: "Retry once", sub: "errors back to mapper", cls: "ai" },
-  agent: { x: 822, y: 318, w: 150, label: "Agent harness", sub: "strict tools · ≤ 8 steps", cls: "ai" },
+  retry: { x: 652, y: 330, label: "Retry once", sub: "errors back to Claude", cls: "ai" },
+  agent: { x: 822, y: 330, w: 150, label: "Agent harness", sub: "strict tools · ≤ 8 steps", cls: "ai" },
   gate: { diamond: true, cx: 897, cy: 209, label: "Sure & valid?", sub: "every field ≥ 0.9" },
   import: { x: 1036, y: 96, label: "Import", sub: "into SkyLog", cls: "end" },
   queue: { x: 1036, y: 238, label: "Human queue", sub: "1 min per question", cls: "people" },
@@ -26,14 +27,16 @@ const EDGES = [
   ["raw", "read", "M124,209 H156"],
   ["read", "known", "M286,209 H298"],
   ["known", "saved", "M356,169 V87 H452", "seen before", 362, 120],
-  ["known", "mapper", "M414,209 H452", "new", 420, 202],
+  ["known", "rules", "M414,209 H432 V175 H452", "new", 400, 196],
+  ["known", "claude", "M414,209 H432 V267 H452", "", 0, 0],
   ["saved", "validate", "M592,87 H622 V200 H652"],
-  ["mapper", "validate", "M592,209 H652"],
+  ["rules", "validate", "M592,175 H622 V209 H652", "", 0, 0],
+  ["claude", "validate", "M592,267 H622 V209 H652", "", 0, 0],
   ["validate", "gate", "M782,209 H839", "pass", 795, 202],
-  ["validate", "retry", "M717,238 V318", "fail", 724, 282],
-  ["retry", "mapper", "M652,347 H522 V238", "", 0, 0],
-  ["retry", "agent", "M782,347 H822", "fails twice", 784, 340],
-  ["agent", "gate", "M897,318 V249", "", 0, 0],
+  ["validate", "retry", "M717,238 V330", "fail", 724, 300],
+  ["retry", "claude", "M652,359 H522 V296", "", 0, 0],
+  ["retry", "agent", "M782,359 H822", "fails twice", 784, 352],
+  ["agent", "gate", "M897,330 V249", "", 0, 0],
   ["gate", "import", "M955,209 H996 V125 H1036", "yes", 960, 202],
   ["gate", "queue", "M955,209 H996 V267 H1036", "no", 980, 232],
   ["queue", "import", "M1101,238 V154", "answered", 1108, 200],
@@ -45,7 +48,8 @@ const EXPLAIN = {
   read: ["Read and profile (plain code)", "Detects encoding, delimiter and header rows. Splits the file into segments: separate tables, a repeated header, or a column whose format changes (checked in windows of 50 rows). Then profiles every column.", ["Type, value shapes like dd/dd/dddd, blanks, min/max, 5 examples", "No model call"]],
   known: ["Known layout?", "A fingerprint hashes the source, the column count, the header names (or column types when there is no header) and the date format.", ["Seen and approved before → reuse that mapping", "New → map it"]],
   saved: ["Saved mapping", "An approved mapping for this exact layout. It runs with no model call and no question.", ["Approved automatically, or by a person's answers", "If it fails validation, the file is mapped again"]],
-  mapper: ["Mapper: rules or Claude", "Rules: a synonym table matches header names. Claude: gets the schema, the column profiles and a masked 30-row sample, and returns a mapping as structured output (JSON that must match a schema).", ["One entry per field: column, steps from a fixed menu, confidence 0–1", "Questions for a person on fields under 0.9", "The model never writes code and never sees the full file"]],
+  rules: ["Rules mapper (plain code)", "A synonym table matches header names (\"TotalTime\", \"Total Duration of Flight\" → total_time) and guesses formats from the profiles. Free and instant.", ["Used by the rules-only configuration", "No confidence: it imports whenever the file is valid", "Cannot read a file with no header, or a route buried in the remarks"]],
+  claude: ["Claude mapper", "Claude gets the target schema, the column profiles and a masked 30-row sample, and returns a mapping as structured output: JSON that must match a schema, with step names from a fixed menu.", ["One entry per field: column, steps, confidence 0–1, reason", "Questions for a person on fields under 0.9", "The model never writes code and never sees the full file"]],
   validate: ["Validate every row", "Plain code applies the mapping to every row, then checks field rules (dates, ICAO codes, 0.1–15 h), cross-field rules (PIC + dual ≤ total) and row accounting (rows in = out + dropped).", ["Bad rows go to quarantine with a reason", "A file fails if more than 2% of rows break a rule", "Column checks catch 'h.mm read as decimal' and repeated flights"]],
   retry: ["Retry once", "The validation errors go back to the mapper, with its previous mapping, for one more try.", ["Same price as the first call", "Fixes most mistakes, like a missing dedupe step"]],
   agent: ["Agent harness", "Only for files that fail twice. Claude gets strict tools: profile_column, show_rows, try_mapping (a dry run on 200 rows), ask_human and submit_mapping.", ["Limits: 8 steps, $0.10, 120 s per file", "Every step is traced; a replay re-runs it from the cache for $0", "At a limit, the file goes to the queue with its best mapping"]],
@@ -86,7 +90,7 @@ function diagramSvg() {
 
 const ui = {
   split: "dev", config: null, mode: "one", file: null, n: 5, speed: "normal", live: false,
-  running: false, cache: {}, nodeSel: "mapper",
+  running: false, cache: {}, nodeSel: "claude",
 };
 let R = null; // the current run's live data
 
@@ -150,9 +154,14 @@ const callCost = (e) => `${usd(e.cost, 4)}${e.cached ? " · cache" : " · live"}
 
 function handle(view, e) {
   switch (e.kind) {
-    case "run_start":
+    case "run_start": {
+      const sub = view.querySelector("#node-claude .sub");
+      if (sub) sub.textContent = e.config.model ? `${e.config.model.replace("claude-", "").replace(/-(\d)-(\d)$/, " $1.$2")}${e.config.batch ? " · batch" : ""}` : "not used by this config";
+      const rsub = view.querySelector("#node-rules .sub");
+      if (rsub) rsub.textContent = e.config.mapper === "baseline" ? "synonym table · $0" : "not used by this config";
       log(view, "run", "", `${esc(CONFIG_LABEL[e.config.name])} on ${e.files.length} ${e.split} file${e.files.length > 1 ? "s" : ""}${e.live ? " · <b class='accent'>live calls allowed</b>" : " · replay from cache"}`);
       return 0;
+    }
     case "file_start":
       R.file = e.file;
       R.order.push(e.file);
@@ -175,7 +184,7 @@ function handle(view, e) {
       log(view, "saved", "end", `reused the mapping approved by ${esc(e.approved_by)} · no model call`, "$0");
       return 1;
     case "mapper": {
-      moveToken(view, "mapper");
+      moveToken(view, e.via === "rules" ? "rules" : "claude");
       const row = R.rows[e.file];
       if (e.via === "rules") {
         row.route.push("rules");
@@ -183,7 +192,7 @@ function handle(view, e) {
       } else {
         row.route.push(e.retry ? "claude retry" : "claude");
         row.calls += 1;
-        addCost(view, e.retry ? "retry" : "mapper", e.cost);
+        addCost(view, "claude", e.cost);
         const low = e.low_fields?.length ? ` · unsure: ${e.low_fields.slice(0, 6).map(esc).join(", ")}${e.low_fields.length > 6 ? "…" : ""}` : " · every field ≥ 0.9";
         log(view, e.retry ? "retry" : "claude", "ai", `${esc(e.model)}${e.batch ? " (batch)" : ""} · ${e.tokens_in.toLocaleString()} in / ${e.tokens_out.toLocaleString()} out · ${secs(e.latency)} · min confidence ${e.min_confidence == null ? "n/a" : e.min_confidence.toFixed(2)}${low}`, callCost(e));
       }
@@ -196,7 +205,7 @@ function handle(view, e) {
       return 1;
     case "retry":
       moveToken(view, "retry");
-      log(view, "retry", "ai", "sending the validation errors back to the mapper");
+      log(view, "retry", "ai", "sending the validation errors back to Claude");
       return 1;
     case "agent_step":
       moveToken(view, "agent");
@@ -371,6 +380,7 @@ async function start(view) {
   view.querySelector("#log").innerHTML = "";
   renderTotals(view);
   renderResults(view);
+  explain(view);
   syncControls(view);
   const es = new EventSource(`/api/runs/${res.run_id}/events`);
   es.onmessage = (m) => { const e = JSON.parse(m.data); R.events.push(e); R.queue.push(e); pump(view); if (e.kind === "run_done") es.close(); };
