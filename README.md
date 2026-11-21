@@ -47,7 +47,9 @@ plain HTML/CSS/JS front end, with no build step. Five tabs follow the engagement
    routing, the dev-to-test gap, failures, how to measure after launch, and the conclusion.
 5. **Hand-off**: the recommendation, the next 4 weeks, and how support runs it.
 
-Runs started in the app replay model calls from the cache ($0) unless you allow live calls.
+Runs started in the app replay model calls from the cache ($0). Live API calls are locked: the server
+refuses them unless you start it with `uv run python -m logbook.server --allow-live`. Only then does the
+"Allow live API calls" checkbox appear, and the $4.50 budget stop still applies. Never host the app with that flag on.
 
 Model calls need `ANTHROPIC_API_KEY` in `.env` (see `.env.example`). Every call is cached in
 `runs/cache/`, so re-running a committed run costs nothing. Other commands:

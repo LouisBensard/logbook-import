@@ -335,7 +335,7 @@ function cacheNote() {
   const sel = selectedFiles();
   if (ui.mode === "one") {
     return cache[sel[0]] ? "This file's model calls are in the cache: the run replays them for $0, with their real cost and latency."
-      : "This file's first model call is not in the cache (in the eval it reused a saved mapping). Run it in order with others, or allow live calls.";
+      : `This file's first model call is not in the cache (in the eval it reused a saved mapping). Run it in order with others${state.overview.live_allowed ? ", or allow live calls" : ""}.`;
   }
   return `Files run in eval order, so saved mappings are reused exactly as in the eval and every call replays from the cache for $0.`;
 }
@@ -412,7 +412,9 @@ export async function renderPipeline(view) {
         <button class="pill" data-speed="slow">Slow</button><button class="pill" data-speed="normal">Normal</button><button class="pill" data-speed="fast">Fast</button></div></div>
       <div class="field run-col">
         <button class="btn primary" id="run-btn" style="width:100%; padding:11px;">Run</button>
-        <label class="toggle"><input type="checkbox" id="live"> <span>Allow live API calls <span class="muted">(real money)</span></span></label>
+        ${o.live_allowed
+          ? `<label class="toggle"><input type="checkbox" id="live"> <span>Allow live API calls <span class="muted">(real money)</span></span></label>`
+          : `<p class="muted" style="font-size:12px">Live API calls are off on this server: runs replay from the cache ($0).</p>`}
       </div>
       <p class="muted cache-note" id="cache-note"></p>
     </div>
@@ -446,10 +448,11 @@ export async function renderPipeline(view) {
   view.querySelectorAll("[data-speed]").forEach((b) => b.onclick = () => { ui.speed = b.dataset.speed; press(); });
   view.querySelector("#one-file").onchange = (ev) => { ui.file = ev.target.value; syncControls(view); };
   view.querySelector("#n-files").oninput = (ev) => { ui.n = Number(ev.target.value) || 1; syncControls(view); };
-  view.querySelector("#live").onchange = (ev) => {
+  if (!o.live_allowed) ui.live = false;
+  view.querySelector("#live")?.addEventListener("change", (ev) => {
     if (ev.target.checked && !confirm(`Live calls spend real money on the Claude API (spent so far: ${usd(state.overview.spend_usd, 2)} of $${state.overview.budget_usd}). Only calls missing from the cache are made. Allow them?`)) ev.target.checked = false;
     ui.live = ev.target.checked;
-  };
+  });
   view.querySelector("#run-btn").onclick = () => start(view);
   view.querySelectorAll("[data-preset]").forEach((b) => b.onclick = async () => {
     const p = PRESETS[Number(b.dataset.preset)];

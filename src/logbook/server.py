@@ -3,8 +3,9 @@
 Run: uv run python -m logbook.server        (http://127.0.0.1:8000)
 
 The JSON API lives under /api; the static front end (web/) is served at /.
-Runs started from the app replay model calls from the disk cache by default ($0).
-Live API calls are opt-in per run and count against the same budget stop as the evals.
+Runs started from the app replay model calls from the disk cache ($0).
+Live API calls are locked: the server refuses them unless it was started with --allow-live.
+Even then they are opt-in per run and count against the same budget stop as the evals.
 """
 
 from __future__ import annotations
@@ -41,6 +42,9 @@ log = logging.getLogger(__name__)
 ROOT = Path(__file__).resolve().parents[2]
 WEB_DIR = ROOT / "web"
 APP_RUNS = RUNS_DIR / "app"
+# Set only by `--allow-live` on the command line. A web request can never turn it on.
+ALLOW_LIVE = False
+
 EVAL_RUN_ORDER = ["dev_baseline", "dev_haiku", "dev_haiku_agent", "dev_sonnet", "dev_sonnet_agent",
                   "dev_sonnet_agent_batch", "test_best"]
 
@@ -109,6 +113,7 @@ def overview() -> dict[str, Any]:
         "spend_usd": round(total_spend(), 4),
         "budget_usd": BUDGET_USD,
         "budget_stop_usd": BUDGET_STOP_USD,
+        "live_allowed": ALLOW_LIVE,
         "best_config": best,
         "configs": [
             {"name": c.name, "mapper": c.mapper, "model": c.model, "agent": c.agent, "batch": c.batch}
@@ -268,7 +273,7 @@ def execute(run: Run) -> None:
             except NoNetwork as e:
                 summary["errors"] += 1
                 run.add({"kind": "error", "file": name, "reason": "not_cached",
-                         "message": f"{e}. Turn on live API calls to run this file."})
+                         "message": f"{e}. This file needs a live API call: run it in order with the files before it, or start the server with --allow-live."})
                 continue
             except Exception as e:  # show the failure in the app instead of losing the run
                 log.exception("run %s file %s failed", run.id, name)
@@ -312,6 +317,8 @@ def start_run(req: RunRequest) -> dict[str, str]:
     bad = [f for f in req.files if f not in known]
     if bad or not req.files:
         raise HTTPException(400, f"unknown files: {bad}" if bad else "pick at least one file")
+    if req.live and not ALLOW_LIVE:
+        raise HTTPException(403, "live API calls are off on this server; start it with --allow-live to allow them")
     if req.live and total_spend() >= BUDGET_STOP_USD:
         raise HTTPException(400, f"the budget stop (${BUDGET_STOP_USD:.2f}) is reached; live calls are off")
     if not RUN_GATE.acquire(blocking=False):
@@ -359,8 +366,13 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8000)
+    ap.add_argument("--allow-live", action="store_true",
+                    help="let the app make real Claude API calls for requests missing from the cache (costs money)")
     args = ap.parse_args()
+    global ALLOW_LIVE
+    ALLOW_LIVE = args.allow_live
     print(f"Logbook Import: http://{args.host}:{args.port}")
+    print("Live API calls: ON (real money, budget stop applies)" if ALLOW_LIVE else "Live API calls: off (cache replay only)")
     uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
 
 

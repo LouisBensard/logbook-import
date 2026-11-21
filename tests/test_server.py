@@ -83,3 +83,20 @@ def test_agent_run_replays_from_the_cache_for_free() -> None:
     assert all(e.get("cached", True) for e in events if e["kind"] in ("mapper", "agent_step"))
     done = events[-1]
     assert done["kind"] == "run_done" and done["errors"] == 0 and done["spent_now_usd"] == 0
+
+
+def test_live_calls_are_locked_by_default() -> None:
+    assert client.get("/api/overview").json()["live_allowed"] is False
+    r = client.post("/api/runs", json={"split": "dev", "files": ["dev_02.csv"], "config": "sonnet", "live": True})
+    assert r.status_code == 403 and "--allow-live" in r.json()["detail"]
+
+
+def test_allow_live_flag_unlocks_live_requests(monkeypatch: pytest.MonkeyPatch) -> None:
+    import logbook.server as server
+
+    monkeypatch.setattr(server, "ALLOW_LIVE", True)
+    assert client.get("/api/overview").json()["live_allowed"] is True
+    # Rules only makes no model call, so this costs nothing even with live calls allowed.
+    r = client.post("/api/runs", json={"split": "dev", "files": ["dev_02.csv"], "config": "baseline", "live": True})
+    assert r.status_code == 200
+    assert wait_for(r.json()["run_id"])[-1]["spent_now_usd"] == 0

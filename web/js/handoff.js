@@ -48,7 +48,8 @@ export async function renderHandoff(view) {
       <div>
         <div class="section-head"><h2>Run it yourself</h2></div>
         <div class="code">uv sync
-uv run python -m logbook.server            # this app, http://127.0.0.1:8000
+uv run python -m logbook.server            # this app, http://127.0.0.1:8000 (cache replay only)
+uv run python -m logbook.server --allow-live   # also allow real API calls (costs money)
 uv run pytest                              # the test suite
 uv run python -m logbook.generate          # the 40 files, same bytes every time
 uv run python -m logbook.evals --split dev --config sonnet
