@@ -113,11 +113,10 @@ function beforeAfter(ev) {
     if (key === "turnaround_hours") return `<span class="delta good">${Math.round(a / b).toLocaleString()}× faster</span>`;
     return `<span class="delta ${r < 0 ? "good" : "bad"}">${r > 0 ? "+" : ""}${(r * 100).toFixed(0)}%</span>`;
   };
-  const groups = ["Coverage", "Quality", "Risk", "Effort", "Cost", "Speed", "Business"];
-  const rows = groups.map((g) => {
-    const ms = ev.manual.metrics.filter((m) => m.group === g);
-    return `<tr class="group"><td colspan="5">${g}</td></tr>` + ms.map((m) => `<tr>
-      <td>${esc(m.label)}${m.note ? `<div class="faint" style="font-size:12px">${esc(m.note)}</div>` : ""}</td>
+  const SHOWN = ["no_touch_rate", "field_accuracy", "silent_error_rate", "human_minutes_per_import", "cost_per_month_usd", "turnaround_hours", "students_lost_per_month"];
+  const rows = [SHOWN.map((k) => man[k])].map((ms) => {
+    return ms.map((m) => `<tr>
+      <td><span class="faint" style="font-size:11px; text-transform:uppercase; letter-spacing:.06em; display:inline-block; width:74px">${esc(m.group)}</span>${esc(m.label)}${m.basis === "assumed" && m.note ? `<div class="faint" style="font-size:12px; margin-left:74px">${esc(m.note)}</div>` : ""}</td>
       <td class="num">${fmt(m.key, m.value)} <span class="tag basis ${m.basis === "assumed" ? "warn" : ""}">${esc(m.basis)}</span></td>
       <td class="num" style="color:var(--text)">${fmt(m.key, ai[m.key])}${m.key === "turnaround_hours" ? `<div class="faint" style="font-size:11.5px">median; files with questions ≤ ${queueH} h (assumed)</div>` : ""}${m.key === "students_lost_per_month" ? ' <span class="tag basis warn">assumed</span>' : ""}</td>
       <td class="num">${change(m.key, m.value, ai[m.key])}</td></tr>`).join("");
@@ -134,7 +133,7 @@ function beforeAfter(ev) {
     <div class="card table-wrap" style="margin-top:16px; padding:8px 12px;">
       <table><thead><tr><th>Metric</th><th class="num">Today · manual</th><th class="num">AI system · test set</th><th class="num">Change</th></tr></thead><tbody>${rows}</tbody></table>
     </div>
-    <p class="muted" style="margin-top:10px; font-size:12.5px;">${esc(ev.manual.note)} AI cost per import = model cost + human minutes × $0.60.</p>`;
+    <p class="muted" style="margin-top:10px; font-size:12.5px;">"Brief" numbers come from the client. "Assumed" numbers are illustrative until a 2-week audit of manual imports measures them. AI cost includes people's time at $36 an hour.</p>`;
 }
 
 function scorecard(ev) {
@@ -164,73 +163,70 @@ function configs(ev) {
     const met = m.targets.filter((t) => t.met).length;
     const chosen = k === `dev_${best}`;
     return `<tr class="${k === "test_best" ? "hl" : ""}"><td style="font-weight:600">${esc(RUN_LABEL[k])}${chosen ? ' <span class="tag warn">chosen</span>' : ""}</td>
-      <td class="num">${pct(h.no_touch_rate, 0)}</td><td class="num">${pct(h.min_field_accuracy, 1)}</td><td class="num">${pct(h.perfect_rate, 0)}</td>
-      <td class="num">${h.human_minutes_per_import.toFixed(2)}</td><td class="num">${usd(h.model_cost_per_import, 4)}</td>
-      <td class="num">${usd(h.model_cost_per_import + h.human_minutes_per_import * MIN_COST, 2)}</td>
-      <td class="num">${num(h.time_p50_s, 0)} / ${num(h.time_p95_s, 0)} s</td><td class="num">${h.silent_errors}</td>
-      <td class="num">${h.files_reaching_agent}</td><td class="num">${met} / 5</td></tr>`;
+      <td class="num">${pct(h.no_touch_rate, 0)}</td><td class="num">${h.human_minutes_per_import.toFixed(2)}</td>
+      <td class="num">${usd(h.model_cost_per_import, 3)}</td>
+      <td class="num" style="color:var(--text)">${usd(h.model_cost_per_import + h.human_minutes_per_import * MIN_COST, 2)}</td>
+      <td class="num">${met} / 5</td></tr>`;
   }).join("");
-  const colors = { dev_baseline: "#9aa6b8", dev_haiku: "#b59bf6", dev_haiku_agent: "#8a74d6", dev_sonnet: "#5aa9f6", dev_sonnet_agent: "#3f86cf", dev_sonnet_agent_batch: "#f6a04d", test_best: "#6fd39b" };
-  const place = { dev_baseline: ["start", 0], dev_haiku: ["start", 0], dev_sonnet: ["middle", -16], dev_sonnet_agent_batch: ["middle", 22], test_best: ["start", 0] };
-  const names = { dev_haiku: "Haiku (± agent)", dev_sonnet: "Sonnet (± agent)", dev_sonnet_agent_batch: "Sonnet + agent · Batch", dev_baseline: "Rules only", test_best: "Final · test set" };
-  const pts = order.filter((k) => place[k]).map((k) => ({
-    x: ev.runs[k].headline.model_cost_per_import, y: ev.runs[k].headline.human_minutes_per_import,
-    label: names[k], color: colors[k], anchor: place[k][0], dy: place[k][1],
-  }));
-  const bars = order.map((k) => {
+  const bars = order.filter((k) => k !== "dev_sonnet_agent").map((k) => {
     const h = ev.runs[k].headline;
     return { label: RUN_LABEL[k], hl: k === "test_best", parts: [{ v: h.human_minutes_per_import * MIN_COST, color: "#8a74d6" }, { v: h.model_cost_per_import, color: "#5aa9f6" }] };
   });
   bars.unshift({ label: "Today · manual", parts: [{ v: 12, color: "#5b6678" }] });
   return `
-    <div class="card table-wrap" style="padding:8px 12px;">
-      <table><thead><tr><th>Run</th><th class="num">No-touch</th><th class="num">Lowest field</th><th class="num">Perfect files</th><th class="num">Human min</th><th class="num">Model $</th><th class="num">All-in $</th><th class="num">Time p50 / p95</th><th class="num">Silent errors</th><th class="num">Reached agent</th><th class="num">Targets</th></tr></thead>
-      <tbody>${rows}</tbody></table>
-    </div>
-    <div class="grid g2" style="margin-top:16px;">
-      <div class="card"><h3>People time against model cost, per import</h3><p class="muted" style="font-size:12.5px; margin-bottom:8px;">Down and left is better. Sonnet costs 10× more than Haiku in tokens and saves far more in people's time.</p>
-        ${scatter(pts, { xLabel: "model cost per import ($)", yLabel: "human minutes per import", xFmt: (v) => `$${v.toFixed(3)}`, yFmt: (v) => v.toFixed(1) })}</div>
-      <div class="card"><h3>All-in cost per import</h3><p class="muted" style="font-size:12.5px; margin-bottom:8px;">People's time at $36 an hour plus model tokens. Model cost is the thin blue part.</p>
+    <div class="grid" style="grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); align-items:start;">
+      <div class="card table-wrap" style="padding:8px 12px;">
+        <table><thead><tr><th>Run (same 25 dev files)</th><th class="num">No person</th><th class="num">Human min</th><th class="num">Model $</th><th class="num">All-in $</th><th class="num">Targets</th></tr></thead>
+        <tbody>${rows}</tbody></table>
+        <p class="muted" style="font-size:12.5px; margin:10px 2px 4px;">Final accuracy is 100% with no silent error in every run: people fixed whatever the system could not. The runs differ in how much people had to do.</p>
+      </div>
+      <div class="card"><h3>All-in cost per import</h3><p class="muted" style="font-size:12.5px; margin-bottom:8px;">People's time at $36 an hour, plus model tokens (the thin blue part).</p>
         ${stackedBars(bars, { fmt: (v) => `$${v.toFixed(2)}` })}
-        <div class="legend"><span><i style="background:#8a74d6"></i>people's time</span><span><i style="background:#5aa9f6"></i>model tokens</span><span><i style="background:#5b6678"></i>today, all people</span></div></div>
+        <div class="legend"><span><i style="background:#8a74d6"></i>people's time</span><span><i style="background:#5aa9f6"></i>model tokens</span><span><i style="background:#5b6678"></i>today</span></div></div>
     </div>
-    <div class="callout" style="margin-top:14px;"><b>What the comparison says.</b> Rules alone are free and right on known layouts, but every file they cannot read costs 20 minutes.
-      Haiku is right but unsure of itself, so people check files that were already correct. Sonnet is the cheapest system all-in.
-      The agent harness never started for Sonnet: the simple path was enough. Batch halves a cost that is already tiny and adds about 95 seconds.</div>`;
+    <div class="callout" style="margin-top:14px;"><b>Takeaway.</b> Model tokens are not the cost that matters: people's minutes are. Sonnet costs 10× more than Haiku in tokens but is the cheapest all-in, because it is sure of itself more often.
+      Rules alone are free but send every file they cannot read to a person for 20 minutes.</div>`;
 }
 
-function whereItWorks(ev) {
-  const cols = ["dev_baseline", "dev_haiku", "dev_sonnet", "test_best"].filter((k) => ev.runs[k]);
-  const table = (key, names) => `<table class="heat"><thead><tr><th>${key === "per_trap" ? "Trap" : "Source"}</th>${cols.map((c) => `<th class="num">${esc(RUN_LABEL[c].replace(/^\S+ · /, ""))}</th>`).join("")}</tr></thead><tbody>
-    ${Object.keys(names).map((k) => `<tr><td>${key === "per_trap" ? trapTag(k) : esc(names[k].name)}</td>${cols.map((c) => {
-      const g = ev.runs[c][key][k];
-      return `<td class="cell" style="background:${heat(g?.no_touch_rate)}" title="${g ? `${g.files} files · ${g.human_minutes_per_import} min per import` : ""}">${g ? pct(g.no_touch_rate, 0) : "–"}</td>`;
-    }).join("")}</tr>`).join("")}</tbody></table>`;
-  return `<div class="grid g2" style="align-items:start;">
-      <div class="card table-wrap"><h3>No-touch rate by trap</h3><p class="muted" style="font-size:12.5px; margin-bottom:10px;">Share of files with that trap imported with no person. Hover for minutes.</p>${table("per_trap", TRAPS)}</div>
-      <div class="card table-wrap"><h3>No-touch rate by source</h3><p class="muted" style="font-size:12.5px; margin-bottom:10px;">Final accuracy is 100% in every cell: the difference is how often people had to step in.</p>${table("per_source", SOURCES)}
-        <div class="callout blue" style="margin-top:14px;">No header row is the one trap no design handles alone: column order is a guess, so every such file goes to a person. Hours written as "1.30" come next.</div></div>
-    </div>`;
+function costScatter(ev) {
+  const order = ["dev_baseline", "dev_haiku", "dev_sonnet", "dev_sonnet_agent_batch", "test_best"].filter((k) => ev.runs[k]);
+  const colors = { dev_baseline: "#9aa6b8", dev_haiku: "#b59bf6", dev_sonnet: "#5aa9f6", dev_sonnet_agent_batch: "#f6a04d", test_best: "#6fd39b" };
+  const place = { dev_baseline: ["start", 0], dev_haiku: ["start", 0], dev_sonnet: ["middle", -16], dev_sonnet_agent_batch: ["middle", 22], test_best: ["start", 0] };
+  const names = { dev_haiku: "Haiku (± agent)", dev_sonnet: "Sonnet (± agent)", dev_sonnet_agent_batch: "Sonnet + agent · Batch", dev_baseline: "Rules only", test_best: "Final · test set" };
+  const pts = order.map((k) => ({ x: ev.runs[k].headline.model_cost_per_import, y: ev.runs[k].headline.human_minutes_per_import,
+    label: names[k], color: colors[k], anchor: place[k][0], dy: place[k][1] }));
+  return `<p class="muted" style="font-size:12.5px; margin-bottom:8px;">Down and left is better.</p>${scatter(pts, { xLabel: "model cost per import ($)", yLabel: "human minutes per import", xFmt: (v) => `$${v.toFixed(3)}`, yFmt: (v) => v.toFixed(1) })}`;
 }
 
-function routing(ev) {
+function whyMissed(ev) {
   const t = ev.runs.test_best;
   const c = t.confusion;
-  const order = ["dev_baseline", "dev_haiku", "dev_sonnet", "dev_sonnet_agent_batch", "test_best"].filter((k) => ev.runs[k]);
-  const cal = t.calibration.filter((p) => p.min_confidence != null);
-  const w = 560, h = 150, pad = 40;
-  const X = (v) => pad + v * (w - 2 * pad);
-  const dots = cal.map((p, i) => `<circle cx="${X(p.min_confidence)}" cy="${p.auto_ok ? 50 : 105}" r="7" fill="${p.status === "auto" ? "#6fd39b" : "#b59bf6"}" stroke="#0b0e13" stroke-width="2"><title>${esc(p.file)} · confidence ${p.min_confidence} · ${p.status} · ${p.questions} questions</title></circle>`).join("");
-  return `<div class="grid" style="grid-template-columns: minmax(0,0.9fr) minmax(0,1.4fr); align-items:start;">
-    <div class="card"><h3>Test set: who went to a person?</h3>
+  const traps = Object.keys(TRAPS).filter((k) => t.per_trap[k] && t.per_trap[k].no_touch_rate < 1)
+    .sort((a, b) => t.per_trap[a].no_touch_rate - t.per_trap[b].no_touch_rate);
+  return `<div class="grid" style="grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items:start;">
+    <div class="card"><h3>Which files needed people (test set)</h3><p class="muted" style="font-size:12.5px; margin-bottom:10px;">Traps where some files went to a person; the others were all imported with no one. A file has 2–3 traps, so a trap can show here because of another one (the blank-rows files also had no header row).</p>
+      <table class="heat"><thead><tr><th>Trap</th><th class="num">No person</th><th class="num">Minutes per file</th></tr></thead><tbody>
+      ${traps.map((k) => `<tr><td>${trapTag(k)}</td><td class="cell" style="background:${heat(t.per_trap[k].no_touch_rate)}">${pct(t.per_trap[k].no_touch_rate, 0)}</td><td class="num">${t.per_trap[k].human_minutes_per_import.toFixed(1)}</td></tr>`).join("")}
+      </tbody></table></div>
+    <div class="card"><h3>Did the right files go to people?</h3>
       <table style="margin-top:10px;"><thead><tr><th></th><th class="num">Automatic output wrong</th><th class="num">Automatic output right</th></tr></thead>
       <tbody><tr><td style="font-weight:600">Sent to a person</td><td class="num cell" style="background:rgba(111,211,155,.25)">${c.sent_needed}</td><td class="num cell" style="background:rgba(246,160,77,.2)">${c.sent_not_needed}</td></tr>
       <tr><td style="font-weight:600">Imported, no person</td><td class="num cell" style="background:${c.auto_wrong ? "rgba(240,138,138,.4)" : "rgba(111,211,155,.12)"}">${c.auto_wrong}</td><td class="num cell" style="background:rgba(111,211,155,.25)">${c.auto_right}</td></tr></tbody></table>
-      <p class="muted" style="font-size:12.5px; margin-top:12px;">Bottom left is the cell that matters: a wrong import nobody checked. It is 0. Top right is wasted support time: ${c.sent_not_needed} files.</p>
-      <table style="margin-top:14px;"><thead><tr><th>Run</th><th class="num">Precision</th><th class="num">Recall</th></tr></thead><tbody>
-      ${order.map((k) => `<tr><td>${esc(RUN_LABEL[k])}</td><td class="num">${ev.runs[k].headline.routing_precision == null ? "n/a" : pct(ev.runs[k].headline.routing_precision, 0)}</td><td class="num">${ev.runs[k].headline.routing_recall == null ? "n/a · none wrong" : pct(ev.runs[k].headline.routing_recall, 0)}</td></tr>`).join("")}</tbody></table>
-    </div>
-    <div class="card"><h3>Is the confidence honest? (test set)</h3><p class="muted" style="font-size:12.5px;">Each dot is a file at its lowest field confidence. Files left of the 0.9 line went to people.</p>
+      <p style="margin-top:14px;">The one wrong automatic output (PIC and dual swapped, no header) went to a person: <b class="good">0 wrong imports</b>.
+        But ${c.sent_not_needed} of the ${c.sent_needed + c.sent_not_needed} files sent to people were already right. <span class="muted">That over-caution is the whole gap to the targets.</span></p></div>
+  </div>
+  <div class="callout blue" style="margin-top:14px;"><b>Fix next.</b> No-header files: reuse the column order of an approved layout from the same app. "1.30" hours: ask one question for all hour fields, not one each. Then re-tune the 0.9 bar on dev.</div>`;
+}
+
+function calibration(ev) {
+  const t = ev.runs.test_best;
+  const cal = t.calibration.filter((p) => p.min_confidence != null);
+  const w = 560, h = 150, pad = 40;
+  const X = (v) => pad + v * (w - 2 * pad);
+  const dots = cal.map((p) => `<circle cx="${X(p.min_confidence)}" cy="${p.auto_ok ? 50 : 105}" r="7" fill="${p.status === "auto" ? "#6fd39b" : "#b59bf6"}" stroke="#0b0e13" stroke-width="2"><title>${esc(p.file)} · confidence ${p.min_confidence} · ${p.status} · ${p.questions} questions</title></circle>`).join("");
+  const order = ["dev_baseline", "dev_haiku", "dev_sonnet", "dev_sonnet_agent_batch", "test_best"].filter((k) => ev.runs[k]);
+  return `<div class="grid" style="grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); align-items:start;">
+    <div><p class="muted" style="font-size:12.5px;">Each dot is a test file at its lowest field confidence. Files left of the 0.9 line went to people.</p>
       <svg class="chart" viewBox="0 0 ${w} ${h}">
         <line class="gridline" x1="${pad}" x2="${w - pad}" y1="50" y2="50"/><line class="gridline" x1="${pad}" x2="${w - pad}" y1="105" y2="105"/>
         <line x1="${X(0.9)}" x2="${X(0.9)}" y1="20" y2="125" stroke="#f6a04d" stroke-dasharray="4 3"/><text x="${X(0.9) + 6}" y="22" style="fill:#f6a04d">0.9 bar</text>
@@ -238,10 +234,20 @@ function routing(ev) {
         ${[0, 0.25, 0.5, 0.75, 1].map((v) => `<text x="${X(v)}" y="${h - 6}" text-anchor="middle">${v}</text>`).join("")}
         ${dots}
       </svg>
-      <div class="legend"><span><i style="background:#6fd39b"></i>imported, no person</span><span><i style="background:#b59bf6"></i>sent to people</span></div>
-      <div class="callout" style="margin-top:12px;">The one wrong automatic output (test_11, PIC and dual swapped) sat at low confidence and was caught. But many right files sit under 0.9 too.
-        The next step is to make confidence sharper with plain-code plausibility checks, then tune the bar on dev with this chart.</div>
-    </div></div>`;
+      <div class="legend"><span><i style="background:#6fd39b"></i>imported, no person</span><span><i style="background:#b59bf6"></i>sent to people</span></div></div>
+    <table><thead><tr><th>Run</th><th class="num">Precision</th><th class="num">Recall</th></tr></thead><tbody>
+      ${order.map((k) => `<tr><td>${esc(RUN_LABEL[k])}</td><td class="num">${ev.runs[k].headline.routing_precision == null ? "n/a" : pct(ev.runs[k].headline.routing_precision, 0)}</td><td class="num">${ev.runs[k].headline.routing_recall == null ? "n/a" : pct(ev.runs[k].headline.routing_recall, 0)}</td></tr>`).join("")}</tbody></table>
+  </div>`;
+}
+
+function bySource(ev) {
+  const cols = ["dev_baseline", "dev_haiku", "dev_sonnet", "test_best"].filter((k) => ev.runs[k]);
+  const table = (key, names, tagFn) => `<table class="heat"><thead><tr><th></th>${cols.map((c) => `<th class="num">${esc(RUN_LABEL[c].replace(/^\S+ · /, ""))}</th>`).join("")}</tr></thead><tbody>
+    ${Object.keys(names).map((k) => `<tr><td>${tagFn(k)}</td>${cols.map((c) => {
+      const g = ev.runs[c][key][k];
+      return `<td class="cell" style="background:${heat(g?.no_touch_rate)}">${g ? pct(g.no_touch_rate, 0) : "–"}</td>`;
+    }).join("")}</tr>`).join("")}</tbody></table>`;
+  return `<div class="grid g2" style="align-items:start;"><div class="table-wrap">${table("per_trap", TRAPS, trapTag)}</div><div class="table-wrap">${table("per_source", SOURCES, (k) => esc(SOURCES[k].name))}</div></div>`;
 }
 
 function devTest(ev) {
@@ -291,66 +297,62 @@ function failures(ev) {
       </tbody></table></div></div>`;
 }
 
-function afterLaunch() {
-  const rows = [
-    ["Field accuracy", "Weekly audit: a person re-checks 20 random imports against the source file", "Below 99% on any field, or any wrong hour"],
-    ["Silent errors", "Every audit finding on a file imported with no person", "Any"],
-    ["No-touch rate", "Share of imports with status auto, by source", "Drops 10 points week on week"],
-    ["Questions per import", "Queue answers ÷ imports; which fields get asked", "Above 2 a file"],
-    ["Routing recall", "Audit: files that went straight in but were wrong", "Below 100%"],
-    ["New layouts", "Imports with an unknown fingerprint; saved mappings that fail", "A spike: an app changed its export"],
-    ["Model cost and latency", "Token counts per import; p95 time", "Above $0.25 or 10 min"],
-    ["Business outcome", "Upload-to-import time and 30-day retention of new students", "Retention flat after 8 weeks"],
-  ];
-  return `<div class="grid" style="grid-template-columns: minmax(0,1fr) minmax(0,1.3fr); align-items:start;">
-    <div class="grid" style="gap:12px;">
-      <div class="card tight"><h3>1 · Shadow mode first</h3><p class="muted">For 2 weeks the system runs on every new import while support still cleans by hand. Compare field by field, with the same metric code as the evals.</p></div>
-      <div class="card tight"><h3>2 · Measure today properly</h3><p class="muted">Time 50 manual imports and audit them. That replaces the assumed numbers in the comparison with real ones.</p></div>
-      <div class="card tight"><h3>3 · Switch on by source</h3><p class="muted">Turn on automatic import for an app once its shadow agreement is ≥ 99%. Keep the others in shadow.</p></div>
-      <div class="card tight"><h3>4 · Keep the eval set alive</h3><p class="muted">Every audited file and every corrected mapping joins the eval set. Re-run the evals before each prompt, model or step change.</p></div>
-    </div>
-    <div class="card table-wrap" style="padding:8px 12px;"><table><thead><tr><th>Metric</th><th>How to collect it in production</th><th>Alert when</th></tr></thead>
-      <tbody>${rows.map(([a, b, c]) => `<tr><td style="font-weight:600">${a}</td><td class="muted">${b}</td><td class="muted">${c}</td></tr>`).join("")}</tbody></table></div>
-  </div>`;
+function verdict(ev) {
+  const t = ev.runs.test_best.headline;
+  return `<div class="card verdict" style="border-radius:14px; border:1px solid var(--border); border-left:3px solid var(--accent); padding:20px; margin-bottom:16px;">
+    <p style="font-size:17px; font-weight:600; color:var(--text)">On 15 files it never saw, the system imported every flight correctly and cut support time by 86%. It still asks people too often.</p>
+    <p class="muted" style="margin-top:8px;">${pct(t.no_touch_rate, 0)} of logbooks needed no person. ${pct(t.accuracy, 1)} of cells were right, with 0 silent errors.
+      3 of 5 targets met; the 2 misses (no-touch, human minutes) both come from extra questions, not from errors.</p>
+  </div>${scorecard(ev)}`;
 }
 
-function conclusion(ev) {
-  const t = ev.runs.test_best.headline;
-  return `<div class="card verdict">
-    <p style="font-size:17px; font-weight:600; color:var(--text)">Build it, start in shadow mode, and fix the question volume before full launch.</p>
-    <p>On 15 files it had never seen, the system imported ${pct(t.no_touch_rate, 0)} of logbooks with no person, and every flight was right: ${pct(t.accuracy, 1)} of cells, 0 silent errors.
-      Support time falls from 20 minutes to ${t.human_minutes_per_import.toFixed(1)} minutes per import, and the monthly cost from $4,800 to about $670.
-      Model tokens are under 2% of the remaining cost.</p>
-    <p>It missed 2 of 5 targets: no-touch (${pct(t.no_touch_rate, 0)} against 80%) and human time (${t.human_minutes_per_import.toFixed(2)} against 2 minutes).
-      Both misses come from asking too much, not from errors: 5 of the 6 files it sent to people were already right.
-      The fixes are known and small (column order for no-header files, grouped questions, plausibility checks). On dev, the same system met all 5 targets.</p>
-    <p class="muted">Caveat: the data is synthetic and was written by the same builder as the system, so real exports will be harder. Real samples and a measured manual baseline are week 1 of the plan.</p>
-  </div>`;
+function afterLaunchShort() {
+  const rows = [
+    ["Field accuracy · silent errors", "Weekly audit: a person re-checks 20 random imports", "Any wrong hour"],
+    ["No-touch rate · questions per file", "Import status and queue answers, by source", "No-touch drops 10 points"],
+    ["New layouts", "Unknown fingerprints; saved mappings that fail", "A spike: an app changed its export"],
+    ["Cost and time", "Tokens per import; p95 time", "Above $0.25 or 10 min"],
+    ["Business outcome", "Upload-to-import time; 30-day retention", "Retention flat after 8 weeks"],
+  ];
+  return `<div class="grid g4" style="margin-bottom:16px;">
+      <div class="card tight"><h3>1 · Measure today</h3><p class="muted">Time and audit 50 manual imports: replace the assumed numbers.</p></div>
+      <div class="card tight"><h3>2 · Shadow mode</h3><p class="muted">Run on every import for 2 weeks while support still cleans by hand. Compare field by field.</p></div>
+      <div class="card tight"><h3>3 · Go live by source</h3><p class="muted">Switch an app on once its shadow agreement is ≥ 99%.</p></div>
+      <div class="card tight"><h3>4 · Keep the eval alive</h3><p class="muted">Audited files join the eval set. Re-run it before any prompt, model or step change.</p></div>
+    </div>
+    <div class="card table-wrap" style="padding:8px 12px;"><table><thead><tr><th>Watch</th><th>How</th><th>Alert when</th></tr></thead>
+      <tbody>${rows.map(([a, b, c]) => `<tr><td style="font-weight:600">${a}</td><td class="muted">${b}</td><td class="muted">${c}</td></tr>`).join("")}</tbody></table></div>`;
 }
 
 // ------------------------------------------------------------------- the tab
 
-const SECTIONS = [
-  ["how", "How we evaluate", "The dataset, the ground truth and the exact metric definitions.", howWeEvaluate],
-  ["before-after", "Today against the AI system", "The held-out test result against the current manual process, on every kind of metric.", beforeAfter],
-  ["targets", "The five targets", "Held-out test set, one run.", scorecard],
-  ["configs", "Comparing designs on dev", "Five planned runs plus one extra, same 25 files, same simulated people.", configs],
-  ["where", "Where it works, and where it does not", "No-touch rate per trap and per source.", whereItWorks],
-  ["routing", "Routing: does the right file go to a person?", "Recall protects pilots' records; precision protects support's time.", routing],
-  ["devtest", "Dev against test", "Does the chosen design hold up on files it never saw?", devTest],
-  ["agent", "The agent harness, replayed", "", agentReplay],
-  ["failures", "Failure analysis", "", failures],
-  ["after", "Measuring after launch", "The same metrics, collected from production.", afterLaunch],
-  ["conclusion", "Conclusion", "", conclusion],
+const STEPS = [
+  ["answer", "The answer", "Held-out test set: 15 files, one run.", verdict],
+  ["before-after", "Against today's manual process", "Same 400 imports a month, before and after.", beforeAfter],
+  ["configs", "How the design was chosen", "Every design on the same 25 dev files, picked by a fixed rule before the test run.", configs],
+  ["why", "Why two targets were missed", "", whyMissed],
+  ["after", "How to keep measuring after launch", "Same metrics, same code, from production.", afterLaunchShort],
+];
+
+const DETAILS = [
+  ["How the evaluation works", "Dataset, ground truth, row matching, simulated people, metric formulas.", howWeEvaluate],
+  ["Dev against test", "Does the chosen design hold up on files it never saw?", devTest],
+  ["Is the confidence honest?", "Confidence of each test file, and routing precision and recall per run.", calibration],
+  ["No-touch rate by trap and source", "Every run, every trap, every source.", bySource],
+  ["People time against model cost", "Each design as a point.", costScatter],
+  ["The agent harness, replayed", "The 2 files that reached it, re-run from the cache.", agentReplay],
+  ["Failure analysis", "Fields wrong before people, and what to fix.", failures],
 ];
 
 export async function renderEvals(view) {
   const ev = await getEvals();
   view.innerHTML = `
-    <p class="lede">An eval is the contract with the client: the same files, the same metrics and the same simulated people for every design.
-      This tab shows how the system is measured, how it compares with today's manual process, and how to keep measuring it after launch.</p>
-    <nav class="subnav">${SECTIONS.map(([id, title]) => `<a href="#" data-jump="${id}">${esc(title)}</a>`).join("")}</nav>
-    ${SECTIONS.map(([id, title, sub, fn]) => `<div class="section" id="sec-${id}" style="margin-top:22px;"><div class="section-head"><h2>${esc(title)}</h2>${sub ? `<p>${esc(sub)}</p>` : ""}</div>${fn(ev)}</div>`).join("")}`;
+    <p class="lede" style="margin-bottom:6px;">Read top to bottom: the answer, the comparison with today, how the design was chosen, why it fell short, and how to keep measuring it.</p>
+    <nav class="steps-nav">${STEPS.map(([id, title], i) => `<a href="#" data-jump="${id}"><span>${i + 1}</span>${esc(title)}</a>`).join("")}<a href="#" data-jump="details"><span>+</span>Details</a></nav>
+    ${STEPS.map(([id, title, sub, fn], i) => `<div class="section" id="sec-${id}" style="margin-top:26px;"><div class="section-head"><h2><span class="step-n">${i + 1}</span>${esc(title)}</h2>${sub ? `<p>${esc(sub)}</p>` : ""}</div>${fn(ev)}</div>`).join("")}
+    <div class="section" id="sec-details" style="margin-top:34px;"><div class="section-head"><h2>Details</h2><p>For readers who want the method and the evidence behind each number.</p></div>
+      ${DETAILS.map(([title, sub, fn]) => `<details class="more card"><summary><span>${esc(title)}</span><span class="muted">${esc(sub)}</span></summary><div class="more-body">${fn(ev)}</div></details>`).join("")}
+    </div>`;
   view.querySelectorAll("[data-jump]").forEach((a) => a.addEventListener("click", (e) => {
     e.preventDefault();
     view.querySelector(`#sec-${a.dataset.jump}`).scrollIntoView({ behavior: "smooth", block: "start" });

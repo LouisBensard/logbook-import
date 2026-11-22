@@ -12,19 +12,11 @@ export async function renderHandoff(view) {
     ["Weeks 3–4", "Shadow, then live by source", ["Run on every new import while support still cleans by hand", "Switch on an app once shadow agreement is ≥ 99%", "Direct API, not batch; weekly audit of 20 imports"]],
   ];
   view.innerHTML = `
-    <div class="grid" style="grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); align-items:stretch;">
-      <div class="card verdict" style="border-radius:14px; border:1px solid var(--border); border-left:3px solid var(--accent); padding:20px;">
-        <div class="kicker">Recommendation</div>
-        <p style="font-size:18px; font-weight:600; color:var(--text);">Go ahead with Sonnet 5.5 on the direct API, in shadow mode for 2 weeks, then live per source.</p>
-        <p class="muted">It never imported a wrong logbook on the held-out set and cuts support time by about 86%. It asks people too often today: fix that in weeks 1–2, before full launch.</p>
-      </div>
-      <div class="card"><div class="kicker">On the held-out test set</div>
-        <div class="grid g2" style="gap:14px;">
-          <div class="stat"><div class="v">${pct(t.no_touch_rate, 0)}</div><div class="l">no person needed (target 80%)</div></div>
-          <div class="stat"><div class="v">${pct(t.accuracy, 1)}</div><div class="l">field accuracy, ${t.silent_errors} silent errors</div></div>
-          <div class="stat"><div class="v">${t.human_minutes_per_import.toFixed(2)}</div><div class="l">human minutes per import (target 2)</div></div>
-          <div class="stat"><div class="v">${usd(t.model_cost_per_import, 3)}</div><div class="l">model cost per import</div></div>
-        </div></div>
+    <div class="card verdict" style="border-radius:14px; border:1px solid var(--border); border-left:3px solid var(--accent); padding:20px;">
+      <div class="kicker">Recommendation</div>
+      <p style="font-size:18px; font-weight:600; color:var(--text);">Go ahead with Sonnet 5.5 on the direct API: shadow mode for 2 weeks, then live per source.</p>
+      <p class="muted">On the held-out set it imported ${pct(t.no_touch_rate, 0)} of logbooks with no person and never imported a wrong one (${pct(t.accuracy, 1)} of cells right). Support time falls by about 86%.
+        Fix the question volume in weeks 1–2, before full launch.</p>
     </div>
 
     <div class="section">
@@ -59,17 +51,15 @@ uv run python -m logbook.agent --replay runs/dev_haiku_agent</div>
       </div>
     </div>
 
-    <div class="section">
-      <div class="section-head"><h2>What was delivered</h2></div>
-      <div class="grid g3">
+    <details class="more card" style="margin-top:34px;"><summary><span>What was delivered</span><span class="muted">Documents and code in the repository.</span></summary>
+      <div class="more-body"><table><tbody>
         ${[
           ["brief.md", "The client brief, targets and risks"],
           ["DECISIONS.md", "Every decision: context, choice, reason"],
           ["RESULTS.md", "Targets, run comparison, cost math, failure analysis, next steps"],
           ["RUNBOOK.md", "Review queue, new sources, new steps, failed imports"],
           ["src/logbook/", "Reader, step menu, mapper, runner, validators, agent, evals, server"],
-          ["tests/", "Every step, validator and trap; routing; agent limits"],
-        ].map(([f, d]) => `<div class="card tight"><h3 class="mono" style="font-size:13.5px">${esc(f)}</h3><p class="muted">${esc(d)}</p></div>`).join("")}
-      </div>
-    </div>`;
+          ["tests/", "Every step, validator and trap; routing; agent limits; the web API"],
+        ].map(([f, d]) => `<tr><td class="mono" style="width:30%">${esc(f)}</td><td class="muted">${esc(d)}</td></tr>`).join("")}
+      </tbody></table></div></details>`;
 }

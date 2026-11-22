@@ -163,7 +163,7 @@ tbody tr.sel td { background: var(--row-active); }
 .matrix td.cell { text-align: center; font: 600 12px var(--font-mono); border-radius: 6px; }
 
 /* pipeline diagram */
-.runbar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+.runbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
 .diagram-card { padding: 10px 14px 12px; }
 .diagram { width: 100%; height: auto; display: block; }
 .node rect, .node polygon { fill: var(--surface-2); stroke: var(--border-strong); stroke-width: 1.2; transition: stroke 0.25s, fill 0.25s; }
@@ -255,3 +255,18 @@ tbody tr.sel td { background: var(--row-active); }
 @media (max-width: 1100px) { .controls { grid-template-columns: 1fr 1fr; } }
 .section[id^="sec-"] { scroll-margin-top: 96px; }
 .log { padding-right: 10px; }
+
+/* evals: numbered reading order and folded details */
+.steps-nav { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 0 14px; background: linear-gradient(var(--bg) 82%, transparent); }
+.steps-nav a { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); text-decoration: none; border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px 5px 6px; }
+.steps-nav a:hover { border-color: var(--border-strong); color: var(--text); }
+.steps-nav a span { font: 600 11px/1 var(--font-mono); color: var(--accent); border: 1px solid var(--accent-dim); border-radius: 999px; width: 20px; height: 20px; display: inline-flex; align-items: center; justify-content: center; }
+.step-n { font: 600 13px/1 var(--font-mono); color: var(--accent-ink); background: var(--accent); border-radius: 999px; width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; margin-right: 10px; vertical-align: 2px; }
+details.more { padding: 0; margin-bottom: 10px; }
+details.more summary { cursor: pointer; list-style: none; display: flex; gap: 14px; align-items: baseline; padding: 14px 18px; font-weight: 600; }
+details.more summary::-webkit-details-marker { display: none; }
+details.more summary::before { content: "+"; font: 600 14px var(--font-mono); color: var(--accent); width: 12px; }
+details.more[open] summary::before { content: "−"; }
+details.more summary .muted { font-weight: 400; font-size: 13px; }
+details.more .more-body { padding: 4px 18px 18px; }
+details.more .more-body .card { background: var(--surface-2); }

@@ -286,10 +286,8 @@ function renderTotals(view) {
     ["Files done", `${n}${R.totals?.errors ? ` <span class="bad" style="font-size:14px">+${R.totals.errors} err</span>` : ""}`],
     ["No person", n ? pct(rows.filter((r) => r.status === "auto").length / n, 0) : "–"],
     ["Field accuracy", n ? pct(correct / cells, 2) : "–"],
-    ["Model cost", usd(rows.reduce((a, r) => a + (r.cost || 0), 0), 4)],
-    ["Spent now", R.totals ? usd(R.totals.spent_now_usd, 4) : "…"],
+    ["Model cost (recorded)", usd(rows.reduce((a, r) => a + (r.cost || 0), 0), 4)],
     ["Human minutes", n ? rows.reduce((a, r) => a + r.minutes, 0).toFixed(0) : "–"],
-    ["Avg time / file", n ? secs(rows.reduce((a, r) => a + r.time_s, 0) / n) : "–"],
   ];
   view.querySelector("#runbar").innerHTML = t.map(([l, v]) => `<div class="card tight stat"><div class="v" style="font-size:20px">${v}</div><div class="l">${l}</div></div>`).join("");
 }
@@ -300,14 +298,14 @@ function renderResults(view) {
     const r = R.rows[f];
     const route = [...new Set(r.route)].map((x) => `<span class="tag ${x.startsWith("claude") || x === "agent" ? "src" : x === "queue" || x === "manual" ? "trap" : x === "saved" ? "ok" : ""}">${esc(x)}</span>`).join("");
     return `<tr class="click ${f === R.file && !R.done ? "sel" : ""}" data-file="${esc(f)}">
-      <td class="mono">${esc(f)}</td><td>${srcTag(r.source)}</td><td><div class="tags">${r.traps.map(trapTag).join("")}</div></td>
+      <td><span class="mono">${esc(f)}</span> ${srcTag(r.source)}</td>
       <td><div class="route">${route}</div></td>
-      <td class="num">${r.calls}</td><td class="num">${r.cost == null ? "…" : usd(r.cost, 4)}</td>
-      <td class="num">${r.minutes == null ? "…" : r.minutes}</td><td class="num">${r.time_s == null ? "…" : secs(r.time_s)}</td>
+      <td class="num">${r.cost == null ? "…" : usd(r.cost, 4)}</td>
+      <td class="num">${r.minutes == null ? "…" : r.minutes}</td>
       <td class="num">${r.auto_accuracy == null ? "…" : pct(r.auto_accuracy, 1)}</td>
       <td class="num">${r.accuracy == null ? "…" : pct(r.accuracy, 1)}</td>
       <td>${r.status === "running" ? '<span class="spinner"></span>' : r.status === "error" ? '<span class="tag no">error</span>' : statusTag(r.status)}</td></tr>`;
-  }).join("") || `<tr><td colspan="11" class="empty">Run some files to fill this table.</td></tr>`;
+  }).join("") || `<tr><td colspan="7" class="empty">Run some files to fill this table.</td></tr>`;
 }
 
 function explain(view) {
@@ -395,8 +393,8 @@ export async function renderPipeline(view) {
   ui.file ||= o.files[ui.split][0].file;
 
   view.innerHTML = `
-    <p class="lede" style="margin-bottom:18px;">Pick files and a configuration, then run them. Each file moves through the same pipeline the evals used.
-      Blue nodes call Claude, violet nodes cost a person's time. Click any node to see how it works.</p>
+    <p class="lede" style="margin-bottom:18px;">Run files through the same pipeline the evals used and watch where each one goes.
+      <span class="muted">Blue nodes call Claude; violet nodes cost a person's time. Click a node to see how it works.</span></p>
     <div class="pills" style="margin-bottom:16px; align-items:center;"><span class="muted" style="font-size:12.5px; margin-right:4px;">Try:</span>
       ${PRESETS.map((p, i) => `<button class="pill" data-preset="${i}">${esc(p.label)}</button>`).join("")}</div>
     <div class="card controls">
@@ -425,9 +423,9 @@ export async function renderPipeline(view) {
       <div class="card explain" id="explain"></div>
     </div>
     <div class="section">
-      <div class="section-head"><h2>Files in this run</h2><p>"Before people" is the output the system would have imported with no one touching it. "Final" is after the questions.</p></div>
+      <div class="section-head"><h2>Files in this run</h2><p>Accuracy against the truth: before any person touched the file, and final.</p></div>
       <div class="card table-wrap" style="padding:6px 10px;">
-        <table><thead><tr><th>File</th><th>Source</th><th>Traps</th><th>Route</th><th class="num">Calls</th><th class="num">Model $</th><th class="num">Human min</th><th class="num">Time</th><th class="num">Before people</th><th class="num">Final</th><th>Outcome</th></tr></thead>
+        <table><thead><tr><th>File</th><th>Route</th><th class="num">Model $</th><th class="num">Human min</th><th class="num">Before people</th><th class="num">Final</th><th>Outcome</th></tr></thead>
         <tbody id="results"></tbody></table>
       </div>
     </div>`;

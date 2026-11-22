@@ -16,6 +16,12 @@ function answerFor(metric, test) {
   return null;
 }
 
+const decision = (d) => `<div class="decision">
+  <div><h3>${esc(d.title)}</h3><p class="muted" style="font-size:13px">${esc(d.context)}</p></div>
+  <div><div class="k">Decision</div><p>${esc(d.decision)}</p></div>
+  <div><div class="k">Why</div><p class="muted">${esc(d.why)}</p></div>
+</div>`;
+
 export async function renderEngagement(view) {
   const [e, ev] = await Promise.all([api("content/engagement.json"), getEvals()]);
   const test = ev.runs.test_best;
@@ -62,32 +68,11 @@ export async function renderEngagement(view) {
       </div>
     </div>
 
-    <div class="section grid g2" style="align-items:start;">
-      <div>
-        <div class="section-head"><h2>Success criteria</h2></div>
-        <div class="card">
-          <table>
-            <thead><tr><th>#</th><th>Target from the brief</th><th class="num">Threshold</th><th class="num">Test result</th></tr></thead>
-            <tbody>${e.criteria.map((c, i) => {
-              const t = test?.targets[i];
-              const val = !t ? "" : ["no_touch_rate", "min_field_accuracy", "share_within_10_min"].includes(t.metric) ? pct(t.result) : t.metric.includes("cost") ? usd(t.result) : t.result.toFixed(2) + " min";
-              return `<tr><td class="mono accent">${c.id}</td><td>${esc(c.label)}</td><td class="num">${esc(c.threshold)}</td>
-                <td class="num">${val} ${t ? (t.met ? '<span class="tag ok">met</span>' : '<span class="tag no">missed</span>') : ""}</td></tr>`;
-            }).join("")}</tbody>
-          </table>
-        </div>
-        <div class="section-head" style="margin-top:28px;"><h2>Scope</h2></div>
-        <div class="grid g2">
-          <div class="card tight"><div class="kicker">In</div><ul style="margin:0; padding-left:18px;">${e.scope.in.map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>
-          <div class="card tight"><div class="kicker">Out</div><ul style="margin:0; padding-left:18px; color:var(--muted)">${e.scope.out.map((s) => `<li>${esc(s)}</li>`).join("")}</ul></div>
-        </div>
-      </div>
-      <div>
-        <div class="section-head"><h2>Requirements and constraints</h2></div>
-        <div class="grid" style="gap:10px;">
-          ${e.requirements.map((r) => `<div class="card tight"><div style="display:flex; justify-content:space-between; gap:10px;"><h3>${esc(r.title)}</h3><span class="tag ${r.kind === "constraint" ? "warn" : "src"}">${esc(r.kind)}</span></div><p class="muted">${esc(r.text)}</p></div>`).join("")}
-        </div>
-      </div>
+    <div class="section">
+      <div class="section-head"><h2>Constraints</h2><p>What the system must respect, whatever the design.</p></div>
+      <div class="card"><div class="grid g2" style="gap:14px 28px;">
+        ${e.requirements.map((r) => `<div><div style="font-weight:600">${esc(r.title)}</div><p class="muted" style="font-size:13px">${esc(r.text)}</p></div>`).join("")}
+      </div></div>
     </div>
 
     <div class="section">
@@ -101,13 +86,13 @@ export async function renderEngagement(view) {
     </div>
 
     <div class="section">
-      <div class="section-head"><h2>Key decisions</h2><p>The full log, with every small choice, is in DECISIONS.md.</p></div>
-      <div class="card">
-        ${e.decisions.map((d) => `<div class="decision">
-          <div><h3>${esc(d.title)}</h3><p class="muted" style="font-size:13px">${esc(d.context)}</p></div>
-          <div><div class="k">Decision</div><p>${esc(d.decision)}</p></div>
-          <div><div class="k">Why</div><p class="muted">${esc(d.why)}</p></div>
-        </div>`).join("")}
-      </div>
+      <div class="section-head"><h2>Key decisions</h2><p>The five that shaped the system. Every small choice is in DECISIONS.md.</p></div>
+      <div class="card">${e.decisions.slice(0, 5).map(decision).join("")}</div>
+      <details class="more card" style="margin-top:10px;"><summary><span>${e.decisions.length - 5} more decisions, and the scope</span><span class="muted">Structured outputs, the agent, privacy, batch, what was out of scope.</span></summary>
+        <div class="more-body">${e.decisions.slice(5).map(decision).join("")}
+          <div class="grid g2" style="margin-top:14px;">
+            <div><div class="kicker">In scope</div><ul style="margin:0; padding-left:18px;">${e.scope.in.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+            <div><div class="kicker">Out of scope</div><ul style="margin:0; padding-left:18px; color:var(--muted)">${e.scope.out.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+          </div></div></details>
     </div>`;
 }

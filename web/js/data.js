@@ -52,14 +52,10 @@ function detail(d) {
   const pickCols = (c) => keep.map((i) => c[i]);
 
   return `
-    <div class="grid g4" style="margin-bottom:16px;">
-      <div class="card tight stat"><div class="v">${m.n_flights}</div><div class="l">flights in the truth</div></div>
-      <div class="card tight stat"><div class="v">${m.rows_written}</div><div class="l">rows written to the file</div></div>
-      <div class="card tight stat"><div class="v" style="font-size:18px">${esc(m.encoding)}${m.delimiter ? ` · ${m.delimiter === "\t" ? "tab" : esc(m.delimiter)}` : ""}</div><div class="l">encoding · delimiter (detected by the reader)</div></div>
-      <div class="card tight" style="display:flex; flex-direction:column; justify-content:space-between; gap:8px;">
-        <div>${srcTag(m.source)} <span class="muted" style="font-size:12.5px">${esc(SOURCES[m.source]?.fmt || "")}</span></div>
-        <a class="btn primary" style="text-align:center; text-decoration:none;" href="#pipeline/${m.split}/${encodeURIComponent(m.file)}">Run this file through the pipeline →</a>
-      </div>
+    <div class="card tight" style="display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:16px;">
+      <div>${srcTag(m.source)} <span class="mono" style="margin-left:6px">${esc(m.file)}</span>
+        <span class="muted" style="margin-left:10px; font-size:13px">${m.n_flights} flights · ${m.rows_written} rows written · ${esc(m.encoding)}${m.delimiter ? ` · '${m.delimiter === "\t" ? "tab" : esc(m.delimiter)}'` : ""}</span></div>
+      <a class="btn primary" style="text-decoration:none; white-space:nowrap;" href="#pipeline/${m.split}/${encodeURIComponent(m.file)}">Run it through the pipeline →</a>
     </div>
 
     <div class="card" style="padding:0;">
@@ -74,19 +70,17 @@ function detail(d) {
     <div class="grid g2">${segCards}</div>
     ${d.notes.length ? `<p class="muted" style="margin-top:8px;">${d.notes.map(esc).join("; ")}</p>` : ""}
 
-    <div class="section-head" style="margin-top:22px;"><h2 style="font-size:16px">2 · It profiles every column</h2><p>Type, value shapes (d = digit, A = letter), blanks, masked examples and hints. This is most of what the model gets.</p></div>
-    <div class="card table-wrap" style="padding:8px 10px;">
-      <table><thead><tr><th>Column</th><th>Type</th><th>Shapes</th><th class="num">Blank</th><th>Examples (masked)</th><th>Hints</th></tr></thead><tbody>${profiles}</tbody></table>
-    </div>
 
-    ${seg ? `<div class="section-head" style="margin-top:22px;"><h2 style="font-size:16px">3 · What Claude is allowed to see</h2><p>Same rows, before and after masking. Names become fake words of the same length; tail numbers become fake ones of the same shape. Airport codes and routes stay, so the model can still map them.</p></div>
+    ${seg ? `<div class="section-head" style="margin-top:22px;"><h2 style="font-size:16px">2 · What Claude is allowed to see</h2><p>Same rows, before and after masking. Names become fake words of the same length; tail numbers become fake ones of the same shape. Airport codes and routes stay, so the model can still map them.</p></div>
     <div class="grid g2">
       <div class="card"><div class="kicker">Raw (never sent)</div>${cmpTable(seg.raw_sample.map(pick), pickCols(seg.columns))}</div>
       <div class="card"><div class="kicker accent">Masked (sent to the model)</div>${cmpTable(seg.masked_sample.map(pick), pickCols(seg.columns))}</div>
     </div>` : ""}
 
-    <div class="section-head" style="margin-top:22px;"><h2 style="font-size:16px">4 · The right answer</h2><p>The clean flights the generator started from. The evals compare every imported cell with these.</p></div>
-    <div class="card">${cmpTable(d.truth_head.map((r) => d.fields.map((f) => r[f])), d.fields)}</div>`;
+    <details class="more card" style="margin-top:16px;"><summary><span>Column profiles</span><span class="muted">Type, value shapes (d = digit, A = letter), blanks, masked examples and hints: most of what the model gets.</span></summary>
+      <div class="more-body table-wrap"><table><thead><tr><th>Column</th><th>Type</th><th>Shapes</th><th class="num">Blank</th><th>Examples (masked)</th><th>Hints</th></tr></thead><tbody>${profiles}</tbody></table></div></details>
+    <details class="more card"><summary><span>The right answer</span><span class="muted">The clean flights the generator started from. The evals compare every imported cell with these.</span></summary>
+      <div class="more-body">${cmpTable(d.truth_head.map((r) => d.fields.map((f) => r[f])), d.fields)}</div></details>`;
 }
 
 export async function renderData(view) {
@@ -102,18 +96,12 @@ export async function renderData(view) {
       <span class="muted">25 files are for building (dev). 15 stay locked until the final run (test).</span></p>
 
     <div class="section">
-      <div class="section-head"><h2>Six export sources</h2><p>Column names and formats invented for each app and recorded in DECISIONS.md.</p></div>
-      <div class="grid g6">${bySource.map(({ s, dev, test }) => `<div class="card tight"><h3>${esc(SOURCES[s].name)}</h3><p class="muted" style="font-size:12.5px; min-height:38px">${esc(SOURCES[s].fmt)}</p><p class="mono faint" style="font-size:12px; margin-top:8px">${dev} dev · ${test} test</p></div>`).join("")}</div>
-    </div>
-
-    <div class="section">
-      <div class="section-head"><h2>Thirteen traps</h2><p>Each one appears in at least 4 dev and 3 test files. Many files combine several.</p></div>
-      <div class="card table-wrap" style="padding:8px 12px;">
-        <table>
-          <thead><tr><th>Trap</th><th>What it looks like</th><th class="num">Dev files</th><th class="num">Test files</th></tr></thead>
-          <tbody>${Object.entries(TRAPS).map(([k, [n, d]]) => `<tr><td>${trapTag(k)}</td><td class="muted">${esc(d)}</td>
-            <td class="num">${o.files.dev.filter((f) => f.traps.includes(k)).length}</td><td class="num">${o.files.test.filter((f) => f.traps.includes(k)).length}</td></tr>`).join("")}</tbody>
-        </table>
+      <div class="section-head"><h2>The test bed</h2><p>6 export sources × 13 traps. Each trap is in at least 4 dev and 3 test files. Hover a trap for what it looks like.</p></div>
+      <div class="card">
+        <div class="kicker">Sources</div>
+        <div class="tags" style="gap:8px; margin-bottom:16px;">${bySource.map(({ s, dev, test }) => `<span class="tag src" style="font-size:12.5px; padding:4px 10px" title="${esc(SOURCES[s].fmt)}">${esc(SOURCES[s].name)} <span class="faint">· ${dev + test} files</span></span>`).join("")}</div>
+        <div class="kicker">Traps</div>
+        <div class="tags" style="gap:8px;">${Object.keys(TRAPS).map((k) => `<span class="tag trap" style="font-size:12.5px; padding:4px 10px" title="${esc(TRAPS[k][1])}">${esc(TRAPS[k][0])}</span>`).join("")}</div>
       </div>
     </div>
 
