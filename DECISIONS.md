@@ -103,3 +103,11 @@ Each line: context → decision → reason.
 - Static files are sent with `Cache-Control: no-cache` → with no build step there are no hashed file names, and browsers kept stale JS modules.
 - The diagram had one "Mapper (rules or Claude)" node → it now has separate Rules and Claude mapper nodes, and each file's dot goes to the one it used; the Claude node names the model of the run → the reader sees which mapper handled each file.
 - The app showed too much at once → each tab shows the essentials and folds the rest into "Details" panels. Evals reads in 5 numbered steps (the answer, against today, how the design was chosen, why two targets were missed, how to keep measuring) with method and evidence folded below; Engagement keeps the questions, constraints, risks and top 5 decisions; Data merges sources and traps into one block; Pipeline shows 5 tiles and a 7-column table; Hand-off keeps the recommendation, plan and commands → the reader gets the answer first and the evidence on demand.
+
+## Hosting at louisbensard.com/logbook-import
+
+- louisbensard.com is GitHub Pages, which serves only static files → `python -m logbook.static_site` builds a static copy: every API answer is a JSON file, and every run the Pipeline tab can start is recorded once from the cache (no network) and replayed in the browser at the chosen speed. No server, no API key, and no way to spend money.
+- Recorded runs: 1 file at a time, and all files of a split in eval order; "first N" is the start of the "all" run → 252 recordings, 3.9 MB, about 1 minute to build, and the same events the server would stream.
+- The built copy goes into the `logbook-import/` folder of the louisbensard.github.io repo → the source repo stays private, and Pages from a private repo needs a paid plan.
+- API paths in the front end are relative, and a `logbook-mode` meta tag switches to static files → the same front end works at `/` on the local server and under `/logbook-import/` on the site.
+- A configuration with nothing cached on a split (every one except the chosen config on test, which ran once) now disables Run and says why → before, each file showed a "needs a live call" error.

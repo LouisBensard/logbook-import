@@ -1,5 +1,5 @@
 // Tabs, shared state and the header chips.
-import { api, usd, CONFIG_LABEL } from "./util.js";
+import { api, usd, CONFIG_LABEL, STATIC } from "./util.js";
 import { renderEngagement } from "./engagement.js";
 import { renderData } from "./data.js";
 import { renderPipeline } from "./pipeline.js";
@@ -17,7 +17,7 @@ const TABS = {
 export const state = { overview: null, evals: null };
 
 export async function refreshOverview() {
-  state.overview = await api("/api/overview");
+  state.overview = await api("api/overview");
   const o = state.overview;
   document.getElementById("spend-chip").textContent = `API spend ${usd(o.spend_usd, 2)} of $${o.budget_usd.toFixed(0)}`;
   document.getElementById("best-chip").textContent = `Chosen on dev: ${CONFIG_LABEL[o.best_config] || o.best_config}`;
@@ -25,7 +25,7 @@ export async function refreshOverview() {
 }
 
 export async function getEvals() {
-  if (!state.evals) state.evals = await api("/api/evals");
+  if (!state.evals) state.evals = await api("api/evals");
   return state.evals;
 }
 
@@ -46,6 +46,8 @@ async function show() {
     view.innerHTML = `<div class="card"><h3>Could not load this tab</h3><p class="muted">${String(e.message || e)}</p></div>`;
   }
 }
+
+if (STATIC) document.getElementById("api-link")?.remove();
 
 window.addEventListener("hashchange", () => { current = null; show(); });
 await refreshOverview();

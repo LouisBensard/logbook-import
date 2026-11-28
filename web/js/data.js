@@ -122,7 +122,7 @@ export async function renderData(view) {
   const loadDetail = async () => {
     const box = view.querySelector("#file-detail");
     box.innerHTML = `<div class="empty"><span class="spinner"></span>Reading the file…</div>`;
-    const d = await api(`/api/file/${sel.split}/${encodeURIComponent(sel.file)}`);
+    const d = await api(`api/file/${sel.split}/${encodeURIComponent(sel.file)}`);
     box.innerHTML = detail(d);
   };
   view.querySelectorAll("[data-split]").forEach((b) => b.addEventListener("click", () => {

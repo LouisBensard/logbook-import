@@ -11,6 +11,10 @@ support team: most files import with no person, and the rest come to them as sho
 - Every row is checked against the schema rules. Bad rows go to quarantine with a reason.
 - Unsure fields become questions in a review queue. Each answer is saved to the layout's mapping.
 
+**Live app: [louisbensard.com/logbook-import](https://louisbensard.com/logbook-import/)**
+
+<p align="center"><img src="docs/pipeline.gif" width="100%" alt="Ten logbook files moving through the pipeline diagram: Claude mapper, saved mapping, retry, agent harness, human queue and import, with the file count and model cost at each node"></p>
+
 Results on the held-out test set, the cost math and the failure analysis are in [RESULTS.md](RESULTS.md).
 Every build decision is in [DECISIONS.md](DECISIONS.md). Support procedures are in [RUNBOOK.md](RUNBOOK.md).
 
@@ -50,6 +54,11 @@ plain HTML/CSS/JS front end, with no build step. Five tabs follow the engagement
 Runs started in the app replay model calls from the cache ($0). Live API calls are locked: the server
 refuses them unless you start it with `uv run python -m logbook.server --allow-live`. Only then does the
 "Allow live API calls" checkbox appear, and the $4.50 budget stop still applies. Never host the app with that flag on.
+
+The hosted copy has no server. `uv run python -m logbook.static_site --out dist` writes every API answer
+as a JSON file and records every run the Pipeline tab can start (from the cache, no network) for replay
+in the browser. Copy `dist/` to any static host; the live site is that folder in the
+`louisbensard.github.io` repo, under `logbook-import/`.
 
 Model calls need `ANTHROPIC_API_KEY` in `.env` (see `.env.example`). Every call is cached in
 `runs/cache/`, so re-running a committed run costs nothing. Other commands:
@@ -102,8 +111,9 @@ file → read + profile → known layout? ─ yes ─→ apply saved mapping ─
 ```
 brief.md  SPEC.md  DECISIONS.md  RESULTS.md  RUNBOOK.md  README.md
 src/logbook/   schema, generate, read, fingerprint, steps, baseline, mapper, llm, runner,
-               validate, agent, queue, pipeline, costs, evals
+               validate, agent, queue, pipeline, costs, evals, server, static_site
 web/                   the self-hosted web app (HTML, CSS, JS; served by src/logbook/server.py)
+docs/pipeline.gif      the README animation, recorded from the static copy
 data/generated/        25 dev and 15 test files with *.truth.csv and *.meta.json
 runs/                  eval runs, traces, saved mappings, queue, cost log, model-call cache
 tests/                 pytest

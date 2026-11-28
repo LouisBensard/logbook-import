@@ -1,5 +1,5 @@
 // Tab 3: the pipeline, live. Pick files and a configuration, run them, and watch each file move through the system.
-import { api, esc, pct, usd, secs, CONFIG_LABEL, trapTag, srcTag, statusTag } from "./util.js";
+import { api, esc, pct, usd, secs, CONFIG_LABEL, trapTag, srcTag, statusTag, STATIC } from "./util.js";
 import { state, refreshOverview } from "./app.js";
 
 // ------------------------------------------------------------------- the diagram
@@ -35,7 +35,7 @@ const EDGES = [
   ["validate", "gate", "M782,209 H839", "pass", 795, 202],
   ["validate", "retry", "M717,238 V330", "fail", 724, 300],
   ["retry", "claude", "M652,359 H522 V296", "", 0, 0],
-  ["retry", "agent", "M782,359 H822", "fails twice", 784, 352],
+  ["retry", "agent", "M782,359 H822", "fails", 788, 352],
   ["agent", "gate", "M897,330 V249", "", 0, 0],
   ["gate", "import", "M955,209 H996 V125 H1036", "yes", 960, 202],
   ["gate", "queue", "M955,209 H996 V267 H1036", "no", 980, 232],
@@ -78,7 +78,7 @@ function diagramSvg() {
     <defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2a3445"/></marker>
     <marker id="arr-hot" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#f6a04d"/></marker></defs>
     <text class="lane-label" x="452" y="30">reuse</text>
-    <text class="lane-label" x="652" y="406">fix-up path · only when validation fails</text>
+    <text class="lane-label" x="652" y="416">fix-up path · only when validation fails</text>
     <text class="lane-label" x="1036" y="74">outcome</text>
     ${EDGES.map(([a, b, d, label, lx, ly]) => `<path class="edge" id="edge-${a}-${b}" d="${d}" marker-end="url(#arr)"/>${label ? `<text class="edge-label" x="${lx}" y="${ly}">${esc(label)}</text>` : ""}`).join("")}
     ${Object.entries(NODES).map(([id, n]) => nodeSvg(id, n)).join("")}
@@ -327,9 +327,16 @@ function selectedFiles() {
   return files;
 }
 
+// The test set ran once, with the chosen configuration: other configurations have nothing cached there.
+function neverRan() {
+  const cache = ui.cache[ui.config];
+  return !!cache && !state.overview.live_allowed && state.overview.files[ui.split].every((f) => !cache[f.file]);
+}
+
 function cacheNote() {
   const cache = ui.cache[ui.config];
   if (!cache) return "Checking the cache…";
+  if (neverRan()) return `${CONFIG_LABEL[ui.config]} never ran on the ${ui.split} set: the test set ran once, with the configuration chosen on dev. Pick that one, or the dev set.`;
   const sel = selectedFiles();
   if (ui.mode === "one") {
     return cache[sel[0]] ? "This file's model calls are in the cache: the run replays them for $0, with their real cost and latency."
@@ -339,13 +346,13 @@ function cacheNote() {
 }
 
 function syncControls(view) {
-  view.querySelector("#run-btn").disabled = ui.running;
+  view.querySelector("#run-btn").disabled = ui.running || neverRan();
   view.querySelector("#run-btn").textContent = ui.running ? "Running…" : `Run ${selectedFiles().length} file${selectedFiles().length > 1 ? "s" : ""}`;
   view.querySelector("#cache-note").textContent = cacheNote();
 }
 
 async function loadCache(view) {
-  if (!ui.cache[ui.config]) ui.cache[ui.config] = await api(`/api/cache/${ui.config}`);
+  if (!ui.cache[ui.config]) ui.cache[ui.config] = await api(`api/cache/${ui.config}`);
   const sel = view.querySelector("#one-file");
   const files = state.overview.files[ui.split];
   sel.innerHTML = files.map((f) => `<option value="${esc(f.file)}" ${f.file === ui.file ? "selected" : ""}>${esc(f.file)} · ${esc(f.source)}${ui.cache[ui.config][f.file] ? "" : " · needs a live call"}</option>`).join("");
@@ -360,12 +367,29 @@ const PRESETS = [
   { label: "Final config, all test", split: "test", config: "sonnet_agent_batch", mode: "all" },
 ];
 
+// Static copy: runs were recorded by the build in eval order. "First N" is the start of the "all" run.
+async function recordedEvents(files) {
+  const base = `api/replay/${ui.config}/${ui.split}`;
+  if (ui.mode === "one") return api(`${base}/one/${encodeURIComponent(files[0])}`);
+  const all = await api(`${base}/all`);
+  const keep = [];
+  let started = 0;
+  for (const e of all) {
+    if (e.kind === "file_start" && ++started > files.length) break;
+    if (e.kind !== "run_done") keep.push(e.kind === "run_start" ? { ...e, files } : e);
+  }
+  keep.push({ kind: "run_done", files: keep.filter((e) => e.kind === "scored").length,
+    errors: keep.filter((e) => e.kind === "error").length, spent_now_usd: 0 });
+  return keep;
+}
+
 async function start(view) {
   if (ui.running) return;
   const files = selectedFiles();
-  let res;
+  let res, recorded;
   try {
-    res = await api("/api/runs", { method: "POST", headers: { "Content-Type": "application/json" },
+    if (STATIC) recorded = await recordedEvents(files);
+    else res = await api("api/runs", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ split: ui.split, files, config: ui.config, live: ui.live }) });
   } catch (err) {
     view.querySelector("#log").innerHTML = `<div class="ev"><span class="where err">error</span><span>${esc(err.message)}</span><span></span></div>`;
@@ -380,7 +404,8 @@ async function start(view) {
   renderResults(view);
   explain(view);
   syncControls(view);
-  const es = new EventSource(`/api/runs/${res.run_id}/events`);
+  if (recorded) { R.events.push(...recorded); R.queue.push(...recorded); pump(view); return; }
+  const es = new EventSource(`api/runs/${res.run_id}/events`);
   es.onmessage = (m) => { const e = JSON.parse(m.data); R.events.push(e); R.queue.push(e); pump(view); if (e.kind === "run_done") es.close(); };
   es.onerror = () => es.close();
 }
@@ -412,7 +437,7 @@ export async function renderPipeline(view) {
         <button class="btn primary" id="run-btn" style="width:100%; padding:11px;">Run</button>
         ${o.live_allowed
           ? `<label class="toggle"><input type="checkbox" id="live"> <span>Allow live API calls <span class="muted">(real money)</span></span></label>`
-          : `<p class="muted" style="font-size:12px">Live API calls are off on this server: runs replay from the cache ($0).</p>`}
+          : `<p class="muted" style="font-size:12px">${STATIC ? "This copy replays runs recorded from the cache: same events, same costs, $0 now." : "Live API calls are off on this server: runs replay from the cache ($0)."}</p>`}
       </div>
       <p class="muted cache-note" id="cache-note"></p>
     </div>

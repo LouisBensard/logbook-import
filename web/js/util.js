@@ -1,7 +1,11 @@
 // Small shared helpers: fetch, escaping, number formats and labels.
 
+// "server": the FastAPI app answers /api. "static": a prebuilt copy (python -m logbook.static_site)
+// where every answer is a JSON file and runs replay recorded events in the browser.
+export const STATIC = document.querySelector('meta[name="logbook-mode"]')?.content === "static";
+
 export async function api(path, opts) {
-  const r = await fetch(path, opts);
+  const r = await fetch(STATIC && path.startsWith("api/") ? `${path}.json` : path, opts);
   if (!r.ok) {
     let detail = r.statusText;
     try { detail = (await r.json()).detail || detail; } catch { /* not JSON */ }
